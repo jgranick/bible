@@ -1,0 +1,60 @@
+# Agent guide
+
+Scripture stored as layered plain-text data, so that `git blame` and `git diff` show who
+decided what, when, and why. Read [README.md](README.md) for the file formats and
+[sources.md](sources.md) for sources and licenses before changing anything.
+
+## Layers and who may edit them
+
+| Path | Rule |
+|---|---|
+| `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
+| `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
+| `forms/` | One line per grammatical form: the tag it prints as. |
+| `overrides/` | One line per occurrence that departs from the lexicon. |
+| `renderings/bsb/` | The Berean Standard Bible as published. Never edit. |
+| `renderings/<other>/` | Hand-written translations, one verse per line. |
+| `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
+
+## Principles
+
+- **One line, one decision.** Keep every stored file line-oriented and stably sorted, so a
+  change touches only the lines it means to. Do not reflow, re-sort or reformat files.
+- **Data layers never choose an English tense.** Verb glosses in the lexicon are bare forms
+  ("create", not "created"). Grammar is carried by the form tags. Choosing a tense belongs
+  in a rendering.
+- **Nothing is lost by hiding.** Views with less detail are generated from the same data.
+  Do not store a derived view, and do not drop source information to make output tidier.
+- **Word choices belong to the owner.** Do not change which English word a lemma maps to,
+  set a word to `keep`, or add overrides unless asked. Mechanical fixes (removing
+  inflection from a seed gloss) are fine; say what you changed.
+- **Interpretation stays visible and separate.** Etymologies, symbolic readings and
+  theological conclusions do not go into the uniform gloss unprompted. Say plainly when a
+  claim is contested or is a folk etymology.
+- **Open sources only.** Public domain or CC BY. No share-alike, non-commercial or
+  "used with permission" data (this is why Macula's semantic-domain columns are not
+  imported). Record every source, pin and license in `sources.md`.
+
+## Working here
+
+```
+tools/import.py GEN.1 JHN.1     # import chapters, a book (ROM), or --all
+tools/build.py                  # write build/full, build/forms, build/plain
+tools/build.py show gen.1.3     # every layer for one verse
+tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
+```
+
+- Python 3, standard library only. Run with `python3 -I` when reading files under `raw/`.
+- Rebuild and read the output for an affected verse after any change to `lexicon/`,
+  `forms/`, `overrides/` or the tools.
+- The importer adds lexicon lines for new lemmas and never overwrites existing ones. Keep
+  it that way.
+- Update `README.md` when a format or a known limit changes.
+
+## Commits
+
+- A single line. No body, no co-author or other attribution trailer.
+- Keep mechanical changes (imports, tool changes) in separate commits from translation
+  decisions (lexicon, overrides, renderings), so blame on a decision points at a commit
+  that explains it.
+- Commit and push only when asked.
