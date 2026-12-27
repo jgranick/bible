@@ -408,7 +408,7 @@ lemma	translit	render	gloss
 αἰχμαλωτίζω	aichmalōtizō	gloss	lead captive
 αἰχμαλωτεύω	aichmalōteuō	gloss	lead ~ captive
 αἰών	aiōn	gloss	age
-αἰώνιος	aiōnios	gloss	eternal
+αἰώνιος	aiōnios	gloss	of-the-age
 αἱματεκχυσία	haimatekchusia	gloss	shedding of blood
 αἱμορροέω	haimorroeō	gloss	suffer from hemorrhages
 αἱρέομαι	haireomai	gloss	choose
@@ -574,7 +574,7 @@ lemma	translit	render	gloss
 γάμος	gamos	gloss	wedding
 γάρ	gar	gloss	for
 γέ	ge	gloss	indeed
-γέεννα	geenna	gloss	hell
+γέεννα	Gehenna	keep	hell
 γέλως	gelōs	gloss	laughter
 γέμω	gemō	gloss	full
 γένεσις	genesis	gloss	birth
@@ -1267,8 +1267,8 @@ lemma	translit	render	gloss
 κατάδηλος	katadēlos	gloss	clear
 κατάθεμα	katathema	gloss	curse
 κατάκειμαι	katakeimai	gloss	lie
-κατάκριμα	katakrima	gloss	condemnation
-κατάκρισις	katakrisis	gloss	condemnation
+κατάκριμα	katakrima	gloss	judgment-against
+κατάκρισις	katakrisis	gloss	judgment-against
 κατάλαλος	katalalos	gloss	slanderers
 κατάλοιπος	kataloipos	gloss	rest
 κατάλυμα	kataluma	gloss	guest room
@@ -1314,7 +1314,7 @@ lemma	translit	render	gloss
 κατακλυσμός	kataklusmos	gloss	flood
 κατακλύζω	katakluzō	gloss	deluge
 κατακολουθέω	katakoloutheō	gloss	follow
-κατακρίνω	katakrinō	gloss	condemn
+κατακρίνω	katakrinō	gloss	judge-against
 κατακρημνίζω	katakrēmnizō	gloss	throw ~ down
 κατακρίνω	katakrinō	gloss	condemn
 κατακυριεύω	katakurieuō	gloss	lord ~ over
@@ -2131,9 +2131,9 @@ lemma	translit	render	gloss
 παιδίον	paidion	gloss	child
 παιδίσκη	paidiskē	gloss	servant girl
 παιδαγωγός	paidagōgos	gloss	guardian
-παιδεία	paideia	gloss	discipline
-παιδευτής	paideutēs	gloss	instructor
-παιδεύω	paideuō	gloss	punish
+παιδεία	paideia	gloss	child-training
+παιδευτής	paideutēs	gloss	child-trainer
+παιδεύω	paideuō	gloss	child-train
 παιδιόθεν	paidiothen	gloss	childhood
 παλαιός	palaios	gloss	old
 παλαιότης	palaiotēs	gloss	old
@@ -3168,7 +3168,7 @@ lemma	translit	render	gloss
 ταπεινόφρων	tapeinophrōn	gloss	humble
 ταπεινόω	tapeinoō	gloss	humble
 ταράσσω	tarassō	gloss	trouble
-ταρταρόω	tartaroō	gloss	cast ~ intohell
+ταρταρόω	tartaroō	gloss	send to Tartarus
 ταφή	taphē	gloss	burial place
 ταχέως	tacheōs	gloss	quickly
 ταχινός	tachinos	gloss	soon
@@ -4399,11 +4399,11 @@ lemma	translit	render	gloss
 ἐκβολή	ekbolē	gloss	* throwing the cargo overboard,
 ἐκδέχομαι	ekdechomai	gloss	wait for
 ἐκδίδωμι	ekdidōmi	gloss	lease
-ἐκδίκησις	ekdikēsis	gloss	vengeance
+ἐκδίκησις	ekdikēsis	gloss	doing-justice
 ἐκδαπανάομαι	ekdapanaomai	gloss	spend
 ἐκδημέω	ekdēmeō	gloss	away
 ἐκδιηγέομαι	ekdiēgeomai	gloss	tell
-ἐκδικέω	ekdikeō	gloss	grant ~ justice
+ἐκδικέω	ekdikeō	gloss	do-justice
 ἐκδιώκω	ekdiōkō	gloss	drive ~ out
 ἐκδοχή	ekdochē	gloss	expectation
 ἐκδύω	ekduō	gloss	strip
@@ -4874,7 +4874,7 @@ lemma	translit	render	gloss
 ἔκβασις	ekbasis	gloss	way out
 ἔκγονον	ekgonon	gloss	grandchildren
 ἔκδηλος	ekdēlos	gloss	clear
-ἔκδικος	ekdikos	gloss	avenger
+ἔκδικος	ekdikos	gloss	doer-of-justice
 ἔκδοτος	ekdotos	gloss	delivered up
 ἔκθαμβος	ekthambos	gloss	utterly astonished
 ἔκθετος	ekthetos	gloss	abandon
