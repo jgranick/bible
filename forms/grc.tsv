@@ -19,3 +19,8 @@ mood	M	IMPV	imperative
 mood	N	INF	infinitive
 mood	P	PTCP	participle
 number	P	pl	plural
+case	N		nominative: the subject
+case	G	gen	genitive: of, from
+case	D	dat	dative: to, for, in, by
+case	A	acc	accusative: the object, or motion toward
+case	V	voc	vocative: address

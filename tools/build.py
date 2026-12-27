@@ -58,7 +58,7 @@ NOMINALS = set("N A P D R S K C F I X Q".split())   # Robinson classes that infl
 def form_tags(lang, morph, forms, view="full"):
     """Grammatical form as tags, per forms/<lang>.tsv. Unknown codes print as ?x.
 
-    full   verb form plus person/gender/number, and plural/dual on nominals
+    full   verb form plus person/gender/number; case and plural/dual on nominals
     forms  verb form only
     plain  no tags
     """
@@ -101,11 +101,13 @@ def form_tags(lang, morph, forms, view="full"):
                 last = parts[2]
                 if last[0].isdigit():
                     tags.append(last.lower())
-                else:
+                else:                                 # participle: case, number, gender
+                    tags.append(forms.get(("case", last[0]), ""))
                     tags.append(forms.get(("number", last[1:2]), ""))
         elif agree and parts[0] in NOMINALS and len(parts) >= 2:
-            m = re.search(r"[NGDAV]([SP])[MFN]?$", parts[-1])
-            tags = [forms.get(("number", m.group(1)), "")] if m else []
+            m = re.search(r"([NGDAV])([SP])[MFN]?$", parts[-1])
+            tags = [forms.get(("case", m.group(1)), ""),
+                    forms.get(("number", m.group(2)), "")] if m else []
     return "".join("." + t for t in tags if t)
 
 

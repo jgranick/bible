@@ -67,8 +67,9 @@ type   w      NARR   wayyiqtol: next step in a narrative chain
 
 The literal layer never chooses an English tense. It prints the gloss followed by the
 form of the original word, as tagged here: `said.NARR.3ms`, `be.JUSS.3ms`,
-`hovering.piel.PTCP`, `God.pl`. Verbs get stem or voice, form, and person/gender/number;
-nouns, adjectives and pronouns get a tag only when plural or dual. A blank tag prints
+`hovering.piel.PTCP`, `God.pl`, `sins.gen.pl`. Verbs get stem or voice, form, and
+person/gender/number; nouns, adjectives and pronouns get their Greek case (nominative is
+unmarked) and a number tag when plural or dual. A blank tag prints
 nothing. Choosing "creates" or "created" belongs in a translation.
 
 Greek middle and passive share one form in the present, imperfect, perfect and
@@ -143,8 +144,8 @@ Python 3 standard library only. Raw sources and their licenses are in
   pass over the first word of each gloss. Inflection deeper inside a multi-word gloss
   ("previously committed") is untouched, and the source's own glitches remain
   ("cause ~ tobe born again").
-- Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
-  rendered.
+- Greek case is shown in the full view only. Hebrew construct state ("of") is in the
+  `morph` column but not yet rendered.
 - The Greek source encodes accents two ways; John 7:53–8:11 uses older code points, so
   50 lemmas there are spelled differently at the byte level. `text/` keeps the source
   spelling and the lexicon is keyed by the normalized form.
