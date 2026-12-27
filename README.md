@@ -4,7 +4,8 @@ Scripture as a repository: original words, a uniform rendering of each word, and
 interpreted readings on top, in plain files where every line is one decision, so
 `git blame` and `git diff` answer "who decided this, when, and why".
 
-Currently imported: Genesis 1 (Hebrew) and John 1 (Greek) as a prototype.
+All 66 books are imported: the Hebrew and Aramaic Old Testament and the Greek New
+Testament, with the Berean Standard Bible as the baseline English rendering.
 
 ## Layers
 

@@ -1,202 +1,5519 @@
 lemma	translit	render	gloss
+Αἰγύπτιος	aiguptios	gloss	egyptian
+Αἰθίοψ	aithiops	gloss	Ethiopian
+Αἰνέας	aineas	gloss	Aeneas
+Αἰνών	ainōn	gloss	Aenon
+Αἴγυπτος	aiguptos	gloss	Egypt
+Αὐγοῦστος	augoustos	gloss	Augustus
+Βάαλ	baal	gloss	Baal
+Βέροια	beroia	gloss	Berea
+Βαβυλών	babulōn	gloss	Babylon
+Βαλάκ	balak	gloss	Balak
+Βαλαάμ	balaam	gloss	Balaam
+Βαράκ	barak	gloss	Barak
+Βαραββᾶς	barabbas	gloss	Barabbas
+Βαραχίας	barachias	gloss	Barachiah
+Βαρθολομαῖος	bartholomaios	gloss	Bartholomew
+Βαριησοῦς	bariēsous	gloss	Bar-Jesus
+Βαριωνᾶ	bariōna	gloss	son of Jonah
+Βαρναβᾶς	barnabas	gloss	Barnabas
+Βαρσαββᾶς	barsabbas	gloss	Barsabbas
+Βαρτιμαῖος	bartimaios	gloss	Bartimaeus
+Βεελζεβούλ	beelzeboul	gloss	Beelzebul
+Βελιάρ	beliar	gloss	Belial
+Βενιαμίν	beniamin	gloss	Benjamin
+Βερνίκη	bernikē	gloss	Bernice
+Βεροιαῖος	beroiaios	gloss	from berea
 Βηθανία	bēthania	gloss	Bethany
+Βηθεσδά	bēthesda	gloss	Bethzatha,
+Βηθλέεμ	bēthleem	gloss	Bethlehem
 Βηθσαϊδά	bēthsaida	gloss	Bethsaida
+Βηθσαϊδάν	bēthsaidan	gloss	Bethsaida
+Βηθφαγή	bēthphagē	gloss	Bethphage
+Βιθυνία	bithunia	gloss	Bithynia
+Βλάστος	blastos	gloss	Blastus
+Βοανηργές	boanērges	gloss	Boanerges
+Βοσόρ	bosor	gloss	Beor
+Βόες	boes	gloss	Boaz
+Βόος	boos	gloss	Boaz
+Γάδ	gad	gloss	Gad
+Γάζα	gaza	gloss	Gaza
+Γάϊος	gaios	gloss	Gaius
+Γαββαθα	gabbatha	gloss	Gabbatha
+Γαβριήλ	gabriēl	gloss	Gabriel
+Γαδαρηνός	gadarēnos	gloss	gadarenes
+Γαλάτης	galatēs	gloss	Galatians
+Γαλατία	galatia	gloss	Galatia
+Γαλατικός	galatikos	gloss	galatia
 Γαλιλαία	galilaia	gloss	Galilee
+Γαλιλαῖος	galilaios	gloss	galilean
+Γαλλίων	galliōn	gloss	Gallio
+Γαμαλιήλ	gamaliēl	gloss	Gamaliel
+Γεδεών	gedeōn	gloss	Gideon
+Γεθσημανί	gethsēmani	gloss	Gethsemane
+Γεννησαρέτ	gennēsaret	gloss	Gennesaret
+Γερασηνός	gerasēnos	gloss	gerasenes
+Γολγοθᾶ	golgotha	gloss	Golgotha
+Γόμορρα	gomorra	gloss	Gomorrah
+Γώγ	gōg	gloss	Gog
+Δάμαρις	damaris	gloss	Damaris
+Δέρβη	derbē	gloss	Derbe
+Δίδυμος	didumos	gloss	Twin
+Δαλμανουθά	dalmanoutha	gloss	Dalmanutha
+Δαλματία	dalmatia	gloss	Dalmatia
+Δαμασκηνός	damaskēnos	gloss	damascenes
+Δαμασκός	damaskos	gloss	Damascus
+Δανιήλ	daniēl	gloss	Daniel
+Δαυίδ	dauid	gloss	David
+Δεκάπολις	dekapolis	gloss	Decapolis
+Δερβαῖος	derbaios	gloss	from derbe
+Δημήτριος	dēmētrios	gloss	Demetrius
+Δημᾶς	dēmas	gloss	Demas
+Διάβολος	diabolos	gloss	devil
+Διονύσιος	dionusios	gloss	Dionysius
+Διοτρέφης	diotrephēs	gloss	Diotrephes
+Διόσκουροι	dioskouroi	gloss	Twin Brothers
+Δορκάς	dorkas	gloss	Dorcas
+Δρούσιλλα	drousilla	gloss	Drusilla
+Εὐνίκη	eunikē	gloss	Eunice
+Εὐοδία	euodia	gloss	Euodia
+Εὐφράτης	euphratēs	gloss	Euphrates
+Εὔβουλος	euboulos	gloss	Eubulus
+Εὔτυχος	eutuchos	gloss	Eutychus
+Εὕα	heua	gloss	Eve
+Ζάρα	zara	gloss	Zerah
+Ζαβουλών	zaboulōn	gloss	Zebulun
+Ζακχαῖος	zakchaios	gloss	Zacchaeus
+Ζαχαρίας	zacharias	gloss	Zechariah
+Ζεβεδαῖος	zebedaios	gloss	Zebedee
+Ζεύς	zeus	gloss	Zeus
+Ζηλωτής	zēlōtēs	gloss	zealot
+Ζηνᾶς	zēnas	gloss	Zenas
+Ζοροβαβέλ	zorobabel	gloss	Zerubbabel
+Θάλασσα	thalassa	gloss	sea
+Θάρα	thara	gloss	Terah
+Θαδδαῖος	thaddaios	gloss	Thaddaeus
+Θαμάρ	thamar	gloss	Tamar
+Θεσσαλονίκη	thessalonikē	gloss	Thessalonica
+Θεσσαλονικεύς	thessalonikeus	gloss	Thessalonica
+Θευδᾶς	theudas	gloss	Theudas
+Θεόφιλος	theophilos	gloss	Theophilus
+Θυάτειρα	thuateira	gloss	Thyatira
+Θωμᾶς	thōmas	gloss	Thomas
+Κάρπος	karpos	gloss	Carpus
+Κάϊν	kain	gloss	Cain
+Κίς	kis	gloss	Kish
+Καισάρεια	kaisareia	gloss	Caesarea
+Καλός	kalos	gloss	fair
+Κανά	kana	gloss	Cana
+Καναναῖος	kananaios	gloss	Zealot
+Κανδάκη	kandakē	gloss	Candace
+Καππαδοκία	kappadokia	gloss	Cappadocia
+Καφαρναούμ	kapharnaoum	gloss	Capernaum
+Καϊάφας	kaiaphas	gloss	Caiaphas
+Καϊνάμ	kainam	gloss	Cainan
+Καῖσαρ	kaisar	gloss	Caesar
+Καῦδα	kauda	gloss	Cauda
+Κεγχρεαί	kegchreai	gloss	Cenchrea
+Κεδρών	kedrōn	gloss	Kidron
 Κηφᾶς	kēphas	gloss	Cephas
+Κιλικία	kilikia	gloss	Cilicia
+Κλήμης	klēmēs	gloss	clement
+Κλαυδία	klaudia	gloss	Claudia
+Κλαύδιος	klaudios	gloss	Claudius
+Κλεοπᾶς	kleopas	gloss	Cleopas
+Κλωπᾶς	klōpas	gloss	Clopas
+Κνίδος	knidos	gloss	Cnidus
+Κολοσσαί	kolossai	gloss	Colossae
+Κορίνθιος	korinthios	gloss	corinthians
+Κορβᾶν	korban	gloss	Corban
+Κορνήλιος	kornēlios	gloss	Cornelius
+Κούαρτος	kouartos	gloss	Quartus
+Κρής	krēs	gloss	Cretans
+Κρήσκης	krēskēs	gloss	Crescens
+Κρήτη	krētē	gloss	Crete
+Κρίσπος	krispos	gloss	Crispus
+Κυρήνη	kurēnē	gloss	Cyrene
+Κυρήνιος	kurēnios	gloss	Quirinius
+Κυρηναῖος	kurēnaios	gloss	Cyrene
+Κωσάμ	kōsam	gloss	Cosam
+Κόρε	kore	gloss	Korah’s
+Κόρινθος	korinthos	gloss	Corinth
+Κύπριος	kuprios	gloss	of Cyprus
+Κύπρος	kupros	gloss	Cyprus
+Κώς	kōs	gloss	Cos
+Λάζαρος	lazaros	gloss	Lazarus
+Λάμεχ	lamech	gloss	Lamech
+Λίνος	linos	gloss	Linus
+Λαοδίκεια	laodikeia	gloss	Laodicea
+Λαοδικεύς	laodikeus	gloss	Laodiceans
+Λασαία	lasaia	gloss	Lasea
+Λευί	leui	gloss	Levi
+Λευίς	leuis	gloss	Levi
 Λευίτης	leuitēs	gloss	Levite
+Λευιτικός	leuitikos	gloss	levitical
+Λιβερτῖνος	libertinos	gloss	Freedmen
+Λιβύη	libuē	gloss	Libya
+Λιμήν	limēn	gloss	havens
+Λουκᾶς	loukas	gloss	Luke
+Λούκιος	loukios	gloss	Lucius
+Λυδία	ludia	gloss	Lydia
+Λυκία	lukia	gloss	Lycia
+Λυκαονία	lukaonia	gloss	Lycaonia
+Λυκαονιστί	lukaonisti	gloss	in the lycaonian language
+Λυσίας	lusias	gloss	Lysias
+Λυσανίας	lusanias	gloss	Lysanias
+Λωΐς	lōis	gloss	Lois
+Λύδδα	ludda	gloss	Lydda
+Λύστρα	lustra	gloss	Lystra
+Λώτ	lōt	gloss	Lot
+Μάαθ	maath	gloss	Maath
+Μάλχος	malchos	gloss	Malchus
+Μάρθα	martha	gloss	Martha
+Μίλητος	milētos	gloss	Miletus
+Μαγαδάν	magadan	gloss	Magadan
+Μαγδαληνή	magdalēnē	gloss	Magdalene
+Μαγώγ	magōg	gloss	Magog
+Μαδιάμ	madiam	gloss	Midian
+Μαθθάτ	maththat	gloss	Matthat
+Μαθθίας	maththias	gloss	Matthias
+Μαθθαῖος	maththaios	gloss	Matthew
+Μαθουσαλά	mathousala	gloss	Methuselah
+Μακεδονία	makedonia	gloss	Macedonia
+Μακεδών	makedōn	gloss	Macedonians
+Μαλελεήλ	maleleēl	gloss	Mahalaleel
+Μαναήν	manaēn	gloss	Manaen
+Μανασσῆς	manassēs	gloss	Manasseh
+Μαρία	maria	gloss	Mary
+Μαριάμ	mariam	gloss	Mary
+Ματθάν	matthan	gloss	Matthan
+Ματταθά	mattatha	gloss	Mattatha
+Ματταθίας	mattathias	gloss	Mattathias
+Μελίτη	melitē	gloss	Malta
+Μελεά	melea	gloss	Melea
+Μελχί	melchi	gloss	Melchi
+Μελχισέδεκ	melchisedek	gloss	Melchizedek
+Μεννά	menna	gloss	Menna
+Μεσοποταμία	mesopotamia	gloss	Mesopotamia
 Μεσσίας	messias	gloss	Messiah
+Μιτυλήνη	mitulēnē	gloss	Mitylene
+Μιχαήλ	michaēl	gloss	Michael
+Μνάσων	mnasōn	gloss	Mnason
+Μολόχ	moloch	gloss	Moloch
+Μυσία	musia	gloss	Mysia
 Μωϋσῆς	mōusēs	gloss	Moses
+Μύρα	mura	gloss	myra
+Μᾶρκος	markos	gloss	Mark
+Μῆδος	mēdos	gloss	Medes
+Νάρκισσος	narkissos	gloss	Narcissus
+Νέα	nea	gloss	Nea (polis)
+Νίγερ	niger	gloss	Niger
+Ναΐν	nain	gloss	Nain
+Ναασσών	naassōn	gloss	Nahshon
+Ναγγαί	naggai	gloss	Naggai
+Ναζαρά	nazara	gloss	Nazareth
+Ναζαρέθ	nazareth	gloss	Nazareth
 Ναζαρέτ	nazaret	gloss	Nazareth
+Ναζαρηνός	nazarēnos	gloss	of nazareth
+Ναζωραῖος	nazōraios	gloss	of Nazareth
+Ναθάμ	natham	gloss	Nathan
 Ναθαναήλ	nathanaēl	gloss	Nathanael
+Ναιμάν	naiman	gloss	Naaman
+Ναούμ	naoum	gloss	Nahum
+Ναχώρ	nachōr	gloss	Nahor
+Νεφθαλίμ	nephthalim	gloss	Naphtali
+Νηρί	nēri	gloss	Neri
+Νηρεύς	nēreus	gloss	Nereus
+Νικάνωρ	nikanōr	gloss	Nicanor
+Νικολαΐτης	nikolaitēs	gloss	Nicolaitans
+Νικόδημος	nikodēmos	gloss	Nicodemus
+Νικόλαος	nikolaos	gloss	Nicolaus
+Νικόπολις	nikopolis	gloss	Nicopolis
+Νινευίτης	nineuitēs	gloss	of Nineveh
+Νύμφας	numphas	gloss	Nympha
+Νῶε	nōe	gloss	Noah
+Οὐρίας	ourias	gloss	Uriah
+Οὐρβανός	ourbanos	gloss	Urbanus
+Πάγος	pagos	gloss	Pagus
+Πάρθος	parthos	gloss	Parthians
+Πάταρα	patara	gloss	Patara
+Πάτμος	patmos	gloss	Patmos
+Πάφος	paphos	gloss	Paphos
+Πέργαμος	pergamos	gloss	Pergamum
+Πέργη	pergē	gloss	Perga
 Πέτρος	petros	gloss	Peter
+Παμφυλία	pamphulia	gloss	Pamphylia
+Παρμενᾶς	parmenas	gloss	Parmenas
+Πατροβᾶς	patrobas	gloss	Patrobas
+Παῦλος	paulos	gloss	Paul
+Περσίς	persis	gloss	Persis
+Πιλᾶτος	pilatos	gloss	Pilate
+Πισιδία	pisidia	gloss	pisidian
+Ποντικός	pontikos	gloss	of pontus
+Ποτίολοι	potioloi	gloss	Puteoli
+Πούδης	poudēs	gloss	Pudens
+Πρίσκα	priska	gloss	Prisca
+Πρίσκιλλα	priskilla	gloss	Priscilla
+Πρόχορος	prochoros	gloss	Prochorus
+Πτολεμαΐς	ptolemais	gloss	Ptolemais
+Πόλις	polis	gloss	Polis
+Πόντιος	pontios	gloss	Pontius
+Πόντος	pontos	gloss	Pontus
+Πόπλιος	poplios	gloss	Publius
+Πόρκιος	porkios	gloss	Porcius
+Πύρρος	purros	gloss	Pyrrhus
+Σάμος	samos	gloss	Samos
+Σάπφιρα	sapphira	gloss	Sapphira
+Σάρδεις	sardeis	gloss	Sardis
+Σάρεπτα	sarepta	gloss	Zarephath
+Σάρρα	sarra	gloss	Sarah
+Σέργιος	sergios	gloss	Sergius
+Σήθ	sēth	gloss	Seth
+Σήμ	sēm	gloss	Shem
+Σίλας	silas	gloss	Silas
 Σίμων	simōn	gloss	Simon
+Σαβαώθ	sabaōth	gloss	hosts
+Σαδδουκαῖος	saddoukaios	gloss	Sadducees
+Σαδώκ	sadōk	gloss	Zadok
+Σαλά	sala	gloss	Salmon
+Σαλήμ	salēm	gloss	Salem
+Σαλαθιήλ	salathiēl	gloss	Shealtiel
+Σαλαμίς	salamis	gloss	Salamis
+Σαλείμ	saleim	gloss	Salim
+Σαλμών	salmōn	gloss	Salmon
+Σαλμώνη	salmōnē	gloss	Salmone
+Σαλώμη	salōmē	gloss	Salome
+Σαμάρεια	samareia	gloss	Samaria
+Σαμαρίτης	samaritēs	gloss	Samaritans
+Σαμαρῖτις	samaritis	gloss	Samaritan
+Σαμοθρᾴκη	samothrakē	gloss	Samothrace
+Σαμουήλ	samouēl	gloss	Samuel
+Σαμψών	sampsōn	gloss	Samson
+Σαούλ	saoul	gloss	Saul
+Σαρών	sarōn	gloss	Sharon
+Σατανᾶς	satanas	gloss	Satan
+Σαῦλος	saulos	gloss	Saul
+Σεβαστός	sebastos	gloss	emperor
+Σεκοῦνδος	sekoundos	gloss	Secundus
+Σελεύκεια	seleukeia	gloss	Seleucia
+Σεμεΐν	semein	gloss	Semein
+Σερούχ	serouch	gloss	Serug
+Σιδών	sidōn	gloss	Sidon
+Σιδώνιος	sidōnios	gloss	sidon
+Σιλουανός	silouanos	gloss	Silvanus
+Σιλωάμ	silōam	gloss	Siloam
+Σιλᾶς	silas	gloss	Silas
+Σινᾶ	sina	gloss	Sinai
+Σιών	siōn	gloss	Zion
+Σκευᾶς	skeuas	gloss	Sceva
+Σκύθης	skuthēs	gloss	Scythian
+Σμύρνα	smurna	gloss	smyrna
+Σολομών	solomōn	gloss	Solomon
+Σολομῶν	solomōn	gloss	Solomon’s
+Σουσάννα	sousanna	gloss	Susanna
+Σπανία	spania	gloss	Spain
+Στάχυς	stachus	gloss	stachys
+Στέφανος	stephanos	gloss	stephen
+Στεφανᾶς	stephanas	gloss	Stephanas
+Στοά	stoa	gloss	portico
+Στοϊκός	stoikos	gloss	stoic
+Συμεών	sumeōn	gloss	Simeon
+Συντύχη	suntuchē	gloss	Syntyche
+Συράκουσαι	surakousai	gloss	Syracuse
+Συρία	suria	gloss	Syria
+Συροφοινίκισσα	surophoinikissa	gloss	Syrophoenician
+Συχάρ	suchar	gloss	Sychar
+Συχέμ	suchem	gloss	Shechem
+Σωσίπατρος	sōsipatros	gloss	Sosipater
+Σωσθένης	sōsthenēs	gloss	Sosthenes
+Σόδομα	sodoma	gloss	Sodom
+Σύρος	suros	gloss	Syrian
+Σύρτις	surtis	gloss	Syrtis
+Σώπατρος	sōpatros	gloss	Sopater
+Τέρτιος	tertios	gloss	Tertius
+Τέρτυλλος	tertullos	gloss	Tertullus
+Τίμων	timōn	gloss	Timon
+Τίτιος	titios	gloss	Titius
+Τίτος	titos	gloss	Titus
+Ταβέρνη	tabernē	gloss	taverns
+Ταβιθά	tabitha	gloss	Tabitha
+Ταρσεύς	tarseus	gloss	man from Tarsus
+Ταρσός	tarsos	gloss	Tarsus
+Τιβέριος	tiberios	gloss	Tiberius
+Τιβεριάς	tiberias	gloss	Tiberias
+Τιμαῖος	timaios	gloss	Timaeus
+Τιμόθεος	timotheos	gloss	Timothy
+Τραχωνῖτις	trachōnitis	gloss	trachonitis
+Τρεῖς	treis	gloss	three
+Τρυφῶσα	truphōsa	gloss	Tryphosa
+Τρόφιμος	trophimos	gloss	Trophimus
+Τρύφαινα	truphaina	gloss	Tryphaena
+Τρῳάς	trōas	gloss	Troas
+Τυχικός	tuchikos	gloss	Tychicus
+Τύραννος	turannos	gloss	Tyrannus
+Τύριος	turios	gloss	people of Tyre
+Τύρος	turos	gloss	Tyre
+Φάλεκ	phalek	gloss	Peleg
+Φίλητος	philētos	gloss	Philetus
+Φίλιπποι	philippoi	gloss	Philippi
 Φίλιππος	philippos	gloss	Philip
+Φανουήλ	phanouēl	gloss	Phanuel
+Φαρές	phares	gloss	Perez
+Φαραώ	pharaō	gloss	Pharaoh
 Φαρισαῖος	pharisaios	gloss	Pharisees
+Φιλήμων	philēmōn	gloss	Philemon
+Φιλαδέλφεια	philadelpheia	gloss	Philadelphia
+Φιλιππήσιος	philippēsios	gloss	Philippians
+Φιλόλογος	philologos	gloss	Philologus
+Φλέγων	phlegōn	gloss	Phlegon
+Φοίβη	phoibē	gloss	Phoebe
+Φοινίκη	phoinikē	gloss	Phoenicia
+Φορτουνᾶτος	phortounatos	gloss	Fortunatus
+Φοῖνιξ	phoinix	gloss	Phoenix
+Φρυγία	phrugia	gloss	Phrygia
+Φόρον	phoron	gloss	forum
+Φύγελος	phugelos	gloss	Phygelus
+Φῆλιξ	phēlix	gloss	Felix
+Φῆστος	phēstos	gloss	Festus
+Χίος	chios	gloss	Chios
+Χαλδαῖος	chaldaios	gloss	Chaldeans
+Χανάαν	chanaan	gloss	Canaan
+Χαναναῖος	chananaios	gloss	canaanite
+Χαρράν	charran	gloss	Haran
+Χερούβ	cheroub	gloss	cherubim
+Χλόη	chloē	gloss	Chloe’s
+Χοραζίν	chorazin	gloss	Chorazin
+Χουζᾶς	chouzas	gloss	Chuza
+Χριστιανός	christianos	gloss	Christian
 Χριστός	christos	gloss	Christ
+αββα	abba	gloss	abba
+αἰγιαλός	aigialos	gloss	shore
+αἰδώς	aidōs	gloss	modesty
+αἰνέω	aineō	gloss	praising
+αἰσθάνομαι	aisthanomai	gloss	perceive
+αἰσθητήριον	aisthētērion	gloss	senses
+αἰσχροκερδής	aischrokerdēs	gloss	greedy for money
+αἰσχροκερδῶς	aischrokerdōs	gloss	for sordid gain
+αἰσχρολογία	aischrologia	gloss	filthy language
+αἰσχρός	aischros	gloss	shameful
+αἰσχρότης	aischrotēs	gloss	filthiness
+αἰσχύνη	aischunē	gloss	shame
+αἰσχύνομαι	aischunomai	gloss	ashamed
+αἰτέω	aiteō	gloss	ask
+αἰτία	aitia	gloss	reason
+αἰτίωμα	aitiōma	gloss	charges
+αἰφνίδιος	aiphnidios	gloss	unexpectedly
+αἰχμάλωτος	aichmalōtos	gloss	captives
+αἰχμαλωσία	aichmalōsia	gloss	captivity
+αἰχμαλωτίζω	aichmalōtizō	gloss	led captive
+αἰχμαλωτεύω	aichmalōteuō	gloss	led ~ captive
+αἰών	aiōn	gloss	age
+αἰώνιος	aiōnios	gloss	eternal
+αἱματεκχυσία	haimatekchusia	gloss	shedding of blood
+αἱμορροέω	haimorroeō	gloss	suffering from hemorrhages
+αἱρέομαι	haireomai	gloss	choose
+αἱρετίζω	hairetizō	gloss	chosen
+αἱρετικός	hairetikos	gloss	divisive
+αἴγειος	aigeios	gloss	goats
+αἴνεσις	ainesis	gloss	praise
+αἴνιγμα	ainigma	gloss	reflection
 αἴρω	airō	gloss	take
+αἴσθησις	aisthēsis	gloss	discernment
+αἴτημα	aitēma	gloss	requests
+αἴτιον	aition	gloss	cause
+αἴτιος	aitios	gloss	basis
+αἵρεσις	hairesis	gloss	sect
+αἶνος	ainos	gloss	praise
 αἷμα	haima	gloss	blood
+αὐγάζω	augazō	gloss	seeing
+αὐγή	augē	gloss	dawn
+αὐθάδης	authadēs	gloss	arrogant
+αὐθαίρετος	authairetos	gloss	of their own accord
+αὐθεντέω	authenteō	gloss	have authority over
+αὐλέω	auleō	gloss	played the flute
+αὐλή	aulē	gloss	courtyard
+αὐλίζομαι	aulizomai	gloss	spent the night
+αὐλητής	aulētēs	gloss	flute players
+αὐλός	aulos	gloss	flute
+αὐξάνω	auxanō	gloss	grew
+αὐστηρός	austēros	gloss	harsh
+αὐτάρκεια	autarkeia	gloss	sufficiency
+αὐτάρκης	autarkēs	gloss	content
+αὐτοκατάκριτος	autokatakritos	gloss	self-condemned
+αὐτοῦ	autou	gloss	here
+αὐτόματος	automatos	gloss	by itself
+αὐτόπτης	autoptēs	gloss	eyewitnesses
 αὐτός	autos	gloss	him
+αὐτόφωρος	autophōros	gloss	
+αὐτόχειρ	autocheir	gloss	with their own hands
+αὐτός	autos	gloss	him
+αὐχέω	aucheō	gloss	boasts
+αὐχμηρός	auchmēros	gloss	dark
+αὔξησις	auxēsis	gloss	growth
+αὔξω	auxō	gloss	grows
+αὔριον	aurion	gloss	tomorrow
+βάθος	bathos	gloss	depth
+βάλλω	ballō	gloss	thrown
+βάπτισμα	baptisma	gloss	baptism
+βάπτω	baptō	gloss	dipped
+βάρβαρος	barbaros	gloss	natives
+βάρος	baros	gloss	burden
+βάσανος	basanos	gloss	torment
+βάσις	basis	gloss	feet
+βάτος	batos	gloss	bush
+βάτραχος	batrachos	gloss	frogs
+βάϊον	baion	gloss	branches
+βέβαιος	bebaios	gloss	firm
+βέβηλος	bebēlos	gloss	profane
+βέλος	belos	gloss	arrows
+βέλτιον	beltion	gloss	very well
+βήρυλλος	bērullos	gloss	beryl
+βία	bia	gloss	violence
+βίαιος	biaios	gloss	violent
+βίβλος	biblos	gloss	book
+βίος	bios	gloss	life
+βίωσις	biōsis	gloss	manner of life
+βαθμός	bathmos	gloss	standing
+βαθύνω	bathunō	gloss	deep
+βαθύς	bathus	gloss	deep
+βαλλάντιον	ballantion	gloss	money bag
 βαπτίζω	baptizō	gloss	baptize
+βαπτισμός	baptismos	gloss	washing
+βαπτιστής	baptistēs	gloss	baptist
+βαρέω	bareō	gloss	burdened
+βαρέως	bareōs	gloss	with difficulty
+βαρύς	barus	gloss	heavy
+βαρύτιμος	barutimos	gloss	very expensive
+βασίλειον	basileion	gloss	royal palaces
+βασίλειος	basileios	gloss	royal
+βασίλισσα	basilissa	gloss	queen
+βασανίζω	basanizō	gloss	tormented
+βασανισμός	basanismos	gloss	torment
+βασανιστής	basanistēs	gloss	jailers
+βασιλεία	basileia	gloss	kingdom
 βασιλεύς	basileus	gloss	king
+βασιλεύω	basileuō	gloss	reign
+βασιλικός	basilikos	gloss	royal
+βασκαίνω	baskainō	gloss	bewitched
+βαστάζω	bastazō	gloss	carry
+βατταλογέω	battalogeō	gloss	heap up empty phrases
+βδέλυγμα	bdelugma	gloss	abomination
+βδελυκτός	bdeluktos	gloss	detestable
+βδελύσσομαι	bdelussomai	gloss	abhor
+βεβαίωσις	bebaiōsis	gloss	confirmation
+βεβαιόω	bebaioō	gloss	confirmed
+βεβηλόω	bebēloō	gloss	break
+βελόνη	belonē	gloss	needle
+βιάζω	biazō	gloss	suffers violence
+βιαστής	biastēs	gloss	violent
+βιβλίον	biblion	gloss	book
+βιβλαρίδιον	biblaridion	gloss	little scroll
+βιβρώσκω	bibrōskō	gloss	eaten
+βιωτικός	biōtikos	gloss	of this life
+βιόω	bioō	gloss	live
+βλάπτω	blaptō	gloss	hurt
+βλάσφημος	blasphēmos	gloss	blasphemous
+βλέμμα	blemma	gloss	saw
 βλέπω	blepō	gloss	see
+βλαβερός	blaberos	gloss	harmful
+βλαστάνω	blastanō	gloss	sprouted
+βλασφημέω	blasphēmeō	gloss	blaspheming
+βλασφημία	blasphēmia	gloss	slander
+βλητέος	blēteos	gloss	must be put
 βοάω	boaō	gloss	cry out
+βοή	boē	gloss	cries
+βοήθεια	boētheia	gloss	supports
+βοηθέω	boētheō	gloss	help
+βοηθός	boēthos	gloss	helper
+βολή	bolē	gloss	throw
+βολίζω	bolizō	gloss	took soundings
+βορρᾶς	borras	gloss	north
+βοτάνη	botanē	gloss	crop
+βουλή	boulē	gloss	plan
+βουλευτής	bouleutēs	gloss	member of the council
+βουλεύομαι	bouleuomai	gloss	plan
+βουνός	bounos	gloss	hill
+βούλημα	boulēma	gloss	plan
+βούλομαι	boulomai	gloss	want
+βοῦς	bous	gloss	ox
+βρέφος	brephos	gloss	baby
+βρέχω	brechō	gloss	wet
+βραβεύω	brabeuō	gloss	rule
+βραβεῖον	brabeion	gloss	prize
+βραδυπλοέω	braduploeō	gloss	sailed slowly
+βραδύνω	bradunō	gloss	delayed
+βραδύς	bradus	gloss	slow
+βραδύτης	bradutēs	gloss	slowness
+βραχίων	brachiōn	gloss	arm
+βραχύ	brachu	gloss	a little
+βραχύς	brachus	gloss	a little
+βροντή	brontē	gloss	thunder
+βροχή	brochē	gloss	rain
+βρυγμός	brugmos	gloss	gnashing
+βρόχος	brochos	gloss	restraint
+βρύχω	bruchō	gloss	gnashed
+βρύω	bruō	gloss	pour forth
+βρώσιμος	brōsimos	gloss	eat
+βρῶμα	brōma	gloss	food
+βρῶσις	brōsis	gloss	food
+βυθίζω	buthizō	gloss	sink
+βυθός	buthos	gloss	open sea
+βυρσεύς	burseus	gloss	tanner
+βωμός	bōmos	gloss	altar
+βόθυνος	bothunos	gloss	pit
+βόρβορος	borboros	gloss	mud
+βόσκω	boskō	gloss	feeding
+βότρυς	botrus	gloss	clusters
+βύσσινος	bussinos	gloss	fine linen
+βύσσος	bussos	gloss	fine linen
+βάλλω	ballō	gloss	throw
+βῆμα	bēma	gloss	tribunal
+γάγγραινα	gaggraina	gloss	gangrene
+γάζα	gaza	gloss	treasury
+γάλα	gala	gloss	milk
+γάμος	gamos	gloss	wedding
+γάρ	gar	gloss	for
+γέ	ge	gloss	indeed
+γέεννα	geenna	gloss	hell
+γέλως	gelōs	gloss	laughter
+γέμω	gemō	gloss	full
+γένεσις	genesis	gloss	birth
+γένημα	genēma	gloss	fruit
+γέννημα	gennēma	gloss	brood
+γένος	genos	gloss	family
+γέρων	gerōn	gloss	old
 γίνομαι	ginomai	gloss	happen
+γαζοφυλάκιον	gazophulakion	gloss	treasury
+γαλήνη	galēnē	gloss	calm
+γαμέω	gameō	gloss	marry
+γαμίζω	gamizō	gloss	given in marriage
+γαμίσκω	gamiskō	gloss	given in marriage
+γαστήρ	gastēr	gloss	*
+γείτων	geitōn	gloss	neighbors
+γελάω	gelaō	gloss	laugh
+γεμίζω	gemizō	gloss	filled
+γενέσια	genesia	gloss	birthday
+γενεά	genea	gloss	generation
+γενεαλογέομαι	genealogeomai	gloss	trace ~ descent
+γενεαλογία	genealogia	gloss	genealogies
+γενετή	genetē	gloss	birth
 γεννάω	gennaō	gloss	bear
+γεννητός	gennētos	gloss	born
+γερουσία	gerousia	gloss	council
+γεωργέω	geōrgeō	gloss	cultivated
+γεωργός	geōrgos	gloss	tenants
+γεύομαι	geuomai	gloss	taste
+γεώργιον	geōrgion	gloss	field
+γηράσκω	gēraskō	gloss	grow old
 γινώσκω	ginōskō	gloss	know
+γλεῦκος	gleukos	gloss	new wine
+γλυκύς	glukus	gloss	fresh
+γλωσσόκομον	glōssokomon	gloss	money box
+γλῶσσα	glōssa	gloss	tongue
+γνήσιος	gnēsios	gloss	true
+γναφεύς	gnapheus	gloss	launderer
+γνησίως	gnēsiōs	gloss	genuinely
+γνωρίζω	gnōrizō	gloss	made known
+γνωστός	gnōstos	gloss	known
+γνόφος	gnophos	gloss	darkness
+γνώμη	gnōmē	gloss	purpose
+γνώστης	gnōstēs	gloss	acquainted
+γνῶσις	gnōsis	gloss	knowledge
+γογγυσμός	goggusmos	gloss	complaining
+γογγυστής	goggustēs	gloss	grumblers
+γογγύζω	gogguzō	gloss	grumble
+γονεύς	goneus	gloss	parents
+γονυπετέω	gonupeteō	gloss	kneeling down
+γράμμα	gramma	gloss	letters
 γράφω	graphō	gloss	write
+γραμματεύς	grammateus	gloss	scribes
+γραμματεύς	grammateus	gloss	scribes
+γραπτός	graptos	gloss	written
+γραφή	graphē	gloss	scripture
+γραώδης	graōdēs	gloss	old wives’
+γρηγορέω	grēgoreō	gloss	on the alert
+γράφω	graphō	gloss	wrote
+γυμνάζω	gumnazō	gloss	trained
+γυμνασία	gumnasia	gloss	training
+γυμνιτεύω	gumniteuō	gloss	poorly clothed
+γυμνός	gumnos	gloss	naked
+γυμνότης	gumnotēs	gloss	nakedness
+γυνή	gunē	gloss	woman
+γυναικάριον	gunaikarion	gloss	gullible women
+γυναικεῖος	gunaikeios	gloss	wives
+γυνή	gunē	gloss	woman
+γωνία	gōnia	gloss	corner
+γόης	goēs	gloss	impostors
+γόμος	gomos	gloss	cargo
+γόνυ	gonu	gloss	knees
+γῆ	gē	gloss	earth
+γῆρας	gēras	gloss	old age
+δάκνω	daknō	gloss	bite
+δάκρυον	dakruon	gloss	tears
+δάκτυλος	daktulos	gloss	finger
+δάμαλις	damalis	gloss	heifer
+δάνειον	daneion	gloss	debt
 δέ	de	gloss	but
+δέησις	deēsis	gloss	prayer
+δέκα	deka	gloss	ten
 δέκατος	dekatos	gloss	tenth
+δένδρον	dendron	gloss	tree
+δέομαι	deomai	gloss	beg
+δέος	deos	gloss	awe
+δέρμα	derma	gloss	skins,
+δέρω	derō	gloss	beat
+δέσμη	desmē	gloss	bundles
+δέσμιος	desmios	gloss	prisoner
+δέχομαι	dechomai	gloss	received
+δέω	deō	gloss	must
+δή	dē	gloss	now
+δήπου	dēpou	gloss	surely
+δίδραχμον	didrachmon	gloss	temple tax
 δίδωμι	didōmi	gloss	give
+δίκαιος	dikaios	gloss	righteous
+δίκη	dikē	gloss	justice
+δίκτυον	diktuon	gloss	nets
+δίλογος	dilogos	gloss	double-tongued
+δίς	dis	gloss	twice
+δίστομος	distomos	gloss	two-edged
+δίψος	dipsos	gloss	thirst
+δίψυχος	dipsuchos	gloss	double-minded
+δαίμων	daimōn	gloss	demons
+δαιμονίζομαι	daimonizomai	gloss	demon-possessed
+δαιμονιώδης	daimoniōdēs	gloss	demonic
+δαιμόνιον	daimonion	gloss	demons
+δακρύω	dakruō	gloss	wept
+δακτύλιος	daktulios	gloss	ring
+δαμάζω	damazō	gloss	tamed
+δανείζω	daneizō	gloss	lend
+δανιστής	danistēs	gloss	creditor
+δαπάνη	dapanē	gloss	cost
+δαπανάω	dapanaō	gloss	spent
+δείκνυμι	deiknumi	gloss	show
+δειγματίζω	deigmatizō	gloss	disgrace
+δειλία	deilia	gloss	fear
+δειλιάω	deiliaō	gloss	afraid
+δειλός	deilos	gloss	afraid
+δεινῶς	deinōs	gloss	terrible
+δειπνέω	deipneō	gloss	supper
+δεισιδαίμων	deisidaimōn	gloss	very religious
+δεισιδαιμονία	deisidaimonia	gloss	religion
+δεκάτη	dekatē	gloss	tenth
+δεκαοκτώ	dekaoktō	gloss	eighteen
+δεκαπέντε	dekapente	gloss	fifteen
+δεκατέσσαρες	dekatessares	gloss	fourteen
+δεκατόω	dekatoō	gloss	collected tithes
+δεκτός	dektos	gloss	acceptable
+δελεάζω	deleazō	gloss	enticed
+δεξιολάβος	dexiolabos	gloss	spearmen
+δεξιός	dexios	gloss	right hand
+δερμάτινος	dermatinos	gloss	leather
+δεσμεύω	desmeuō	gloss	tie up
+δεσμοφύλαξ	desmophulax	gloss	jailer
+δεσμωτήριον	desmōtērion	gloss	prison
+δεσμόν	desmon	gloss	chains
+δεσμός	desmos	gloss	imprisonment
+δεσμώτης	desmōtēs	gloss	prisoners
+δεσπότης	despotēs	gloss	masters
+δευτεραῖος	deuteraios	gloss	second day
+δεύτερος	deuteros	gloss	second
+δεῖ	dei	gloss	should
+δεῖγμα	deigma	gloss	example
+δεῖνα	deina	gloss	certain man
+δεῖπνον	deipnon	gloss	supper
+δεῦρο	deuro	gloss	come
+δεῦτε	deute	gloss	come
+δηλόω	dēloō	gloss	reported
+δημηγορέω	dēmēgoreō	gloss	delivered a public address
+δημιουργός	dēmiourgos	gloss	builder
+δημόσιος	dēmosios	gloss	public
+δηνάριον	dēnarion	gloss	denarius
+διΐστημι	diistēmi	gloss	passed
 διά	dia	gloss	through
+διάβολος	diabolos	gloss	devil
+διάγνωσις	diagnōsis	gloss	decision
+διάγω	diagō	gloss	lead
+διάδημα	diadēma	gloss	diadems
+διάδοχος	diadochos	gloss	succeeded
+διάκονος	diakonos	gloss	servant
+διάκρισις	diakrisis	gloss	purpose of quarreling
+διάλεκτος	dialektos	gloss	language
+διάνοια	dianoia	gloss	mind
+διάστημα	diastēma	gloss	interval
+διάταγμα	diatagma	gloss	edict
+διάφορος	diaphoros	gloss	excellent
+διέξοδος	diexodos	gloss	where ~ exit
+διέρχομαι	dierchomai	gloss	passed through
+διήγησις	diēgēsis	gloss	narrative
+διαίρεσις	diairesis	gloss	varieties
+διαβάλλω	diaballō	gloss	charges ~ brought
+διαβαίνω	diabainō	gloss	pass
+διαβεβαιόομαι	diabebaioomai	gloss	make confident assertions
+διαβλέπω	diablepō	gloss	see clearly
+διαγίνομαι	diaginomai	gloss	passed
+διαγγέλλω	diaggellō	gloss	proclaim
+διαγινώσκω	diaginōskō	gloss	determine
+διαγογγύζω	diagogguzō	gloss	complaining
+διαγρηγορέω	diagrēgoreō	gloss	fully awake
+διαδέχομαι	diadechomai	gloss	in turn
+διαδίδωμι	diadidōmi	gloss	distributed
+διαζώννυμι	diazōnnumi	gloss	tied ~ around
+διαθήκη	diathēkē	gloss	covenant
+διαιρέω	diaireō	gloss	divided
+διακαθαίρω	diakathairō	gloss	clear
+διακαθαρίζω	diakatharizō	gloss	clear
+διακατελέγχομαι	diakatelegchomai	gloss	refuted
+διακονέω	diakoneō	gloss	serve
+διακονία	diakonia	gloss	ministry
+διακούω	diakouō	gloss	give ~ ahearing
+διακρίνω	diakrinō	gloss	doubt
+διακωλύω	diakōluō	gloss	prevent
+διακόσιοι	diakosioi	gloss	two hundred
+διαλέγομαι	dialegomai	gloss	reasoned
+διαλαλέω	dialaleō	gloss	talked about
+διαλείπω	dialeipō	gloss	stopped
+διαλλάσσομαι	diallassomai	gloss	reconciled
+διαλογίζομαι	dialogizomai	gloss	discussing
+διαλογισμός	dialogismos	gloss	thoughts
+διαλύω	dialuō	gloss	dispersed
+διαμάχομαι	diamachomai	gloss	contended sharply
+διαμένω	diamenō	gloss	remain
+διαμαρτύρομαι	diamarturomai	gloss	testified
+διαμερίζω	diamerizō	gloss	divided
+διαμερισμός	diamerismos	gloss	division
+διανέμω	dianemō	gloss	spread
+διανεύω	dianeuō	gloss	making signs
+διανοίγω	dianoigō	gloss	opened
+διανυκτερεύω	dianuktereuō	gloss	spent all night
+διανόημα	dianoēma	gloss	thoughts
+διανύω	dianuō	gloss	finished
+διαπαρατριβή	diaparatribē	gloss	constant friction
+διαπεράω	diaperaō	gloss	crossed over
+διαπλέω	diapleō	gloss	sailed across
+διαπονέομαι	diaponeomai	gloss	disturbed
+διαπορέω	diaporeō	gloss	perplexed
+διαπορεύομαι	diaporeuomai	gloss	going
+διαπρίομαι	diapriomai	gloss	enraged
+διαπραγματεύομαι	diapragmateuomai	gloss	gained by trading
+διαρπάζω	diarpazō	gloss	plunder
+διαρρήγνυμι	diarrēgnumi	gloss	tore
+διασαφέω	diasapheō	gloss	explain
+διασείω	diaseiō	gloss	extort
+διασκορπίζω	diaskorpizō	gloss	scattered
+διασπάω	diaspaō	gloss	torn apart
+διασπείρω	diaspeirō	gloss	scattered
+διασπορά	diaspora	gloss	dispersion
+διαστέλλομαι	diastellomai	gloss	ordered
+διαστολή	diastolē	gloss	distinction
+διαστρέφω	diastrephō	gloss	perverse
+διασῴζω	diasōzō	gloss	healed
+διατάσσω	diatassō	gloss	commanded
+διατίθεμαι	diatithemai	gloss	made
+διαταγή	diatagē	gloss	direction
+διαταράσσω	diatarassō	gloss	greatly troubled
+διατελέω	diateleō	gloss	continued
+διατηρέω	diatēreō	gloss	treasured
+διατρίβω	diatribō	gloss	stayed
+διατροφή	diatrophē	gloss	food
+διαυγάζω	diaugazō	gloss	dawns
+διαυγής	diaugēs	gloss	transparent
+διαφέρω	diapherō	gloss	worth
+διαφεύγω	diapheugō	gloss	escape
+διαφημίζω	diaphēmizō	gloss	spread
+διαφθείρω	diaphtheirō	gloss	destroy
+διαφθορά	diaphthora	gloss	decay
+διαφυλάσσω	diaphulassō	gloss	protect
+διαχειρίζομαι	diacheirizomai	gloss	killed
+διαχλευάζω	diachleuazō	gloss	mocking
+διαχωρίζομαι	diachōrizomai	gloss	leaving
 διδάσκαλος	didaskalos	gloss	teacher
+διδάσκω	didaskō	gloss	teaching
+διδακτικός	didaktikos	gloss	able to teach
+διδακτός	didaktos	gloss	taught
+διδασκαλία	didaskalia	gloss	teaching
+διδαχή	didachē	gloss	teaching
+διδάσκαλος	didaskalos	gloss	teacher
+διδάσκω	didaskō	gloss	teach
+διεγείρω	diegeirō	gloss	got up
+διενθυμέομαι	dienthumeomai	gloss	thinking
+διερμηνευτής	diermēneutēs	gloss	interpreter
+διερμηνεύω	diermēneuō	gloss	interpret
+διερωτάω	dierōtaō	gloss	asked
+διετής	dietēs	gloss	two years old
+διετία	dietia	gloss	two years
+διηγέομαι	diēgeomai	gloss	described
+διηνεκής	diēnekēs	gloss	perpetuity
+διθάλασσος	dithalassos	gloss	where two seas met
+δικαίωμα	dikaiōma	gloss	regulations
+δικαίως	dikaiōs	gloss	justly
+δικαίωσις	dikaiōsis	gloss	justification
+δικαιοκρισία	dikaiokrisia	gloss	righteous judgment
+δικαιοσύνη	dikaiosunē	gloss	righteousness
+δικαιόω	dikaioō	gloss	justified
+δικαστής	dikastēs	gloss	judge
+διοδεύω	diodeuō	gloss	went on
+διοπετής	diopetēs	gloss	statue that fell from heaven
+διορύσσω	diorussō	gloss	break in
+διπλοῦς	diplous	gloss	double
+διπλόω	diploō	gloss	double
+δισμυριάς	dismurias	gloss	twice ten thousand
+διστάζω	distazō	gloss	doubt
+δισχίλιοι	dischilioi	gloss	two thousand
+διχάζω	dichazō	gloss	set
+διχοστασία	dichostasia	gloss	divisions
+διχοτομέω	dichotomeō	gloss	cut ~ inpieces
+διψάω	dipsaō	gloss	thirsty
+διωγμός	diōgmos	gloss	persecution
+διϊκνέομαι	diikneomai	gloss	piercing
+διϊσχυρίζομαι	diischurizomai	gloss	kept insisting
+διϋλίζω	diulizō	gloss	strain out
+διό	dio	gloss	therefore
+διόπερ	dioper	gloss	therefore
+διόρθωμα	diorthōma	gloss	reforms
+διόρθωσις	diorthōsis	gloss	reformation
+διότι	dioti	gloss	because
+διώκτης	diōktēs	gloss	persecutor
+διώκω	diōkō	gloss	persecuted
+δογματίζομαι	dogmatizomai	gloss	submit to regulations
+δοκέω	dokeō	gloss	think
+δοκίμιον	dokimion	gloss	testing
+δοκιμάζω	dokimazō	gloss	test
+δοκιμή	dokimē	gloss	character
+δοκιμασία	dokimasia	gloss	tried
+δοκός	dokos	gloss	log
+δολιόω	dolioō	gloss	deceive
+δολόω	doloō	gloss	adulterating
+δοξάζω	doxazō	gloss	glorified
+δουλαγωγέω	doulagōgeō	gloss	make ~ slave
+δουλεία	douleia	gloss	slavery
+δουλεύω	douleuō	gloss	serve
+δουλόω	douloō	gloss	enslaved
+δοχή	dochē	gloss	banquet
+δούλη	doulē	gloss	servant
+δοῦλος	doulos	gloss	servant
+δράκων	drakōn	gloss	dragon
+δράσσομαι	drassomai	gloss	catches
+δρέπανον	drepanon	gloss	sickle
+δραχμή	drachmē	gloss	coin
+δρόμος	dromos	gloss	course
+δυνάστης	dunastēs	gloss	mighty
+δυναμόω	dunamoō	gloss	strengthened
+δυνατέω	dunateō	gloss	able
+δυνατός	dunatos	gloss	possible
+δυσβάστακτος	dusbastaktos	gloss	hard to bear
+δυσεντέριον	dusenterion	gloss	dysentery
+δυσερμήνευτος	dusermēneutos	gloss	hard to explain
+δυσκόλως	duskolōs	gloss	hard
+δυσμή	dusmē	gloss	west
+δυσνόητος	dusnoētos	gloss	hard to understand
+δυσφημέω	dusphēmeō	gloss	slandered
+δυσφημία	dusphēmia	gloss	slander
+δωδέκατος	dōdekatos	gloss	twelfth
+δωδεκάφυλον	dōdekaphulon	gloss	twelve tribes
+δωρέομαι	dōreomai	gloss	given
+δωρεά	dōrea	gloss	gift
+δωρεάν	dōrean	gloss	freely
+δόγμα	dogma	gloss	decree
+δόκιμος	dokimos	gloss	approved
+δόλιος	dolios	gloss	deceitful
 δόλος	dolos	gloss	deceit
+δόμα	doma	gloss	gifts
 δόξα	doxa	gloss	glory
+δόσις	dosis	gloss	giving
+δότης	dotēs	gloss	giver
 δύναμαι	dunamai	gloss	can
+δύναμις	dunamis	gloss	power
+δύνω	dunō	gloss	set
 δύο	duo	gloss	two
+δύσις	dusis	gloss	west
+δύσκολος	duskolos	gloss	hard
+δώδεκα	dōdeka	gloss	twelve
+δώρημα	dōrēma	gloss	gift
+δάκτυλος	daktulos	gloss	finger
+δέ	de	gloss	now
+δῆλος	dēlos	gloss	reveals
+δῆμος	dēmos	gloss	people
+δῶμα	dōma	gloss	housetop
+δῶρον	dōron	gloss	gift
+εφφαθα	ephphatha	gloss	ephphatha
 εἰ	ei	gloss	if
+εἰδέα	eidea	gloss	appearance
+εἰδωλεῖον	eidōleion	gloss	idol’s temple
+εἰδωλολάτρης	eidōlolatrēs	gloss	idolaters
+εἰδωλολατρία	eidōlolatria	gloss	idolatry
+εἰδωλόθυτον	eidōlothuton	gloss	food sacrificed to idols
+εἰκών	eikōn	gloss	image
+εἰκῇ	eikē	gloss	in vain
+εἰλικρίνεια	eilikrineia	gloss	sincerity
+εἰλικρινής	eilikrinēs	gloss	pure
 εἰμί	eimi	gloss	be
+εἰμί	eimi	gloss	standing
+εἰρήνη	eirēnē	gloss	peace
+εἰρηνεύω	eirēneuō	gloss	at peace
+εἰρηνικός	eirēnikos	gloss	peaceful
+εἰρηνοποιέω	eirēnopoieō	gloss	making peace
+εἰρηνοποιός	eirēnopoios	gloss	peacemakers
 εἰς	eis	gloss	to
+εἰσάγω	eisagō	gloss	brought
+εἰσέρχομαι	eiserchomai	gloss	enter
+εἰσακούω	eisakouō	gloss	heard
+εἰσδέχομαι	eisdechomai	gloss	welcome
+εἰσκαλέομαι	eiskaleomai	gloss	invited ~ in
+εἰσπηδάω	eispēdaō	gloss	rushed in
+εἰσπορεύομαι	eisporeuomai	gloss	enter
+εἰστρέχω	eistrechō	gloss	ran in
+εἰσφέρω	eispherō	gloss	lead
+εἴδωλον	eidōlon	gloss	idols
+εἴκοσι(ν)	eikosin	gloss	twenty
+εἴκω	eikō	gloss	yield
+εἴπερ	eiper	gloss	if
+εἴσειμι	eiseimi	gloss	go
+εἴσοδος	eisodos	gloss	coming
+εἴτε	eite	gloss	or
+εἴωθα	eiōtha	gloss	custom
+εἵνεκεν	heineken	gloss	because
+εἶδος	eidos	gloss	form
+εἶτα	eita	gloss	then
 εἷς	heis	gloss	one
+εὐάρεστος	euarestos	gloss	pleasing
+εὐαγγέλιον	euaggelion	gloss	gospel
+εὐαγγελίζω	euaggelizō	gloss	preached
+εὐαγγελιστής	euaggelistēs	gloss	evangelist
+εὐαρέστως	euarestōs	gloss	acceptably
+εὐαρεστέω	euaresteō	gloss	pleased
+εὐγενής	eugenēs	gloss	of noble birth
+εὐδία	eudia	gloss	fair weather
+εὐδοκέω	eudokeō	gloss	well pleased
+εὐδοκία	eudokia	gloss	good pleasure
+εὐεργέτης	euergetēs	gloss	benefactors
+εὐεργεσία	euergesia	gloss	good deed
+εὐεργετέω	euergeteō	gloss	doing good
+εὐθέως	eutheōs	gloss	immediately
+εὐθυδρομέω	euthudromeō	gloss	sailed straight
+εὐθυμέω	euthumeō	gloss	keep up ~ courage
+εὐθύμως	euthumōs	gloss	cheerfully
 εὐθύνω	euthunō	gloss	make straight
+εὐθύς	euthus	gloss	immediately
+εὐθύτης	euthutēs	gloss	righteous
+εὐκαίρως	eukairōs	gloss	opportunity
+εὐκαιρέω	eukaireō	gloss	have time
+εὐκαιρία	eukairia	gloss	opportunity
+εὐκοπώτερος	eukopōteros	gloss	easier
+εὐλάβεια	eulabeia	gloss	reverence
+εὐλαβέομαι	eulabeomai	gloss	respected
+εὐλαβής	eulabēs	gloss	devout
+εὐλογέω	eulogeō	gloss	blessed
+εὐλογία	eulogia	gloss	blessing
+εὐλογητός	eulogētos	gloss	blessed
+εὐμετάδοτος	eumetadotos	gloss	generous
+εὐνοέω	eunoeō	gloss	well-disposed
+εὐνουχίζω	eunouchizō	gloss	made eunuchs
+εὐνοῦχος	eunouchos	gloss	eunuch
+εὐοδόομαι	euodoomai	gloss	prosper
+εὐπάρεδρον	euparedron	gloss	devoted
+εὐπειθής	eupeithēs	gloss	willing to yield
+εὐπερίστατος	euperistatos	gloss	that clings so closely
+εὐποιΐα	eupoiia	gloss	do good
+εὐπορέομαι	euporeomai	gloss	ability
+εὐπορία	euporia	gloss	prosperity
+εὐπρέπεια	euprepeia	gloss	beauty
+εὐπροσωπέω	euprosōpeō	gloss	make a good showing
+εὐπρόσδεκτος	euprosdektos	gloss	acceptable
+εὐρακύλων	eurakulōn	gloss	northeaster
+εὐρύχωρος	euruchōros	gloss	broad
+εὐσέβεια	eusebeia	gloss	godliness
+εὐσεβέω	eusebeō	gloss	worship
+εὐσεβής	eusebēs	gloss	devout
+εὐσεβῶς	eusebōs	gloss	godly
+εὐσχήμων	euschēmōn	gloss	prominent
+εὐσχημοσύνη	euschēmosunē	gloss	modesty
+εὐσχημόνως	euschēmonōs	gloss	properly
+εὐτραπελία	eutrapelia	gloss	coarse jesting
+εὐτόνως	eutonōs	gloss	vehemently
+εὐφημία	euphēmia	gloss	good report
+εὐφορέω	euphoreō	gloss	very productive
+εὐφραίνω	euphrainō	gloss	celebrate
+εὐφροσύνη	euphrosunē	gloss	gladness
+εὐχάριστος	eucharistos	gloss	thankful
+εὐχή	euchē	gloss	vow
+εὐχαριστέω	eucharisteō	gloss	thank
+εὐχαριστία	eucharistia	gloss	thanksgiving
+εὐψυχέω	eupsucheō	gloss	encouraged
+εὐωδία	euōdia	gloss	aroma
+εὐώνυμος	euōnumos	gloss	left
 εὑρίσκω	heuriskō	gloss	find
+εὔθετος	euthetos	gloss	fit
+εὔθυμος	euthumos	gloss	encouraged
+εὔκαιρος	eukairos	gloss	opportune
+εὔνοια	eunoia	gloss	goodwill
+εὔσημος	eusēmos	gloss	intelligible
+εὔσπλαγχνος	eusplagchnos	gloss	compassionate
+εὔφημος	euphēmos	gloss	commendable
+εὔχομαι	euchomai	gloss	pray
+εὔχρηστος	euchrēstos	gloss	useful
+εὖ	eu	gloss	well done
+εὖγε	euge	gloss	well done
+ζάω	zaō	gloss	live
+ζέω	zeō	gloss	fervent
+ζήτημα	zētēma	gloss	questions
+ζήτησις	zētēsis	gloss	debate
+ζεστός	zestos	gloss	hot
+ζευκτηρία	zeuktēria	gloss	ropes
+ζεῦγος	zeugos	gloss	a pair
+ζηλεύω	zēleuō	gloss	zealous
+ζηλωτής	zēlōtēs	gloss	zealous
+ζηλόω	zēloō	gloss	jealous
+ζημία	zēmia	gloss	loss
+ζημιόω	zēmioō	gloss	forfeits
 ζητέω	zēteō	gloss	seek
+ζιζάνιον	zizanion	gloss	weeds
+ζυγός	zugos	gloss	yoke
+ζυμόω	zumoō	gloss	leavened
 ζωή	zōē	gloss	life
+ζωγρέω	zōgreō	gloss	catching
+ζόφος	zophos	gloss	gloom
+ζύμη	zumē	gloss	leaven
+ζώνη	zōnē	gloss	belt
+ζώννυμι	zōnnumi	gloss	gird
+ζῆλος	zēlos	gloss	jealousy
+ζῳογονέω	zōogoneō	gloss	preserve
+ζῳοποιέω	zōopoieō	gloss	gives life
+ζῷον	zōon	gloss	living creatures
+θά	tha	gloss	Tha (come)
+θάλασσα	thalassa	gloss	sea
+θάλπω	thalpō	gloss	cherishes
+θάμβος	thambos	gloss	amazement
+θάνατος	thanatos	gloss	death
+θάπτω	thaptō	gloss	buried
+θάρσος	tharsos	gloss	courage
+θέατρον	theatron	gloss	theater
 θέλημα	thelēma	gloss	will
+θέλησις	thelēsis	gloss	will
 θέλω	thelō	gloss	want
+θέρμη	thermē	gloss	heat
+θέρος	theros	gloss	summer
+θήκη	thēkē	gloss	sheath
+θήρα	thēra	gloss	trap
+θαμβέομαι	thambeomai	gloss	amazed
+θανάσιμον	thanasimon	gloss	deadly
+θανατηφόρος	thanatēphoros	gloss	deadly
+θανατόω	thanatoō	gloss	put to death
+θαρρέω	tharreō	gloss	take courage
+θαρσέω	tharseō	gloss	take heart
+θαυμάζω	thaumazō	gloss	amazed
+θαυμάσιος	thaumasios	gloss	wonderful things
+θαυμαστός	thaumastos	gloss	marvelous
+θαῦμα	thauma	gloss	wonder
+θεά	thea	gloss	goddess
 θεάομαι	theaomai	gloss	see
+θεατρίζω	theatrizō	gloss	publicly exposed
+θειότης	theiotēs	gloss	divine nature
+θειώδης	theiōdēs	gloss	sulfur yellow
+θεμέλιον	themelion	gloss	foundations
+θεμέλιος	themelios	gloss	foundation
+θεμελιόω	themelioō	gloss	founded
+θεμέλιος	themelios	gloss	foundation
+θεοδίδακτος	theodidaktos	gloss	taught by god
+θεομάχος	theomachos	gloss	fighting against god
+θεοσέβεια	theosebeia	gloss	godliness
+θεοσεβής	theosebēs	gloss	god-fearing
+θεοστυγής	theostugēs	gloss	haters of god
+θεράπων	therapōn	gloss	servant
+θερίζω	therizō	gloss	reap
+θεραπεία	therapeia	gloss	healing
+θεραπεύω	therapeuō	gloss	healed
+θερισμός	therismos	gloss	harvest
+θεριστής	theristēs	gloss	reapers
+θερμαίνομαι	thermainomai	gloss	warming himself
+θεωρέω	theōreō	gloss	see
+θεωρία	theōria	gloss	spectacle
+θεόπνευστος	theopneustos	gloss	inspired by god
 θεός	theos	gloss	God
+θεότης	theotēs	gloss	deity
+θεῖον	theion	gloss	sulfur
+θεῖος	theios	gloss	divine
+θηλάζω	thēlazō	gloss	nursing mothers
+θηρίον	thērion	gloss	beast
+θηρεύω	thēreuō	gloss	catch
+θηριομαχέω	thēriomacheō	gloss	fought wild beasts
+θησαυρίζω	thēsaurizō	gloss	store up
+θησαυρός	thēsauros	gloss	treasure
+θιγγάνω	thigganō	gloss	handle
+θλίβω	thlibō	gloss	afflicted
+θλῖψις	thlipsis	gloss	affliction
+θνητός	thnētos	gloss	mortal
+θνῄσκω	thnēskō	gloss	dead
+θορυβάζω	thorubazō	gloss	troubled
+θορυβέω	thorubeō	gloss	making a commotion
+θρέμμα	thremma	gloss	livestock
+θρίξ	thrix	gloss	hair
+θραύω	thrauō	gloss	oppressed
+θρηνέω	thrēneō	gloss	sang a dirge
+θρησκεία	thrēskeia	gloss	religion
+θρησκός	thrēskos	gloss	religious
+θριαμβεύω	thriambeuō	gloss	leads ~ intriumphal procession
+θροέομαι	throeomai	gloss	alarmed
+θρόμβος	thrombos	gloss	drops
+θρόνος	thronos	gloss	throne
+θυγάτηρ	thugatēr	gloss	daughter
+θυγάτριον	thugatrion	gloss	little daughter
+θυμίαμα	thumiama	gloss	incense
+θυμιάω	thumiaō	gloss	burn incense
+θυμιατήριον	thumiatērion	gloss	altar of incense
+θυμομαχέω	thumomacheō	gloss	very angry
+θυμόομαι	thumoomai	gloss	became ~ angry
+θυμός	thumos	gloss	wrath
+θυρίς	thuris	gloss	window
+θυρεός	thureos	gloss	shield
+θυρωρός	thurōros	gloss	doorkeeper
+θυσία	thusia	gloss	sacrifice
+θυσιαστήριον	thusiastērion	gloss	altar
+θόρυβος	thorubos	gloss	uproar
+θύελλα	thuella	gloss	tempest
+θύρα	thura	gloss	door
+θύω	thuō	gloss	kill
+θύϊνος	thuinos	gloss	scented
+θώραξ	thōrax	gloss	breastplates
+θῆλυς	thēlus	gloss	female
+κάθημαι	kathēmai	gloss	sitting
+κάκωσις	kakōsis	gloss	oppression
+κάλαμος	kalamos	gloss	reed
+κάλυμμα	kalumma	gloss	veil
+κάμηλος	kamēlos	gloss	camel
+κάμινος	kaminos	gloss	furnace
+κάμνω	kamnō	gloss	grow weary
+κάμπτω	kamptō	gloss	bow
+κάρφος	karphos	gloss	speck
+κάτω	katō	gloss	down
+κέλευσμα	keleusma	gloss	shout
+κέντρον	kentron	gloss	sting
+κέραμος	keramos	gloss	tiles
+κέρας	keras	gloss	horns
+κέρδος	kerdos	gloss	gain
+κέρμα	kerma	gloss	coins,
+κήρυγμα	kērugma	gloss	preaching
+κίνδυνος	kindunos	gloss	danger
+κίχρημι	kichrēmi	gloss	lend
 καί	kai	gloss	and
+καίπερ	kaiper	gloss	though
+καίτοι	kaitoi	gloss	yet
+καίτοιγε	kaitoige	gloss	although
+καίω	kaiō	gloss	burning
+καθά	katha	gloss	as
+καθάπερ	kathaper	gloss	just as
+καθάπτω	kathaptō	gloss	fastened ~ on
+καθέδρα	kathedra	gloss	seats
+καθέζομαι	kathezomai	gloss	sitting
+καθήκω	kathēkō	gloss	allowed
+καθίζω	kathizō	gloss	sat down
+καθίημι	kathiēmi	gloss	let ~ down
+καθίστημι	kathistēmi	gloss	made
+καθαίρεσις	kathairesis	gloss	destroy
+καθαίρω	kathairō	gloss	prunes
+καθαιρέω	kathaireō	gloss	took ~ down
+καθαρίζω	katharizō	gloss	cleansed
+καθαρισμός	katharismos	gloss	cleansing
+καθαρός	katharos	gloss	pure
+καθαρότης	katharotēs	gloss	purification
+καθεξῆς	kathexēs	gloss	orderly
+καθεύδω	katheudō	gloss	sleeping
+καθηγητής	kathēgētēs	gloss	instructors
+καθημερινός	kathēmerinos	gloss	daily
+καθοπλίζω	kathoplizō	gloss	fully armed
+καθοράω	kathoraō	gloss	clearly seen
+καθό	katho	gloss	according to
+καθόλου	katholou	gloss	at all
+καθότι	kathoti	gloss	because
 καθώς	kathōs	gloss	as
+καθώσπερ	kathōsper	gloss	just as
+καθίζω	kathizō	gloss	sat down
+καινός	kainos	gloss	new
+καινότης	kainotēs	gloss	newness
+καιρός	kairos	gloss	time
+κακία	kakia	gloss	malice
+κακοήθεια	kakoētheia	gloss	malice
+κακολογέω	kakologeō	gloss	speaks evil of
+κακοπαθέω	kakopatheō	gloss	suffer hardship
+κακοπαθία	kakopathia	gloss	suffering
+κακοποιέω	kakopoieō	gloss	do evil
+κακοποιός	kakopoios	gloss	evildoers
+κακουχέομαι	kakoucheomai	gloss	mistreated
+κακοῦργος	kakourgos	gloss	criminals
+κακός	kakos	gloss	evil
+κακόω	kakoō	gloss	harm
+κακῶς	kakōs	gloss	illness
+καλάμη	kalamē	gloss	straw
 καλέω	kaleō	gloss	call
+καλλιέλαιος	kallielaios	gloss	cultivated olive tree
+καλοδιδάσκαλος	kalodidaskalos	gloss	teach what is good
+καλοποιέω	kalopoieō	gloss	doing good
+καλός	kalos	gloss	good
+καλύπτω	kaluptō	gloss	covers
+καλῶς	kalōs	gloss	well
+καμμύω	kammuō	gloss	closed
+κανών	kanōn	gloss	sphere
+καπηλεύω	kapēleuō	gloss	peddle
+καπνός	kapnos	gloss	smoke
+καρδία	kardia	gloss	heart
+καρδιογνώστης	kardiognōstēs	gloss	who know the hearts
+καρποφορέω	karpophoreō	gloss	bear fruit
+καρποφόρος	karpophoros	gloss	fruitful
+καρπός	karpos	gloss	fruit
+καρτερέω	kartereō	gloss	persevered
+κατά	kata	gloss	according to
+κατάβασις	katabasis	gloss	descent
+κατάγνυμι	katagnumi	gloss	break
+κατάγω	katagō	gloss	brought ~ down
+κατάδηλος	katadēlos	gloss	clear
+κατάθεμα	katathema	gloss	curse
+κατάκειμαι	katakeimai	gloss	lying
+κατάκριμα	katakrima	gloss	condemnation
+κατάκρισις	katakrisis	gloss	condemnation
+κατάλαλος	katalalos	gloss	slanderers
+κατάλοιπος	kataloipos	gloss	rest
+κατάλυμα	kataluma	gloss	guest room
+κατάνυξις	katanuxis	gloss	stupor
+κατάπαυσις	katapausis	gloss	rest
+κατάρα	katara	gloss	curse
+κατάρτισις	katartisis	gloss	perfect
+κατάσκοπος	kataskopos	gloss	spies
+κατάστημα	katastēma	gloss	behavior
+κατάσχεσις	kataschesis	gloss	possession
+κατέναντι	katenanti	gloss	ahead of
+κατέρχομαι	katerchomai	gloss	went down
+κατέχω	katechō	gloss	hold fast
+κατήγορος	katēgoros	gloss	accusers
+κατήγωρ	katēgōr	gloss	accuser
+κατήφεια	katēpheia	gloss	gloom
+καταβάλλω	kataballō	gloss	struck down
 καταβαίνω	katabainō	gloss	come down
+καταβαρέω	katabareō	gloss	burden
+καταβαρύνομαι	katabarunomai	gloss	very heavy
+καταβολή	katabolē	gloss	foundation
+καταβραβεύω	katabrabeuō	gloss	disqualify
+καταγγέλλω	kataggellō	gloss	proclaim
+καταγγελεύς	kataggeleus	gloss	proclaimer
+καταγελάω	katagelaō	gloss	laughed at
+καταγινώσκω	kataginōskō	gloss	condemned
+καταγωνίζομαι	katagōnizomai	gloss	conquered
+καταδέω	katadeō	gloss	bandaged
+καταδίκη	katadikē	gloss	sentence of condemnation
+καταδικάζω	katadikazō	gloss	condemned
+καταδιώκω	katadiōkō	gloss	searched for
+καταδουλόω	katadouloō	gloss	enslaves
+καταδυναστεύω	katadunasteuō	gloss	oppressed
+καταθεματίζω	katathematizō	gloss	curse
+καταισχύνω	kataischunō	gloss	put to shame
+κατακαίω	katakaiō	gloss	burned up
+κατακαλύπτομαι	katakaluptomai	gloss	cover ~ head
+κατακαυχάομαι	katakauchaomai	gloss	boast
+κατακλάω	kataklaō	gloss	broke
+κατακλίνω	kataklinō	gloss	sit down
+κατακλείω	katakleiō	gloss	locked up
+κατακληρονομέω	kataklēronomeō	gloss	gave ~ asan inheritance
+κατακλυσμός	kataklusmos	gloss	flood
+κατακλύζω	katakluzō	gloss	deluged
+κατακολουθέω	katakoloutheō	gloss	followed
+κατακρίνω	katakrinō	gloss	condemned
+κατακρημνίζω	katakrēmnizō	gloss	throw ~ down
+κατακρίνω	katakrinō	gloss	condemned
+κατακυριεύω	katakurieuō	gloss	lord ~ over
+κατακόπτω	katakoptō	gloss	cutting
+καταλέγω	katalegō	gloss	put on the list
+καταλαλέω	katalaleō	gloss	speaks against
+καταλαλιά	katalalia	gloss	slander
 καταλαμβάνω	katalambanō	gloss	seize
+καταλείπω	kataleipō	gloss	left
+καταλείπω	kataleipō	gloss	left
+καταλιθάζω	katalithazō	gloss	stone
+καταλλάσσω	katallassō	gloss	reconciled
+καταλλαγή	katallagē	gloss	reconciliation
+καταλύω	kataluō	gloss	destroy
+καταμένω	katamenō	gloss	staying
+καταμανθάνω	katamanthanō	gloss	consider
+καταμαρτυρέω	katamartureō	gloss	testify against
+καταναλίσκω	katanaliskō	gloss	consuming
+καταναρκάω	katanarkaō	gloss	burden
+κατανεύω	kataneuō	gloss	signaled
+κατανοέω	katanoeō	gloss	consider
+καταντάω	katantaō	gloss	arrived
+κατανύσσομαι	katanussomai	gloss	cut
+καταξιόω	kataxioō	gloss	considered worthy
+καταπέτασμα	katapetasma	gloss	curtain
+καταπίνω	katapinō	gloss	swallowed up
+καταπίπτω	katapiptō	gloss	fell
+καταπατέω	katapateō	gloss	trampled under foot
+καταπαύω	katapauō	gloss	rested
+καταπλέω	katapleō	gloss	sailed
+καταπονέω	kataponeō	gloss	oppressed
+καταποντίζομαι	katapontizomai	gloss	sink
+καταράομαι	kataraomai	gloss	curse
+καταργέω	katargeō	gloss	nullify
+καταριθμέω	katarithmeō	gloss	numbered
+καταρτίζω	katartizō	gloss	prepared
+καταρτισμός	katartismos	gloss	equipping
+κατασείω	kataseiō	gloss	motioning
+κατασκάπτω	kataskaptō	gloss	ruins
+κατασκήνωσις	kataskēnōsis	gloss	nests
+κατασκευάζω	kataskeuazō	gloss	prepared
+κατασκηνόω	kataskēnoō	gloss	nest
+κατασκιάζω	kataskiazō	gloss	overshadowing
+κατασκοπέω	kataskopeō	gloss	spy out
+κατασοφίζομαι	katasophizomai	gloss	dealt treacherously with
+καταστέλλω	katastellō	gloss	quieted
+καταστολή	katastolē	gloss	clothing
+καταστρέφω	katastrephō	gloss	overturned
+καταστρηνιάω	katastrēniaō	gloss	sensual desires alienate
+καταστροφή	katastrophē	gloss	ruin
+καταστρώννυμι	katastrōnnumi	gloss	struck down
+κατασφάζω	katasphazō	gloss	slaughter
+κατασφραγίζω	katasphragizō	gloss	sealed
+κατασύρω	katasurō	gloss	drag
+κατατίθημι	katatithēmi	gloss	do
+κατατομή	katatomē	gloss	who mutilate the flesh
+κατατρέχω	katatrechō	gloss	ran down
+καταφέρω	katapherō	gloss	sinking
+καταφεύγω	katapheugō	gloss	fled
+καταφθείρω	kataphtheirō	gloss	corrupt
+καταφιλέω	kataphileō	gloss	kissed
+καταφρονέω	kataphroneō	gloss	despise
+καταφρονητής	kataphronētēs	gloss	scoffers
+καταχέω	katacheō	gloss	poured
+καταχθόνιος	katachthonios	gloss	under the earth
+καταχράομαι	katachraomai	gloss	make full use of
+καταψύχω	katapsuchō	gloss	cool
+κατείδωλος	kateidōlos	gloss	full of idols
+κατενώπιον	katenōpion	gloss	before
+κατεξουσιάζω	katexousiazō	gloss	exercise authority over
+κατεργάζομαι	katergazomai	gloss	produces
+κατεσθίω	katesthiō	gloss	devoured
+κατευθύνω	kateuthunō	gloss	direct
+κατευλογέω	kateulogeō	gloss	blessed
+κατεφίστημι	katephistēmi	gloss	rose up against
+κατηγορέω	katēgoreō	gloss	accuse
+κατηγορία	katēgoria	gloss	accusation
+κατηγορέω	katēgoreō	gloss	accuse
+κατηχέω	katēcheō	gloss	taught
+κατισχύω	katischuō	gloss	prevail against
+κατιόομαι	katioomai	gloss	corroded
+κατοίκησις	katoikēsis	gloss	dwelling
+κατοικέω	katoikeō	gloss	dwell
+κατοικία	katoikia	gloss	where ~ live
+κατοικίζω	katoikizō	gloss	made to dwell
+κατοικητήριον	katoikētērion	gloss	dwelling
+κατοπτρίζομαι	katoptrizomai	gloss	beholding as in a mirror
+κατωτέρω	katōterō	gloss	under
+κατώτερος	katōteros	gloss	lower
+κατά	kata	gloss	by
+καυματίζω	kaumatizō	gloss	scorched
+καυστηριάζω	kaustēriazō	gloss	seared
+καυσόομαι	kausoomai	gloss	fire
+καυχάομαι	kauchaomai	gloss	boast
+καύσων	kausōn	gloss	scorching heat
+καύχημα	kauchēma	gloss	boast
+καύχησις	kauchēsis	gloss	boasting
+καί	kai	gloss	and
+καῦμα	kauma	gloss	heat
+καῦσις	kausis	gloss	burned
+κείρω	keirō	gloss	have ~ haircut off
+κειρία	keiria	gloss	strips of cloth
+κελεύω	keleuō	gloss	ordered
+κενοδοξία	kenodoxia	gloss	conceit
+κενοφωνία	kenophōnia	gloss	chatter
+κεντυρίων	kenturiōn	gloss	centurion
+κενόδοξος	kenodoxos	gloss	conceited
+κενός	kenos	gloss	in vain
+κενόω	kenoō	gloss	made void
+κενῶς	kenōs	gloss	in vain
+κεράμιον	keramion	gloss	jar
+κεράννυμι	kerannumi	gloss	poured
+κεράτιον	keration	gloss	pods
+κεραία	keraia	gloss	stroke of a letter
+κεραμεύς	kerameus	gloss	potter’s
+κεραμικός	keramikos	gloss	clay
+κερδαίνω	kerdainō	gloss	gained
+κερματιστής	kermatistēs	gloss	money changers
+κεφάλαιον	kephalaion	gloss	sum of money
+κεφαλή	kephalē	gloss	head
+κεφαλίς	kephalis	gloss	scroll
+κεφαλιόω	kephalioō	gloss	wounded ~ inthe head
+κεῖμαι	keimai	gloss	lying
+κημόω	kēmoō	gloss	muzzle
+κηπουρός	kēpouros	gloss	gardener
+κηρύσσω	kērussō	gloss	preach
+κιβωτός	kibōtos	gloss	ark
+κιθάρα	kithara	gloss	harp
+κιθαρίζω	kitharizō	gloss	harp
+κιθαρῳδός	kitharōdos	gloss	harpists
+κινέω	kineō	gloss	move
+κινδυνεύω	kinduneuō	gloss	in danger
+κιννάμωμον	kinnamōmon	gloss	cinnamon
+κλάδος	klados	gloss	branches
+κλάσις	klasis	gloss	breaking
+κλάσμα	klasma	gloss	broken pieces
+κλάω	klaō	gloss	broke
+κλέμμα	klemma	gloss	thefts
+κλέος	kleos	gloss	credit
+κλέπτης	kleptēs	gloss	thief
+κλέπτω	kleptō	gloss	steal
+κλίβανος	klibanos	gloss	oven
+κλίμα	klima	gloss	regions
+κλίνη	klinē	gloss	bed
+κλίνω	klinō	gloss	lay
+κλαίω	klaiō	gloss	weep
+κλαυθμός	klauthmos	gloss	weeping
+κλείς	kleis	gloss	key
+κλείω	kleiō	gloss	shut
+κληρονομέω	klēronomeō	gloss	inherit
+κληρονομία	klēronomia	gloss	inheritance
+κληρονόμος	klēronomos	gloss	heir
+κληρόω	klēroō	gloss	obtained an inheritance
+κλητός	klētos	gloss	called
+κλινάριον	klinarion	gloss	cots
+κλινίδιον	klinidion	gloss	bed
+κλισία	klisia	gloss	groups
+κλοπή	klopē	gloss	theft
+κλυδωνίζομαι	kludōnizomai	gloss	tossed to and fro
+κλύδων	kludōn	gloss	raging
+κλῆμα	klēma	gloss	branch
+κλῆρος	klēros	gloss	lots
+κλῆσις	klēsis	gloss	calling
+κνήθομαι	knēthomai	gloss	itching
+κοίμησις	koimēsis	gloss	taking rest
+κοίτη	koitē	gloss	bed
+κοδράντης	kodrantēs	gloss	penny
+κοιλία	koilia	gloss	womb
+κοιμάομαι	koimaomai	gloss	fallen asleep
+κοινωνέω	koinōneō	gloss	share
+κοινωνία	koinōnia	gloss	fellowship
+κοινωνικός	koinōnikos	gloss	ready to share
+κοινωνός	koinōnos	gloss	sharers
+κοινός	koinos	gloss	unclean
+κοινόω	koinoō	gloss	defile
+κοιτών	koitōn	gloss	chamberlain
+κολάζω	kolazō	gloss	punish
+κολακεία	kolakeia	gloss	flattery
+κολαφίζω	kolaphizō	gloss	struck
+κολλάομαι	kollaomai	gloss	joined
+κολλούριον	kollourion	gloss	salve
+κολλυβιστής	kollubistēs	gloss	money changers
+κολοβόω	koloboō	gloss	cut short
+κολυμβάω	kolumbaō	gloss	swim
+κολυμβήθρα	kolumbēthra	gloss	pool
+κολωνία	kolōnia	gloss	roman colony
+κομάω	komaō	gloss	has long hair
+κομίζω	komizō	gloss	receive
+κομψότερον	kompsoteron	gloss	better
+κονιάω	koniaō	gloss	whitewashed
+κονιορτός	koniortos	gloss	dust
+κοπάζω	kopazō	gloss	ceased
+κοπή	kopē	gloss	slaughter
+κοπετός	kopetos	gloss	lamentation
+κοπιάω	kopiaō	gloss	labor
+κοπρία	kopria	gloss	manure pile
+κοράσιον	korasion	gloss	girl
+κορέννυμι	korennumi	gloss	eaten enough
+κορβανᾶς	korbanas	gloss	treasury
+κοσμέω	kosmeō	gloss	adorned
+κοσμικός	kosmikos	gloss	worldly
+κοσμοκράτωρ	kosmokratōr	gloss	cosmic powers
+κουμ	koum	gloss	koum
+κουστωδία	koustōdia	gloss	guard
+κουφίζω	kouphizō	gloss	lightened
+κράβαττος	krabattos	gloss	mat
 κράζω	krazō	gloss	cry out
+κράσπεδον	kraspedon	gloss	fringe
+κράτιστος	kratistos	gloss	most excellent
+κράτος	kratos	gloss	power
+κρέας	kreas	gloss	meat
+κρίθινος	krithinos	gloss	barley
+κρίμα	krima	gloss	judgment
+κρίνον	krinon	gloss	lilies
+κρίνω	krinō	gloss	judge
+κρίσις	krisis	gloss	judgment
+κραιπάλη	kraipalē	gloss	dissipation
+κρανίον	kranion	gloss	skull
+κρατέω	krateō	gloss	arrest
+κραταιόομαι	krataioomai	gloss	strong
+κραταιός	krataios	gloss	mighty
+κραυγάζω	kraugazō	gloss	shouting
+κραυγή	kraugē	gloss	shout
+κρείττων	kreittōn	gloss	better
+κρεμάννυμι	kremannumi	gloss	hanging
+κρημνός	krēmnos	gloss	steep bank
+κριθή	krithē	gloss	barley
+κριτήριον	kritērion	gloss	judge
+κριτής	kritēs	gloss	judge
+κριτικός	kritikos	gloss	judge
+κρούω	krouō	gloss	knock
+κρυπτός	kruptos	gloss	secret
+κρυσταλλίζω	krustallizō	gloss	clear as crystal
+κρυφαῖος	kruphaios	gloss	secret
+κρυφῇ	kruphē	gloss	in secret
+κρύπτη	kruptē	gloss	cellar
+κρύπτω	kruptō	gloss	hidden
+κρύσταλλος	krustallos	gloss	crystal
+κτάομαι	ktaomai	gloss	acquired
+κτήτωρ	ktētōr	gloss	owners
+κτίζω	ktizō	gloss	created
+κτίσις	ktisis	gloss	creation
+κτίσμα	ktisma	gloss	creatures
+κτίστης	ktistēs	gloss	creator
+κτῆμα	ktēma	gloss	possessions
+κτῆνος	ktēnos	gloss	animal
+κυβέρνησις	kubernēsis	gloss	administrations
+κυβεία	kubeia	gloss	trickery
+κυβερνήτης	kubernētēs	gloss	pilot
+κυκλεύω	kukleuō	gloss	surrounded
+κυκλόθεν	kuklothen	gloss	around
+κυκλόω	kukloō	gloss	surrounded
+κυλίομαι	kuliomai	gloss	rolled around
+κυλισμός	kulismos	gloss	wallowing
+κυλλός	kullos	gloss	crippled
+κυνάριον	kunarion	gloss	dogs
+κυρία	kuria	gloss	lady
+κυριακός	kuriakos	gloss	lord’s
+κυριεύω	kurieuō	gloss	lord ~ over
+κυριότης	kuriotēs	gloss	authority
+κυρόω	kuroō	gloss	reaffirm
+κωλύω	kōluō	gloss	hinder
+κωμόπολις	kōmopolis	gloss	towns
+κωφός	kōphos	gloss	mute
+κόκκινος	kokkinos	gloss	scarlet
+κόκκος	kokkos	gloss	seed
+κόλασις	kolasis	gloss	punishment
 κόλπος	kolpos	gloss	side
+κόμη	komē	gloss	hair
+κόπος	kopos	gloss	labor
+κόπριον	koprion	gloss	manure
+κόπτω	koptō	gloss	mourn
+κόραξ	korax	gloss	ravens
+κόρος	koros	gloss	measures
+κόσμιος	kosmios	gloss	modest
 κόσμος	kosmos	gloss	world
+κόφινος	kophinos	gloss	baskets
+κύκλῳ	kuklō	gloss	around
+κύμβαλον	kumbalon	gloss	cymbal
+κύμινον	kuminon	gloss	cummin
+κύπτω	kuptō	gloss	stoop down
 κύριος	kurios	gloss	Lord
+κύων	kuōn	gloss	dogs
+κώμη	kōmē	gloss	village
+κώνωψ	kōnōps	gloss	gnat
 κἀγώ	kagō	gloss	and I
+κἀκεῖ	kakei	gloss	and there
+κἀκεῖθεν	kakeithen	gloss	from there
+κἀκεῖνος	kakeinos	gloss	they
+κἄν	kan	gloss	even if
+κάτω	katō	gloss	down
+κύπτω	kuptō	gloss	bent
+κύριος	kurios	gloss	Lord
+κῆνσος	kēnsos	gloss	taxes
+κῆπος	kēpos	gloss	garden
+κῆρυξ	kērux	gloss	preacher
+κῆτος	kētos	gloss	huge fish
+κῦμα	kuma	gloss	waves
+κῶλον	kōlon	gloss	bodies
+κῶμος	kōmos	gloss	carousing
+λάθρᾳ	lathra	gloss	secretly
+λάμπω	lampō	gloss	shone
+λάρυγξ	larugx	gloss	throat
+λάχανον	lachanon	gloss	garden plants
 λέγω	legō	gloss	say
+λέντιον	lention	gloss	towel
+λέπρα	lepra	gloss	leprosy
+λέων	leōn	gloss	lion
+λήθη	lēthē	gloss	forgotten
+λίαν	lian	gloss	very
+λίβανος	libanos	gloss	frankincense
+λίθινος	lithinos	gloss	stone
+λίθος	lithos	gloss	stone
+λίμνη	limnē	gloss	lake
+λίνον	linon	gloss	wick
+λίτρα	litra	gloss	pound
+λίψ	lips	gloss	southwest
+λαγχάνω	lagchanō	gloss	chosen by lot
+λακάω	lakaō	gloss	burst open
+λακτίζω	laktizō	gloss	kick
 λαλέω	laleō	gloss	speak
+λαλιά	lalia	gloss	accent
 λαμβάνω	lambanō	gloss	receive
+λαμπάς	lampas	gloss	lamps
+λαμπρός	lampros	gloss	bright
+λαμπρότης	lamprotēs	gloss	brighter
+λαμπρῶς	lamprōs	gloss	sumptuously
+λανθάνω	lanthanō	gloss	forget
+λαξευτός	laxeutos	gloss	cut into the rock
+λατομέω	latomeō	gloss	cut
+λατρεία	latreia	gloss	service
+λατρεύω	latreuō	gloss	serve
+λαός	laos	gloss	people
+λαός	laos	gloss	people
+λαῖλαψ	lailaps	gloss	storm
+λείπω	leipō	gloss	lack
+λεγιών	legiōn	gloss	legion
+λειτουργέω	leitourgeō	gloss	worshiping
+λειτουργία	leitourgia	gloss	service
+λειτουργικός	leitourgikos	gloss	ministering
+λειτουργός	leitourgos	gloss	minister
+λεμά	lema	gloss	lema
+λεπίς	lepis	gloss	scales
+λεπρός	lepros	gloss	lepers
+λεπτόν	lepton	gloss	small copper coins
+λευκαίνω	leukainō	gloss	bleach
+λευκός	leukos	gloss	white
+λεῖμμα	leimma	gloss	remnant
+λεῖος	leios	gloss	smooth
+ληνός	lēnos	gloss	winepress
+λιβανωτός	libanōtos	gloss	censer
+λιθάζω	lithazō	gloss	stone
+λιθοβολέω	lithoboleō	gloss	stoned
+λιθόστρωτος	lithostrōtos	gloss	pavement
+λικμάω	likmaō	gloss	crush
+λιμήν	limēn	gloss	harbor
+λιμός	limos	gloss	famine
+λιπαρός	liparos	gloss	dainties
+λοίδορος	loidoros	gloss	reviler
+λογίζομαι	logizomai	gloss	credited
+λογεία	logeia	gloss	collection
+λογικός	logikos	gloss	spiritual
+λογισμός	logismos	gloss	thoughts
+λογομαχέω	logomacheō	gloss	wrangling over words
+λογομαχία	logomachia	gloss	disputes about words
+λοιδορέω	loidoreō	gloss	reviled
+λοιδορία	loidoria	gloss	insult
+λοιμός	loimos	gloss	plagues
+λοιπός	loipos	gloss	rest
+λουτρόν	loutron	gloss	washing
+λούω	louō	gloss	washed
+λυμαίνομαι	lumainomai	gloss	ravaging
+λυπέω	lupeō	gloss	grieved
+λυσιτελεῖ	lusitelei	gloss	it would be better
+λυτρωτής	lutrōtēs	gloss	deliverer
+λυτρόομαι	lutroomai	gloss	redeem
+λυχνία	luchnia	gloss	lampstand
+λόγιον	logion	gloss	oracles
+λόγιος	logios	gloss	eloquent
 λόγος	Logos	keep	word
+λόγχη	logchē	gloss	spear
+λύκος	lukos	gloss	wolves
+λύπη	lupē	gloss	sorrow
+λύσις	lusis	gloss	to be released
+λύτρον	lutron	gloss	ransom
+λύτρωσις	lutrōsis	gloss	redemption
+λύχνος	luchnos	gloss	lamp
 λύω	luō	gloss	untie
+λέγω	legō	gloss	said
+λίθος	lithos	gloss	stone
+λῃστής	lēstēs	gloss	robbers
+λῆμψις	lēmpsis	gloss	receiving
+λῆρος	lēros	gloss	nonsense
+μάγος	magos	gloss	wise men
+μάκελλον	makellon	gloss	meat market
+μάλιστα	malista	gloss	especially
+μάμμη	mammē	gloss	grandmother
+μάννα	manna	gloss	manna
+μάρμαρος	marmaros	gloss	marble
+μάρτυς	martus	gloss	witnesses
+μάστιξ	mastix	gloss	affliction
+μάταιος	mataios	gloss	worthless
+μάτην	matēn	gloss	in vain
+μάχαιρα	machaira	gloss	sword
+μάχη	machē	gloss	quarrels
+μάχομαι	machomai	gloss	disputed
 μέγας	megas	gloss	great
+μέγεθος	megethos	gloss	greatness
+μέγιστος	megistos	gloss	very great
+μέθη	methē	gloss	drunkenness
+μέθυσος	methusos	gloss	drunkard
+μέλαν	melan	gloss	ink
+μέλας	melas	gloss	black
+μέλει	melei	gloss	care
+μέλι	meli	gloss	honey
+μέλλω	mellō	gloss	was about to
+μέλος	melos	gloss	members
+μέμφομαι	memphomai	gloss	find fault
+μέν	men	gloss	indeed
+μέντοι	mentoi	gloss	yet
 μένω	menō	gloss	abide
+μέριμνα	merimna	gloss	cares
+μέρος	meros	gloss	part
 μέσος	mesos	gloss	midst
+μέτοχος	metochos	gloss	partakers
+μέτρον	metron	gloss	measure
+μέτωπον	metōpon	gloss	foreheads
+μέχρι(ς)	mechris	gloss	until
+μή	mē	gloss	not
+μήγε	mēge	gloss	otherwise
+μήν	mēn	gloss	months
+μήποτε	mēpote	gloss	lest
+μήπω	mēpō	gloss	not yet
+μήτε	mēte	gloss	or
+μήτηρ	mētēr	gloss	mother
+μήτι	mēti	gloss	not
+μήτιγε	mētige	gloss	not
+μήτρα	mētra	gloss	womb
+μίασμα	miasma	gloss	defilements
+μίγμα	migma	gloss	mixture
+μίγνυμι	mignumi	gloss	mixed
+μίλιον	milion	gloss	mile
+μίσθιος	misthios	gloss	hired workers
+μίσθωμα	misthōma	gloss	rented house
+μαίνομαι	mainomai	gloss	out of ~ mind
+μαγεία	mageia	gloss	magic
+μαγεύω	mageuō	gloss	practiced sorcery
+μαθήτρια	mathētria	gloss	disciple
 μαθητής	mathētēs	gloss	disciples
+μαθητεύω	mathēteuō	gloss	trained
+μακάριος	makarios	gloss	blessed
+μακαρίζω	makarizō	gloss	call ~ blessed
+μακαρισμός	makarismos	gloss	blessing
+μακράν	makran	gloss	far
+μακροθυμέω	makrothumeō	gloss	patient
+μακροθυμία	makrothumia	gloss	patience
+μακροθύμως	makrothumōs	gloss	patiently
+μακροχρόνιος	makrochronios	gloss	long life
+μακρόθεν	makrothen	gloss	a distance
+μακρός	makros	gloss	far away
+μαλακία	malakia	gloss	sickness
+μαλακός	malakos	gloss	soft
+μαμωνᾶς	mamōnas	gloss	money
+μανία	mania	gloss	insane
+μανθάνω	manthanō	gloss	learn
+μαντεύομαι	manteuomai	gloss	fortune-telling
+μαράνα	marana	gloss	Lord ~ come
+μαραίνομαι	marainomai	gloss	fade away
+μαργαρίτης	margaritēs	gloss	pearls
 μαρτυρέω	martureō	gloss	testify
 μαρτυρία	marturia	gloss	testimony
+μαρτύριον	marturion	gloss	testimony
+μαρτύρομαι	marturomai	gloss	testify
+μασάομαι	masaomai	gloss	gnawed
+μαστίζω	mastizō	gloss	flog
+μαστιγόω	mastigoō	gloss	flog
+μαστός	mastos	gloss	breasts
+ματαιολογία	mataiologia	gloss	fruitless discussion
+ματαιολόγος	mataiologos	gloss	idle talkers
+ματαιόομαι	mataioomai	gloss	became futile
+ματαιότης	mataiotēs	gloss	futility
+μείζων	meizōn	gloss	greater
+μεγάλως	megalōs	gloss	greatly
+μεγαλειότης	megaleiotēs	gloss	greatness
+μεγαλεῖος	megaleios	gloss	deeds of power
+μεγαλοπρεπής	megaloprepēs	gloss	majestic
+μεγαλωσύνη	megalōsunē	gloss	majesty
+μεγαλύνω	megalunō	gloss	lengthen
+μεγιστάν	megistan	gloss	great men
+μεθίστημι	methistēmi	gloss	removed
 μεθερμηνεύω	methermēneuō	gloss	translate
+μεθοδεία	methodeia	gloss	scheming
+μεθύσκομαι	methuskomai	gloss	drunk
+μεθύω	methuō	gloss	drunk
+μειζότερος	meizoteros	gloss	greater
+μελετάω	meletaō	gloss	plot
+μεμβράνα	membrana	gloss	parchments
+μεμψίμοιρος	mempsimoiros	gloss	discontented
+μενοῦν	menoun	gloss	rather
+μενοῦνγε	menounge	gloss	but
+μερίζω	merizō	gloss	divided
+μερίς	meris	gloss	part
+μεριμνάω	merimnaō	gloss	worry
+μερισμός	merismos	gloss	gifts
+μεριστής	meristēs	gloss	arbitrator
+μεσίτης	mesitēs	gloss	mediator
+μεσημβρία	mesēmbria	gloss	south
+μεσιτεύω	mesiteuō	gloss	guaranteed
+μεσονύκτιον	mesonuktion	gloss	midnight
+μεσουράνημα	mesouranēma	gloss	midheaven
+μεστός	mestos	gloss	full
+μεστόω	mestoō	gloss	full
+μεσότοιχον	mesotoichon	gloss	wall
+μεσόω	mesoō	gloss	about the middle
+μετά	meta	gloss	with
+μετάγω	metagō	gloss	guide
+μετάθεσις	metathesis	gloss	change
+μετάλημψις	metalēmpsis	gloss	received
+μετάνοια	metanoia	gloss	repentance
+μετέπειτα	metepeita	gloss	afterwards
+μετέχω	metechō	gloss	partake
+μεταίρω	metairō	gloss	left
+μεταβάλλομαι	metaballomai	gloss	changed ~ minds
+μεταβαίνω	metabainō	gloss	move
+μεταδίδωμι	metadidōmi	gloss	share
+μετακαλέομαι	metakaleomai	gloss	invited
+μετακινέω	metakineō	gloss	shifted away
+μεταλαμβάνω	metalambanō	gloss	take
+μεταλλάσσω	metallassō	gloss	exchanged
+μεταμέλομαι	metamelomai	gloss	regret
+μεταμορφόομαι	metamorphoomai	gloss	transfigured
+μετανοέω	metanoeō	gloss	repent
+μεταξύ	metaxu	gloss	between
+μεταπέμπομαι	metapempomai	gloss	sent for
+μεταστρέφω	metastrephō	gloss	turned
+μετασχηματίζω	metaschēmatizō	gloss	applied
+μετατίθημι	metatithēmi	gloss	brought back
+μετατρέπω	metatrepō	gloss	turned
+μετεωρίζομαι	meteōrizomai	gloss	keep worrying
+μετοικίζω	metoikizō	gloss	move
+μετοικεσία	metoikesia	gloss	deportation
+μετοχή	metochē	gloss	partnership
+μετρέω	metreō	gloss	measured
+μετρίως	metriōs	gloss	a little
+μετρητής	metrētēs	gloss	measures
+μετριοπαθέω	metriopatheō	gloss	deal gently
+μηδέ	mēde	gloss	or
+μηδέποτε	mēdepote	gloss	never
+μηδέπω	mēdepō	gloss	not yet
+μηδαμῶς	mēdamōs	gloss	by no means
+μηδείς	mēdeis	gloss	no one
+μηκέτι	mēketi	gloss	no longer
+μηκύνομαι	mēkunomai	gloss	grows
+μηκέτι	mēketi	gloss	no more
+μηλωτή	mēlōtē	gloss	sheepskins
+μηνύω	mēnuō	gloss	informed
+μηρός	mēros	gloss	thigh
+μητρολῴας	mētrolōas	gloss	the one who kills ~ mother
+μιαίνω	miainō	gloss	defiled
+μιασμός	miasmos	gloss	corrupt
+μικρός	mikros	gloss	little
+μιμέομαι	mimeomai	gloss	imitate
+μιμητής	mimētēs	gloss	imitators
+μιμνῄσκομαι	mimnēskomai	gloss	remember
+μισέω	miseō	gloss	hate
+μισθαποδοσία	misthapodosia	gloss	reward
+μισθαποδότης	misthapodotēs	gloss	rewarder
+μισθωτός	misthōtos	gloss	hired hand
+μισθόομαι	misthoomai	gloss	hire
+μισθός	misthos	gloss	reward
+μνήμη	mnēmē	gloss	reminder
+μνεία	mneia	gloss	mention
+μνημεῖον	mnēmeion	gloss	tomb
+μνημονεύω	mnēmoneuō	gloss	remember
+μνημόσυνον	mnēmosunon	gloss	memory
+μνηστεύομαι	mnēsteuomai	gloss	engaged
+μνᾶ	mna	gloss	minas
+μνῆμα	mnēma	gloss	tomb
+μογιλάλος	mogilalos	gloss	had difficulty speaking
+μοιχάομαι	moichaomai	gloss	commits adultery
+μοιχαλίς	moichalis	gloss	adulterous
+μοιχεία	moicheia	gloss	adultery
+μοιχεύω	moicheuō	gloss	commit adultery
+μοιχεία	moicheia	gloss	adultery
+μοιχεύω	moicheuō	gloss	adultery
+μοιχός	moichos	gloss	adulterers
+μολυσμός	molusmos	gloss	defilement
+μολύνω	molunō	gloss	defiled
+μομφή	momphē	gloss	complaint
+μονή	monē	gloss	rooms
 μονογενής	monogenēs	gloss	only
+μονόομαι	monoomai	gloss	left alone
+μονόφθαλμος	monophthalmos	gloss	one eye
+μορφή	morphē	gloss	form
+μορφόω	morphoō	gloss	formed
+μοσχοποιέω	moschopoieō	gloss	made a calf
+μουσικός	mousikos	gloss	musicians
+μυέομαι	mueomai	gloss	learned ~ secret
+μυελός	muelos	gloss	marrow
+μυκάομαι	mukaomai	gloss	roaring
+μυκτηρίζω	muktērizō	gloss	mocked
+μυλικός	mulikos	gloss	*
+μυρίζω	murizō	gloss	anointed
+μυριάς	murias	gloss	ten thousand
+μυστήριον	mustērion	gloss	mystery
+μυωπάζω	muōpazō	gloss	nearsighted
+μωμάομαι	mōmaomai	gloss	blamed
+μωρία	mōria	gloss	foolishness
+μωραίνω	mōrainō	gloss	lost ~ taste
+μωρολογία	mōrologia	gloss	foolish talk
+μωρός	mōros	gloss	foolish
+μόγις	mogis	gloss	scarcely
+μόδιος	modios	gloss	basket
+μόλις	molis	gloss	with difficulty
+μόνον	monon	gloss	only
+μόνος	monos	gloss	only
+μόρφωσις	morphōsis	gloss	embodiment
+μόσχος	moschos	gloss	calf
+μόχθος	mochthos	gloss	hardship
+μύλινος	mulinos	gloss	millstone
+μύλος	mulos	gloss	millstone
+μύριοι	murioi	gloss	ten thousand
+μύρον	muron	gloss	perfume
+μώλωψ	mōlōps	gloss	wounds
+μέσος	mesos	gloss	midst
+μόνος	monos	gloss	alone
+μᾶλλον	mallon	gloss	more
+μῆκος	mēkos	gloss	length
+μῦθος	muthos	gloss	myths
+μῶμος	mōmos	gloss	blemishes
+νάρδος	nardos	gloss	nard
+νέκρωσις	nekrōsis	gloss	deadness
+νέος	neos	gloss	new
+νέφος	nephos	gloss	cloud
+νή	nē	gloss	that is as certain
+νήθω	nēthō	gloss	spin
+νήπιος	nēpios	gloss	child
+νήφω	nēphō	gloss	self-controlled
+νίκη	nikē	gloss	victory
+νίπτω	niptō	gloss	wash
+ναί	nai	gloss	yes
+ναυαγέω	nauageō	gloss	shipwrecked
+ναός	naos	gloss	temple
+ναύκληρος	nauklēros	gloss	owner of the ship
+ναύτης	nautēs	gloss	sailors
+ναῦς	naus	gloss	ship
+νεανίας	neanias	gloss	young man
+νεανίσκος	neaniskos	gloss	young man
+νεκρός	nekros	gloss	dead
+νεκρόω	nekroō	gloss	dead
+νεφέλη	nephelē	gloss	cloud
+νεφρός	nephros	gloss	minds
+νεωκόρος	neōkoros	gloss	temple keeper
+νεωτερικός	neōterikos	gloss	youthful
+νεότης	neotēs	gloss	youth
+νεόφυτος	neophutos	gloss	recent convert
+νεύω	neuō	gloss	motioned
+νηπιάζω	nēpiazō	gloss	infants
+νησίον	nēsion	gloss	small island
+νηστεία	nēsteia	gloss	fasting
+νηστεύω	nēsteuō	gloss	fast
+νηφάλιος	nēphalios	gloss	temperate
+νικάω	nikaō	gloss	conquers
+νιπτήρ	niptēr	gloss	basin
+νοέω	noeō	gloss	understand
+νομή	nomē	gloss	pasture
+νομίζω	nomizō	gloss	think
+νομίμως	nomimōs	gloss	lawfully
+νομικός	nomikos	gloss	lawyers
+νομοδιδάσκαλος	nomodidaskalos	gloss	teachers of the law
+νομοθέτης	nomothetēs	gloss	lawgiver
+νομοθεσία	nomothesia	gloss	giving of the law
+νομοθετέομαι	nomotheteomai	gloss	received the law
+νοσέω	noseō	gloss	has a morbid craving
+νοσσίον	nossion	gloss	chicks
+νοσσιά	nossia	gloss	brood
+νοσσός	nossos	gloss	young
+νοσφίζομαι	nosphizomai	gloss	kept back
+νουθεσία	nouthesia	gloss	instruction
+νουθετέω	noutheteō	gloss	admonish
+νουμηνία	noumēnia	gloss	new moon
+νουνεχῶς	nounechōs	gloss	wisely
+νοῦς	nous	gloss	mind
+νυμφίος	numphios	gloss	bridegroom
+νυμφών	numphōn	gloss	bridegroom
+νυνί	nuni	gloss	now
+νυστάζω	nustazō	gloss	became drowsy
+νυχθήμερον	nuchthēmeron	gloss	night and ~ day
+νωθρός	nōthros	gloss	dull
+νόημα	noēma	gloss	minds
+νόθος	nothos	gloss	illegitimate children
+νόμισμα	nomisma	gloss	coin
 νόμος	nomos	gloss	law
+νόσος	nosos	gloss	diseases
+νότος	notos	gloss	south
+νύμφη	numphē	gloss	bride
+νύξ	nux	gloss	night
+νύσσω	nussō	gloss	pierced
+νόμος	nomos	gloss	law
+νῆσος	nēsos	gloss	island
+νῆστις	nēstis	gloss	hungry
+νῖκος	nikos	gloss	victory
+νῦν	nun	gloss	now
+νῶτος	nōtos	gloss	backs
+ξένος	xenos	gloss	strangers
+ξέστης	xestēs	gloss	pitchers
+ξενία	xenia	gloss	lodging
+ξενίζω	xenizō	gloss	staying
+ξενοδοχέω	xenodocheō	gloss	shown hospitality
+ξηραίνω	xērainō	gloss	withered
+ξηρός	xēros	gloss	withered
+ξυράομαι	xuraomai	gloss	shaved
+ξύλινος	xulinos	gloss	of wood
+ξύλον	xulon	gloss	tree
+οἰκέτης	oiketēs	gloss	servant
+οἰκέω	oikeō	gloss	dwells
+οἰκία	oikia	gloss	house
+οἰκετεία	oiketeia	gloss	household
+οἰκεῖος	oikeios	gloss	household
+οἰκητήριον	oikētērion	gloss	dwelling
+οἰκιακός	oikiakos	gloss	household
+οἰκοδεσποτέω	oikodespoteō	gloss	manage ~ households
+οἰκοδεσπότης	oikodespotēs	gloss	master of the house
+οἰκοδομέω	oikodomeō	gloss	build
+οἰκοδομή	oikodomē	gloss	building up
+οἰκοδόμος	oikodomos	gloss	builders
+οἰκονομέω	oikonomeō	gloss	manager
+οἰκονομία	oikonomia	gloss	management
+οἰκονόμος	oikonomos	gloss	manager
+οἰκουμένη	oikoumenē	gloss	world
+οἰκουργός	oikourgos	gloss	busy at home
+οἰκτίρμων	oiktirmōn	gloss	merciful
+οἰκτίρω	oiktirō	gloss	have compassion on
+οἰκτιρμός	oiktirmos	gloss	mercies
+οἰνοπότης	oinopotēs	gloss	drunkard
+οἰνοφλυγία	oinophlugia	gloss	drunkenness
+οἴκημα	oikēma	gloss	cell
 οἶδα	oida	gloss	know
+οἶκος	oikos	gloss	house
+οἶμαι	oimai	gloss	suppose
+οἶνος	oinos	gloss	wine
+οἷος	hoios	gloss	as
 οὐ	ou	gloss	not
+οὐά	oua	gloss	aha
+οὐαί	ouai	gloss	woe
 οὐδέ	oude	gloss	nor
+οὐδέποτε	oudepote	gloss	never
+οὐδέπω	oudepō	gloss	not yet
+οὐδαμῶς	oudamōs	gloss	by no means
 οὐδείς	oudeis	gloss	no one
+οὐδείς	oudeis	gloss	no one
+οὐδέ	oude	gloss	neither
+οὐκέτι	ouketi	gloss	no longer
+οὐκοῦν	oukoun	gloss	so
+οὐρά	oura	gloss	tails
+οὐράνιος	ouranios	gloss	heavenly
+οὐρανόθεν	ouranothen	gloss	from heaven
 οὐρανός	ouranos	gloss	heaven
+οὐσία	ousia	gloss	property
+οὐχί	ouchi	gloss	not
 οὔ	ou	gloss	no
+οὔπω	oupō	gloss	not yet
+οὔτε	oute	gloss	nor
+οὕτω(ς)	houtōs	gloss	so
 οὖν	oun	gloss	therefore
+οὖς	ous	gloss	ears
+οὗ	hou	gloss	where
 οὗτος	houtos	gloss	this
+πάθημα	pathēma	gloss	sufferings
+πάθος	pathos	gloss	passion
+πάλαι	palai	gloss	long ago
+πάλη	palē	gloss	struggle
 πάλιν	palin	gloss	again
+πάντοθεν	pantothen	gloss	from everywhere
+πάντοτε	pantote	gloss	always
+πάντως	pantōs	gloss	at all
+πάντῃ	pantē	gloss	in every way
+πάρδαλις	pardalis	gloss	leopard
+πάρειμι	pareimi	gloss	present
+πάρεσις	paresis	gloss	passed over
+πάροδος	parodos	gloss	passing
+πάροικος	paroikos	gloss	aliens
+πάροινος	paroinos	gloss	addicted to wine
+πάσχα	pascha	gloss	passover
+πάσχω	paschō	gloss	suffer
+πέδη	pedē	gloss	shackles
+πέλαγος	pelagos	gloss	depth
+πέμπτος	pemptos	gloss	fifth
 πέμπω	pempō	gloss	send
+πένης	penēs	gloss	poor
+πένθος	penthos	gloss	mourning
+πέντε	pente	gloss	five
 πέραν	peran	gloss	other side
+πέρας	peras	gloss	ends
+πέριξ	perix	gloss	around
+πέρυσι(ν)	perusin	gloss	a year ago
+πέτομαι	petomai	gloss	flying
+πέτρα	petra	gloss	rock
+πήγανον	pēganon	gloss	rue
+πήγνυμι	pēgnumi	gloss	set up
+πήρα	pēra	gloss	bag
+πίμπλημι	pimplēmi	gloss	filled
+πίμπρημι	pimprēmi	gloss	swell up
+πίναξ	pinax	gloss	platter
+πίνω	pinō	gloss	drink
+πίπτω	piptō	gloss	fell
+πίστις	pistis	gloss	faith
+παίζω	paizō	gloss	play
+παίω	paiō	gloss	struck
+παγίς	pagis	gloss	snare
+παγιδεύω	pagideuō	gloss	trap
+παθητός	pathētos	gloss	suffer
+παιδάριον	paidarion	gloss	boy
+παιδίον	paidion	gloss	child
+παιδίσκη	paidiskē	gloss	servant girl
+παιδαγωγός	paidagōgos	gloss	guardian
+παιδεία	paideia	gloss	discipline
+παιδευτής	paideutēs	gloss	instructor
+παιδεύω	paideuō	gloss	punish
+παιδιόθεν	paidiothen	gloss	childhood
+παλαιός	palaios	gloss	old
+παλαιότης	palaiotēs	gloss	old
+παλαιόω	palaioō	gloss	wear out
+παλιγγενεσία	paliggenesia	gloss	renewal
+παμπληθεί	pamplēthei	gloss	all ~ together
+πανήγυρις	panēguris	gloss	festal gathering
+πανδοχεύς	pandocheus	gloss	innkeeper
+πανδοχεῖον	pandocheion	gloss	inn
+πανοικεί	panoikei	gloss	with his whole household
+πανοπλία	panoplia	gloss	whole armor
+πανουργία	panourgia	gloss	craftiness
+πανοῦργος	panourgos	gloss	crafty
+πανταχοῦ	pantachou	gloss	everywhere
+πανταχῇ	pantachē	gloss	everywhere
+παντελής	pantelēs	gloss	all
+παντοκράτωρ	pantokratōr	gloss	almighty
 παρά	para	gloss	from
+παράβασις	parabasis	gloss	transgression
+παράγω	paragō	gloss	passing away
+παράδεισος	paradeisos	gloss	paradise
+παράδοξος	paradoxos	gloss	strange
+παράδοσις	paradosis	gloss	tradition
+παράκειμαι	parakeimai	gloss	present
+παράκλησις	paraklēsis	gloss	comfort
+παράκλητος	paraklētos	gloss	helper
+παράλιος	paralios	gloss	seacoast
+παράπτωμα	paraptōma	gloss	trespasses
+παράσημος	parasēmos	gloss	figurehead
+παρέρχομαι	parerchomai	gloss	pass away
+παρέχω	parechō	gloss	cause
+παρίημι	pariēmi	gloss	drooping
+παρίστημι	paristēmi	gloss	present
+παραβάλλω	paraballō	gloss	crossed over
+παραβάτης	parabatēs	gloss	transgressor
+παραβαίνω	parabainō	gloss	break
+παραβιάζομαι	parabiazomai	gloss	urged ~ strongly
+παραβολή	parabolē	gloss	parable
+παραβολεύομαι	paraboleuomai	gloss	risking
+παραγίνομαι	paraginomai	gloss	came
+παραγγέλλω	paraggellō	gloss	commanded
+παραγγελία	paraggelia	gloss	instruction
+παραγίνομαι	paraginomai	gloss	came
+παραδέχομαι	paradechomai	gloss	accept
+παραδίδωμι	paradidōmi	gloss	betray
+παραδειγματίζω	paradeigmatizō	gloss	holding ~ upto contempt
+παραζηλόω	parazēloō	gloss	make ~ jealous
+παραθήκη	parathēkē	gloss	what has been entrusted
+παραθαλάσσιος	parathalassios	gloss	by the sea
+παραθεωρέω	paratheōreō	gloss	overlooked
+παραινέω	paraineō	gloss	advised
+παραιτέομαι	paraiteomai	gloss	refuse
+παρακαθέζομαι	parakathezomai	gloss	sat
+παρακαλέω	parakaleō	gloss	urge
+παρακαλύπτομαι	parakaluptomai	gloss	concealed
+παρακοή	parakoē	gloss	disobedience
+παρακολουθέω	parakoloutheō	gloss	followed
+παρακούω	parakouō	gloss	refuses to listen to
+παρακύπτω	parakuptō	gloss	stooping and looking in
+παραλέγομαι	paralegomai	gloss	sailing past
 παραλαμβάνω	paralambanō	gloss	take
+παραλλαγή	parallagē	gloss	variation
+παραλογίζομαι	paralogizomai	gloss	deceive
+παραλυτικός	paralutikos	gloss	paralytic
+παραλύομαι	paraluomai	gloss	paralyzed
+παραμένω	paramenō	gloss	stay
+παραμυθέομαι	paramutheomai	gloss	console
+παραμυθία	paramuthia	gloss	consolation
+παραμύθιον	paramuthion	gloss	consolation
+παρανομέω	paranomeō	gloss	violation of the law
+παρανομία	paranomia	gloss	transgression
+παραπίπτω	parapiptō	gloss	fallen away
+παραπικραίνω	parapikrainō	gloss	rebelled
+παραπικρασμός	parapikrasmos	gloss	rebellion
+παραπλέω	parapleō	gloss	sail past
+παραπλήσιον	paraplēsion	gloss	nearly
+παραπλησίως	paraplēsiōs	gloss	likewise
+παραπορεύομαι	paraporeuomai	gloss	passed by
+παραρρέω	pararreō	gloss	drift away
+παρασκευάζω	paraskeuazō	gloss	ready
+παρασκευή	paraskeuē	gloss	day of preparation
+παρατήρησις	paratērēsis	gloss	observed
+παρατίθημι	paratithēmi	gloss	set before
+παρατείνω	parateinō	gloss	continued
+παρατηρέω	paratēreō	gloss	watched
+παρατυγχάνω	paratugchanō	gloss	happened to be there
+παραυτίκα	parautika	gloss	momentary
+παραφέρω	parapherō	gloss	remove
+παραφρονέω	paraphroneō	gloss	like a madman
+παραφρονία	paraphronia	gloss	madness
+παραχειμάζω	paracheimazō	gloss	spend the winter
+παραχειμασία	paracheimasia	gloss	winter in
+παραχρῆμα	parachrēma	gloss	immediately
+παρείσακτος	pareisaktos	gloss	secretly brought in
+παρεδρεύω	paredreuō	gloss	serve
+παρεισάγω	pareisagō	gloss	bring in
+παρεισέρχομαι	pareiserchomai	gloss	came in
+παρεισδύω	pareisduō	gloss	crept in unnoticed
+παρεισφέρω	pareispherō	gloss	diligence
+παρεκτός	parektos	gloss	except
+παρεμβάλλω	paremballō	gloss	build
+παρεμβολή	parembolē	gloss	barracks
+παρενοχλέω	parenochleō	gloss	trouble
+παρεπίδημος	parepidēmos	gloss	exiles
+παρηγορία	parēgoria	gloss	comfort
+παρθένος	parthenos	gloss	virgin
+παρθενία	parthenia	gloss	marriage
+παροίχομαι	paroichomai	gloss	past
+παροικέω	paroikeō	gloss	visitor
+παροικία	paroikia	gloss	stay
+παροιμία	paroimia	gloss	figure of speech
+παρομοιάζω	paromoiazō	gloss	like
+παροξυσμός	paroxusmos	gloss	sharp disagreement
+παροξύνομαι	paroxunomai	gloss	provoked
+παροργίζω	parorgizō	gloss	make ~ angry
+παροργισμός	parorgismos	gloss	anger
+παροτρύνω	parotrunō	gloss	incited
+παρουσία	parousia	gloss	coming
+παροψίς	paropsis	gloss	dish
+παρρησία	parrēsia	gloss	confidence
+παρρησιάζομαι	parrēsiazomai	gloss	speaking boldly
+παρόμοιος	paromoios	gloss	similar
+πατάσσω	patassō	gloss	strike
+πατέω	pateō	gloss	tread
 πατήρ	patēr	gloss	father
+πατρίς	patris	gloss	hometown
+πατριά	patria	gloss	family line
+πατριάρχης	patriarchēs	gloss	patriarch
+πατρικός	patrikos	gloss	fathers
+πατρολῴας	patrolōas	gloss	the one who kills ~ father
+πατροπαράδοτος	patroparadotos	gloss	inherited from ~ ancestors
+πατρῷος	patrōos	gloss	fathers
+παχύνομαι	pachunomai	gloss	grown dull
+παύω	pauō	gloss	ceased
+παῖς	pais	gloss	servant
+πείθω	peithō	gloss	convinced
+πεδινός	pedinos	gloss	level
+πεζεύω	pezeuō	gloss	go by land
+πεζῇ	pezē	gloss	on foot
+πειθαρχέω	peitharcheō	gloss	obey
+πειθός	peithos	gloss	persuasive
+πεινάω	peinaō	gloss	hungry
+πειράζω	peirazō	gloss	tempted
+πειράω	peiraō	gloss	tried
+πειρασμός	peirasmos	gloss	temptation
+πειράζω	peirazō	gloss	test
+πεισμονή	peismonē	gloss	persuasion
+πελεκίζω	pelekizō	gloss	beheaded
+πενθέω	pentheō	gloss	mourn
+πενθερά	penthera	gloss	mother-in-law
+πενθερός	pentheros	gloss	father-in-law
+πενιχρός	penichros	gloss	poor
+πεντάκις	pentakis	gloss	five times
+πεντήκοντα	pentēkonta	gloss	fifty
+πεντακισχίλιοι	pentakischilioi	gloss	five thousand
+πεντακόσιοι	pentakosioi	gloss	five hundred
+πεντεκαιδέκατος	pentekaidekatos	gloss	fifteenth
+πεντηκοστή	pentēkostē	gloss	pentecost
+πεποίθησις	pepoithēsis	gloss	confidence
 περί	peri	gloss	about
+περίεργος	periergos	gloss	magic
+περίθεσις	perithesis	gloss	wearing
+περίκειμαι	perikeimai	gloss	hung
+περίλυπος	perilupos	gloss	deeply grieved
+περίοικος	perioikos	gloss	neighbors
+περίσσευμα	perisseuma	gloss	abundance
+περίχωρος	perichōros	gloss	surrounding region
+περίψημα	peripsēma	gloss	offscouring
+περαιτέρω	peraiterō	gloss	further
+περιΐστημι	periistēmi	gloss	avoid
+περιάγω	periagō	gloss	went about
+περιάπτω	periaptō	gloss	kindled
+περιέρχομαι	perierchomai	gloss	itinerant
+περιέχω	periechō	gloss	seized
+περιαιρέω	periaireō	gloss	abandoned
+περιαστράπτω	periastraptō	gloss	flashed around
+περιβάλλω	periballō	gloss	clothed
+περιβλέπομαι	periblepomai	gloss	looked around
+περιβόλαιον	peribolaion	gloss	covering
+περιδέω	perideō	gloss	wrapped
+περιεργάζομαι	periergazomai	gloss	busybodies
+περιζώννυμι	perizōnnumi	gloss	girded
+περικάθαρμα	perikatharma	gloss	scum
+περικαλύπτω	perikaluptō	gloss	blindfold
+περικεφαλαία	perikephalaia	gloss	helmet
+περικρατής	perikratēs	gloss	under control
+περικρύβω	perikrubō	gloss	kept ~ inseclusion
+περικυκλόω	perikukloō	gloss	surround
+περιλάμπω	perilampō	gloss	shone around
+περιλείπομαι	perileipomai	gloss	remain
+περιμένω	perimenō	gloss	wait for
+περιοικέω	perioikeō	gloss	neighbors
+περιοχή	periochē	gloss	passage
+περιούσιος	periousios	gloss	possession
+περιπίπτω	peripiptō	gloss	fell among
 περιπατέω	peripateō	gloss	walk
+περιπείρω	peripeirō	gloss	pierced
+περιποίησις	peripoiēsis	gloss	possession
+περιποιέομαι	peripoieomai	gloss	make ~ secure
+περιρήγνυμι	perirēgnumi	gloss	tore off
+περισπάομαι	perispaomai	gloss	distracted
+περισσεία	perisseia	gloss	abundance
+περισσεύω	perisseuō	gloss	abound
+περισσοτέρως	perissoterōs	gloss	more
+περισσός	perissos	gloss	more
+περισσότερον	perissoteron	gloss	widely
+περισσότερος	perissoteros	gloss	more
+περισσῶς	perissōs	gloss	all the more
 περιστερά	peristera	gloss	doves
+περιτέμνω	peritemnō	gloss	circumcised
+περιτίθημι	peritithēmi	gloss	put ~ on
+περιτομή	peritomē	gloss	circumcision
+περιτρέπω	peritrepō	gloss	driving
+περιτρέχω	peritrechō	gloss	ran about
+περιφέρω	peripherō	gloss	carry
+περιφρονέω	periphroneō	gloss	disregard
+περπερεύομαι	perpereuomai	gloss	boast
+πετεινόν	peteinon	gloss	birds
+πετρῶδες	petrōdes	gloss	rocky ground
+πεῖρα	peira	gloss	trial
+πηγή	pēgē	gloss	springs
+πηδάλιον	pēdalion	gloss	rudders
+πηλίκος	pēlikos	gloss	what large
+πηλός	pēlos	gloss	mud
+πιάζω	piazō	gloss	seize
+πιέζω	piezō	gloss	pressed down
+πιθανολογία	pithanologia	gloss	plausible arguments
+πικρία	pikria	gloss	bitterness
+πικραίνω	pikrainō	gloss	made bitter
+πικρός	pikros	gloss	bitter
+πικρῶς	pikrōs	gloss	bitterly
+πινακίδιον	pinakidion	gloss	writing tablet
+πιπράσκω	pipraskō	gloss	sold
 πιστεύω	pisteuō	gloss	believe
+πιστικός	pistikos	gloss	pure
+πιστόομαι	pistoomai	gloss	firmly believed
+πιστός	pistos	gloss	faithful
+πιότης	piotēs	gloss	rich
+πλάνη	planē	gloss	error
+πλάνος	planos	gloss	deceiver
+πλάξ	plax	gloss	tablets
+πλάσμα	plasma	gloss	what is molded
+πλάσσω	plassō	gloss	formed
+πλάτος	platos	gloss	breadth
+πλέγμα	plegma	gloss	braided hair
+πλέκω	plekō	gloss	twisted together
+πλέω	pleō	gloss	sailing
+πλήκτης	plēktēs	gloss	violent
+πλήμμυρα	plēmmura	gloss	flood
+πλήν	plēn	gloss	but
 πλήρης	plērēs	gloss	full
 πλήρωμα	plērōma	gloss	fullness
+πλήσσω	plēssō	gloss	struck
+πλανάω	planaō	gloss	deceived
+πλανήτης	planētēs	gloss	wandering
+πλαστός	plastos	gloss	false
+πλατεῖα	plateia	gloss	streets
+πλατύνω	platunō	gloss	make ~ broad
+πλατύς	platus	gloss	streets
+πλεονάζω	pleonazō	gloss	increasing
+πλεονέκτης	pleonektēs	gloss	greedy
+πλεονεκτέω	pleonekteō	gloss	take advantage of
+πλεονεξία	pleonexia	gloss	greed
+πλευρά	pleura	gloss	side
+πληγή	plēgē	gloss	plagues
+πληθύνω	plēthunō	gloss	multiplied
+πληροφορέω	plērophoreō	gloss	fully convinced
+πληροφορία	plērophoria	gloss	full assurance
+πληρόω	plēroō	gloss	fulfilled
+πλησίον	plēsion	gloss	neighbor
+πλησμονή	plēsmonē	gloss	indulgence
+πλοιάριον	ploiarion	gloss	boat
+πλουσίως	plousiōs	gloss	richly
+πλουτέω	plouteō	gloss	rich
+πλουτίζω	ploutizō	gloss	enriched
+πλούσιος	plousios	gloss	rich
+πλοῖον	ploion	gloss	boat
+πλοῦς	plous	gloss	voyage
+πλοῦτος	ploutos	gloss	riches
+πλύνω	plunō	gloss	washing
+πλῆθος	plēthos	gloss	crowd
+πνέω	pneō	gloss	blew
+πνίγω	pnigō	gloss	choked
+πνευματικός	pneumatikos	gloss	spiritual
+πνευματικῶς	pneumatikōs	gloss	spiritually
 πνεῦμα	pneuma	gloss	Spirit
+πνικτός	pniktos	gloss	strangled
+πνοή	pnoē	gloss	wind
+ποίημα	poiēma	gloss	made
+ποίησις	poiēsis	gloss	what ~ does
+ποίμνη	poimnē	gloss	flock
+ποίμνιον	poimnion	gloss	flock
+ποδήρης	podērēs	gloss	long robe
+ποιέω	poieō	gloss	do
+ποιητής	poiētēs	gloss	doer
+ποικίλος	poikilos	gloss	various
+ποιμήν	poimēn	gloss	shepherd
+ποιμαίνω	poimainō	gloss	shepherd
+πολίτευμα	politeuma	gloss	citizenship
+πολίτης	politēs	gloss	citizens
+πολεμέω	polemeō	gloss	make war
+πολιτάρχης	politarchēs	gloss	city authorities
+πολιτεία	politeia	gloss	citizenship
+πολιτεύομαι	politeuomai	gloss	lived ~ life
+πολλάκις	pollakis	gloss	often
+πολλαπλασίων	pollaplasiōn	gloss	many times more
+πολυλογία	polulogia	gloss	many words
+πολυμερῶς	polumerōs	gloss	at many times
+πολυποίκιλος	polupoikilos	gloss	manifold
+πολυτελής	polutelēs	gloss	very costly
+πολυτρόπως	polutropōs	gloss	in many ways
+πολύς	polus	gloss	many
+πολύσπλαγχνος	polusplagchnos	gloss	compassionate
+πολύτιμος	polutimos	gloss	of great value
+πονηρία	ponēria	gloss	wickedness
+πονηρός	ponēros	gloss	evil
+πορεία	poreia	gloss	way
+πορεύομαι	poreuomai	gloss	go
+πορεύομαι	poreuomai	gloss	they went
+πορθέω	portheō	gloss	destroy
+πορισμός	porismos	gloss	means of gain
+πορνεία	porneia	gloss	sexual immorality
+πορνεύω	porneuō	gloss	committed sexual immorality
+πορρώτερον	porrōteron	gloss	farther
+πορφυροῦς	porphurous	gloss	purple
+πορφυρόπωλις	porphuropōlis	gloss	dealer in purple cloth
+πορφύρα	porphura	gloss	purple
+ποσάκις	posakis	gloss	how often
+ποτέ	pote	gloss	once
+ποτήριον	potērion	gloss	cup
+ποτίζω	potizō	gloss	gave ~ todrink
+ποταμοφόρητος	potamophorētos	gloss	swept away by a river
+ποταμός	potamos	gloss	river
+ποταπός	potapos	gloss	what sort of
+πού	pou	gloss	somewhere
+πούς	pous	gloss	feet
+ποῖος	poios	gloss	what
 ποῦ	pou	gloss	where
+πράκτωρ	praktōr	gloss	officer
+πράσσω	prassō	gloss	do
+πρέπω	prepō	gloss	fitting
+πρίζω	prizō	gloss	sawn in two
+πρίν	prin	gloss	before
+πραΰς	praus	gloss	gentle
+πραΰτης	prautēs	gloss	gentleness
+πραγματεία	pragmateia	gloss	affairs
+πραγματεύομαι	pragmateuomai	gloss	do business
+πραιτώριον	praitōrion	gloss	praetorium
+πρασιά	prasia	gloss	* group ~
+πραϋπάθια	praupathia	gloss	gentleness
+πρεσβεία	presbeia	gloss	delegation
+πρεσβεύω	presbeuō	gloss	ambassadors
+πρεσβυτέριον	presbuterion	gloss	council of elders
+πρεσβύτερος	presbuteros	gloss	elders
+πρεσβύτης	presbutēs	gloss	old man
+πρεσβύτερος	presbuteros	gloss	older
+πρεσβῦτις	presbutis	gloss	older women
+πρηνής	prēnēs	gloss	falling headlong
+προΐστημι	proistēmi	gloss	manage
+προάγω	proagō	gloss	go ahead of
+προέρχομαι	proerchomai	gloss	going ~ farther
+προέχομαι	proechomai	gloss	better
+προαιρέομαι	proaireomai	gloss	decided
+προαιτιάομαι	proaitiaomai	gloss	already charged
+προακούω	proakouō	gloss	heard about
+προαμαρτάνω	proamartanō	gloss	sinned before
+προαύλιον	proaulion	gloss	porch
+προβάλλω	proballō	gloss	put out
+προβαίνω	probainō	gloss	advanced
+προβατικός	probatikos	gloss	sheep gate
+προβιβάζω	probibazō	gloss	prompted
+προβλέπομαι	problepomai	gloss	provided
+προγίνομαι	proginomai	gloss	previously committed
+προγινώσκω	proginōskō	gloss	foreknew
+προγράφω	prographō	gloss	written in the past
+προδίδωμι	prodidōmi	gloss	given
+προδότης	prodotēs	gloss	traitor
+προελπίζω	proelpizō	gloss	were the first to hope
+προενάρχομαι	proenarchomai	gloss	begun
+προεπαγγέλλομαι	proepaggellomai	gloss	promised beforehand
+προετοιμάζω	proetoimazō	gloss	prepared beforehand
+προευαγγελίζομαι	proeuaggelizomai	gloss	preached the gospel beforehand
+προηγέομαι	proēgeomai	gloss	outdo
+προθεσμία	prothesmia	gloss	date set
+προθυμία	prothumia	gloss	eagerness
+προθύμως	prothumōs	gloss	eagerly
+προκαλέομαι	prokaleomai	gloss	provoking
+προκαταγγέλλω	prokataggellō	gloss	foretold
+προκαταρτίζω	prokatartizō	gloss	arrange in advance
+προκηρύσσω	prokērussō	gloss	proclaimed
+προκοπή	prokopē	gloss	progress
+προκυρόω	prokuroō	gloss	previously ratified
+προκόπτω	prokoptō	gloss	increased
+προλέγω	prolegō	gloss	told ~ beforehand
+προλαμβάνω	prolambanō	gloss	beforehand
+προμαρτύρομαι	promarturomai	gloss	predicted
+προμελετάω	promeletaō	gloss	meditate beforehand
+προμεριμνάω	promerimnaō	gloss	worry beforehand
+προνοέω	pronoeō	gloss	take thought
+προοράω	prooraō	gloss	foreseeing
+προορίζω	proorizō	gloss	predestined
+προπάσχω	propaschō	gloss	already suffered
+προπάτωρ	propatōr	gloss	forefather
+προπέμπω	propempō	gloss	send ~ on ~ way
+προπετής	propetēs	gloss	rash
+προπορεύομαι	proporeuomai	gloss	go
+προσάββατον	prosabbaton	gloss	the day before the sabbath
+προσάγω	prosagō	gloss	bring
+προσέρχομαι	proserchomai	gloss	came
+προσέχω	prosechō	gloss	beware
+προσήλυτος	prosēlutos	gloss	convert
+προσαίτης	prosaitēs	gloss	beggar
+προσαγορεύω	prosagoreuō	gloss	designated
+προσαγωγή	prosagōgē	gloss	access
+προσαιτέω	prosaiteō	gloss	beg
+προσαναβαίνω	prosanabainō	gloss	move up
+προσαναλίσκω	prosanaliskō	gloss	spent
+προσαναπληρόω	prosanaplēroō	gloss	supplying
+προσανατίθημι	prosanatithēmi	gloss	consult
+προσαπειλέομαι	prosapeileomai	gloss	threatening ~ further
+προσδέομαι	prosdeomai	gloss	needed
+προσδέχομαι	prosdechomai	gloss	waiting for
+προσδαπανάω	prosdapanaō	gloss	more ~ spend
+προσδοκάω	prosdokaō	gloss	waiting for
+προσδοκία	prosdokia	gloss	expectation
+προσεάω	proseaō	gloss	allow ~ toapproach
+προσεργάζομαι	prosergazomai	gloss	made ~ more
+προσευχή	proseuchē	gloss	prayer
+προσεύχομαι	proseuchomai	gloss	pray
+προσηλόω	prosēloō	gloss	nailing
+προσκαλέομαι	proskaleomai	gloss	called
+προσκαρτέρησις	proskarterēsis	gloss	perseverance
+προσκαρτερέω	proskartereō	gloss	devoted
+προσκεφάλαιον	proskephalaion	gloss	cushion
+προσκλίνομαι	prosklinomai	gloss	joined
+προσκληρόομαι	prosklēroomai	gloss	joined
+προσκολλάομαι	proskollaomai	gloss	joined
+προσκοπή	proskopē	gloss	obstacle
+προσκυλίω	proskuliō	gloss	rolled
+προσκυνέω	proskuneō	gloss	worship
+προσκυνητής	proskunētēs	gloss	worshipers
+προσκόπτω	proskoptō	gloss	strike
+προσλαλέω	proslaleō	gloss	speaking
+προσλαμβάνομαι	proslambanomai	gloss	took ~ aside
+προσμένω	prosmenō	gloss	remain
+προσορμίζομαι	prosormizomai	gloss	anchored
+προσοφείλω	prosopheilō	gloss	owe
+προσοχθίζω	prosochthizō	gloss	angry
+προσπήγνυμι	prospēgnumi	gloss	crucified
+προσπίπτω	prospiptō	gloss	fell down before
+προσποιέομαι	prospoieomai	gloss	acted as though
+προσποιέω	prospoieō	gloss	
+προσπορεύομαι	prosporeuomai	gloss	came up
+προσρήγνυμι	prosrēgnumi	gloss	burst against
+προστάσσω	prostassō	gloss	commanded
+προστάτις	prostatis	gloss	helper
+προστίθημι	prostithēmi	gloss	added
+προστρέχω	prostrechō	gloss	ran up to
+προσφάγιον	prosphagion	gloss	fish
+προσφάτως	prosphatōs	gloss	recently
+προσφέρω	prospherō	gloss	brought
+προσφιλής	prosphilēs	gloss	lovely
+προσφορά	prosphora	gloss	offering
+προσφωνέω	prosphōneō	gloss	addressed
+προσψαύω	prospsauō	gloss	touch
+προσωπολήμπτης	prosōpolēmptēs	gloss	one who shows partiality
+προσωπολημπτέω	prosōpolēmpteō	gloss	show partiality
+προσωπολημψία	prosōpolēmpsia	gloss	partiality
+προτίθεμαι	protithemai	gloss	planned
+προτείνω	proteinō	gloss	stretched ~ out
+προτρέπομαι	protrepomai	gloss	encouraged
+προτρέχω	protrechō	gloss	having run ahead
+προφέρω	propherō	gloss	produces
 προφήτης	prophētēs	gloss	prophets
+προφητεία	prophēteia	gloss	prophecy
+προφητεύω	prophēteuō	gloss	prophesy
+προφητικός	prophētikos	gloss	prophetic
+προφθάνω	prophthanō	gloss	first
+προφῆτις	prophētis	gloss	prophetess
+προχειρίζομαι	procheirizomai	gloss	appointed
+προχειροτονέω	procheirotoneō	gloss	chosen
+προϋπάρχω	prouparchō	gloss	before
+πρωΐ	prōi	gloss	in the morning
+πρωΐα	prōia	gloss	morning
+πρωτεύω	prōteuō	gloss	have first place
+πρωτοκαθεδρία	prōtokathedria	gloss	best seats
+πρωτοκλισία	prōtoklisia	gloss	places of honor
+πρωτοστάτης	prōtostatēs	gloss	ringleader
+πρωτοτόκια	prōtotokia	gloss	birthright
+πρωτότοκος	prōtotokos	gloss	firstborn
+πρωϊνός	prōinos	gloss	morning
 πρό	pro	gloss	before
+πρόβατον	probaton	gloss	sheep
+πρόγνωσις	prognōsis	gloss	foreknowledge
+πρόγονος	progonos	gloss	parents
+πρόδηλος	prodēlos	gloss	obvious
+πρόδρομος	prodromos	gloss	forerunner
+πρόθεσις	prothesis	gloss	purpose
+πρόθυμος	prothumos	gloss	willing
+πρόκειμαι	prokeimai	gloss	set before
+πρόκριμα	prokrima	gloss	prejudice
+πρόνοια	pronoia	gloss	foresight
 πρός	pros	gloss	to
+πρόσκαιρος	proskairos	gloss	temporary
+πρόσκλισις	prosklisis	gloss	partiality
+πρόσκομμα	proskomma	gloss	stumbling
+πρόσλημψις	proslēmpsis	gloss	acceptance
+πρόσπεινος	prospeinos	gloss	hungry
+πρόσφατος	prosphatos	gloss	new
+πρόσχυσις	proschusis	gloss	sprinkling
+πρόσωπον	prosōpon	gloss	face
+πρότερος	proteros	gloss	before
+πρόφασις	prophasis	gloss	show
+πρόϊμος	proimos	gloss	early
+πρύμνα	prumna	gloss	stern
+πρώτως	prōtōs	gloss	first
+πρᾶγμα	pragma	gloss	matter
+πρᾶξις	praxis	gloss	practices
+πρῶτον	prōton	gloss	first
 πρῶτος	prōtos	gloss	first
+πρῷρα	prōra	gloss	bow
+πτέρνα	pterna	gloss	heel
+πτέρυξ	pterux	gloss	wings
+πταίω	ptaiō	gloss	stumble
+πτερύγιον	pterugion	gloss	pinnacle
+πτηνόν	ptēnon	gloss	birds
+πτοέομαι	ptoeomai	gloss	terrified
+πτωχεία	ptōcheia	gloss	poverty
+πτωχεύω	ptōcheuō	gloss	became poor
+πτωχός	ptōchos	gloss	poor
+πτόησις	ptoēsis	gloss	terror
+πτύον	ptuon	gloss	winnowing fork
+πτύρομαι	pturomai	gloss	frightened
+πτύσμα	ptusma	gloss	saliva
+πτύσσω	ptussō	gloss	rolled up
+πτύω	ptuō	gloss	spitting
+πτῶμα	ptōma	gloss	body
+πτῶσις	ptōsis	gloss	fall
+πυγμή	pugmē	gloss	with a fist
+πυκνά	pukna	gloss	often
+πυκνός	puknos	gloss	often
+πυκτεύω	pukteuō	gloss	box
+πυλών	pulōn	gloss	gates
+πυνθάνομαι	punthanomai	gloss	asked
+πυρά	pura	gloss	fire
+πυρέσσω	puressō	gloss	fever
+πυρετός	puretos	gloss	fever
+πυρράζω	purrazō	gloss	red
+πυρρός	purros	gloss	fiery red
+πυρόομαι	puroomai	gloss	refined
+πωλέω	pōleō	gloss	selling
+πωρόω	pōroō	gloss	hardened
 πόθεν	pothen	gloss	where ~ from
+πόλεμος	polemos	gloss	battle
 πόλις	polis	gloss	city
+πόμα	poma	gloss	drink
+πόνος	ponos	gloss	pain
+πόρνη	pornē	gloss	prostitute
+πόρνος	pornos	gloss	sexually immoral
+πόρρω	porrō	gloss	far
+πόρρωθεν	porrōthen	gloss	at a distance
+πόσις	posis	gloss	drink
+πόσος	posos	gloss	how much
+πότε	pote	gloss	when
+πότερον	poteron	gloss	whether
+πότος	potos	gloss	drinking parties
+πύθων	puthōn	gloss	divination
+πύλη	pulē	gloss	gate
+πύργος	purgos	gloss	watchtower
+πύρινος	purinos	gloss	fiery red
+πύρωσις	purōsis	gloss	burning
 πώποτε	pōpote	gloss	ever
+πώρωσις	pōrōsis	gloss	hardness
+πώς	pōs	gloss	somehow
+πάλιν	palin	gloss	again
 πᾶς	pas	gloss	all
+πῆχυς	pēchus	gloss	hour
+πῦρ	pur	gloss	fire
+πῶλος	pōlos	gloss	colt
+πῶς	pōs	gloss	how
+ραββουνι	rabbouni	gloss	rabboni
+σάββατον	sabbaton	gloss	sabbath
+σάκκος	sakkos	gloss	sackcloth
+σάλος	salos	gloss	waves
+σάλπιγξ	salpigx	gloss	trumpet
+σάπφιρος	sapphiros	gloss	sapphire
+σάρδιον	sardion	gloss	carnelian
+σάρκινος	sarkinos	gloss	flesh
 σάρξ	sarx	gloss	flesh
+σάτον	saton	gloss	measures
+σέβασμα	sebasma	gloss	objects of ~ worship
+σέβομαι	sebomai	gloss	worship
+σήμερον	sēmeron	gloss	today
+σήπω	sēpō	gloss	rotted
+σής	sēs	gloss	moth
+σίδηρος	sidēros	gloss	iron
+σίκερα	sikera	gloss	strong drink
+σίναπι	sinapi	gloss	mustard
+σαίνομαι	sainomai	gloss	shaken
+σαβαχθάνι	sabachthani	gloss	sabachthani
+σαββατισμός	sabbatismos	gloss	sabbath rest
+σαγήνη	sagēnē	gloss	net
+σαλεύω	saleuō	gloss	shaken
+σαλπίζω	salpizō	gloss	blew ~ trumpet
+σαλπιστής	salpistēs	gloss	trumpeters
+σανίς	sanis	gloss	planks
+σανδάλιον	sandalion	gloss	sandals
+σαπρός	sapros	gloss	bad
+σαργάνη	sarganē	gloss	basket
+σαρδόνυξ	sardonux	gloss	sardonyx
+σαρκικός	sarkikos	gloss	material
+σαρόω	saroō	gloss	swept
+σβέννυμι	sbennumi	gloss	quench
+σείω	seiō	gloss	shook
 σεαυτοῦ	seautou	gloss	yourself
+σεβάζομαι	sebazomai	gloss	worshiped
+σειρά	seira	gloss	chains
+σεισμός	seismos	gloss	earthquake
+σελήνη	selēnē	gloss	moon
+σεληνιάζομαι	selēniazomai	gloss	epileptics
+σεμίδαλις	semidalis	gloss	fine flour
+σεμνός	semnos	gloss	worthy of respect
+σεμνότης	semnotēs	gloss	dignity
+σημαίνω	sēmainō	gloss	indicate
+σημειόομαι	sēmeioomai	gloss	take note of
+σημεῖον	sēmeion	gloss	signs
+σητόβρωτος	sētobrōtos	gloss	moth-eaten
+σθενόω	sthenoō	gloss	strengthen
+σιαγών	siagōn	gloss	cheek
+σιγάω	sigaō	gloss	became silent
+σιγή	sigē	gloss	hush
+σιδηροῦς	sidērous	gloss	iron
+σικάριος	sikarios	gloss	assassins
+σιμικίνθιον	simikinthion	gloss	aprons
+σινδών	sindōn	gloss	linen cloth
+σινιάζω	siniazō	gloss	sift
+σιρικός	sirikos	gloss	silk
+σιτίον	sition	gloss	grain
+σιτευτός	siteutos	gloss	fattened
+σιτιστός	sitistos	gloss	fattened cattle
+σιτομέτριον	sitometrion	gloss	food allowance
+σιωπάω	siōpaō	gloss	kept silent
+σκάνδαλον	skandalon	gloss	stumbling block
+σκάπτω	skaptō	gloss	dig
+σκάφη	skaphē	gloss	boat
+σκέλος	skelos	gloss	legs
+σκέπασμα	skepasma	gloss	clothing
+σκήνωμα	skēnōma	gloss	tent
+σκανδαλίζω	skandalizō	gloss	causes ~ tosin
+σκευή	skeuē	gloss	tackle
+σκεῦος	skeuos	gloss	vessels
+σκηνή	skēnē	gloss	tabernacle
+σκηνοπηγία	skēnopēgia	gloss	tabernacles
+σκηνοποιός	skēnopoios	gloss	tentmakers
 σκηνόω	skēnoō	gloss	dwell
+σκιά	skia	gloss	shadow
+σκιρτάω	skirtaō	gloss	leaped
+σκληροκαρδία	sklērokardia	gloss	hardness of heart
+σκληροτράχηλος	sklērotrachēlos	gloss	stiff-necked
+σκληρός	sklēros	gloss	hard
+σκληρότης	sklērotēs	gloss	stubbornness
+σκληρύνω	sklērunō	gloss	harden
+σκολιός	skolios	gloss	crooked
+σκοπέω	skopeō	gloss	look
+σκοπός	skopos	gloss	goal
+σκορπίζω	skorpizō	gloss	scatters
+σκορπίος	skorpios	gloss	scorpions
 σκοτία	skotia	gloss	darkness
+σκοτίζομαι	skotizomai	gloss	darkened
+σκοτεινός	skoteinos	gloss	full of darkness
+σκοτόομαι	skotoomai	gloss	darkened
+σκυθρωπός	skuthrōpos	gloss	gloomy
+σκωληκόβρωτος	skōlēkobrōtos	gloss	eaten by worms
+σκόλοψ	skolops	gloss	thorn
+σκότος	skotos	gloss	darkness
+σκύβαλον	skubalon	gloss	rubbish
+σκύλλω	skullō	gloss	trouble
+σκώληξ	skōlēx	gloss	worm
+σκῆνος	skēnos	gloss	tent
+σκῦλα	skula	gloss	plunder
+σμάραγδος	smaragdos	gloss	emerald
+σμαράγδινος	smaragdinos	gloss	emerald
+σμυρνίζω	smurnizō	gloss	mixed with myrrh
+σμύρνα	smurna	gloss	myrrh
+σορός	soros	gloss	coffin
+σουδάριον	soudarion	gloss	cloth
+σοφία	sophia	gloss	wisdom
+σοφίζω	sophizō	gloss	make ~ wise
+σοφός	sophos	gloss	wise
+σπάομαι	spaomai	gloss	drew
+σπένδομαι	spendomai	gloss	poured out as a drink offering
+σπέρμα	sperma	gloss	descendants
+σπήλαιον	spēlaion	gloss	den
+σπίλος	spilos	gloss	spot
+σπαράσσω	sparassō	gloss	convulsing
+σπαργανόω	sparganoō	gloss	wrapped ~ incloths
+σπαταλάω	spatalaō	gloss	lives for pleasure
+σπείρω	speirō	gloss	sown
+σπεκουλάτωρ	spekoulatōr	gloss	executioner
+σπερμολόγος	spermologos	gloss	babbler
+σπεύδω	speudō	gloss	hurry
+σπεῖρα	speira	gloss	cohort
+σπιλάς	spilas	gloss	blemishes
+σπιλόω	spiloō	gloss	stains
+σπλάγχνον	splagchnon	gloss	affection
+σπλαγχνίζομαι	splagchnizomai	gloss	had compassion
+σποδός	spodos	gloss	ashes
+σπορά	spora	gloss	seed
+σπουδάζω	spoudazō	gloss	do ~ best
+σπουδή	spoudē	gloss	earnestness
+σπουδαίως	spoudaiōs	gloss	diligently
+σπουδαῖος	spoudaios	gloss	earnest
+σπυρίς	spuris	gloss	baskets
+σπόγγος	spoggos	gloss	sponge
+σπόριμος	sporimos	gloss	grainfields
+σπόρος	sporos	gloss	seed
+στάδιον	stadion	gloss	race
+στάδιος	stadios	gloss	stadia
+στάμνος	stamnos	gloss	jar
+στάσις	stasis	gloss	dissension
+στάχυς	stachus	gloss	heads of grain
+στέγη	stegē	gloss	roof
+στέγω	stegō	gloss	endure
+στέλλομαι	stellomai	gloss	avoid
+στέμμα	stemma	gloss	garlands
+στέφανος	stephanos	gloss	crown
+στήκω	stēkō	gloss	stand firm
+στίγμα	stigma	gloss	marks
+στίλβω	stilbō	gloss	radiant
+στασιαστής	stasiastēs	gloss	rebels
+στατήρ	statēr	gloss	coin
+σταυρός	stauros	gloss	cross
+σταυρόω	stauroō	gloss	crucified
+σταφυλή	staphulē	gloss	grapes
+στενάζω	stenazō	gloss	groan
+στεναγμός	stenagmos	gloss	groaning
+στενοχωρέομαι	stenochōreomai	gloss	restricted
+στενοχωρία	stenochōria	gloss	distress
+στενός	stenos	gloss	narrow
+στερέωμα	stereōma	gloss	steadfastness
+στερεός	stereos	gloss	solid
+στερεόω	stereoō	gloss	made strong
+στεφανόω	stephanoō	gloss	crowned
+στεῖρα	steira	gloss	barren
+στηρίζω	stērizō	gloss	strengthen
+στηριγμός	stērigmos	gloss	steadfastness
+στιβάς	stibas	gloss	leafy branches
+στιγμή	stigmē	gloss	moment
+στοά	stoa	gloss	porticoes
+στοιχέω	stoicheō	gloss	follow
+στοιχεῖα	stoicheia	gloss	elemental spirits
+στοιχεῖον	stoicheion	gloss	elemental spirits
+στολή	stolē	gloss	robes
+στράτευμα	strateuma	gloss	troops
 στρέφω	strephō	gloss	turn
+στρατεία	strateia	gloss	warfare
+στρατεύομαι	strateuomai	gloss	wage war
+στρατηγός	stratēgos	gloss	magistrates
+στρατιά	stratia	gloss	host
+στρατιώτης	stratiōtēs	gloss	soldiers
+στρατολογέω	stratologeō	gloss	commanding officer
+στρατόπεδον	stratopedon	gloss	armies
+στρεβλόω	strebloō	gloss	twist
+στρηνιάω	strēniaō	gloss	lived luxuriously
+στρουθίον	strouthion	gloss	sparrows
+στρώννυμι	strōnnumi	gloss	spread
+στρῆνος	strēnos	gloss	luxury
+στυγητός	stugētos	gloss	hateful
+στυγνάζω	stugnazō	gloss	threatening
+στόμα	stoma	gloss	mouth
+στόμαχος	stomachos	gloss	stomach
+στῆθος	stēthos	gloss	breast
+στῦλος	stulos	gloss	pillars
+συγγένεια	suggeneia	gloss	relatives
+συγγενής	suggenēs	gloss	relatives
+συγγενίς	suggenis	gloss	relative
+συγγνώμη	suggnōmē	gloss	concession
+συγκάθημαι	sugkathēmai	gloss	sitting
+συγκάμπτω	sugkamptō	gloss	bent
+συγκαθίζω	sugkathizō	gloss	sat down together
+συγκακοπαθέω	sugkakopatheō	gloss	join ~ insuffering
+συγκακουχέομαι	sugkakoucheomai	gloss	mistreated with
+συγκαλέω	sugkaleō	gloss	called together
+συγκαλύπτω	sugkaluptō	gloss	covered up
+συγκατάθεσις	sugkatathesis	gloss	agreement
+συγκαταβαίνω	sugkatabainō	gloss	go down with
+συγκατατίθεμαι	sugkatatithemai	gloss	consented
+συγκαταψηφίζομαι	sugkatapsēphizomai	gloss	added
+συγκεράννυμι	sugkerannumi	gloss	composed
+συγκινέω	sugkineō	gloss	stirred up
+συγκλείω	sugkleiō	gloss	imprisoned
+συγκληρονόμος	sugklēronomos	gloss	fellow heirs
+συγκοινωνέω	sugkoinōneō	gloss	participate
+συγκοινωνός	sugkoinōnos	gloss	partaker
+συγκομίζω	sugkomizō	gloss	buried
+συγκρίνω	sugkrinō	gloss	compare
+συγκυρία	sugkuria	gloss	chance
+συγκύπτω	sugkuptō	gloss	bent over
+συγχέω	sugcheō	gloss	in confusion
+συγχαίρω	sugchairō	gloss	rejoice with
+συγχράομαι	sugchraomai	gloss	have ~ dealingswith
+συζάω	suzaō	gloss	live with
+συζεύγνυμι	suzeugnumi	gloss	joined together
+συζητέω	suzēteō	gloss	argue
+συζητητής	suzētētēs	gloss	debater
+συζωοποιέω	suzōopoieō	gloss	made ~ alivetogether with
+συκάμινος	sukaminos	gloss	mulberry tree
+συκομορέα	sukomorea	gloss	sycamore tree
+συκοφαντέω	sukophanteō	gloss	false accusation
 συκῆ	sukē	gloss	fig tree
+συλάω	sulaō	gloss	robbed
+συλαγωγέω	sulagōgeō	gloss	takes ~ captive
+συλλέγω	sullegō	gloss	gathered
+συλλαλέω	sullaleō	gloss	talking with
+συλλαμβάνω	sullambanō	gloss	conceived
+συλλογίζομαι	sullogizomai	gloss	discussed
+συλλυπέομαι	sullupeomai	gloss	grieved
+συμβάλλω	sumballō	gloss	pondering
+συμβαίνω	sumbainō	gloss	happened
+συμβασιλεύω	sumbasileuō	gloss	reign with
+συμβιβάζω	sumbibazō	gloss	held together
+συμβουλεύω	sumbouleuō	gloss	plotted
+συμβούλιον	sumboulion	gloss	counsel
+συμμέτοχος	summetochos	gloss	sharers
+συμμαθητής	summathētēs	gloss	fellow disciples
+συμμαρτυρέω	summartureō	gloss	bearing witness
+συμμερίζομαι	summerizomai	gloss	share
+συμμιμητής	summimētēs	gloss	join in following
+συμμορφίζομαι	summorphizomai	gloss	conformed
+συμπάρειμι	sumpareimi	gloss	present with
+συμπάσχω	sumpaschō	gloss	suffer with
+συμπέμπω	sumpempō	gloss	sent
+συμπίνω	sumpinō	gloss	drank
+συμπίπτω	sumpiptō	gloss	collapsed
+συμπαθέω	sumpatheō	gloss	sympathize with
+συμπαθής	sumpathēs	gloss	sympathetic
+συμπαραγίνομαι	sumparaginomai	gloss	gathered
+συμπαρακαλέομαι	sumparakaleomai	gloss	mutually encouraged
+συμπαραλαμβάνω	sumparalambanō	gloss	take with
+συμπεριλαμβάνω	sumperilambanō	gloss	embracing
+συμπληρόω	sumplēroō	gloss	swamped
+συμπνίγω	sumpnigō	gloss	choke
+συμπολίτης	sumpolitēs	gloss	fellow citizens
+συμπορεύομαι	sumporeuomai	gloss	went with
+συμπρεσβύτερος	sumpresbuteros	gloss	fellow elder
+συμπόσιον	sumposion	gloss	* group ~
+συμφέρω	sumpherō	gloss	better
+συμφυλέτης	sumphuletēs	gloss	countrymen
+συμφωνέω	sumphōneō	gloss	agree
+συμφωνία	sumphōnia	gloss	music
+συμφύομαι	sumphuomai	gloss	grew up with
+συμφώνησις	sumphōnēsis	gloss	agreement
+συμψηφίζω	sumpsēphizō	gloss	calculated
+συνάγω	sunagō	gloss	gathered
+συνέδριον	sunedrion	gloss	council
+συνέκδημος	sunekdēmos	gloss	traveling companions
+συνέπομαι	sunepomai	gloss	accompanied
+συνέρχομαι	sunerchomai	gloss	come together
+συνέχω	sunechō	gloss	afflicted
+συνήδομαι	sunēdomai	gloss	delight
+συνήθεια	sunētheia	gloss	custom
+συνίημι	suniēmi	gloss	understand
+συνίστημι	sunistēmi	gloss	commend
+συναίρω	sunairō	gloss	settle
+συναγωγή	sunagōgē	gloss	synagogue
+συναγωνίζομαι	sunagōnizomai	gloss	strive together with
+συναθλέω	sunathleō	gloss	contending
+συναθροίζω	sunathroizō	gloss	gathered together
+συναιχμάλωτος	sunaichmalōtos	gloss	fellow prisoner
+συνακολουθέω	sunakoloutheō	gloss	follow
+συναλίζομαι	sunalizomai	gloss	was with
+συναλλάσσω	sunallassō	gloss	reconcile
+συνανάκειμαι	sunanakeimai	gloss	guests
+συναναβαίνω	sunanabainō	gloss	came up with
+συναναμίγνυμι	sunanamignumi	gloss	associate with
+συναναπαύομαι	sunanapauomai	gloss	refreshed
+συναντάω	sunantaō	gloss	met
+συναντιλαμβάνομαι	sunantilambanomai	gloss	help
+συναπάγομαι	sunapagomai	gloss	associate with
+συναποθνῄσκω	sunapothnēskō	gloss	die with
+συναποστέλλω	sunapostellō	gloss	sent ~ with
+συναπόλλυμαι	sunapollumai	gloss	perish with
+συναρμολογέομαι	sunarmologeomai	gloss	joined together
+συναρπάζω	sunarpazō	gloss	seized
+συναυξάνομαι	sunauxanomai	gloss	grow together
+συνδέομαι	sundeomai	gloss	in prison with
+συνδοξάζομαι	sundoxazomai	gloss	be glorified with
+συνδρομή	sundromē	gloss	rushed together
+συνείδησις	suneidēsis	gloss	conscience
+συνεγείρω	sunegeirō	gloss	raised with
+συνεισέρχομαι	suneiserchomai	gloss	entered
+συνεκλεκτός	suneklektos	gloss	chosen together with
+συνεπιμαρτυρέω	sunepimartureō	gloss	also testified
+συνεπιτίθεμαι	sunepitithemai	gloss	joined in the attack
+συνεργέω	sunergeō	gloss	worked with
+συνεργός	sunergos	gloss	fellow workers
+συνεσθίω	sunesthiō	gloss	eats with
+συνετός	sunetos	gloss	intelligent
+συνευδοκέω	suneudokeō	gloss	consents
+συνευωχέομαι	suneuōcheomai	gloss	feast with
+συνεφίστημι	sunephistēmi	gloss	joined in the attack
+συνηλικιώτης	sunēlikiōtēs	gloss	contemporaries
+συνθάπτομαι	sunthaptomai	gloss	buried with
+συνθλάομαι	sunthlaomai	gloss	broken to pieces
+συνθλίβω	sunthlibō	gloss	thronged
+συνθρύπτω	sunthruptō	gloss	breaking
+συνιστάνω	sunistanō	gloss	prove
+συνοδία	sunodia	gloss	group
+συνοδεύω	sunodeuō	gloss	traveling with
+συνοικέω	sunoikeō	gloss	live with
+συνοικοδομέω	sunoikodomeō	gloss	built together
+συνομιλέω	sunomileō	gloss	talked with
+συνομορέω	sunomoreō	gloss	next door to
+συνοράω	sunoraō	gloss	realized
+συνοχή	sunochē	gloss	distress
+συντάσσω	suntassō	gloss	directed
+συντέλεια	sunteleia	gloss	end
+συντέμνω	suntemnō	gloss	decisively
+συντίθεμαι	suntithemai	gloss	agreed
+συντελέω	sunteleō	gloss	accomplished
+συντηρέω	suntēreō	gloss	preserved
+συντρέχω	suntrechō	gloss	ran
+συντρίβω	suntribō	gloss	bruised
+συντυγχάνω	suntugchanō	gloss	meet with
+συντόμως	suntomōs	gloss	briefly
+συνυποκρίνομαι	sunupokrinomai	gloss	joined ~ hypocrisy
+συνυπουργέω	sunupourgeō	gloss	join in helping
+συνωδίνω	sunōdinō	gloss	in ~ painsof childbirth
+συνωμοσία	sunōmosia	gloss	conspiracy
+συσπαράσσω	susparassō	gloss	convulsed
+συστέλλω	sustellō	gloss	wrapped ~ up
+συστατικός	sustatikos	gloss	recommendation
+συσταυρόομαι	sustauroomai	gloss	crucified with
+συστενάζω	sustenazō	gloss	groaning
+συστοιχέω	sustoicheō	gloss	corresponds
+συστρέφω	sustrephō	gloss	gathering
+συστρατιώτης	sustratiōtēs	gloss	fellow soldier
+συστροφή	sustrophē	gloss	commotion
+συσχηματίζομαι	suschēmatizomai	gloss	conformed
+σφάγιον	sphagion	gloss	sacrifices
+σφάζω	sphazō	gloss	slain
+σφαγή	sphagē	gloss	slaughter
+σφοδρῶς	sphodrōs	gloss	violently
+σφραγίζω	sphragizō	gloss	sealed
+σφραγίς	sphragis	gloss	seal
+σφυδρόν	sphudron	gloss	ankles
+σφόδρα	sphodra	gloss	greatly
+σχίζω	schizō	gloss	torn
+σχίσμα	schisma	gloss	division
+σχεδόν	schedon	gloss	almost
+σχοινίον	schoinion	gloss	cords
+σχολάζω	scholazō	gloss	empty
+σχολή	scholē	gloss	lecture hall
+σχῆμα	schēma	gloss	form
+σωματικός	sōmatikos	gloss	bodily
+σωματικῶς	sōmatikōs	gloss	bodily
+σωρεύω	sōreuō	gloss	heap
+σωτήρ	sōtēr	gloss	savior
+σωτήριος	sōtērios	gloss	salvation
+σωτηρία	sōtēria	gloss	salvation
+σωφρονέω	sōphroneō	gloss	in ~ rightmind
+σωφρονίζω	sōphronizō	gloss	encourage
+σωφρονισμός	sōphronismos	gloss	self-discipline
+σωφροσύνη	sōphrosunē	gloss	sober
+σωφρόνως	sōphronōs	gloss	self-controlled
+σός	sos	gloss	your
 σύ	su	gloss	you
+σύγχυσις	sugchusis	gloss	confusion
+σύζυγος	suzugos	gloss	companion
+σύμβουλος	sumboulos	gloss	counselor
+σύμμορφος	summorphos	gloss	conformed
+σύμφημι	sumphēmi	gloss	agree with
+σύμφορον	sumphoron	gloss	benefit
+σύμφυτος	sumphutos	gloss	united with
+σύμφωνος	sumphōnos	gloss	agreement
+σύμψυχος	sumpsuchos	gloss	united in spirit
+σύν	sun	gloss	with
+σύνδεσμος	sundesmos	gloss	bond
+σύνδουλος	sundoulos	gloss	fellow servant
+σύνειμι	suneimi	gloss	were with
+σύνεσις	sunesis	gloss	understanding
+σύνιημι	suniēmi	gloss	understand
+σύνοιδα	sunoida	gloss	knowledge
+σύντριμμα	suntrimma	gloss	ruin
+σύντροφος	suntrophos	gloss	who had been brought up with
+σύρω	surō	gloss	dragged
+σύσσημον	sussēmon	gloss	signal
+σύσσωμος	sussōmos	gloss	of the same body
+σώφρων	sōphrōn	gloss	self-controlled
+σύ	su	gloss	you
+σῖτος	sitos	gloss	wheat
+σῦκον	sukon	gloss	figs
+σῴζω	sōzō	gloss	saved
+σῶμα	sōma	gloss	body
+τάγμα	tagma	gloss	order
+τάλαντον	talanton	gloss	talents
+τάξις	taxis	gloss	order
+τάραχος	tarachos	gloss	commotion
+τάσσω	tassō	gloss	appointed
+τάφος	taphos	gloss	tomb
+τάχα	tacha	gloss	perhaps
+τάχιον	tachion	gloss	quickly
+τάχος	tachos	gloss	quickly
+τέ	te	gloss	and
 τέκνον	teknon	gloss	children
+τέκτων	tektōn	gloss	carpenter’s
+τέλειος	teleios	gloss	perfect
+τέλος	telos	gloss	end
+τέρας	teras	gloss	wonders
+τέσσαρες	tessares	gloss	four
+τέταρτος	tetartos	gloss	fourth
+τέχνη	technē	gloss	trade
+τήκομαι	tēkomai	gloss	melt
+τήρησις	tērēsis	gloss	custody
+τίθημι	tithēmi	gloss	laid
+τίκτω	tiktō	gloss	bear
+τίλλω	tillō	gloss	pluck
+τίμιος	timios	gloss	precious
+τίνω	tinō	gloss	pay
 τίς	tis	gloss	what
+τίτλος	titlos	gloss	inscription
+τακτός	taktos	gloss	appointed
+ταλαίπωρος	talaipōros	gloss	wretched
+ταλαιπωρέω	talaipōreō	gloss	lament
+ταλαιπωρία	talaipōria	gloss	misery
+ταλαντιαῖος	talantiaios	gloss	a hundred pounds
+ταλιθα	talitha	gloss	talitha
+ταμεῖον	tameion	gloss	inner rooms
+ταπείνωσις	tapeinōsis	gloss	humiliation
+ταπεινοφροσύνη	tapeinophrosunē	gloss	humility
+ταπεινός	tapeinos	gloss	humble
+ταπεινόφρων	tapeinophrōn	gloss	humble
+ταπεινόω	tapeinoō	gloss	humbles
+ταράσσω	tarassō	gloss	troubled
+ταρταρόω	tartaroō	gloss	cast ~ intohell
+ταφή	taphē	gloss	burial place
+ταχέως	tacheōs	gloss	quickly
+ταχινός	tachinos	gloss	soon
+ταχύ	tachu	gloss	quickly
+ταχύς	tachus	gloss	quickly
+ταῦρος	tauros	gloss	oxen
+τεκμήριον	tekmērion	gloss	convincing proofs
+τεκνίον	teknion	gloss	little children
+τεκνογονέω	teknogoneō	gloss	bear children
+τεκνογονία	teknogonia	gloss	childbearing
+τεκνοτροφέω	teknotropheō	gloss	brought up children
+τελέω	teleō	gloss	finished
+τελείως	teleiōs	gloss	fully
+τελείωσις	teleiōsis	gloss	fulfillment
+τελειωτής	teleiōtēs	gloss	perfecter
+τελειότης	teleiotēs	gloss	perfect
+τελειόω	teleioō	gloss	made perfect
+τελεσφορέω	telesphoreō	gloss	bring ~ fruitto maturity
+τελευτάω	teleutaō	gloss	died
+τελευτή	teleutē	gloss	death
+τελώνης	telōnēs	gloss	tax collectors
+τελώνιον	telōnion	gloss	tax booth
+τεσσαρεσκαιδέκατος	tessareskaidekatos	gloss	fourteenth
+τεσσεράκοντα	tesserakonta	gloss	forty
+τεσσερακονταετής	tesserakontaetēs	gloss	forty years old
+τεταρταῖος	tetartaios	gloss	four days
+τετράγωνος	tetragōnos	gloss	square
+τετράδιον	tetradion	gloss	squads
+τετράμηνος	tetramēnos	gloss	four months
+τετράπους	tetrapous	gloss	four-footed animals
+τετραάρχης	tetraarchēs	gloss	tetrarch
+τετρααρχέω	tetraarcheō	gloss	tetrarch
+τετρακισχίλιοι	tetrakischilioi	gloss	four thousand
+τετρακόσιοι	tetrakosioi	gloss	four hundred
+τετραπλοῦς	tetraplous	gloss	four times
+τεφρόω	tephroō	gloss	destruction
+τεχνίτης	technitēs	gloss	craftsmen
+τεῖχος	teichos	gloss	wall
+τηλαυγῶς	tēlaugōs	gloss	clearly
+τηλικοῦτος	tēlikoutos	gloss	so great
+τηρέω	tēreō	gloss	keep
+τιμάω	timaō	gloss	honor
+τιμή	timē	gloss	honor
+τιμιότης	timiotēs	gloss	wealth
+τιμωρέω	timōreō	gloss	punished
+τιμωρία	timōria	gloss	punishment
 τις	tis	gloss	some
+τοίνυν	toinun	gloss	then
+τοιγαροῦν	toigaroun	gloss	therefore
+τοιοῦτος	toioutos	gloss	such
+τοιόσδε	toiosde	gloss	such
+τολμάω	tolmaō	gloss	dare
+τολμηρότερον	tolmēroteron	gloss	more boldly
+τολμητής	tolmētēs	gloss	bold
+τομώτερος	tomōteros	gloss	sharper
+τοπάζιον	topazion	gloss	topaz
+τοσοῦτος	tosoutos	gloss	so many
+τοὐναντίον	tounantion	gloss	on the contrary
+τοὔνομα	tounoma	gloss	named
+τοῖχος	toichos	gloss	wall
+τράγος	tragos	gloss	goats
+τράπεζα	trapeza	gloss	table
+τράχηλος	trachēlos	gloss	neck
+τρέμω	tremō	gloss	trembling
+τρέφω	trephō	gloss	feeds
+τρέχω	trechō	gloss	ran
+τρίβολος	tribolos	gloss	thistles
+τρίβος	tribos	gloss	paths
+τρίζω	trizō	gloss	grinds
+τρίμηνον	trimēnon	gloss	three months
+τρίς	tris	gloss	three times
+τρίστεγον	tristegon	gloss	third story
+τρίτον	triton	gloss	third
+τρίτος	tritos	gloss	third
+τρίχινος	trichinos	gloss	made of hair
+τραπεζίτης	trapezitēs	gloss	bankers
+τραυματίζω	traumatizō	gloss	wounded
+τραχηλίζομαι	trachēlizomai	gloss	laid bare
+τραχύς	trachus	gloss	rough
+τραῦμα	trauma	gloss	wounds
+τρεῖς	treis	gloss	three
+τριάκοντα	triakonta	gloss	thirty
+τριακόσιοι	triakosioi	gloss	three hundred
+τριετία	trietia	gloss	three years
+τρισχίλιοι	trischilioi	gloss	three thousand
+τροπή	tropē	gloss	change
+τροποφορέω	tropophoreō	gloss	put up with
+τροφή	trophē	gloss	food
+τροφός	trophos	gloss	nursing mother
+τροχιά	trochia	gloss	paths
+τροχός	trochos	gloss	course
+τρυγάω	trugaō	gloss	picked
+τρυγών	trugōn	gloss	turtledoves
+τρυμαλιά	trumalia	gloss	eye
+τρυφάω	truphaō	gloss	lived ~ inluxury
+τρυφή	truphē	gloss	luxury
+τρόμος	tromos	gloss	trembling
+τρόπος	tropos	gloss	way
+τρύβλιον	trublion	gloss	bowl
+τρύπημα	trupēma	gloss	eye
+τρώγω	trōgō	gloss	eats
+τρῆμα	trēma	gloss	eye
+τυγχάνω	tugchanō	gloss	perhaps
+τυμπανίζω	tumpanizō	gloss	tortured
+τυπικῶς	tupikōs	gloss	as an example
+τυφλός	tuphlos	gloss	blind
+τυφλόω	tuphloō	gloss	blinded
+τυφωνικός	tuphōnikos	gloss	violent
+τυφόομαι	tuphoomai	gloss	conceited
+τόκος	tokos	gloss	interest
+τόξον	toxon	gloss	bow
+τόπος	topos	gloss	place
+τότε	tote	gloss	then
+τύπος	tupos	gloss	example
+τύπτω	tuptō	gloss	beat
+τύφομαι	tuphomai	gloss	smoldering
+τίς	tis	gloss	what
+υἱοθεσία	huiothesia	gloss	adoption
 υἱός	huios	gloss	son
+φάγος	phagos	gloss	glutton
+φάντασμα	phantasma	gloss	ghost
+φάραγξ	pharagx	gloss	valley
+φάρμακον	pharmakon	gloss	sorceries
+φάρμακος	pharmakos	gloss	sorcerers
+φάσις	phasis	gloss	word
+φάσκω	phaskō	gloss	asserting
+φάτνη	phatnē	gloss	manger
+φέγγος	pheggos	gloss	light
+φέρω	pherō	gloss	brought
+φήμη	phēmē	gloss	report
+φίλανδρος	philandros	gloss	love their husbands
+φίλαυτος	philautos	gloss	lovers of themselves
+φίλημα	philēma	gloss	kiss
+φίλος	philos	gloss	friends
 φαίνω	phainō	gloss	appear
+φαιλόνης	phailonēs	gloss	cloak
+φανέρωσις	phanerōsis	gloss	manifestation
+φανερός	phaneros	gloss	known
 φανερόω	phaneroō	gloss	reveal
+φανερῶς	phanerōs	gloss	openly
+φαντάζομαι	phantazomai	gloss	sight
+φαντασία	phantasia	gloss	pomp
+φανός	phanos	gloss	lanterns
+φαρμακεία	pharmakeia	gloss	sorcery
+φαρμακός	pharmakos	gloss	sorcerers
+φαῦλος	phaulos	gloss	evil
+φείδομαι	pheidomai	gloss	spare
+φειδομένως	pheidomenōs	gloss	sparingly
+φεύγω	pheugō	gloss	flee
 φημί	phēmi	gloss	say
+φθάνω	phthanō	gloss	come
+φθέγγομαι	phtheggomai	gloss	speak
+φθαρτός	phthartos	gloss	perishable
+φθείρω	phtheirō	gloss	corrupted
+φθινοπωρινός	phthinopōrinos	gloss	autumn
+φθονέω	phthoneō	gloss	envying
+φθορά	phthora	gloss	corruption
+φθόγγος	phthoggos	gloss	voice
+φθόνος	phthonos	gloss	envy
+φιάλη	phialē	gloss	bowl
+φιλάγαθος	philagathos	gloss	loving what is good
+φιλάδελφος	philadelphos	gloss	love as brothers
+φιλάργυρος	philarguros	gloss	lovers of money
+φιλέω	phileō	gloss	love
+φιλήδονος	philēdonos	gloss	lovers of pleasure
+φιλία	philia	gloss	friendship
+φιλαδελφία	philadelphia	gloss	brotherly love
+φιλανθρωπία	philanthrōpia	gloss	kindness
+φιλανθρώπως	philanthrōpōs	gloss	kindly
+φιλαργυρία	philarguria	gloss	love of money
+φιλονεικία	philoneikia	gloss	dispute
+φιλοξενία	philoxenia	gloss	hospitality
+φιλοπρωτεύω	philoprōteuō	gloss	loves to be first
+φιλοσοφία	philosophia	gloss	philosophy
+φιλοτιμέομαι	philotimeomai	gloss	make ~ ambition
+φιλοφρόνως	philophronōs	gloss	hospitably
+φιλόθεος	philotheos	gloss	lovers of god
+φιλόνεικος	philoneikos	gloss	contentious
+φιλόξενος	philoxenos	gloss	hospitable
+φιλόσοφος	philosophos	gloss	philosophers
+φιλόστοργος	philostorgos	gloss	devoted
+φιλότεκνος	philoteknos	gloss	love their children
+φιμόω	phimoō	gloss	silent
+φλογίζω	phlogizō	gloss	sets on fire
+φλυαρέω	phluareō	gloss	slandering
+φλόξ	phlox	gloss	flame
+φλύαρος	phluaros	gloss	gossips
+φοβέομαι	phobeomai	gloss	afraid
+φοβερός	phoberos	gloss	fearful
+φονεύς	phoneus	gloss	murderers
+φονεύω	phoneuō	gloss	murder
+φορέω	phoreō	gloss	wearing
+φορτίζω	phortizō	gloss	burdened
+φορτίον	phortion	gloss	burdens
+φοῖνιξ	phoinix	gloss	palm trees
+φράζω	phrazō	gloss	explain
+φράσσω	phrassō	gloss	silenced
+φρέαρ	phrear	gloss	shaft
+φρήν	phrēn	gloss	thinking
+φρίσσω	phrissō	gloss	shudder
+φραγέλλιον	phragellion	gloss	whip
+φραγελλόω	phragelloō	gloss	scourged
+φραγμός	phragmos	gloss	fence
+φρεναπάτης	phrenapatēs	gloss	deceivers
+φρεναπατάω	phrenapataō	gloss	deceives
+φρονέω	phroneō	gloss	think
+φρονίμως	phronimōs	gloss	shrewdly
+φροντίζω	phrontizō	gloss	careful
+φρουρέω	phroureō	gloss	guarding
+φρυάσσω	phruassō	gloss	rage
+φρόνημα	phronēma	gloss	mind
+φρόνησις	phronēsis	gloss	wisdom
+φρόνιμος	phronimos	gloss	wise
+φρύγανον	phruganon	gloss	sticks
+φυγή	phugē	gloss	flight
+φυλάσσω	phulassō	gloss	keep
+φυλή	phulē	gloss	tribe
+φυλακή	phulakē	gloss	prison
+φυλακίζω	phulakizō	gloss	imprisoned
+φυλακτήριον	phulaktērion	gloss	phylacteries
+φυσίωσις	phusiōsis	gloss	arrogance
+φυσικός	phusikos	gloss	natural
+φυσικῶς	phusikōs	gloss	by instinct
+φυσιόω	phusioō	gloss	arrogant
+φυτεία	phuteia	gloss	plant
+φυτεύω	phuteuō	gloss	planted
+φωλεός	phōleos	gloss	holes
 φωνέω	phōneō	gloss	call
 φωνή	phōnē	gloss	voice
+φωστήρ	phōstēr	gloss	stars
+φωσφόρος	phōsphoros	gloss	morning star
 φωτίζω	phōtizō	gloss	enlighten
+φωτεινός	phōteinos	gloss	full of light
+φωτισμός	phōtismos	gloss	light
+φόβητρον	phobētron	gloss	terrors
+φόβος	phobos	gloss	fear
+φόνος	phonos	gloss	murder
+φόρος	phoros	gloss	taxes
+φύλαξ	phulax	gloss	guards
+φύλλον	phullon	gloss	leaves
+φύραμα	phurama	gloss	lump
+φύσις	phusis	gloss	nature
+φύω	phuō	gloss	grew up
 φῶς	phōs	gloss	light
+χάλαζα	chalaza	gloss	hail
+χάραγμα	charagma	gloss	mark
+χάραξ	charax	gloss	barricade
+χάριν	charin	gloss	on account of
 χάρις	charis	gloss	grace
+χάρισμα	charisma	gloss	gift
+χάρτης	chartēs	gloss	paper
+χάσμα	chasma	gloss	chasm
+χήρα	chēra	gloss	widow
+χίλιοι	chilioi	gloss	a thousand
+χαίρω	chairō	gloss	rejoice
+χαλάω	chalaō	gloss	let down
+χαλεπός	chalepos	gloss	violent
+χαλιναγωγέω	chalinagōgeō	gloss	bridle
+χαλινός	chalinos	gloss	bits
+χαλκίον	chalkion	gloss	bronze kettles
+χαλκεύς	chalkeus	gloss	coppersmith
+χαλκηδών	chalkēdōn	gloss	chalcedony
+χαλκολίβανον	chalkolibanon	gloss	burnished bronze
+χαλκοῦς	chalkous	gloss	bronze
+χαλκός	chalkos	gloss	money
+χαμαί	chamai	gloss	on the ground
+χαρά	chara	gloss	joy
+χαρίζομαι	charizomai	gloss	gave
+χαρακτήρ	charaktēr	gloss	exact representation
+χαριτόω	charitoō	gloss	favored
+χείμαρρος	cheimarros	gloss	valley
+χείρ	cheir	gloss	hands
+χείρων	cheirōn	gloss	worse
+χειμάζομαι	cheimazomai	gloss	battered by the storm
+χειμών	cheimōn	gloss	winter
+χειραγωγέω	cheiragōgeō	gloss	led ~ bythe hand
+χειραγωγός	cheiragōgos	gloss	someone to lead ~ bythe hand
+χειροποίητος	cheiropoiētos	gloss	made with hands
+χειροτονέω	cheirotoneō	gloss	appointed
+χειρόγραφον	cheirographon	gloss	record
+χεῖλος	cheilos	gloss	lips
+χιλίαρχος	chiliarchos	gloss	commander
+χιλιάς	chilias	gloss	thousand
+χιτών	chitōn	gloss	tunics
+χιών	chiōn	gloss	snow
+χλαμύς	chlamus	gloss	robe
+χλευάζω	chleuazō	gloss	scoffed
+χλιαρός	chliaros	gloss	lukewarm
+χλωρός	chlōros	gloss	green
+χολάω	cholaō	gloss	angry
+χολή	cholē	gloss	gall
+χορηγέω	chorēgeō	gloss	supply
+χορτάζω	chortazō	gloss	satisfied
+χορός	choros	gloss	dancing
+χοϊκός	choikos	gloss	of dust
+χοῖνιξ	choinix	gloss	quart
+χοῖρος	choiros	gloss	pigs
+χοῦς	chous	gloss	dust
+χράομαι	chraomai	gloss	use
+χρή	chrē	gloss	ought
+χρήσιμον	chrēsimon	gloss	good
+χρίω	chriō	gloss	anointed
+χρεία	chreia	gloss	need
+χρεοφειλέτης	chreopheiletēs	gloss	debtors
+χρηματίζω	chrēmatizō	gloss	warned
+χρηματισμός	chrēmatismos	gloss	divine response
+χρηστεύομαι	chrēsteuomai	gloss	kind
+χρηστολογία	chrēstologia	gloss	smooth talk
+χρηστός	chrēstos	gloss	good
+χρηστότης	chrēstotēs	gloss	kindness
+χρονίζω	chronizō	gloss	delayed
+χρονοτριβέω	chronotribeō	gloss	spend time
+χρυσίον	chrusion	gloss	gold
+χρυσοδακτύλιος	chrusodaktulios	gloss	wearing a gold ring
+χρυσοῦς	chrusous	gloss	golden
+χρυσόλιθος	chrusolithos	gloss	chrysolite
+χρυσόπρασος	chrusoprasos	gloss	chrysoprase
+χρυσός	chrusos	gloss	gold
+χρυσόω	chrusoō	gloss	adorned
+χρόνος	chronos	gloss	time
+χρύσεος	chruseos	gloss	gold
+χρώς	chrōs	gloss	skin
+χρῄζω	chrēzō	gloss	need
+χρῆμα	chrēma	gloss	money
+χρῆσις	chrēsis	gloss	relations
+χρῖσμα	chrisma	gloss	anointing
+χωλός	chōlos	gloss	lame
+χωρέω	chōreō	gloss	accept
+χωρίζω	chōrizō	gloss	separate
+χωρίον	chōrion	gloss	field
 χωρίς	chōris	gloss	without
+χόρτασμα	chortasma	gloss	food
+χόρτος	chortos	gloss	grass
+χώρα	chōra	gloss	country
+χῶρος	chōros	gloss	northwest
+ψάλλω	psallō	gloss	sing
+ψίξ	psix	gloss	crumbs
+ψαλμός	psalmos	gloss	psalms
+ψευδάδελφος	pseudadelphos	gloss	false brothers
+ψευδής	pseudēs	gloss	false
+ψευδαπόστολος	pseudapostolos	gloss	false apostles
+ψευδοδιδάσκαλος	pseudodidaskalos	gloss	false teachers
+ψευδολόγος	pseudologos	gloss	liars
+ψευδομαρτυρέω	pseudomartureō	gloss	bear false witness
+ψευδομαρτυρία	pseudomarturia	gloss	false witness
+ψευδοπροφήτης	pseudoprophētēs	gloss	false prophets
+ψευδόμαρτυς	pseudomartus	gloss	false witnesses
+ψευδόχριστος	pseudochristos	gloss	false christs
+ψευδώνυμος	pseudōnumos	gloss	falsely called
+ψεύδομαι	pseudomai	gloss	lie
+ψεύστης	pseustēs	gloss	liar
+ψεῦδος	pseudos	gloss	lie
+ψεῦσμα	pseusma	gloss	lie
+ψηλαφάω	psēlaphaō	gloss	touched
+ψηφίζω	psēphizō	gloss	calculate
+ψιθυρισμός	psithurismos	gloss	gossip
+ψιθυριστής	psithuristēs	gloss	gossips
+ψυχή	psuchē	gloss	life
+ψυχικός	psuchikos	gloss	natural
+ψυχρός	psuchros	gloss	cold
+ψωμίζω	psōmizō	gloss	feed
+ψωμίον	psōmion	gloss	piece of bread
+ψύχομαι	psuchomai	gloss	grow cold
+ψώχω	psōchō	gloss	rubbing
+ψῆφος	psēphos	gloss	stone
+ψῦχος	psuchos	gloss	cold
+ἀΐδιος	aidios	gloss	eternal
+ἀήρ	aēr	gloss	air
+ἀβαρής	abarēs	gloss	from burdening
+ἀγάπη	agapē	gloss	love
+ἀγέλη	agelē	gloss	herd
+ἀγαθοεργέω	agathoergeō	gloss	do good
+ἀγαθοποιΐα	agathopoiia	gloss	doing good
+ἀγαθοποιέω	agathopoieō	gloss	do good
+ἀγαθοποιός	agathopoios	gloss	who do right
+ἀγαθουργέω	agathourgeō	gloss	did good
+ἀγαθωσύνη	agathōsunē	gloss	goodness
 ἀγαθός	agathos	gloss	good
+ἀγαλλίασις	agalliasis	gloss	gladness
+ἀγαλλιάω	agalliaō	gloss	glad
+ἀγανάκτησις	aganaktēsis	gloss	indignation
+ἀγανακτέω	aganakteō	gloss	indignant
+ἀγαπάω	agapaō	gloss	love
+ἀγαπητός	agapētos	gloss	beloved
+ἀγγέλλω	aggellō	gloss	announced
+ἀγγαρεύω	aggareuō	gloss	forced
+ἀγγελία	aggelia	gloss	message
+ἀγγεῖον	aggeion	gloss	flasks
+ἀγενής	agenēs	gloss	insignificant
+ἀγενεαλόγητος	agenealogētos	gloss	without genealogy
+ἀγκάλη	agkalē	gloss	arms
+ἀγνοέω	agnoeō	gloss	ignorant
+ἀγνωσία	agnōsia	gloss	no knowledge
+ἀγνόημα	agnoēma	gloss	committed in ignorance
+ἀγορά	agora	gloss	marketplaces
+ἀγοράζω	agorazō	gloss	buy
+ἀγοραῖος	agoraios	gloss	marketplace
+ἀγράμματος	agrammatos	gloss	uneducated
+ἀγραυλέω	agrauleō	gloss	living out in the fields
+ἀγρεύω	agreuō	gloss	trap
+ἀγριέλαιος	agrielaios	gloss	wild olive tree
+ἀγρυπνέω	agrupneō	gloss	alert
+ἀγρυπνία	agrupnia	gloss	sleepless nights
+ἀγρός	agros	gloss	field
+ἀγωγή	agōgē	gloss	conduct
+ἀγωνία	agōnia	gloss	anguish
+ἀγωνίζομαι	agōnizomai	gloss	strive
+ἀγών	agōn	gloss	struggle
+ἀδάπανος	adapanos	gloss	free of charge
+ἀδήλως	adēlōs	gloss	aimlessly
+ἀδίκημα	adikēma	gloss	matter of wrongdoing
+ἀδίκως	adikōs	gloss	unjustly
+ἀδελφή	adelphē	gloss	sister
 ἀδελφός	adelphos	gloss	brothers
+ἀδελφότης	adelphotēs	gloss	brotherhood
+ἀδηλότης	adēlotēs	gloss	uncertainty
+ἀδημονέω	adēmoneō	gloss	troubled
+ἀδιάκριτος	adiakritos	gloss	unwavering
+ἀδιάλειπτος	adialeiptos	gloss	unceasing
+ἀδιαλείπτως	adialeiptōs	gloss	constantly
+ἀδικέω	adikeō	gloss	harm
+ἀδικία	adikia	gloss	unrighteousness
+ἀδυνατέω	adunateō	gloss	impossible
+ἀδόκιμος	adokimos	gloss	debased
+ἀδύνατος	adunatos	gloss	impossible
+ἀεί	aei	gloss	always
+ἀετός	aetos	gloss	eagle
+ἀθέμιτος	athemitos	gloss	unlawful
+ἀθέτησις	athetēsis	gloss	set aside
+ἀθανασία	athanasia	gloss	immortality
+ἀθετέω	atheteō	gloss	rejects
+ἀθλέω	athleō	gloss	competes as an athlete
+ἀθροίζω	athroizō	gloss	gathered together
+ἀθυμέω	athumeō	gloss	discouraged
+ἀθῷος	athōos	gloss	innocent
+ἀκάθαρτος	akathartos	gloss	unclean
+ἀκάνθινος	akanthinos	gloss	of thorns
+ἀκέραιος	akeraios	gloss	innocent
+ἀκαίρως	akairōs	gloss	out of season
+ἀκαθαρσία	akatharsia	gloss	impurity
+ἀκαιρέομαι	akaireomai	gloss	had no opportunity
+ἀκατάγνωστος	akatagnōstos	gloss	that cannot be condemned
+ἀκατάκριτος	akatakritos	gloss	uncondemned
+ἀκατάλυτος	akatalutos	gloss	indestructible
+ἀκατάπαυστος	akatapaustos	gloss	never stop
+ἀκατάστατος	akatastatos	gloss	unstable
+ἀκατακάλυπτος	akatakaluptos	gloss	uncovered
+ἀκαταστασία	akatastasia	gloss	disorder
+ἀκλινής	aklinēs	gloss	without wavering
+ἀκμάζω	akmazō	gloss	are ripe
+ἀκμήν	akmēn	gloss	still
+ἀκοή	akoē	gloss	hearing
 ἀκολουθέω	akoloutheō	gloss	follow
 ἀκούω	akouō	gloss	hear
+ἀκούω	akouō	gloss	heard
+ἀκρίβεια	akribeia	gloss	strictly
+ἀκρίς	akris	gloss	locusts
+ἀκρασία	akrasia	gloss	self-indulgence
+ἀκρατής	akratēs	gloss	without self-control
+ἀκριβέστερον	akribesteron	gloss	more accurately
+ἀκριβής	akribēs	gloss	strictest
+ἀκριβόω	akriboō	gloss	determined
+ἀκριβῶς	akribōs	gloss	carefully
+ἀκροατήριον	akroatērion	gloss	audience hall
+ἀκροατής	akroatēs	gloss	hearers
+ἀκροβυστία	akrobustia	gloss	uncircumcised
+ἀκρογωνιαῖος	akrogōniaios	gloss	cornerstone
+ἀκροθίνιον	akrothinion	gloss	spoils
+ἀκυρόω	akuroō	gloss	make void
+ἀκωλύτως	akōlutōs	gloss	without hindrance
+ἀλάβαστρον	alabastron	gloss	alabaster jar
+ἀλάβαστρος	alabastros	gloss	alabaster jar
+ἀλάλητος	alalētos	gloss	too deep for words
+ἀλέκτωρ	alektōr	gloss	rooster
 ἀλήθεια	alētheia	gloss	truth
+ἀλήθω	alēthō	gloss	grinding
+ἀλίσγημα	alisgēma	gloss	things polluted
+ἀλαζονεία	alazoneia	gloss	arrogance
+ἀλαζών	alazōn	gloss	boastful
+ἀλαλάζω	alalazō	gloss	wailing
+ἀλείφω	aleiphō	gloss	anointed
+ἀλεκτοροφωνία	alektorophōnia	gloss	when the rooster crows
+ἀληθής	alēthēs	gloss	true
+ἀληθεύω	alētheuō	gloss	telling ~ thetruth
 ἀληθινός	alēthinos	gloss	true
 ἀληθῶς	alēthōs	gloss	truly
 ἀλλά	alla	gloss	but
+ἀλλάσσω	allassō	gloss	changed
+ἀλλήλων	allēlōn	gloss	one another
+ἀλλαχοῦ	allachou	gloss	somewhere else
+ἀλλαχόθεν	allachothen	gloss	some other way
+ἀλληγορέω	allēgoreō	gloss	taken figuratively
+ἀλλογενής	allogenēs	gloss	foreigner
+ἀλλοτριεπίσκοπος	allotriepiskopos	gloss	meddler
+ἀλλότριος	allotrios	gloss	strangers
+ἀλλόφυλος	allophulos	gloss	foreigner
+ἀλοάω	aloaō	gloss	treading out the grain
+ἀλυπότερος	alupoteros	gloss	less anxious
+ἀλυσιτελής	alusitelēs	gloss	unprofitable
+ἀλόη	aloē	gloss	aloes
+ἀλώπηξ	alōpēx	gloss	foxes
+ἀμάραντος	amarantos	gloss	unfading
+ἀμάρτυρος	amarturos	gloss	without witness
+ἀμάω	amaō	gloss	mowed
+ἀμέθυστος	amethustos	gloss	amethyst
+ἀμέμπτως	amemptōs	gloss	blamelessly
+ἀμέριμνος	amerimnos	gloss	out of trouble
 ἀμήν	amēn	gloss	truly
+ἀμήτωρ	amētōr	gloss	without mother
+ἀμίαντος	amiantos	gloss	undefiled
+ἀμαθής	amathēs	gloss	ignorant
+ἀμαράντινος	amarantinos	gloss	unfading
+ἀμελέω	ameleō	gloss	neglect
+ἀμετάθετος	ametathetos	gloss	unchangeable
+ἀμετακίνητος	ametakinētos	gloss	immovable
+ἀμεταμέλητος	ametamelētos	gloss	irrevocable
+ἀμετανόητος	ametanoētos	gloss	unrepentant
 ἀμνός	amnos	gloss	lamb
+ἀμοιβή	amoibē	gloss	recompense
+ἀμπελουργός	ampelourgos	gloss	gardener
+ἀμπελών	ampelōn	gloss	vineyard
+ἀμφίβληστρον	amphiblēstron	gloss	net
+ἀμφιάζω	amphiazō	gloss	clothes
+ἀμφιέννυμι	amphiennumi	gloss	dressed
+ἀμφιβάλλω	amphiballō	gloss	casting a net
+ἀμφότεροι	amphoteroi	gloss	both
+ἀμύνομαι	amunomai	gloss	defended
+ἀμώμητος	amōmētos	gloss	blameless
+ἀνά	ana	gloss	each
+ἀνάβλεψις	anablepsis	gloss	recovery of sight
+ἀνάγαιον	anagaion	gloss	upper room
+ἀνάγκη	anagkē	gloss	must
+ἀνάγνωσις	anagnōsis	gloss	reading
+ἀνάγω	anagō	gloss	set sail
+ἀνάδειξις	anadeixis	gloss	public appearance
+ἀνάθεμα	anathema	gloss	accursed
+ἀνάκειμαι	anakeimai	gloss	guests
+ἀνάκρισις	anakrisis	gloss	examination
+ἀνάλημψις	analēmpsis	gloss	taken up
+ἀνάλυσις	analusis	gloss	departure
+ἀνάμνησις	anamnēsis	gloss	remembrance
+ἀνάξιος	anaxios	gloss	unworthy
+ἀνάπαυσις	anapausis	gloss	rest
+ἀνάπηρος	anapēros	gloss	crippled
+ἀνάπτω	anaptō	gloss	kindled
+ἀνάστασις	anastasis	gloss	resurrection
+ἀνάχυσις	anachusis	gloss	flood
+ἀνάψυξις	anapsuxis	gloss	refreshing
+ἀνέγκλητος	anegklētos	gloss	blameless
+ἀνέκλειπτος	anekleiptos	gloss	inexhaustible
+ἀνέλεος	aneleos	gloss	without mercy
+ἀνένδεκτος	anendektos	gloss	impossible
+ἀνέρχομαι	anerchomai	gloss	went up
+ἀνέχομαι	anechomai	gloss	put up with
+ἀνήκω	anēkō	gloss	fitting
+ἀνήμερος	anēmeros	gloss	brutal
 ἀνήρ	anēr	gloss	men
+ἀνίημι	aniēmi	gloss	unfastened
+ἀνίστημι	anistēmi	gloss	got up
+ἀναίδεια	anaideia	gloss	persistence
+ἀναίρεσις	anairesis	gloss	death
+ἀναίτιος	anaitios	gloss	guiltless
+ἀναβάλλομαι	anaballomai	gloss	put ~ off
 ἀναβαίνω	anabainō	gloss	go up
+ἀναβαθμός	anabathmos	gloss	steps
+ἀναβιβάζω	anabibazō	gloss	drew
+ἀναβλέπω	anablepō	gloss	received ~ sight
+ἀναβοάω	anaboaō	gloss	cried out
+ἀναβολή	anabolē	gloss	delay
+ἀναγγέλλω	anaggellō	gloss	declare
+ἀναγεννάω	anagennaō	gloss	caused ~ tobe born again
+ἀναγινώσκω	anaginōskō	gloss	read
+ἀναγκάζω	anagkazō	gloss	compel
+ἀναγκαστῶς	anagkastōs	gloss	under compulsion
+ἀναγκαῖος	anagkaios	gloss	necessary
+ἀναγνωρίζομαι	anagnōrizomai	gloss	made ~ known
+ἀναδέχομαι	anadechomai	gloss	welcomed
+ἀναδίδωμι	anadidōmi	gloss	delivered
+ἀναδείκνυμι	anadeiknumi	gloss	appointed
+ἀναζάω	anazaō	gloss	alive again
+ἀναζητέω	anazēteō	gloss	looking for
+ἀναζωπυρέω	anazōpureō	gloss	rekindle
+ἀναζώννυμι	anazōnnumi	gloss	gird up
+ἀναθάλλω	anathallō	gloss	revived
+ἀναθεματίζω	anathematizō	gloss	curse
+ἀναθεωρέω	anatheōreō	gloss	looked carefully
+ἀναιρέω	anaireō	gloss	kill
+ἀνακάμπτω	anakamptō	gloss	return
+ἀνακαίνωσις	anakainōsis	gloss	renewing
+ἀνακαθίζω	anakathizō	gloss	sat up
+ἀνακαινίζω	anakainizō	gloss	renew
+ἀνακαινόω	anakainoō	gloss	renewed
+ἀνακαλύπτω	anakaluptō	gloss	lifted
+ἀνακεφαλαιόω	anakephalaioō	gloss	summed up
+ἀνακλίνω	anaklinō	gloss	eat
+ἀνακράζω	anakrazō	gloss	cried out
+ἀνακρίνω	anakrinō	gloss	examined
+ἀνακύπτω	anakuptō	gloss	straighten up
+ἀνακύπτω	anakuptō	gloss	straightened up
+ἀναλίσκω	analiskō	gloss	consume
+ἀναλαμβάνω	analambanō	gloss	taken up
+ἀναλογία	analogia	gloss	proportion
+ἀναλογίζομαι	analogizomai	gloss	consider
+ἀναλύω	analuō	gloss	return
+ἀναμένω	anamenō	gloss	wait for
+ἀναμιμνῄσκω	anamimnēskō	gloss	remembered
+ἀναμάρτητος	anamartētos	gloss	without sin
+ἀνανήφω	ananēphō	gloss	come to ~ senses
+ἀνανεόω	ananeoō	gloss	renewed
+ἀναντίρρητος	anantirrētos	gloss	undeniable
+ἀναντιρρήτως	anantirrētōs	gloss	without objection
+ἀναξίως	anaxiōs	gloss	in an unworthy manner
+ἀναπέμπω	anapempō	gloss	sent ~ back
+ἀναπίπτω	anapiptō	gloss	sit down
+ἀναπαύω	anapauō	gloss	rest
+ἀναπείθω	anapeithō	gloss	persuading
+ἀναπηδάω	anapēdaō	gloss	jumped up
+ἀναπληρόω	anaplēroō	gloss	fulfilled
+ἀναπολόγητος	anapologētos	gloss	without excuse
+ἀναπτύσσω	anaptussō	gloss	unrolling
+ἀναρίθμητος	anarithmētos	gloss	innumerable
+ἀνασείω	anaseiō	gloss	stirred up
+ἀνασκευάζω	anaskeuazō	gloss	unsettling
+ἀνασπάω	anaspaō	gloss	pull ~ out
+ἀναστατόω	anastatoō	gloss	turned ~ upsidedown
+ἀνασταυρόω	anastauroō	gloss	crucifying again
+ἀναστενάζω	anastenazō	gloss	sighed deeply
+ἀναστρέφω	anastrephō	gloss	conduct
+ἀναστροφή	anastrophē	gloss	conduct
+ἀνατάσσομαι	anatassomai	gloss	compile
+ἀνατέλλω	anatellō	gloss	rose
+ἀνατίθεμαι	anatithemai	gloss	laid
+ἀνατολή	anatolē	gloss	east
+ἀνατρέπω	anatrepō	gloss	upsetting
+ἀνατρέφω	anatrephō	gloss	brought up
+ἀναφέρω	anapherō	gloss	led ~ up
+ἀναφαίνω	anaphainō	gloss	appear
+ἀναφωνέω	anaphōneō	gloss	exclaimed
+ἀναχωρέω	anachōreō	gloss	withdrew
+ἀναψύχω	anapsuchō	gloss	refreshed
+ἀνδρίζομαι	andrizomai	gloss	act like men
+ἀνδραποδιστής	andrapodistēs	gloss	slave traders
+ἀνδροφόνος	androphonos	gloss	murderers
+ἀνεκδιήγητος	anekdiēgētos	gloss	indescribable
+ἀνεκλάλητος	aneklalētos	gloss	inexpressible
+ἀνεκτός	anektos	gloss	bearable
+ἀνελεήμων	aneleēmōn	gloss	unmerciful
+ἀνεμίζομαι	anemizomai	gloss	driven ~ bythe wind
+ἀνεξίκακος	anexikakos	gloss	patient
+ἀνεξεραύνητος	anexeraunētos	gloss	unsearchable
+ἀνεξιχνίαστος	anexichniastos	gloss	inscrutable
+ἀνεπίλημπτος	anepilēmptos	gloss	above reproach
+ἀνεπαίσχυντος	anepaischuntos	gloss	does not need to be ashamed
+ἀνετάζω	anetazō	gloss	examined
+ἀνευρίσκω	aneuriskō	gloss	found
+ἀνεψιός	anepsios	gloss	cousin
+ἀνεύθετος	aneuthetos	gloss	not suitable
+ἀνθίστημι	anthistēmi	gloss	resist
+ἀνθομολογέομαι	anthomologeomai	gloss	gave thanks
+ἀνθρακιά	anthrakia	gloss	charcoal fire
+ἀνθρωπάρεσκος	anthrōpareskos	gloss	men-pleasers
+ἀνθρωποκτόνος	anthrōpoktonos	gloss	murderer
+ἀνθρώπινος	anthrōpinos	gloss	human
+ἀνθύπατος	anthupatos	gloss	proconsul
 ἀνοίγω	anoigō	gloss	open
+ἀνοικοδομέω	anoikodomeō	gloss	rebuild
+ἀνομία	anomia	gloss	lawlessness
+ἀνορθόω	anorthoō	gloss	straightened up
+ἀνοχή	anochē	gloss	forbearance
+ἀντάλλαγμα	antallagma	gloss	in exchange
+ἀντέχομαι	antechomai	gloss	devoted to
 ἀντί	anti	gloss	for
+ἀντίδικος	antidikos	gloss	adversary
+ἀντίθεσις	antithesis	gloss	contradictions
+ἀντίκειμαι	antikeimai	gloss	adversaries
+ἀντίλημψις	antilēmpsis	gloss	helps
+ἀντίλυτρον	antilutron	gloss	ransom
+ἀντίτυπος	antitupos	gloss	copy
+ἀντίχριστος	antichristos	gloss	antichrist
+ἀνταγωνίζομαι	antagōnizomai	gloss	struggle
+ἀνταναπληρόω	antanaplēroō	gloss	fill up
+ἀνταποδίδωμι	antapodidōmi	gloss	repay
+ἀνταποκρίνομαι	antapokrinomai	gloss	reply
+ἀνταπόδομα	antapodoma	gloss	repaid
+ἀνταπόδοσις	antapodosis	gloss	reward
+ἀντιβάλλω	antiballō	gloss	discussing
+ἀντιδιατίθεμαι	antidiatithemai	gloss	opponents
+ἀντικαθίστημι	antikathistēmi	gloss	resisted
+ἀντικαλέω	antikaleō	gloss	invite ~ inreturn
+ἀντιλέγω	antilegō	gloss	contradict
+ἀντιλαμβάνομαι	antilambanomai	gloss	helped
+ἀντιλογία	antilogia	gloss	dispute
+ἀντιλοιδορέω	antiloidoreō	gloss	revile in return
+ἀντιμετρέω	antimetreō	gloss	measured back
+ἀντιμισθία	antimisthia	gloss	penalty
+ἀντιπέρα	antipera	gloss	opposite
+ἀντιπίπτω	antipiptō	gloss	resist
+ἀντιπαρέρχομαι	antiparerchomai	gloss	passed by on the other side
+ἀντιστρατεύομαι	antistrateuomai	gloss	waging war against
+ἀντιτάσσομαι	antitassomai	gloss	opposes
+ἀντλέω	antleō	gloss	draw
+ἀντοφθαλμέω	antophthalmeō	gloss	head into
+ἀνυπόκριτος	anupokritos	gloss	sincere
+ἀνυπότακτος	anupotaktos	gloss	rebellious
+ἀνωτερικός	anōterikos	gloss	interior
+ἀνωφελής	anōphelēs	gloss	unprofitable
+ἀνόητος	anoētos	gloss	foolish
+ἀνόμως	anomōs	gloss	without law
+ἀνόσιος	anosios	gloss	unholy
+ἀνώτερον	anōteron	gloss	higher
+ἀνώτερος	anōteros	gloss	above
+ἀξίνη	axinē	gloss	ax
+ἀξίως	axiōs	gloss	worthy
+ἀξιόω	axioō	gloss	consider ~ worthy
+ἀπάγχομαι	apagchomai	gloss	hanged himself
+ἀπάγω	apagō	gloss	led ~ away
+ἀπάντησις	apantēsis	gloss	meet
+ἀπάτη	apatē	gloss	deceitfulness
+ἀπάτωρ	apatōr	gloss	without father
+ἀπέκδυσις	apekdusis	gloss	putting off
+ἀπέναντι	apenanti	gloss	before
+ἀπέραντος	aperantos	gloss	endless
+ἀπέρχομαι	aperchomai	gloss	went
+ἀπέχω	apechō	gloss	received
+ἀπαίδευτος	apaideutos	gloss	ignorant
+ἀπαίρω	apairō	gloss	taken away
+ἀπαγγέλλω	apaggellō	gloss	reported
+ἀπαιτέω	apaiteō	gloss	demand ~ back
+ἀπαλγέω	apalgeō	gloss	callous
+ἀπαλλάσσω	apallassō	gloss	settle
+ἀπαλλοτριόομαι	apallotrioomai	gloss	alienated
+ἀπαντάω	apantaō	gloss	meet
+ἀπαράβατος	aparabatos	gloss	permanently
+ἀπαρασκεύαστος	aparaskeuastos	gloss	unprepared
+ἀπαρνέομαι	aparneomai	gloss	deny
+ἀπαρτισμός	apartismos	gloss	complete
+ἀπαρχή	aparchē	gloss	firstfruits
+ἀπατάω	apataō	gloss	deceive
+ἀπαύγασμα	apaugasma	gloss	radiance
+ἀπείθεια	apeitheia	gloss	disobedience
+ἀπείραστος	apeirastos	gloss	cannot be tempted
+ἀπειθέω	apeitheō	gloss	disobedient
+ἀπειθής	apeithēs	gloss	disobedient
+ἀπειλέω	apeileō	gloss	warn
+ἀπειλή	apeilē	gloss	threats
+ἀπεκδέχομαι	apekdechomai	gloss	eagerly await
+ἀπεκδύομαι	apekduomai	gloss	disarmed
+ἀπελαύνω	apelaunō	gloss	drove
+ἀπελεγμός	apelegmos	gloss	disrepute
+ἀπελεύθερος	apeleutheros	gloss	freedman
+ἀπελπίζω	apelpizō	gloss	expecting ~ inreturn
+ἀπερίτμητος	aperitmētos	gloss	uncircumcised
+ἀπερισπάστως	aperispastōs	gloss	without distraction
+ἀπεῖπον	apeipon	gloss	renounced
+ἀπιστέω	apisteō	gloss	not believe
+ἀπιστία	apistia	gloss	unbelief
+ἀποβάλλω	apoballō	gloss	threw off
+ἀποβαίνω	apobainō	gloss	turn out
+ἀποβλέπω	apoblepō	gloss	looking
+ἀποβολή	apobolē	gloss	loss
+ἀπογίνομαι	apoginomai	gloss	die
+ἀπογράφω	apographō	gloss	registered
+ἀπογραφή	apographē	gloss	registration
+ἀποδέχομαι	apodechomai	gloss	welcomed
+ἀποδίδωμι	apodidōmi	gloss	give
+ἀποδείκνυμι	apodeiknumi	gloss	attested
+ἀποδεκατόω	apodekatoō	gloss	tithe
+ἀποδημέω	apodēmeō	gloss	went on a journey
+ἀποδιορίζω	apodiorizō	gloss	cause divisions
+ἀποδοκιμάζω	apodokimazō	gloss	rejected
+ἀποδοχή	apodochē	gloss	acceptance
+ἀποθήκη	apothēkē	gloss	barn
+ἀποθησαυρίζω	apothēsaurizō	gloss	storing up
+ἀποθλίβω	apothlibō	gloss	pressing against
+ἀποθνῄσκω	apothnēskō	gloss	died
+ἀποκάλυψις	apokalupsis	gloss	revelation
+ἀποκαθίστημι	apokathistēmi	gloss	restored
+ἀποκαλύπτω	apokaluptō	gloss	revealed
+ἀποκαραδοκία	apokaradokia	gloss	eager longing for
+ἀποκατάστασις	apokatastasis	gloss	restoration
+ἀποκαταλλάσσω	apokatallassō	gloss	reconcile
+ἀποκεφαλίζω	apokephalizō	gloss	beheaded
+ἀποκλείω	apokleiō	gloss	shut
 ἀποκρίνομαι	apokrinomai	gloss	answer
+ἀποκρύπτω	apokruptō	gloss	hidden
+ἀποκτείνω	apokteinō	gloss	kill
+ἀποκυέω	apokueō	gloss	brings forth
+ἀποκυλίω	apokuliō	gloss	rolled away
+ἀποκόπτω	apokoptō	gloss	cut ~ off
+ἀπολαμβάνω	apolambanō	gloss	receive
+ἀπολείπω	apoleipō	gloss	left
+ἀπολογέομαι	apologeomai	gloss	defend
+ἀπολογία	apologia	gloss	defense
+ἀπολούομαι	apolouomai	gloss	wash away
+ἀπολύτρωσις	apolutrōsis	gloss	redemption
+ἀπολύω	apoluō	gloss	release
+ἀπομάσσομαι	apomassomai	gloss	wipe off
+ἀπονέμω	aponemō	gloss	showing
+ἀπονίπτω	aponiptō	gloss	washed
+ἀποπίπτω	apopiptō	gloss	fell
+ἀποπλέω	apopleō	gloss	sailed
+ἀποπλανάω	apoplanaō	gloss	lead astray
+ἀποπνίγω	apopnigō	gloss	choked
+ἀπορέω	aporeō	gloss	perplexed
+ἀπορία	aporia	gloss	perplexity
+ἀπορίπτω	aporiptō	gloss	jump overboard
+ἀπορφανίζω	aporphanizō	gloss	taken away
+ἀποσκίασμα	aposkiasma	gloss	shadow
+ἀποσπάω	apospaō	gloss	drew
+ἀποστάσιον	apostasion	gloss	divorce
 ἀποστέλλω	apostellō	gloss	send
+ἀποστασία	apostasia	gloss	forsake
+ἀποστεγάζω	apostegazō	gloss	removed
+ἀποστερέω	apostereō	gloss	defraud
+ἀποστολή	apostolē	gloss	apostleship
+ἀποστοματίζω	apostomatizō	gloss	cross-examine
+ἀποστρέφω	apostrephō	gloss	turn away
+ἀποστυγέω	apostugeō	gloss	abhor
+ἀποσυνάγωγος	aposunagōgos	gloss	put out of the synagogue
+ἀποτάσσομαι	apotassomai	gloss	saying farewell
+ἀποτίθημι	apotithēmi	gloss	put
+ἀποτίνω	apotinō	gloss	repay
+ἀποτελέω	apoteleō	gloss	performing
+ἀποτινάσσω	apotinassō	gloss	shake off
+ἀποτολμάω	apotolmaō	gloss	very bold
+ἀποτομία	apotomia	gloss	severity
+ἀποτρέπομαι	apotrepomai	gloss	avoid
+ἀποτόμως	apotomōs	gloss	severe
+ἀπουσία	apousia	gloss	absence
+ἀποφέρω	apopherō	gloss	carried ~ away
+ἀποφεύγω	apopheugō	gloss	escaped
+ἀποφθέγγομαι	apophtheggomai	gloss	utterance
+ἀποφορτίζομαι	apophortizomai	gloss	unload
+ἀποχωρέω	apochōreō	gloss	depart
+ἀποχωρίζομαι	apochōrizomai	gloss	separated
+ἀποψύχω	apopsuchō	gloss	fainting
+ἀπροσωπολήμπτως	aprosōpolēmptōs	gloss	impartially
+ἀπρόσιτος	aprositos	gloss	unapproachable
+ἀπρόσκοπος	aproskopos	gloss	clear
+ἀπωθέομαι	apōtheomai	gloss	rejected
 ἀπό	apo	gloss	from
+ἀπόβλητος	apoblētos	gloss	rejected
+ἀπόδειξις	apodeixis	gloss	demonstration
+ἀπόδεκτος	apodektos	gloss	acceptable
+ἀπόδημος	apodēmos	gloss	away on a journey
+ἀπόθεσις	apothesis	gloss	removal
+ἀπόκειμαι	apokeimai	gloss	laid away
+ἀπόκριμα	apokrima	gloss	sentence
 ἀπόκρισις	apokrisis	gloss	answer
+ἀπόκρυφος	apokruphos	gloss	hidden
+ἀπόλαυσις	apolausis	gloss	enjoy
+ἀπόλλυμι	apollumi	gloss	destroy
+ἀπόστολος	apostolos	gloss	apostles
+ἀπόχρησις	apochrēsis	gloss	use
+ἀπώλεια	apōleia	gloss	destruction
+ἀπό	apo	gloss	with
+ἀρά	ara	gloss	cursing
+ἀρέσκω	areskō	gloss	please
+ἀρήν	arēn	gloss	lambs
+ἀργέω	argeō	gloss	idle
+ἀργυροκόπος	argurokopos	gloss	silversmith
+ἀργυροῦς	argurous	gloss	silver
+ἀργός	argos	gloss	idle
+ἀργύριον	argurion	gloss	money
+ἀρεσκεία	areskeia	gloss	pleasing
+ἀρεστός	arestos	gloss	pleasing
+ἀρετή	aretē	gloss	goodness
+ἀριθμέω	arithmeō	gloss	numbered
+ἀριθμός	arithmos	gloss	number
+ἀριστάω	aristaō	gloss	dine
+ἀριστερός	aristeros	gloss	left
+ἀρκέω	arkeō	gloss	content
+ἀρκετός	arketos	gloss	enough
 ἀρνέομαι	arneomai	gloss	deny
+ἀρνίον	arnion	gloss	lamb
+ἀροτριάω	arotriaō	gloss	plowing
+ἀρραβών	arrabōn	gloss	down payment
+ἀρσενοκοίτης	arsenokoitēs	gloss	sodomites
+ἀρτέμων	artemōn	gloss	foresail
+ἀρτιγέννητος	artigennētos	gloss	newborn
+ἀρτύω	artuō	gloss	make ~ salty
+ἀρχάγγελος	archaggelos	gloss	archangel
 ἀρχή	archē	gloss	beginning
+ἀρχαῖος	archaios	gloss	ancient
+ἀρχηγός	archēgos	gloss	author
+ἀρχιερατικός	archieratikos	gloss	high-priestly
+ἀρχιερεύς	archiereus	gloss	chief priests
+ἀρχιποίμην	archipoimēn	gloss	chief shepherd
+ἀρχισυνάγωγος	archisunagōgos	gloss	ruler of the synagogue
+ἀρχιτέκτων	architektōn	gloss	master builder
+ἀρχιτελώνης	architelōnēs	gloss	chief tax collector
+ἀρχιτρίκλινος	architriklinos	gloss	headwaiter
+ἀσάλευτος	asaleutos	gloss	immovable
+ἀσέβεια	asebeia	gloss	ungodliness
+ἀσέλγεια	aselgeia	gloss	licentiousness
+ἀσεβέω	asebeō	gloss	committed in an ungodly way
+ἀσεβής	asebēs	gloss	ungodly
+ἀσθένεια	astheneia	gloss	weakness
+ἀσθένημα	asthenēma	gloss	failings
+ἀσθενέω	astheneō	gloss	sick
+ἀσθενής	asthenēs	gloss	weak
+ἀσιτία	asitia	gloss	without food
+ἀσκέω	askeō	gloss	strive
+ἀσκός	askos	gloss	wineskins
+ἀσμένως	asmenōs	gloss	gladly
+ἀσπάζομαι	aspazomai	gloss	greet
+ἀσπίς	aspis	gloss	asps
+ἀσπασμός	aspasmos	gloss	greeting
+ἀσσάριον	assarion	gloss	penny
+ἀστήρ	astēr	gloss	stars
+ἀστήρικτος	astēriktos	gloss	unstable
+ἀστατέω	astateō	gloss	homeless
+ἀστεῖος	asteios	gloss	beautiful
+ἀστοχέω	astocheō	gloss	deviated
+ἀστράπτω	astraptō	gloss	flashes
+ἀστραπή	astrapē	gloss	lightning
+ἀσφάλεια	asphaleia	gloss	security
+ἀσφαλής	asphalēs	gloss	facts
+ἀσφαλίζω	asphalizō	gloss	made secure
+ἀσφαλῶς	asphalōs	gloss	under guard
+ἀσχήμων	aschēmōn	gloss	unpresentable
+ἀσχημονέω	aschēmoneō	gloss	acting improperly
+ἀσχημοσύνη	aschēmosunē	gloss	shameless acts
+ἀσωτία	asōtia	gloss	dissipation
+ἀσύμφωνος	asumphōnos	gloss	disagreed
+ἀσύνετος	asunetos	gloss	without understanding
+ἀσύνθετος	asunthetos	gloss	faithless
+ἀσώτως	asōtōs	gloss	in dissolute
+ἀτάκτως	ataktōs	gloss	irresponsibly
+ἀτακτέω	atakteō	gloss	idle
+ἀτενίζω	atenizō	gloss	looked intently
+ἀτιμάζω	atimazō	gloss	treated ~ shamefully
+ἀτιμία	atimia	gloss	dishonor
+ἀτμίς	atmis	gloss	vapor
+ἀφίημι	aphiēmi	gloss	left
+ἀφίσταμαι	aphistamai	gloss	depart
+ἀφαιρέω	aphaireō	gloss	take away
+ἀφανής	aphanēs	gloss	hidden
+ἀφανίζω	aphanizō	gloss	disfigure
+ἀφανισμός	aphanismos	gloss	disappear
+ἀφεδρών	aphedrōn	gloss	sewer
+ἀφειδία	apheidia	gloss	severe treatment
+ἀφελότης	aphelotēs	gloss	simplicity
+ἀφθαρσία	aphtharsia	gloss	imperishable
+ἀφθορία	aphthoria	gloss	integrity
+ἀφικνέομαι	aphikneomai	gloss	reached
+ἀφιλάγαθος	aphilagathos	gloss	haters of good
+ἀφιλάργυρος	aphilarguros	gloss	not a lover of money
+ἀφομοιόω	aphomoioō	gloss	resembling
+ἀφοράω	aphoraō	gloss	see
+ἀφορίζω	aphorizō	gloss	separate
+ἀφορμή	aphormē	gloss	opportunity
+ἀφρίζω	aphrizō	gloss	foams
+ἀφροσύνη	aphrosunē	gloss	foolishness
+ἀφρός	aphros	gloss	foams at the mouth
+ἀφυπνόω	aphupnoō	gloss	fell asleep
+ἀφυστερέω	aphustereō	gloss	having been withheld
+ἀφόβως	aphobōs	gloss	without fear
+ἀχάριστος	acharistos	gloss	ungrateful
+ἀχειροποίητος	acheiropoiētos	gloss	not made by hands
+ἀχλύς	achlus	gloss	mist
+ἀχρειόομαι	achreioomai	gloss	become worthless
+ἀχρεῖος	achreios	gloss	worthless
+ἀψευδής	apseudēs	gloss	cannot lie
+ἀόρατος	aoratos	gloss	invisible
+ἁγιάζω	hagiazō	gloss	sanctified
+ἁγιασμός	hagiasmos	gloss	sanctification
+ἁγιωσύνη	hagiōsunē	gloss	holiness
+ἁγιότης	hagiotēs	gloss	holiness
+ἁγνίζω	hagnizō	gloss	purify
+ἁγνεία	hagneia	gloss	purity
+ἁγνισμός	hagnismos	gloss	purification
+ἁγνός	hagnos	gloss	pure
+ἁγνότης	hagnotēs	gloss	purity
+ἁγνῶς	hagnōs	gloss	sincerely
+ἁδρότης	hadrotēs	gloss	generous gift
+ἁλίζω	halizō	gloss	made salty
+ἁλιεύς	halieus	gloss	fishermen
+ἁλιεύω	halieuō	gloss	fishing
+ἁλληλουϊά	hallēlouia	gloss	hallelujah
+ἁλυκός	halukos	gloss	salt
+ἁμάρτημα	hamartēma	gloss	sins
+ἁμαρτάνω	hamartanō	gloss	sin
 ἁμαρτία	hamartia	gloss	sin
+ἁμαρτωλός	hamartōlos	gloss	sinners
+ἁμαρτάνω	hamartanō	gloss	sin
+ἁπαλός	hapalos	gloss	tender
+ἁπλοῦς	haplous	gloss	healthy
+ἁπλότης	haplotēs	gloss	generosity
+ἁπλῶς	haplōs	gloss	generously
+ἁρμόζομαι	harmozomai	gloss	betrothed
+ἁρμός	harmos	gloss	joints
+ἁρπάζω	harpazō	gloss	caught up
+ἁρπαγή	harpagē	gloss	greed
+ἁρπαγμός	harpagmos	gloss	something to be exploited
+ἁφή	haphē	gloss	ligament
+ἄβυσσος	abussos	gloss	abyss
+ἄγαμος	agamos	gloss	unmarried
 ἄγγελος	aggelos	gloss	angel
+ἄγγος	aggos	gloss	containers
+ἄγε	age	gloss	come
+ἄγκιστρον	agkistron	gloss	hook
+ἄγκυρα	agkura	gloss	anchors
+ἄγναφος	agnaphos	gloss	unshrunk
+ἄγνοια	agnoia	gloss	ignorance
+ἄγνωστος	agnōstos	gloss	unknown
+ἄγρα	agra	gloss	catch
+ἄγριος	agrios	gloss	wild
 ἄγω	agō	gloss	bring
+ἄδηλος	adēlos	gloss	unmarked
+ἄδικος	adikos	gloss	unrighteous
+ἄδολος	adolos	gloss	pure
+ἄζυμος	azumos	gloss	unleavened bread
+ἄθεος	atheos	gloss	without god
+ἄθεσμος	athesmos	gloss	lawless
+ἄθλησις	athlēsis	gloss	struggle
+ἄκακος	akakos	gloss	unsuspecting
+ἄκανθα	akantha	gloss	thorns
+ἄκαρπος	akarpos	gloss	unfruitful
+ἄκρατος	akratos	gloss	full strength
+ἄκρον	akron	gloss	ends
+ἄκων	akōn	gloss	unwillingly
+ἄλαλος	alalos	gloss	mute
+ἄλευρον	aleuron	gloss	flour
+ἄλλος	allos	gloss	another
+ἄλλως	allōs	gloss	otherwise
+ἄλογος	alogos	gloss	irrational
+ἄμαχος	amachos	gloss	not quarrelsome
+ἄμεμπτος	amemptos	gloss	blameless
+ἄμετρος	ametros	gloss	beyond limits
+ἄμμος	ammos	gloss	sand
+ἄμπελος	ampelos	gloss	vine
+ἄμφοδον	amphodon	gloss	street
+ἄμωμον	amōmon	gloss	spice
+ἄμωμος	amōmos	gloss	blameless
 ἄν	an	gloss	*
+ἄναλος	analos	gloss	deprived of ~ saltcontent
+ἄνεμος	anemos	gloss	wind
+ἄνεσις	anesis	gloss	rest
+ἄνευ	aneu	gloss	without
+ἄνηθον	anēthon	gloss	dill
+ἄνθος	anthos	gloss	flower
+ἄνθραξ	anthrax	gloss	coals
 ἄνθρωπος	anthrōpos	gloss	man
+ἄνιπτος	aniptos	gloss	unwashed
+ἄνοια	anoia	gloss	rage
+ἄνοιξις	anoixis	gloss	open
+ἄνομος	anomos	gloss	lawless
+ἄντικρυς	antikrus	gloss	opposite
+ἄντλημα	antlēma	gloss	bucket
+ἄνυδρος	anudros	gloss	waterless
+ἄνω	anō	gloss	above
+ἄνωθεν	anōthen	gloss	from above
 ἄξιος	axios	gloss	worthy
+ἄπειμι	apeimi	gloss	absent
+ἄπειρος	apeiros	gloss	unskilled
+ἄπιστος	apistos	gloss	unbelieving
+ἄπταιστος	aptaistos	gloss	stumbling
+ἄρα	ara	gloss	then
+ἄραφος	araphos	gloss	seamless
+ἄργυρος	arguros	gloss	silver
+ἄριστον	ariston	gloss	dinner
+ἄρκος	arkos	gloss	bear’s
+ἄροτρον	arotron	gloss	plow
+ἄρρητος	arrētos	gloss	inexpressible
+ἄρρωστος	arrōstos	gloss	sick
+ἄρσην	arsēn	gloss	male
+ἄρτι	arti	gloss	now
+ἄρτιος	artios	gloss	complete
+ἄρτος	artos	gloss	bread
+ἄρχω	archō	gloss	began
+ἄρχων	archōn	gloss	ruler
+ἄρωμα	arōma	gloss	spices
+ἄσβεστος	asbestos	gloss	unquenchable
+ἄσημος	asēmos	gloss	unimportant
+ἄσιτος	asitos	gloss	without food
+ἄσοφος	asophos	gloss	unwise
+ἄσπιλος	aspilos	gloss	spotless
+ἄσπονδος	aspondos	gloss	irreconcilable
+ἄστοργος	astorgos	gloss	heartless
+ἄστρον	astron	gloss	stars
+ἄτακτος	ataktos	gloss	idle
+ἄτεκνος	ateknos	gloss	no children
+ἄτερ	ater	gloss	no
+ἄτιμος	atimos	gloss	without honor
+ἄτομος	atomos	gloss	moment
+ἄτοπος	atopos	gloss	wrong
+ἄφαντος	aphantos	gloss	invisible
+ἄφεσις	aphesis	gloss	forgiveness
+ἄφθαρτος	aphthartos	gloss	imperishable
+ἄφιξις	aphixis	gloss	departure
+ἄφνω	aphnō	gloss	suddenly
+ἄφρων	aphrōn	gloss	fool
+ἄφωνος	aphōnos	gloss	silent
+ἄχρηστος	achrēstos	gloss	useless
+ἄχρι	achri	gloss	until
+ἄχρις	achris	gloss	until
+ἄχυρον	achuron	gloss	chaff
+ἄψινθος	apsinthos	gloss	wormwood
+ἄψυχος	apsuchos	gloss	lifeless
 ἅγιος	hagios	gloss	Holy
+ἅλα	hala	gloss	salt
+ἅλας	halas	gloss	salt
+ἅλλομαι	hallomai	gloss	springing up
+ἅλυσις	halusis	gloss	chains
+ἅλων	halōn	gloss	threshing floor
+ἅλωσις	halōsis	gloss	caught
+ἅμα	hama	gloss	at the same time
+ἅπαξ	hapax	gloss	once
+ἅπας	hapas	gloss	all
+ἅπτω	haptō	gloss	touched
+ἅρμα	harma	gloss	chariot
+ἅρπαξ	harpax	gloss	swindlers
+ἆρα	ara	gloss	then
+ἆσσον	asson	gloss	close
+Ἀαρών	aarōn	gloss	Aaron
+Ἀβαδδών	abaddōn	gloss	Abaddon
+Ἀβιά	abia	gloss	Abijah
+Ἀβιαθάρ	abiathar	gloss	Abiathar
+Ἀβιληνή	abilēnē	gloss	Abilene
+Ἀβιούδ	abioud	gloss	Abiud
+Ἀβραάμ	abraam	gloss	Abraham
+Ἀγρίππας	agrippas	gloss	Agrippa
+Ἀδάμ	adam	gloss	Adam
+Ἀδδί	addi	gloss	Addi
+Ἀδμίν	admin	gloss	admin
+Ἀδρίας	adrias	gloss	Adriatic Sea
+Ἀδραμυττηνός	adramuttēnos	gloss	of adramyttium
+Ἀζώρ	azōr	gloss	Azor
+Ἀθηναῖος	athēnaios	gloss	athenians
+Ἀθῆναι	athēnai	gloss	Athens
+Ἀκύλας	akulas	gloss	Aquila
+Ἀλέξανδρος	alexandros	gloss	Alexander
+Ἀλεξανδρεύς	alexandreus	gloss	Alexandrians
+Ἀλεξανδρῖνος	alexandrinos	gloss	alexandrian
+Ἀμιναδάβ	aminadab	gloss	Amminadab
+Ἀμπλιᾶτος	ampliatos	gloss	Ampliatus
+Ἀμφίπολις	amphipolis	gloss	Amphipolis
+Ἀμώς	amōs	gloss	Amon
 Ἀνδρέας	andreas	gloss	Andrew
+Ἀνδρόνικος	andronikos	gloss	Andronicus
+Ἀντιοχεύς	antiocheus	gloss	from Antioch
+Ἀντιπατρίς	antipatris	gloss	Antipatris
+Ἀντιπᾶς	antipas	gloss	Antipas
+Ἀντιόχεια	antiocheia	gloss	Antioch
+Ἀπελλῆς	apellēs	gloss	Apelles
+Ἀπολλωνία	apollōnia	gloss	Apollonia
+Ἀπολλύων	apolluōn	gloss	Apollyon
+Ἀπολλῶς	apollōs	gloss	Apollos
+Ἀππίου	appiou	gloss	Appius
+Ἀπφία	apphia	gloss	Apphia
+Ἀράμ	aram	gloss	Ram
+Ἀρίσταρχος	aristarchos	gloss	Aristarchus
+Ἀραβία	arabia	gloss	Arabia
+Ἀρεοπαγίτης	areopagitēs	gloss	Areopagite
+Ἀριστόβουλος	aristoboulos	gloss	Aristobulus
+Ἀρνί	arni	gloss	Ram
+Ἀρτεμᾶς	artemas	gloss	Artemas
+Ἀρφαξάδ	arphaxad	gloss	Arphaxad
+Ἀρχέλαος	archelaos	gloss	Archelaus
+Ἀσάφ	asaph	gloss	Asa
+Ἀσήρ	asēr	gloss	Asher
+Ἀσία	asia	gloss	Asia
+Ἀσιάρχης	asiarchēs	gloss	Asiarchs
+Ἀσιανός	asianos	gloss	of Asia
+Ἀσύγκριτος	asugkritos	gloss	Asyncritus
+Ἀττάλεια	attaleia	gloss	Attalia
+Ἀχάζ	achaz	gloss	Ahaz
+Ἀχίμ	achim	gloss	Achim
+Ἀχαΐα	achaia	gloss	Achaia
+Ἀχαϊκός	achaikos	gloss	Achaicus
+Ἁγάρ	hagar	gloss	Hagar
+Ἁκελδαμάχ	hakeldamach	gloss	Akeldama
+Ἁλφαῖος	halphaios	gloss	Alphaeus
+Ἁνανίας	hananias	gloss	Ananias
+Ἁρέτας	haretas	gloss	Aretas
+Ἁριμαθαία	harimathaia	gloss	Arimathea
+Ἁρμαγεδών	harmagedōn	gloss	Armageddon
+Ἄζωτος	azōtos	gloss	Azotus
+Ἄλφα	alpha	gloss	Alpha
+Ἄραψ	araps	gloss	Arabs
+Ἄρειος	areios	gloss	areopagus
+Ἄρτεμις	artemis	gloss	Artemis
+Ἄρχιππος	archippos	gloss	Archippus
+Ἄψινθος	apsinthos	gloss	wormwood
+Ἅβελ	habel	gloss	Abel
+Ἅγαβος	hagabos	gloss	Agabus
+Ἅννα	hanna	gloss	Anna
+Ἅννας	hannas	gloss	Annas
+Ἆσσος	assos	gloss	Assos
+ἐάν	ean	gloss	if
+ἐάνπερ	eanper	gloss	if
+ἐάω	eaō	gloss	let
+ἐγγίζω	eggizō	gloss	approached
+ἐγγράφω	eggraphō	gloss	written
+ἐγγύς	eggus	gloss	near
+ἐγγύτερον	egguteron	gloss	nearer
+ἐγείρω	egeirō	gloss	raised
+ἐγκάθετος	egkathetos	gloss	spies
+ἐγκαίνια	egkainia	gloss	feast of dedication
+ἐγκαινίζω	egkainizō	gloss	inaugurated
+ἐγκακέω	egkakeō	gloss	lose heart
+ἐγκαλέω	egkaleō	gloss	accused
+ἐγκαταλείπω	egkataleipō	gloss	forsaken
+ἐγκατοικέω	egkatoikeō	gloss	lived
+ἐγκαυχάομαι	egkauchaomai	gloss	boast
+ἐγκεντρίζω	egkentrizō	gloss	grafted in
+ἐγκομβόομαι	egkomboomai	gloss	clothe
+ἐγκοπή	egkopē	gloss	obstacle
+ἐγκράτεια	egkrateia	gloss	self-control
+ἐγκρίνω	egkrinō	gloss	classify
+ἐγκρατής	egkratēs	gloss	self-controlled
+ἐγκρατεύομαι	egkrateuomai	gloss	control
+ἐγκρύπτω	egkruptō	gloss	hid
+ἐγκόπτω	egkoptō	gloss	hindered
+ἐγχρίω	egchriō	gloss	anoint
 ἐγώ	egō	gloss	me
+ἐγώ	egō	gloss	us
+ἐδαφίζω	edaphizō	gloss	crush ~ tothe ground
+ἐθίζω	ethizō	gloss	custom
+ἐθελοθρησκία	ethelothrēskia	gloss	self-made religion
+ἐθνάρχης	ethnarchēs	gloss	governor
+ἐθνικός	ethnikos	gloss	gentiles
+ἐθνικῶς	ethnikōs	gloss	like a gentile
 ἐκ	ek	gloss	from
+ἐκβάλλω	ekballō	gloss	cast out
+ἐκβαίνω	ekbainō	gloss	went out
+ἐκβολή	ekbolē	gloss	* throwing the cargo overboard,
+ἐκδέχομαι	ekdechomai	gloss	waiting for
+ἐκδίδωμι	ekdidōmi	gloss	leased
+ἐκδίκησις	ekdikēsis	gloss	vengeance
+ἐκδαπανάομαι	ekdapanaomai	gloss	spent
+ἐκδημέω	ekdēmeō	gloss	away
+ἐκδιηγέομαι	ekdiēgeomai	gloss	tells
+ἐκδικέω	ekdikeō	gloss	grant ~ justice
+ἐκδιώκω	ekdiōkō	gloss	drove ~ out
+ἐκδοχή	ekdochē	gloss	expectation
+ἐκδύω	ekduō	gloss	stripped
+ἐκεῖ	ekei	gloss	there
+ἐκεῖθεν	ekeithen	gloss	from there
 ἐκεῖνος	ekeinos	gloss	that
+ἐκεῖσε	ekeise	gloss	there
+ἐκζήτησις	ekzētēsis	gloss	speculations
+ἐκζητέω	ekzēteō	gloss	seek
+ἐκθαμβέομαι	ekthambeomai	gloss	alarmed
+ἐκθαυμάζω	ekthaumazō	gloss	amazed
+ἐκκαίομαι	ekkaiomai	gloss	inflamed
+ἐκκαθαίρω	ekkathairō	gloss	clean out
+ἐκκεντέω	ekkenteō	gloss	pierced
+ἐκκλάω	ekklaō	gloss	broken off
+ἐκκλίνω	ekklinō	gloss	turned aside
+ἐκκλείω	ekkleiō	gloss	excluded
+ἐκκλησία	ekklēsia	gloss	church
+ἐκκολυμβάω	ekkolumbaō	gloss	swim away
+ἐκκομίζω	ekkomizō	gloss	carried out
+ἐκκρέμαμαι	ekkremamai	gloss	hanging on
+ἐκκόπτω	ekkoptō	gloss	cut down
+ἐκλάμπω	eklampō	gloss	shine
+ἐκλέγομαι	eklegomai	gloss	chose
+ἐκλαλέω	eklaleō	gloss	tell
+ἐκλανθάνω	eklanthanō	gloss	forgotten
+ἐκλείπω	ekleipō	gloss	fails
 ἐκλεκτός	eklektos	gloss	elect
+ἐκλογή	eklogē	gloss	chosen
+ἐκλύομαι	ekluomai	gloss	faint
+ἐκμάσσω	ekmassō	gloss	wiped
+ἐκμυκτηρίζω	ekmuktērizō	gloss	ridiculed
+ἐκνήφω	eknēphō	gloss	come to a sober
+ἐκνεύω	ekneuō	gloss	withdrawn
+ἐκπέμπω	ekpempō	gloss	sent out
+ἐκπίπτω	ekpiptō	gloss	run aground
+ἐκπειράζω	ekpeirazō	gloss	put ~ tothe test
+ἐκπερισσῶς	ekperissōs	gloss	emphatically
+ἐκπετάννυμι	ekpetannumi	gloss	held out
+ἐκπηδάω	ekpēdaō	gloss	rushed out
+ἐκπλέω	ekpleō	gloss	sailed away
+ἐκπλήρωσις	ekplērōsis	gloss	completion
+ἐκπλήσσομαι	ekplēssomai	gloss	astonished
+ἐκπληρόω	ekplēroō	gloss	fulfilled
+ἐκπνέω	ekpneō	gloss	breathed his last
+ἐκπορεύομαι	ekporeuomai	gloss	came
+ἐκπορνεύω	ekporneuō	gloss	indulged in sexual immorality
+ἐκπτύω	ekptuō	gloss	reject
+ἐκριζόω	ekrizoō	gloss	uprooted
+ἐκστρέφομαι	ekstrephomai	gloss	warped
+ἐκτένεια	ekteneia	gloss	earnestness
+ἐκτίθημι	ektithēmi	gloss	explained
+ἐκταράσσω	ektarassō	gloss	throwing ~ intoconfusion
+ἐκτείνω	ekteinō	gloss	stretched out
+ἐκτελέω	ekteleō	gloss	finish
+ἐκτενέστερον	ektenesteron	gloss	more earnestly
+ἐκτενής	ektenēs	gloss	constant
+ἐκτενῶς	ektenōs	gloss	fervently
+ἐκτινάσσω	ektinassō	gloss	shake off
+ἐκτρέπομαι	ektrepomai	gloss	turned aside
+ἐκτρέφω	ektrephō	gloss	nourishes
+ἐκτός	ektos	gloss	unless
+ἐκφέρω	ekpherō	gloss	carried ~ out
+ἐκφεύγω	ekpheugō	gloss	escape
+ἐκφοβέω	ekphobeō	gloss	terrify
+ἐκφύω	ekphuō	gloss	puts forth
+ἐκχέω	ekcheō	gloss	poured out
+ἐκχωρέω	ekchōreō	gloss	depart
+ἐκψύχω	ekpsuchō	gloss	breathed ~ last
+ἐλάσσων	elassōn	gloss	inferior
+ἐλάχιστος	elachistos	gloss	least
+ἐλέγχω	elegchō	gloss	rebuke
+ἐλαία	elaia	gloss	olives
+ἐλαιών	elaiōn	gloss	olivet
+ἐλαττονέω	elattoneō	gloss	have too little
+ἐλαττόω	elattoō	gloss	decrease
+ἐλαφρία	elaphria	gloss	lightly
+ἐλαφρός	elaphros	gloss	light
+ἐλαύνω	elaunō	gloss	driven
+ἐλαία	elaia	gloss	olives
+ἐλεάω	eleaō	gloss	have mercy on
+ἐλεήμων	eleēmōn	gloss	merciful
+ἐλεγμός	elegmos	gloss	reproof
+ἐλεεινός	eleeinos	gloss	to be pitied
+ἐλεημοσύνη	eleēmosunē	gloss	alms
+ἐλευθερία	eleutheria	gloss	freedom
+ἐλευθερόω	eleutheroō	gloss	set ~ free
+ἐλεφάντινος	elephantinos	gloss	of ivory
+ἐλεύθερος	eleutheros	gloss	free
+ἐλλογέω	ellogeō	gloss	imputed
+ἐλπίζω	elpizō	gloss	hope
+ἐλπίς	elpis	gloss	hope
+ἐλωΐ	elōi	gloss	eloi
+ἐμέω	emeō	gloss	spit
+ἐμαυτοῦ	emautou	gloss	myself
+ἐμβάλλω	emballō	gloss	cast
+ἐμβάπτω	embaptō	gloss	dipped
+ἐμβαίνω	embainō	gloss	got
+ἐμβατεύω	embateuō	gloss	claiming access to
+ἐμβιβάζω	embibazō	gloss	put
 ἐμβλέπω	emblepō	gloss	look at
+ἐμβριμάομαι	embrimaomai	gloss	sternly warned
+ἐμμένω	emmenō	gloss	continue
+ἐμμαίνομαι	emmainomai	gloss	enraged
+ἐμπίμπλημι	empimplēmi	gloss	filled
+ἐμπίμπρημι	empimprēmi	gloss	burned
+ἐμπίπτω	empiptō	gloss	fall
+ἐμπαίζω	empaizō	gloss	mocked
+ἐμπαίκτης	empaiktēs	gloss	scoffers
+ἐμπαιγμονή	empaigmonē	gloss	scoffing
+ἐμπαιγμός	empaigmos	gloss	mocking
+ἐμπεριπατέω	emperipateō	gloss	walk among
+ἐμπλέκομαι	emplekomai	gloss	gets entangled
+ἐμπλοκή	emplokē	gloss	braiding
+ἐμπνέω	empneō	gloss	breathing
+ἐμπορία	emporia	gloss	business
+ἐμπορεύομαι	emporeuomai	gloss	carry on business
+ἐμπτύω	emptuō	gloss	spat
+ἐμπόριον	emporion	gloss	marketplace
+ἐμφανής	emphanēs	gloss	visible
+ἐμφανίζω	emphanizō	gloss	reveal
+ἐμφυσάω	emphusaō	gloss	breathed on
+ἐμός	emos	gloss	my
 ἐν	en	gloss	in
+ἐνάλιον	enalion	gloss	creatures of the sea
+ἐνάρχομαι	enarchomai	gloss	begun
+ἐνέδρα	enedra	gloss	ambush
+ἐνέος	eneos	gloss	speechless
+ἐνέργεια	energeia	gloss	working
+ἐνέργημα	energēma	gloss	activities
+ἐνέχω	enechō	gloss	had a grudge against
+ἐνίστημι	enistēmi	gloss	present
+ἐναγκαλίζομαι	enagkalizomai	gloss	taking ~ in ~ arms
+ἐναντίον	enantion	gloss	before
+ἐναντίος	enantios	gloss	against
+ἐνδέχεται	endechetai	gloss	is ~ possible
+ἐνδεής	endeēs	gloss	needy
+ἐνδείκνυμι	endeiknumi	gloss	show
+ἐνδημέω	endēmeō	gloss	at home
+ἐνδιδύσκω	endiduskō	gloss	put ~ on
+ἐνδοξάζομαι	endoxazomai	gloss	glorified
+ἐνδυναμόω	endunamoō	gloss	strengthened
+ἐνδύνω	endunō	gloss	worm their way
+ἐνδύω	enduō	gloss	put on
+ἐνδώμησις	endōmēsis	gloss	material
+ἐνεδρεύω	enedreuō	gloss	lying in wait for
+ἐνειλέω	eneileō	gloss	wrapped
+ἐνενήκοντα	enenēkonta	gloss	ninety - nine
+ἐνεργέω	energeō	gloss	at work
+ἐνεργής	energēs	gloss	effective
+ἐνευλογέω	eneulogeō	gloss	blessed
+ἐνθάδε	enthade	gloss	here
+ἐνθυμέομαι	enthumeomai	gloss	considered
+ἐνθύμησις	enthumēsis	gloss	thoughts
+ἐνιαυτός	eniautos	gloss	year
+ἐνισχύω	enischuō	gloss	strengthening
+ἐννέα	ennea	gloss	*
+ἐννεύω	enneuō	gloss	made signs
+ἐνοικέω	enoikeō	gloss	indwelling
+ἐνορκίζω	enorkizō	gloss	charge
+ἐνοχλέω	enochleō	gloss	troubled
+ἐντέλλομαι	entellomai	gloss	command
+ἐνταφιάζω	entaphiazō	gloss	burial
+ἐνταφιασμός	entaphiasmos	gloss	burial
+ἐντεῦθεν	enteuthen	gloss	from here
+ἐντολή	entolē	gloss	commandment
+ἐντρέπω	entrepō	gloss	respect
+ἐντρέφομαι	entrephomai	gloss	nourished
+ἐντροπή	entropē	gloss	shame
+ἐντρυφάω	entruphaō	gloss	reveling
+ἐντυγχάνω	entugchanō	gloss	intercedes
+ἐντυλίσσω	entulissō	gloss	wrapped
+ἐντυπόω	entupoō	gloss	chiseled
+ἐντόπιος	entopios	gloss	people there
+ἐντός	entos	gloss	inside
+ἐντέλλομαι	entellomai	gloss	commanded
+ἐνυβρίζω	enubrizō	gloss	insulted
+ἐνυπνιάζομαι	enupniazomai	gloss	dream
+ἐνωτίζομαι	enōtizomai	gloss	pay attention to
+ἐνύπνιον	enupnion	gloss	dreams
+ἐνώπιον	enōpion	gloss	before
+ἐξάγω	exagō	gloss	led ~ out
+ἐξάλλομαι	exallomai	gloss	leaping up
+ἐξάπινα	exapina	gloss	suddenly
+ἐξέλκω	exelkō	gloss	drawn away
+ἐξέραμα	exerama	gloss	vomit
 ἐξέρχομαι	exerchomai	gloss	go out
+ἐξίστημι	existēmi	gloss	amazed
+ἐξαίρω	exairō	gloss	remove
+ἐξαίφνης	exaiphnēs	gloss	suddenly
+ἐξαγγέλλω	exaggellō	gloss	told
+ἐξαγοράζω	exagorazō	gloss	making the most of
+ἐξαιρέω	exaireō	gloss	rescued
+ἐξαιτέομαι	exaiteomai	gloss	demanded
+ἐξακολουθέω	exakoloutheō	gloss	follow
+ἐξαλείφω	exaleiphō	gloss	wipe away
+ἐξανάστασις	exanastasis	gloss	resurrection
+ἐξανίστημι	exanistēmi	gloss	raise up
+ἐξανατέλλω	exanatellō	gloss	sprang up
+ἐξαπατάω	exapataō	gloss	deceived
+ἐξαπορέομαι	exaporeomai	gloss	despaired
+ἐξαποστέλλω	exapostellō	gloss	sent
+ἐξαρτίζω	exartizō	gloss	ended
+ἐξαστράπτω	exastraptō	gloss	dazzling
+ἐξαυτῆς	exautēs	gloss	at once
+ἐξεγείρω	exegeirō	gloss	raised ~ up
+ἐξεραυνάω	exeraunaō	gloss	inquiry
+ἐξετάζω	exetazō	gloss	search
 ἐξηγέομαι	exēgeomai	gloss	tell
+ἐξηχέομαι	exēcheomai	gloss	sounded forth
+ἐξισχύω	exischuō	gloss	able
+ἐξολεθρεύω	exolethreuō	gloss	completely cut off
+ἐξομολογέω	exomologeō	gloss	confessing
+ἐξορκίζω	exorkizō	gloss	put ~ underoath
+ἐξορκιστής	exorkistēs	gloss	exorcists
+ἐξορύσσω	exorussō	gloss	digging through
+ἐξουδενέω	exoudeneō	gloss	treated with contempt
+ἐξουθενέω	exoutheneō	gloss	despise
 ἐξουσία	exousia	gloss	authority
+ἐξουσιάζω	exousiazō	gloss	have authority
+ἐξοχή	exochē	gloss	prominent
+ἐξυπνίζω	exupnizō	gloss	wake ~ up
+ἐξωθέω	exōtheō	gloss	drove out
+ἐξώτερος	exōteros	gloss	outer
+ἐξέρχομαι	exerchomai	gloss	went away
+ἐπάγγελμα	epaggelma	gloss	promises
+ἐπάγω	epagō	gloss	bring
+ἐπάν	epan	gloss	when
+ἐπάναγκες	epanagkes	gloss	requirements
+ἐπάνω	epanō	gloss	on
+ἐπάρατος	eparatos	gloss	accursed
+ἐπέκεινα	epekeina	gloss	beyond
+ἐπέρχομαι	eperchomai	gloss	come
+ἐπέχω	epechō	gloss	noticed
 ἐπί	epi	gloss	on
+ἐπίβλημα	epiblēma	gloss	patch
+ἐπίγειος	epigeios	gloss	earthly
+ἐπίγνωσις	epignōsis	gloss	knowledge
+ἐπίθεσις	epithesis	gloss	laying on
+ἐπίκειμαι	epikeimai	gloss	pressing in
+ἐπίλοιπος	epiloipos	gloss	rest
+ἐπίλυσις	epilusis	gloss	interpretation
+ἐπίνοια	epinoia	gloss	intent
+ἐπίορκος	epiorkos	gloss	perjurers
+ἐπίσημος	episēmos	gloss	notorious
+ἐπίσκοπος	episkopos	gloss	overseer
+ἐπίσταμαι	epistamai	gloss	know
+ἐπίστασις	epistasis	gloss	stirring up
+ἐπίτροπος	epitropos	gloss	foreman
+ἐπαίρω	epairō	gloss	lifted up
+ἐπαγγέλλομαι	epaggellomai	gloss	promised
+ἐπαγγελία	epaggelia	gloss	promise
+ἐπαγωνίζομαι	epagōnizomai	gloss	contend for
+ἐπαθροίζομαι	epathroizomai	gloss	increasing
+ἐπαινέω	epaineō	gloss	praise
+ἐπαισχύνομαι	epaischunomai	gloss	ashamed
+ἐπαιτέω	epaiteō	gloss	beg
+ἐπακολουθέω	epakoloutheō	gloss	accompanying
+ἐπακούω	epakouō	gloss	listened to
+ἐπακροάομαι	epakroaomai	gloss	listening to
+ἐπανάγω	epanagō	gloss	put out
+ἐπανέρχομαι	epanerchomai	gloss	come back
+ἐπανίσταμαι	epanistamai	gloss	rise up
+ἐπαναμιμνῄσκω	epanamimnēskō	gloss	remind
+ἐπαναπαύομαι	epanapauomai	gloss	rest
+ἐπανόρθωσις	epanorthōsis	gloss	correction
+ἐπαρκέω	eparkeō	gloss	help
+ἐπαρχεία	eparcheia	gloss	province
+ἐπαφρίζω	epaphrizō	gloss	foaming up
 ἐπαύριον	epaurion	gloss	next day
+ἐπεί	epei	gloss	since
+ἐπεγείρω	epegeirō	gloss	stirred up
+ἐπειδή	epeidē	gloss	since
+ἐπειδήπερ	epeidēper	gloss	inasmuch as
+ἐπεισέρχομαι	epeiserchomai	gloss	come
+ἐπεισαγωγή	epeisagōgē	gloss	introduced
+ἐπεκτείνομαι	epekteinomai	gloss	reaching forward
+ἐπενδύομαι	ependuomai	gloss	put on
+ἐπενδύτης	ependutēs	gloss	outer garment
+ἐπερωτάω	eperōtaō	gloss	asked
+ἐπερώτημα	eperōtēma	gloss	appeal
+ἐπηρεάζω	epēreazō	gloss	mistreat
+ἐπιβάλλω	epiballō	gloss	laid
+ἐπιβαίνω	epibainō	gloss	mounted
+ἐπιβαρέω	epibareō	gloss	be a burden
+ἐπιβιβάζω	epibibazō	gloss	put
+ἐπιβλέπω	epiblepō	gloss	looked with favor
+ἐπιβουλή	epiboulē	gloss	plot
+ἐπιγίνομαι	epiginomai	gloss	sprang up
+ἐπιγαμβρεύω	epigambreuō	gloss	marry
+ἐπιγινώσκω	epiginōskō	gloss	recognized
+ἐπιγράφω	epigraphō	gloss	written
+ἐπιγραφή	epigraphē	gloss	inscription
+ἐπιδέχομαι	epidechomai	gloss	acknowledge
+ἐπιδίδωμι	epididōmi	gloss	give
+ἐπιδείκνυμι	epideiknumi	gloss	show
+ἐπιδημέω	epidēmeō	gloss	visitors
+ἐπιδιατάσσομαι	epidiatassomai	gloss	adds to
+ἐπιδιορθόω	epidiorthoō	gloss	set in order
+ἐπιδύω	epiduō	gloss	go down
+ἐπιείκεια	epieikeia	gloss	kind
+ἐπιεικής	epieikēs	gloss	gentle
+ἐπιζητέω	epizēteō	gloss	seek
+ἐπιθανάτιος	epithanatios	gloss	condemned to death
+ἐπιθυμέω	epithumeō	gloss	long
+ἐπιθυμία	epithumia	gloss	desires
+ἐπιθυμητής	epithumētēs	gloss	desirers
+ἐπικάλυμμα	epikalumma	gloss	cover-up
+ἐπικέλλω	epikellō	gloss	ran ~ aground
+ἐπικαθίζω	epikathizō	gloss	sat
+ἐπικαλέω	epikaleō	gloss	called
+ἐπικαλύπτω	epikaluptō	gloss	covered
+ἐπικατάρατος	epikataratos	gloss	cursed
+ἐπικουρία	epikouria	gloss	help
+ἐπικρίνω	epikrinō	gloss	decided
+ἐπιλέγω	epilegō	gloss	called
+ἐπιλαμβάνομαι	epilambanomai	gloss	took
+ἐπιλανθάνομαι	epilanthanomai	gloss	forgotten
+ἐπιλείπω	epileipō	gloss	fail
+ἐπιλείχω	epileichō	gloss	licked
+ἐπιλησμονή	epilēsmonē	gloss	forgetful
+ἐπιλύω	epiluō	gloss	explained
+ἐπιμέλεια	epimeleia	gloss	care
+ἐπιμένω	epimenō	gloss	continue
+ἐπιμαρτυρέω	epimartureō	gloss	testifying
+ἐπιμελέομαι	epimeleomai	gloss	take care of
+ἐπιμελῶς	epimelōs	gloss	carefully
+ἐπιμένω	epimenō	gloss	persisted in
+ἐπινεύω	epineuō	gloss	consent
+ἐπιορκέω	epiorkeō	gloss	swear falsely
+ἐπιούσιος	epiousios	gloss	daily
+ἐπιπίπτω	epipiptō	gloss	fell
+ἐπιπλήσσω	epiplēssō	gloss	rebuke
+ἐπιποθέω	epipotheō	gloss	long
+ἐπιποθία	epipothia	gloss	desire
+ἐπιπορεύομαι	epiporeuomai	gloss	coming
+ἐπιπόθησις	epipothēsis	gloss	longing
+ἐπιπόθητος	epipothētos	gloss	long for
+ἐπιράπτω	epiraptō	gloss	sews
+ἐπιρίπτω	epiriptō	gloss	throwing
+ἐπισιτισμός	episitismos	gloss	provisions
+ἐπισκέπτομαι	episkeptomai	gloss	visit
+ἐπισκευάζομαι	episkeuazomai	gloss	got ready
+ἐπισκηνόω	episkēnoō	gloss	rest
+ἐπισκιάζω	episkiazō	gloss	overshadowed
+ἐπισκοπέω	episkopeō	gloss	see to it
+ἐπισκοπή	episkopē	gloss	visitation
+ἐπισπάομαι	epispaomai	gloss	become uncircumcised
+ἐπισπείρω	epispeirō	gloss	sowed
+ἐπιστάτης	epistatēs	gloss	master
+ἐπιστέλλω	epistellō	gloss	write
+ἐπιστήμων	epistēmōn	gloss	understanding
+ἐπιστηρίζω	epistērizō	gloss	strengthening
+ἐπιστολή	epistolē	gloss	letter
+ἐπιστομίζω	epistomizō	gloss	silenced
+ἐπιστρέφω	epistrephō	gloss	turn
+ἐπιστροφή	epistrophē	gloss	conversion
+ἐπισυνάγω	episunagō	gloss	gather
+ἐπισυναγωγή	episunagōgē	gloss	gathered
+ἐπισυντρέχω	episuntrechō	gloss	came running together
+ἐπισφαλής	episphalēs	gloss	dangerous
+ἐπισχύω	epischuō	gloss	insisted
+ἐπισωρεύω	episōreuō	gloss	accumulate
+ἐπιτάσσω	epitassō	gloss	commands
+ἐπιτήδειος	epitēdeios	gloss	needs
+ἐπιτίθημι	epitithēmi	gloss	lay
+ἐπιταγή	epitagē	gloss	command
+ἐπιτελέω	epiteleō	gloss	completed
+ἐπιτιμάω	epitimaō	gloss	rebuked
+ἐπιτιμία	epitimia	gloss	punishment
+ἐπιτρέπω	epitrepō	gloss	let
+ἐπιτροπή	epitropē	gloss	commission
+ἐπιτυγχάνω	epitugchanō	gloss	obtained
+ἐπιφάνεια	epiphaneia	gloss	appearing
+ἐπιφέρω	epipherō	gloss	inflict
+ἐπιφαίνω	epiphainō	gloss	appeared
+ἐπιφανής	epiphanēs	gloss	glorious
+ἐπιφαύσκω	epiphauskō	gloss	shine on
+ἐπιφωνέω	epiphōneō	gloss	shouting
+ἐπιφώσκω	epiphōskō	gloss	began to dawn
+ἐπιχέω	epicheō	gloss	pouring on
+ἐπιχειρέω	epicheireō	gloss	undertaken
+ἐπιχορηγέω	epichorēgeō	gloss	supplies
+ἐπιχορηγία	epichorēgia	gloss	supporting
+ἐπιχρίω	epichriō	gloss	spread
+ἐποικοδομέω	epoikodomeō	gloss	builds
+ἐπονομάζομαι	eponomazomai	gloss	call
+ἐποπτεύω	epopteuō	gloss	see
+ἐπουράνιος	epouranios	gloss	heavenly
+ἐπόπτης	epoptēs	gloss	eyewitnesses
+ἐπί	epi	gloss	in
+ἐρήμωσις	erēmōsis	gloss	desolation
+ἐρίζω	erizō	gloss	quarrel
+ἐρίφιον	eriphion	gloss	goats
+ἐραυνάω	eraunaō	gloss	searches
+ἐργάζομαι	ergazomai	gloss	work
+ἐργάτης	ergatēs	gloss	workers
+ἐργασία	ergasia	gloss	profit
+ἐρείδω	ereidō	gloss	stuck fast
+ἐρεθίζω	erethizō	gloss	stirred up
+ἐρεύγομαι	ereugomai	gloss	utter
+ἐρημία	erēmia	gloss	desolate place
+ἐρημόομαι	erēmoomai	gloss	laid waste
+ἐριθεία	eritheia	gloss	selfish ambition
+ἐρυθρός	eruthros	gloss	red
 ἐρωτάω	erōtaō	gloss	ask
+ἐρωτάω	erōtaō	gloss	questioning
+ἐσθής	esthēs	gloss	clothes
+ἐσθίω	esthiō	gloss	eat
+ἐσχάτως	eschatōs	gloss	at the point of death
+ἐσώτερος	esōteros	gloss	inner
+ἐφάλλομαι	ephallomai	gloss	leaped
+ἐφάπαξ	ephapax	gloss	once for all
+ἐφήμερος	ephēmeros	gloss	daily
+ἐφίστημι	ephistēmi	gloss	stood
+ἐφευρετής	epheuretēs	gloss	inventors
+ἐφημερία	ephēmeria	gloss	division
+ἐφικνέομαι	ephikneomai	gloss	reach
+ἐφοράω	ephoraō	gloss	looked on
+ἐχθές	echthes	gloss	yesterday
+ἐχθρός	echthros	gloss	enemies
 ἑαυτοῦ	heautou	gloss	them
+ἑβδομήκοντα	hebdomēkonta	gloss	seventy
+ἑβδομηκοντάκις	hebdomēkontakis	gloss	seventy times
+ἑδραίωμα	hedraiōma	gloss	foundation
+ἑδραῖος	hedraios	gloss	steadfast
+ἑκάστοτε	hekastote	gloss	at any time
+ἑκατοντάρχης	hekatontarchēs	gloss	centurion
+ἑκατονταετής	hekatontaetēs	gloss	a hundred years
+ἑκατονταπλασίων	hekatontaplasiōn	gloss	a hundredfold
+ἑκατόν	hekaton	gloss	a hundred
+ἑκατόνταρχος	hekatontarchos	gloss	centurion
+ἑκουσίως	hekousiōs	gloss	deliberately
+ἑκούσιος	hekousios	gloss	free will
+ἑκών	hekōn	gloss	willingly
+ἑλίσσω	helissō	gloss	roll ~ up
+ἑλκόομαι	helkoomai	gloss	covered with sores
+ἑνδέκατος	hendekatos	gloss	eleventh
+ἑνότης	henotēs	gloss	unity
+ἑξήκοντα	hexēkonta	gloss	sixty
+ἑξακόσιοι	hexakosioi	gloss	six hundred
+ἑξῆς	hexēs	gloss	next
+ἑορτάζω	heortazō	gloss	celebrate the feast
+ἑορτή	heortē	gloss	feast
+ἑπτά	hepta	gloss	seven
+ἑπτάκις	heptakis	gloss	seven times
+ἑπτακισχίλιοι	heptakischilioi	gloss	seven thousand
+ἑρμηνεία	hermēneia	gloss	interpretation
 ἑρμηνεύω	hermēneuō	gloss	mean
+ἑρπετόν	herpeton	gloss	reptiles
+ἑσπέρα	hespera	gloss	evening
+ἑτέρως	heterōs	gloss	differently
+ἑταῖρος	hetairos	gloss	friend
+ἑτεροδιδασκαλέω	heterodidaskaleō	gloss	teach any different doctrine
+ἑτεροζυγέω	heterozugeō	gloss	mismatched
+ἑτερόγλωσσος	heteroglōssos	gloss	strange tongues
+ἑτοίμως	hetoimōs	gloss	ready
+ἑτοιμάζω	hetoimazō	gloss	prepared
+ἑτοιμασία	hetoimasia	gloss	readiness
+ἔα	ea	gloss	let ~ alone
+ἔγγυος	egguos	gloss	guarantee
+ἔγερσις	egersis	gloss	resurrection
+ἔγκλημα	egklēma	gloss	charge
+ἔγκυος	egkuos	gloss	pregnant
+ἔδαφος	edaphos	gloss	ground
+ἔθνος	ethnos	gloss	gentiles
+ἔθος	ethos	gloss	custom
+ἔκβασις	ekbasis	gloss	way out
+ἔκγονον	ekgonon	gloss	grandchildren
+ἔκδηλος	ekdēlos	gloss	clear
+ἔκδικος	ekdikos	gloss	avenger
+ἔκδοτος	ekdotos	gloss	delivered up
+ἔκθαμβος	ekthambos	gloss	utterly astonished
+ἔκθετος	ekthetos	gloss	abandon
+ἔκπαλαι	ekpalai	gloss	long ago
+ἔκστασις	ekstasis	gloss	amazement
+ἔκτρωμα	ektrōma	gloss	untimely born
+ἔκφοβος	ekphobos	gloss	terrified
+ἔλαιον	elaion	gloss	oil
+ἔλεγξις	elegxis	gloss	rebuke
+ἔλεγχος	elegchos	gloss	conviction
+ἔλεος	eleos	gloss	mercy
+ἔλευσις	eleusis	gloss	coming
+ἔμπορος	emporos	gloss	merchants
 ἔμπροσθεν	emprosthen	gloss	before
+ἔμφοβος	emphobos	gloss	terrified
+ἔμφυτος	emphutos	gloss	implanted
+ἔναντι	enanti	gloss	before
+ἔνατος	enatos	gloss	ninth
+ἔνδειγμα	endeigma	gloss	evidence
+ἔνδειξις	endeixis	gloss	demonstrate
+ἔνδικος	endikos	gloss	just
+ἔνδοξος	endoxos	gloss	splendidly
+ἔνδυμα	enduma	gloss	clothing
+ἔνδυσις	endusis	gloss	putting on
+ἔνειμι	eneimi	gloss	within
+ἔνθεν	enthen	gloss	from here
+ἔνι	eni	gloss	is
+ἔννοια	ennoia	gloss	intentions
+ἔννομος	ennomos	gloss	lawful
+ἔννυχα	ennucha	gloss	while it was still ~ dark
+ἔνοχος	enochos	gloss	guilty
+ἔνταλμα	entalma	gloss	commandments
+ἔντευξις	enteuxis	gloss	intercessions
+ἔντιμος	entimos	gloss	precious
+ἔντρομος	entromos	gloss	trembling
+ἔξειμι	exeimi	gloss	going out
+ἔξεστι(ν)	exestin	gloss	lawful
+ἔξοδος	exodos	gloss	departure
+ἔξυπνος	exupnos	gloss	awake
+ἔξω	exō	gloss	outside
+ἔξωθεν	exōthen	gloss	outside
+ἔοικα	eoika	gloss	like
+ἔπαινος	epainos	gloss	praise
+ἔπαυλις	epaulis	gloss	dwelling
+ἔπειμι	epeimi	gloss	following
+ἔπειτα	epeita	gloss	then
+ἔπος	epos	gloss	a word
+ἔργον	ergon	gloss	works
 ἔρημος	erēmos	gloss	wilderness
+ἔριον	erion	gloss	wool
+ἔρις	eris	gloss	strife
+ἔριφος	eriphos	gloss	goats
 ἔρχομαι	erchomai	gloss	come
+ἔσθω	esthō	gloss	ate
+ἔσοπτρον	esoptron	gloss	mirror
+ἔσχατος	eschatos	gloss	last
+ἔσω	esō	gloss	inside
+ἔσωθεν	esōthen	gloss	inside
+ἔτι	eti	gloss	still
+ἔτος	etos	gloss	years
+ἔχθρα	echthra	gloss	hostility
+ἔχιδνα	echidna	gloss	vipers
+ἔχω	echō	gloss	have
+ἕβδομος	hebdomos	gloss	seventh
+ἕκαστος	hekastos	gloss	each
+ἕκτος	hektos	gloss	sixth
+ἕλκος	helkos	gloss	sores
+ἕλκω	helkō	gloss	dragged
+ἕνδεκα	hendeka	gloss	eleven
+ἕνεκα	heneka	gloss	on account of
+ἕνεκεν	heneken	gloss	because of
+ἕξ	hex	gloss	six
+ἕξις	hexis	gloss	practice
+ἕτερος	heteros	gloss	another
+ἕτοιμος	hetoimos	gloss	ready
+ἕως	heōs	gloss	until
+Ἐλαιῶν	elaiōn	gloss	olives
+Ἐλαμίτης	elamitēs	gloss	Elamites
+Ἐλεάζαρ	eleazar	gloss	Eleazar
+Ἐλιέζερ	eliezer	gloss	Eliezer
+Ἐλιακίμ	eliakim	gloss	Eliakim
+Ἐλιούδ	elioud	gloss	Eliud
+Ἐλισάβετ	elisabet	gloss	Elizabeth
+Ἐλισαῖος	elisaios	gloss	Elisha
+Ἐλμαδάμ	elmadam	gloss	Elmadam
+Ἐλύμας	elumas	gloss	Elymas
+Ἐμμανουήλ	emmanouēl	gloss	Immanuel
+Ἐμμαοῦς	emmaous	gloss	Emmaus
+Ἐνώς	enōs	gloss	Enos
+Ἐπαίνετος	epainetos	gloss	Epaenetus
+Ἐπαφρόδιτος	epaphroditos	gloss	Epaphroditus
+Ἐπαφρᾶς	epaphras	gloss	Epaphras
+Ἐπικούρειος	epikoureios	gloss	Epicurean
+Ἐρυθρός	eruthros	gloss	red
+Ἐφέσιος	ephesios	gloss	ephesians
+Ἐφραίμ	ephraim	gloss	Ephraim
+Ἑβραΐς	hebrais	gloss	hebrew
+Ἑβραϊστί	hebraisti	gloss	in hebrew
+Ἑβραῖος	hebraios	gloss	hebrews
+Ἑζεκίας	hezekias	gloss	Hezekiah
+Ἑλλάς	hellas	gloss	Greece
+Ἑλληνίς	hellēnis	gloss	Gentile
+Ἑλληνικός	hellēnikos	gloss	greek
+Ἑλληνιστής	hellēnistēs	gloss	Hellenists
+Ἑλληνιστί	hellēnisti	gloss	in greek
+Ἑμμώρ	hemmōr	gloss	Hamor
+Ἑνώχ	henōch	gloss	Enoch
+Ἑρμογένης	hermogenēs	gloss	Hermogenes
+Ἑρμᾶς	hermas	gloss	Hermas
+Ἑρμῆς	hermēs	gloss	Hermes
+Ἑσλί	hesli	gloss	Esli
+Ἑσρώμ	hesrōm	gloss	Hezron
+Ἔβερ	eber	gloss	Eber
+Ἔραστος	erastos	gloss	Erastus
+Ἔφεσος	ephesos	gloss	Ephesus
+Ἕλλην	hellēn	gloss	Greeks
+ἠλί	ēli	gloss	Eli
+ἠχέω	ēcheō	gloss	noisy
+ἡγέομαι	hēgeomai	gloss	consider
+ἡγεμονία	hēgemonia	gloss	reign
+ἡγεμονεύω	hēgemoneuō	gloss	was governor
+ἡγεμών	hēgemōn	gloss	governor
+ἡδέως	hēdeōs	gloss	liked
+ἡδονή	hēdonē	gloss	pleasures
+ἡδύοσμον	hēduosmon	gloss	mint
+ἡλίκος	hēlikos	gloss	how great
+ἡλικία	hēlikia	gloss	stature
 ἡμέρα	hēmera	gloss	day
+ἡμέτερος	hēmeteros	gloss	our
+ἡμιθανής	hēmithanēs	gloss	half dead
+ἡμιώριον	hēmiōrion	gloss	half an hour
+ἡνίκα	hēnika	gloss	whenever
+ἡσυχάζω	hēsuchazō	gloss	remained silent
+ἡσυχία	hēsuchia	gloss	quiet
+ἡσύχιος	hēsuchios	gloss	quiet
+ἡττάομαι	hēttaomai	gloss	overcome
+ἤ	ē	gloss	or
+ἤδη	ēdē	gloss	already
+ἤπερ	ēper	gloss	than
+ἤπιος	ēpios	gloss	babes
+ἤρεμος	ēremos	gloss	tranquil
+ἤτοι	ētoi	gloss	either
+ἥδιστα	hēdista	gloss	most gladly
+ἥκω	hēkō	gloss	come
+ἥλιος	hēlios	gloss	sun
+ἥμισυς	hēmisus	gloss	half
+ἥσσων	hēssōn	gloss	worse
+ἥττημα	hēttēma	gloss	failure
+ἦθος	ēthos	gloss	morals
+ἦχος	ēchos	gloss	sound
+ἧλος	hēlos	gloss	nails
+Ἠλί	ēli	gloss	Heli
 Ἠλίας	ēlias	gloss	Elijah
 Ἠσαΐας	ēsaias	gloss	Isaiah
+Ἠσαῦ	ēsau	gloss	Esau
+Ἡρῳδίων	hērōdiōn	gloss	Herodion
+Ἡρῳδιάς	hērōdias	gloss	Herodias
+Ἡρῳδιανοί	hērōdianoi	gloss	Herodians
+Ἡρῴδης	hērōdēs	gloss	Herod
+Ἤρ	ēr	gloss	Er
+ἰάομαι	iaomai	gloss	healed
+ἰατρός	iatros	gloss	physician
+ἰδιώτης	idiōtēs	gloss	untrained
+ἰδού	idou	gloss	behold
+ἰκμάς	ikmas	gloss	moisture
+ἰουδαΐζω	ioudaizō	gloss	live like jews
+ἰσάγγελος	isaggelos	gloss	like angels
+ἰσχυρός	ischuros	gloss	strong
+ἰσχύς	ischus	gloss	strength
+ἰσχύω	ischuō	gloss	could
+ἰσότης	isotēs	gloss	equality
+ἰσότιμος	isotimos	gloss	as precious
+ἰσόψυχος	isopsuchos	gloss	like-minded
+ἰχθύδιον	ichthudion	gloss	small fish
+ἰχθύς	ichthus	gloss	fish
+ἰός	ios	gloss	venom
+ἰῶτα	iōta	gloss	smallest letter
+ἱδρώς	hidrōs	gloss	sweat
+ἱεράτευμα	hierateuma	gloss	priesthood
+ἱερατεία	hierateia	gloss	priesthood
+ἱερατεύω	hierateuō	gloss	serving as priest
 ἱερεύς	hiereus	gloss	priest
+ἱεροπρεπής	hieroprepēs	gloss	reverent
+ἱεροσυλέω	hierosuleō	gloss	rob temples
+ἱερουργέω	hierourgeō	gloss	priestly service
+ἱερωσύνη	hierōsunē	gloss	priesthood
+ἱερόθυτος	hierothutos	gloss	offered in sacrifice
+ἱερόν	hieron	gloss	temple
+ἱερός	hieros	gloss	temple
+ἱερόσυλος	hierosulos	gloss	temple robbers
+ἱερόν	hieron	gloss	temple
+ἱκανός	hikanos	gloss	many
+ἱκανότης	hikanotēs	gloss	adequacy
+ἱκανόω	hikanoō	gloss	made ~ competent
+ἱκετηρία	hiketēria	gloss	supplications
+ἱλάσκομαι	hilaskomai	gloss	merciful
+ἱλαρός	hilaros	gloss	cheerful
+ἱλαρότης	hilarotēs	gloss	cheerfulness
+ἱλασμός	hilasmos	gloss	propitiation
+ἱλαστήριον	hilastērion	gloss	propitiation
 ἱμάς	himas	gloss	strap
+ἱμάτιον	himation	gloss	clothes
+ἱματίζω	himatizō	gloss	clothed
+ἱματισμός	himatismos	gloss	clothing
+ἱνατί	hinati	gloss	why
+ἱππεύς	hippeus	gloss	horsemen
+ἱππικόν	hippikon	gloss	mounted
+ἱστορέω	historeō	gloss	visit
+ἴαμα	iama	gloss	healing
+ἴασις	iasis	gloss	cures
+ἴασπις	iaspis	gloss	jasper
 ἴδε	ide	gloss	look
 ἴδιος	idios	gloss	his own
+ἴσος	isos	gloss	equal
+ἴσως	isōs	gloss	perhaps
+ἴχνος	ichnos	gloss	steps
+ἵλεως	hileōs	gloss	far be it
 ἵνα	hina	gloss	so that
+ἵππος	hippos	gloss	horses
 ἵστημι	histēmi	gloss	stand
+ἶρις	iris	gloss	rainbow
+Ἰάκωβος	iakōbos	gloss	James
+Ἰάννης	iannēs	gloss	Jannes
+Ἰάρετ	iaret	gloss	Jared
+Ἰάσων	iasōn	gloss	Jason
+Ἰάϊρος	iairos	gloss	Jairus
+Ἰακώβ	iakōb	gloss	Jacob
+Ἰαμβρῆς	iambrēs	gloss	Jambres
+Ἰανναί	iannai	gloss	Jannai
+Ἰδουμαία	idoumaia	gloss	Idumea
+Ἰεζάβελ	iezabel	gloss	Jezebel
+Ἰερεμίας	ieremias	gloss	Jeremiah
+Ἰεριχώ	ierichō	gloss	Jericho
+Ἰερουσαλήμ	ierousalēm	gloss	Jerusalem
+Ἰεσσαί	iessai	gloss	Jesse
+Ἰεφθάε	iephthae	gloss	Jephthah
+Ἰεχονίας	iechonias	gloss	Jeconiah
 Ἰησοῦς	iēsous	gloss	Jesus
+Ἰκόνιον	ikonion	gloss	Iconium
+Ἰλλυρικόν	illurikon	gloss	Illyricum
 Ἰορδάνης	iordanēs	gloss	Jordan
+Ἰουδαία	ioudaia	gloss	Judea
+Ἰουδαϊκός	ioudaikos	gloss	jewish
+Ἰουδαϊκῶς	ioudaikōs	gloss	like a jew
+Ἰουδαϊσμός	ioudaismos	gloss	Judaism
 Ἰουδαῖος	ioudaios	gloss	jews
+Ἰουλία	ioulia	gloss	Julia
+Ἰουνία	iounia	gloss	Junia
+Ἰούδας	ioudas	gloss	Judas
+Ἰούλιος	ioulios	gloss	Julius
+Ἰοῦστος	ioustos	gloss	Justus
+Ἰσαάκ	isaak	gloss	Isaac
+Ἰσκαριώθ	iskariōth	gloss	Iscariot
+Ἰσκαριώτης	iskariōtēs	gloss	Iscariot
 Ἰσραήλ	israēl	gloss	Israel
 Ἰσραηλίτης	israēlitēs	gloss	of Israel
+Ἰσσαχάρ	issachar	gloss	Issachar
+Ἰταλία	italia	gloss	Italy
+Ἰταλικός	italikos	gloss	italian
+Ἰτουραῖος	itouraios	gloss	iturea
+Ἰωάννα	iōanna	gloss	Joanna
 Ἰωάννης	iōannēs	gloss	John
+Ἰωήλ	iōēl	gloss	Joel
+Ἰωαθάμ	iōatham	gloss	Jotham
+Ἰωανάν	iōanan	gloss	Joanan
+Ἰωβήδ	iōbēd	gloss	Obed
+Ἰωβήλ	iōbēl	gloss	of Obed
+Ἰωδά	iōda	gloss	Joda
+Ἰωνάμ	iōnam	gloss	Jonam
+Ἰωνᾶς	iōnas	gloss	Jonah
+Ἰωράμ	iōram	gloss	Joram
+Ἰωρίμ	iōrim	gloss	Jorim
 Ἰωσήφ	iōsēph	gloss	Joseph
+Ἰωσήχ	iōsēch	gloss	Josech
+Ἰωσίας	iōsias	gloss	Josiah
+Ἰωσαφάτ	iōsaphat	gloss	Jehoshaphat
+Ἰωσῆς	iōsēs	gloss	Joses
+Ἰόππη	ioppē	gloss	Joppa
+Ἰώβ	iōb	gloss	Job
+Ἱεράπολις	hierapolis	gloss	Hierapolis
+Ἱεροσολυμίτης	hierosolumitēs	gloss	people of Jerusalem
 Ἱεροσόλυμα	hierosoluma	gloss	Jerusalem
+ὀγδοήκοντα	ogdoēkonta	gloss	eighty four
+ὀδούς	odous	gloss	teeth
+ὀδυνάομαι	odunaomai	gloss	anxiously
+ὀδυρμός	odurmos	gloss	mourning
+ὀδύνη	odunē	gloss	anguish
+ὀθόνη	othonē	gloss	sheet
+ὀθόνιον	othonion	gloss	linen cloths
+ὀκνέω	okneō	gloss	delay
+ὀκνηρός	oknēros	gloss	lazy
+ὀκταήμερος	oktaēmeros	gloss	eighth
+ὀκτώ	oktō	gloss	eight
+ὀλίγος	oligos	gloss	a few
+ὀλίγως	oligōs	gloss	scarcely
+ὀλιγοπιστία	oligopistia	gloss	little faith
+ὀλιγωρέω	oligōreō	gloss	regard lightly
+ὀλιγόπιστος	oligopistos	gloss	of little faith
+ὀλιγόψυχος	oligopsuchos	gloss	fainthearted
+ὀλοθρευτής	olothreutēs	gloss	destroyer
+ὀλοθρεύω	olothreuō	gloss	destroyer
+ὀλολύζω	ololuzō	gloss	howl
+ὀμνύω	omnuō	gloss	swears
+ὀνάριον	onarion	gloss	young donkey
+ὀνίνημι	oninēmi	gloss	benefit
+ὀνειδίζω	oneidizō	gloss	insult
+ὀνειδισμός	oneidismos	gloss	reproach
+ὀνικός	onikos	gloss	large
+ὀνομάζω	onomazō	gloss	named
+ὀξύς	oxus	gloss	sharp
+ὀπή	opē	gloss	holes
 ὀπίσω	opisō	gloss	after
+ὀπτάνομαι	optanomai	gloss	appearing
+ὀπτασία	optasia	gloss	vision
+ὀπτός	optos	gloss	broiled
+ὀπώρα	opōra	gloss	fruit
+ὀρέγομαι	oregomai	gloss	aspires to
+ὀργή	orgē	gloss	wrath
+ὀργίζομαι	orgizomai	gloss	angry
+ὀργίλος	orgilos	gloss	quick-tempered
+ὀργυιά	orguia	gloss	fathoms
+ὀρεινός	oreinos	gloss	hill country
+ὀρθοποδέω	orthopodeō	gloss	straightforward
+ὀρθοτομέω	orthotomeō	gloss	rightly explaining
+ὀρθρίζω	orthrizō	gloss	get up early in the morning
+ὀρθρινός	orthrinos	gloss	early in the morning
+ὀρθός	orthos	gloss	upright
+ὀρθῶς	orthōs	gloss	correctly
+ὀρφανός	orphanos	gloss	orphans
+ὀρχέομαι	orcheomai	gloss	dance
+ὀρύσσω	orussō	gloss	dug
+ὀσμή	osmē	gloss	fragrance
+ὀστέον	osteon	gloss	bones
+ὀστράκινος	ostrakinos	gloss	clay
+ὀσφῦς	osphus	gloss	waist
+ὀφείλημα	opheilēma	gloss	debts
+ὀφείλω	opheilō	gloss	ought
+ὀφειλέτης	opheiletēs	gloss	debtors
+ὀφειλή	opheilē	gloss	debt
+ὀφθαλμοδουλία	ophthalmodoulia	gloss	watched
+ὀφθαλμός	ophthalmos	gloss	eyes
+ὀφρῦς	ophrus	gloss	brow
+ὀχλέομαι	ochleomai	gloss	tormented
+ὀχλοποιέω	ochlopoieō	gloss	formed a mob
+ὀχύρωμα	ochurōma	gloss	strongholds
+ὀψάριον	opsarion	gloss	fish
+ὀψέ	opse	gloss	after
+ὀψία	opsia	gloss	evening
+ὀψώνιον	opsōnion	gloss	wages
 ὁ	ho	gloss	the
+ὁδεύω	hodeuō	gloss	traveling
+ὁδηγέω	hodēgeō	gloss	guide
+ὁδηγός	hodēgos	gloss	guides
+ὁδοιπορέω	hodoiporeō	gloss	were on their journey
+ὁδοιπορία	hodoiporia	gloss	journey
 ὁδός	hodos	gloss	way
+ὁλοκαύτωμα	holokautōma	gloss	burnt offerings
+ὁλοκληρία	holoklēria	gloss	perfect health
+ὁλοτελής	holotelēs	gloss	completely
+ὁλόκληρος	holoklēros	gloss	whole
+ὁμίχλη	homichlē	gloss	mists
+ὁμείρομαι	homeiromai	gloss	deeply ~ care
+ὁμιλέω	homileō	gloss	talking
+ὁμιλία	homilia	gloss	company
+ὁμοίωμα	homoiōma	gloss	likeness
+ὁμοίως	homoiōs	gloss	likewise
+ὁμοίωσις	homoiōsis	gloss	likeness
+ὁμοθυμαδόν	homothumadon	gloss	together
+ὁμοιάζω	homoiazō	gloss	is like (the accent of Galileans)
+ὁμοιοπαθής	homoiopathēs	gloss	with the same nature
+ὁμοιότης	homoiotēs	gloss	as we are
+ὁμοιόω	homoioō	gloss	compare
 ὁμολογέω	homologeō	gloss	confess
+ὁμολογία	homologia	gloss	confession
+ὁμολογουμένως	homologoumenōs	gloss	without any doubt
+ὁμοῦ	homou	gloss	together
+ὁμότεχνος	homotechnos	gloss	of the same trade
+ὁμόφρων	homophrōn	gloss	harmonious
+ὁπλίζομαι	hoplizomai	gloss	arm
+ὁποῖος	hopoios	gloss	what
+ὁπότε	hopote	gloss	when
 ὁράω	horaō	gloss	see
+ὁρίζω	horizō	gloss	determined
+ὁρατός	horatos	gloss	visible
+ὁρκίζω	horkizō	gloss	implore
+ὁρκωμοσία	horkōmosia	gloss	oath
+ὁρμάω	hormaō	gloss	rushed
+ὁρμή	hormē	gloss	attempt
+ὁροθεσία	horothesia	gloss	boundaries
+ὁσάκις	hosakis	gloss	as often
+ὁσίως	hosiōs	gloss	devoutly
+ὁσιότης	hosiotēs	gloss	holiness
+ὄγδοος	ogdoos	gloss	eighth
+ὄγκος	ogkos	gloss	weight
+ὄζω	ozō	gloss	is a stench
+ὄλεθρος	olethros	gloss	destruction
+ὄλυνθος	olunthos	gloss	unripe figs
+ὄμβρος	ombros	gloss	shower
+ὄμμα	omma	gloss	eyes
+ὄναρ	onar	gloss	dream
+ὄνειδος	oneidos	gloss	disgrace
 ὄνομα	onoma	gloss	name
+ὄνος	onos	gloss	donkey
+ὄντως	ontōs	gloss	really
+ὄξος	oxos	gloss	sour wine
+ὄπισθεν	opisthen	gloss	behind
+ὄρεξις	orexis	gloss	lust
+ὄρθρος	orthros	gloss	very early in the morning
+ὄρνεον	orneon	gloss	birds
+ὄρνις	ornis	gloss	hen
+ὄρος	oros	gloss	mountain
+ὄσφρησις	osphrēsis	gloss	sense of smell
+ὄφελον	ophelon	gloss	wish
+ὄφελος	ophelos	gloss	good
+ὄφις	ophis	gloss	serpent
+ὄχλος	ochlos	gloss	crowd
+ὄψιμος	opsimos	gloss	late rains
+ὄψις	opsis	gloss	face
+ὅδε	hode	gloss	these
+ὅθεν	hothen	gloss	therefore
+ὅλος	holos	gloss	whole
+ὅλως	holōs	gloss	at all
+ὅμοιος	homoios	gloss	like
+ὅμως	homōs	gloss	nevertheless
+ὅπλον	hoplon	gloss	weapons
 ὅπου	hopou	gloss	where
+ὅπως	hopōs	gloss	so that
+ὅραμα	horama	gloss	vision
+ὅρασις	horasis	gloss	appearance
+ὅριον	horion	gloss	region
+ὅρκος	horkos	gloss	oath
+ὅρμημα	hormēma	gloss	violence
 ὅς	hos	gloss	which
+ὅσιος	hosios	gloss	holy
 ὅσος	hosos	gloss	whatever
+ὅστις	hostis	gloss	who
+ὅταν	hotan	gloss	when
 ὅτε	hote	gloss	when
 ὅτι	hoti	gloss	that
+Ὀζίας	ozias	gloss	Uzziah
+Ὀλυμπᾶς	olumpas	gloss	Olympas
+Ὀνήσιμος	onēsimos	gloss	Onesimus
+Ὀνησίφορος	onēsiphoros	gloss	Onesiphorus
+ὑάκινθος	huakinthos	gloss	jacinth
+ὑάλινος	hualinos	gloss	of glass
+ὑακίνθινος	huakinthinos	gloss	hyacinth blue
+ὑβρίζω	hubrizō	gloss	mistreated
+ὑβριστής	hubristēs	gloss	insolent
+ὑγιής	hugiēs	gloss	well
+ὑγιαίνω	hugiainō	gloss	sound
+ὑγρός	hugros	gloss	green
+ὑδρία	hudria	gloss	water jars
+ὑδροποτέω	hudropoteō	gloss	drink ~ water
+ὑδρωπικός	hudrōpikos	gloss	had dropsy
+ὑετός	huetos	gloss	rain
+ὑμέτερος	humeteros	gloss	your
+ὑμνέω	humneō	gloss	sung a hymn
+ὑπάγω	hupagō	gloss	go
+ὑπάντησις	hupantēsis	gloss	meet
+ὑπάρχω	huparchō	gloss	possessions
 ὑπέρ	huper	gloss	for
+ὑπέρακμος	huperakmos	gloss	passions ~ strong
+ὑπέρογκος	huperogkos	gloss	boastful
+ὑπέχω	hupechō	gloss	undergoing
+ὑπήκοος	hupēkoos	gloss	obedient
+ὑπακοή	hupakoē	gloss	obedience
+ὑπακούω	hupakouō	gloss	obey
+ὑπαντάω	hupantaō	gloss	met
+ὑπείκω	hupeikō	gloss	submit
+ὑπεναντίος	hupenantios	gloss	hostile
+ὑπεράνω	huperanō	gloss	far above
+ὑπερέκεινα	huperekeina	gloss	beyond
+ὑπερέχω	huperechō	gloss	governing
+ὑπερήφανος	huperēphanos	gloss	proud
+ὑπεραίρομαι	huperairomai	gloss	being too elated
+ὑπεραυξάνω	huperauxanō	gloss	flourishing
+ὑπερβάλλω	huperballō	gloss	surpasses
+ὑπερβαλλόντως	huperballontōs	gloss	countless
+ὑπερβολή	huperbolē	gloss	extraordinary
+ὑπερεκπερισσοῦ	huperekperissou	gloss	far more abundantly
+ὑπερεκτείνω	huperekteinō	gloss	overextending
+ὑπερεκχύννομαι	huperekchunnomai	gloss	running over
+ὑπερεντυγχάνω	huperentugchanō	gloss	intercedes for
+ὑπερηφανία	huperēphania	gloss	pride
+ὑπερλίαν	huperlian	gloss	most eminent
+ὑπερνικάω	hupernikaō	gloss	more than conquerors
+ὑπεροράω	huperoraō	gloss	overlooked
+ὑπεροχή	huperochē	gloss	superiority
+ὑπερπερισσεύω	huperperisseuō	gloss	abounded all the more
+ὑπερπερισσῶς	huperperissōs	gloss	beyond measure
+ὑπερπλεονάζω	huperpleonazō	gloss	overflowed
+ὑπερυψόω	huperupsoō	gloss	highly exalted
+ὑπερφρονέω	huperphroneō	gloss	think ~ morehighly
+ὑπερῷον	huperōon	gloss	upper room
+ὑπηρέτης	hupēretēs	gloss	officers
+ὑπηρετέω	hupēreteō	gloss	served
+ὑποβάλλω	hupoballō	gloss	secretly instigated
+ὑπογραμμός	hupogrammos	gloss	example
+ὑποδέομαι	hupodeomai	gloss	wear
+ὑποδέχομαι	hupodechomai	gloss	welcomed
+ὑποδείκνυμι	hupodeiknumi	gloss	show
+ὑποζύγιον	hupozugion	gloss	donkey
+ὑποζώννυμι	hupozōnnumi	gloss	undergird
 ὑποκάτω	hupokatō	gloss	under
+ὑποκρίνομαι	hupokrinomai	gloss	pretended
+ὑποκριτής	hupokritēs	gloss	hypocrites
+ὑπολήνιον	hupolēnion	gloss	pit for the winepress
+ὑπολαμβάνω	hupolambanō	gloss	suppose
+ὑπολείπω	hupoleipō	gloss	left
+ὑπολιμπάνω	hupolimpanō	gloss	leaving
+ὑπομένω	hupomenō	gloss	endures
+ὑπομιμνῄσκω	hupomimnēskō	gloss	remind
+ὑπομονή	hupomonē	gloss	endurance
+ὑπονοέω	huponoeō	gloss	suppose
+ὑποπλέω	hupopleō	gloss	sailed under the lee of
+ὑποπνέω	hupopneō	gloss	blow
+ὑποπόδιον	hupopodion	gloss	footstool
+ὑποστέλλω	hupostellō	gloss	shrink
+ὑποστολή	hupostolē	gloss	shrink back
+ὑποστρέφω	hupostrephō	gloss	returned
+ὑποστρωννύω	hupostrōnnuō	gloss	spread
+ὑποτάσσω	hupotassō	gloss	subjected
+ὑποτίθημι	hupotithēmi	gloss	risked
+ὑποταγή	hupotagē	gloss	submission
+ὑποτρέχω	hupotrechō	gloss	running under the lee of
+ὑποτύπωσις	hupotupōsis	gloss	example
+ὑποφέρω	hupopherō	gloss	endure
+ὑποχωρέω	hupochōreō	gloss	withdrew
+ὑπωπιάζω	hupōpiazō	gloss	wear ~ out
 ὑπό	hupo	gloss	by
+ὑπόδειγμα	hupodeigma	gloss	example
 ὑπόδημα	hupodēma	gloss	sandals
+ὑπόδικος	hupodikos	gloss	accountable
+ὑπόκρισις	hupokrisis	gloss	hypocrisy
+ὑπόλειμμα	hupoleimma	gloss	remnant
+ὑπόμνησις	hupomnēsis	gloss	reminder
+ὑπόνοια	huponoia	gloss	suspicions
+ὑπόστασις	hupostasis	gloss	confidence
+ὑστέρημα	husterēma	gloss	need
+ὑστέρησις	husterēsis	gloss	poverty
+ὑστερέω	hustereō	gloss	lack
+ὑφαντός	huphantos	gloss	woven
+ὑψηλοφρονέω	hupsēlophroneō	gloss	haughty
+ὑψηλός	hupsēlos	gloss	high
+ὑψόω	hupsoō	gloss	exalted
+ὕαλος	hualos	gloss	glass
+ὕβρις	hubris	gloss	disaster
 ὕδωρ	hudōr	gloss	water
+ὕλη	hulē	gloss	forest
+ὕμνος	humnos	gloss	hymns
+ὕπανδρος	hupandros	gloss	married
+ὕπαρξις	huparxis	gloss	goods
+ὕπνος	hupnos	gloss	sleep
+ὕσσωπος	hussōpos	gloss	hyssop
+ὕστερον	husteron	gloss	later
+ὕστερος	husteros	gloss	later
+ὕψιστος	hupsistos	gloss	most high
+ὕψος	hupsos	gloss	on high
+ὕψωμα	hupsōma	gloss	height
+ὗς	hus	gloss	sow
+Ὑμέναιος	humenaios	gloss	Hymenaeus
+ὠδίν	ōdin	gloss	birth pangs
+ὠδίνω	ōdinō	gloss	in labor
+ὠνέομαι	ōneomai	gloss	bought
+ὠρύομαι	ōruomai	gloss	roaring
+ὠτάριον	ōtarion	gloss	ear
+ὠτίον	ōtion	gloss	ear
+ὠφέλεια	ōpheleia	gloss	value
+ὠφέλιμος	ōphelimos	gloss	profitable
+ὠφελέω	ōpheleō	gloss	profit
+ὡραῖος	hōraios	gloss	beautiful
 ὡς	hōs	gloss	as
+ὡσαννά	hōsanna	gloss	hosanna
+ὡσαύτως	hōsautōs	gloss	likewise
+ὡσεί	hōsei	gloss	about
+ὡσπερεί	hōsperei	gloss	as
 ὥρα	hōra	gloss	hour
+ὥσπερ	hōsper	gloss	as
+ὥστε	hōste	gloss	so that
+ὦ	ō	gloss	o
+ὦμος	ōmos	gloss	shoulders
+ὧδε	hōde	gloss	here
+Ὡσηέ	hōsēe	gloss	Hosea
+Ὦ	ō	gloss	Omega
+ᾄδω	adō	gloss	singing
+ᾅδης	hadēs	gloss	hades
+ᾠδή	ōdē	gloss	song
+ᾠόν	ōon	gloss	egg
+ῥάβδος	rhabdos	gloss	staff
+ῥάκος	rhakos	gloss	cloth
+ῥάπισμα	rhapisma	gloss	slaps
+ῥέω	rheō	gloss	said
+ῥήγνυμι	rhēgnumi	gloss	burst
+ῥήτωρ	rhētōr	gloss	attorney
+ῥίζα	rhiza	gloss	root
+ῥίπτω	rhiptō	gloss	helpless
 ῥαββί	rhabbi	gloss	rabbi
+ῥαβδίζω	rhabdizō	gloss	beaten with rods
+ῥαβδοῦχος	rhabdouchos	gloss	police
+ῥακά	rhaka	gloss	raca
+ῥαντίζω	rhantizō	gloss	sprinkled
+ῥαντισμός	rhantismos	gloss	sprinkled
+ῥαπίζω	rhapizō	gloss	slaps
+ῥαφίς	rhaphis	gloss	needle
+ῥεδή	rhedē	gloss	chariots
+ῥητῶς	rhētōs	gloss	expressly
+ῥιζόομαι	rhizoomai	gloss	rooted
+ῥιπή	rhipē	gloss	twinkling
+ῥιπίζομαι	rhipizomai	gloss	tossed
+ῥοιζηδόν	rhoizēdon	gloss	with a roar
+ῥομφαία	rhomphaia	gloss	sword
+ῥυπαρία	rhuparia	gloss	filthiness
+ῥυπαρεύω	rhupareuō	gloss	let be filthy
+ῥυπαρός	rhuparos	gloss	filthy
+ῥυτίς	rhutis	gloss	wrinkle
+ῥύμη	rhumē	gloss	street
+ῥύομαι	rhuomai	gloss	rescued
+ῥύπος	rhupos	gloss	dirt
+ῥύσις	rhusis	gloss	flow
+ῥώννυμαι	rhōnnumai	gloss	farewell
+ῥᾳδιουργία	rhadiourgia	gloss	trickery
+ῥᾳδιούργημα	rhadiourgēma	gloss	crime
+ῥῆγμα	rhēgma	gloss	ruin
+ῥῆμα	rhēma	gloss	words
+Ῥήγιον	rhēgion	gloss	Rhegium
+Ῥαάβ	rhaab	gloss	Rahab
+Ῥαγαύ	rhagau	gloss	Reu
+Ῥαιφάν	rhaiphan	gloss	Rephan
+Ῥαμά	rhama	gloss	Ramah
+Ῥαχάβ	rhachab	gloss	Rahab
+Ῥαχήλ	rhachēl	gloss	Rachel
+Ῥεβέκκα	rhebekka	gloss	Rebecca
+Ῥησά	rhēsa	gloss	Rhesa
+Ῥοβοάμ	rhoboam	gloss	Rehoboam
+Ῥουβήν	rhoubēn	gloss	Reuben
+Ῥούθ	rhouth	gloss	Ruth
+Ῥοῦφος	rhouphos	gloss	Rufus
+Ῥωμαϊστί	rhōmaisti	gloss	latin
+Ῥωμαῖος	rhōmaios	gloss	roman
+Ῥόδη	rhodē	gloss	Rhoda
+Ῥόδος	rhodos	gloss	Rhodes
+Ῥώμη	rhōmē	gloss	Rome

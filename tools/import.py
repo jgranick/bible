@@ -108,12 +108,12 @@ def import_hebrew(raw, selection):
     fallback = collections.defaultdict(collections.Counter)
     translits = collections.defaultdict(collections.Counter)   # form identical to lemma
     loose = collections.defaultdict(collections.Counter)       # any inflected form
-    lemmas = {}
+    lemmas = collections.defaultdict(collections.Counter)
     used = set()
     for r in rows(raw / "hbo" / "macula-hebrew.tsv"):
         book, ch, vs, word = parse_ref(r["ref"])
         key = "H" + r["strongnumberx"]
-        lemmas.setdefault(key, r["stronglemma"] or r["lemma"])
+        lemmas[key][r["stronglemma"]] += 1
         if r["english"]:
             glosses[key][r["english"]] += 1
         elif r["gloss"]:
@@ -134,17 +134,25 @@ def import_hebrew(raw, selection):
         chapters[book, ch].append([
             f"{book.lower()}.{ch}.{vs}.{word}.{xid[12]}{implied}", r["text"],
             after_code(r["after"]) if not implied else "+",
-            lemmas[key], key, r["lang"] + r["morph"], r["greek"],
+            r["stronglemma"], key, r["lang"] + r["morph"], r["greek"],
             "G" + r["greekstrong"].zfill(4) if r["greekstrong"] else "",
         ])
     for (book, ch), lines in chapters.items():
         write_tsv(ROOT / "text" / "hbo" / book_dir(book) / f"{ch:03d}.tsv",
                   ["id", "text", "after", "lemma", "strong", "morph", "lxx", "lxx_strong"],
                   lines)
-    seeds = {k: [k, lemmas[k], most_common(translits[k]) or most_common(loose[k]), "gloss",
+    seeds = {k: [k, headword(lemmas[k]), most_common(translits[k]) or most_common(loose[k]), "gloss",
                  most_common(glosses[k]) or most_common(fallback[k])] for k in used}
     update_lexicon("hbo", ["strong", "lemma", "translit", "render", "gloss"], seeds)
     return len(chapters)
+
+
+def headword(counter):
+    """The source spells some lemmas several ways under one Strong's number (unpointed
+    variants, compounds). Tokens keep the source spelling; the lexicon line takes the
+    most common spelling that has vowel points."""
+    pointed = [(n, w) for w, n in counter.items() if any(0x05B0 <= ord(c) <= 0x05BC for c in w)]
+    return max(pointed)[1] if pointed else most_common(counter)
 
 
 def update_lexicon(lang, header, seeds):
