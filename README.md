@@ -122,9 +122,10 @@ Python 3 standard library only. Raw sources and their licenses are in
 
 ## Known limits
 
-- Verb glosses in Genesis 1 and John 1 have been reduced to bare forms ("create",
-  "say", "be"). Verbs imported later arrive as inflected seeds ("created") and need the
-  same pass.
+- Verb glosses have been reduced to bare forms ("create", "say", "be") by a mechanical
+  pass over the first word of each gloss. Inflection deeper inside a multi-word gloss
+  ("previously committed") is untouched, and the source's own glitches remain
+  ("cause ~ tobe born again").
 - Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
   rendered.
 - The Hebrew source marks about 830 word boundaries as joined, with no space between
