@@ -74,20 +74,25 @@ separates homographs). Glosses and transliterations are seeds, taken from the mo
 common gloss in the source data; they are yours to change. Re-running the importer
 adds lines for new lemmas and never touches existing ones.
 
-#### Prepositions that change with case
+#### Glosses that depend on form
 
-Some Greek prepositions mean different things depending on the case of the noun that
-follows. For those, `lexicon/grc.case.tsv` gives one gloss per preposition and case:
+Some words take a different English word depending on a grammatical form that is in the
+text. `lexicon/grc.byform.tsv` has one line per form:
 
 ```
-lemma  case  gloss
-κατά   A     down-along
-κατά   G     down-on
+lemma  case  number  gender  gloss
+κατά   A                     down-along
+κατά   G                     down-on
+ἐγώ    N     S               I
+ἐγώ          P               us
 ```
 
-The build takes the case from the first case-bearing word among the next four in the
-verse. That is a heuristic, not a parse; where it finds none, or finds a case with no
-line here, the plain lexicon gloss is used.
+A blank field matches anything, and the most specific matching line wins. Where no line
+matches, the plain lexicon gloss is used.
+
+- For a pronoun the form is its own case, number and gender.
+- For a preposition the case is the one it governs. The build takes that from the first
+  case-bearing word among the next four in the verse. That is a heuristic, not a parse.
 
 ### Forms
 

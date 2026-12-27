@@ -111,13 +111,30 @@ def form_tags(lang, morph, forms, view="full"):
     return "".join("." + t for t in tags if t)
 
 
-def load_case_glosses(lang):
-    """Glosses for a preposition that depend on the case it governs:
-    lexicon/<lang>.case.tsv, one line per (lemma, case)."""
-    path = ROOT / "lexicon" / f"{lang}.case.tsv"
-    if not path.exists():
-        return {}
-    return {(r["lemma"], r["case"]): r["gloss"] for r in read_tsv(path)}
+FEATURES = re.compile(r"-\d?([NGDAV])([SP])([MFN])?(-\w+)?$")
+
+
+def load_form_glosses(lang):
+    """Glosses that depend on a grammatical form present in the text:
+    lexicon/<lang>.byform.tsv, one line per (lemma, case, number, gender). A blank field
+    matches anything. For a preposition the case is the one it governs."""
+    path = ROOT / "lexicon" / f"{lang}.byform.tsv"
+    table = collections.defaultdict(list)
+    if path.exists():
+        for r in read_tsv(path):
+            table[r["lemma"]].append((r["case"], r["number"], r["gender"], r["gloss"]))
+    return table
+
+
+def form_gloss(lines, case, number, gender):
+    """The most specific line that matches, or None."""
+    best, score = None, -1
+    for c, n, g, gloss in lines:
+        if (not c or c == case) and (not n or n == number) and (not g or g == gender):
+            specific = bool(c) + bool(n) + bool(g)
+            if specific > score:
+                best, score = gloss, specific
+    return best
 
 
 def governed_case(tokens, i):
@@ -128,7 +145,7 @@ def governed_case(tokens, i):
     for nxt in tokens[i + 1:i + 5]:
         if nxt["id"].split(".")[:3] != verse:
             break
-        m = re.search(r"-\d?([NGDAV])[SP][MFN]?(-\w+)?$", nxt["morph"])
+        m = FEATURES.search(nxt["morph"])
         if m:
             return m.group(1)
     return None
@@ -146,13 +163,19 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
     return (entry["translit"] if entry["render"] == "keep" else entry["gloss"]) + tags
 
 
-def glossed(tokens, lang, lexicon, overrides, forms, view, cases):
-    """Yield (token, gloss) for a chapter, resolving case-dependent prepositions."""
+def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
+    """Yield (token, gloss) for a chapter, resolving glosses that depend on form."""
     for i, t in enumerate(tokens):
-        cg = None
-        if cases and t["morph"] == "PREP":
-            cg = cases.get((lex_key(lang, t), governed_case(tokens, i)))
-        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, cg)
+        fg = None
+        lines = byform.get(lex_key(lang, t)) if byform else None
+        if lines:
+            if t["morph"] == "PREP":
+                fg = form_gloss(lines, governed_case(tokens, i), None, None)
+            else:
+                m = FEATURES.search(t["morph"])
+                if m:
+                    fg = form_gloss(lines, m.group(1), m.group(2), m.group(3))
+        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg)
 
 
 def literal_verses(lang, path, lexicon, view="full"):
@@ -160,7 +183,7 @@ def literal_verses(lang, path, lexicon, view="full"):
     forms = load_forms(lang)
     verses = collections.OrderedDict()
     tokens = list(read_tsv(path))
-    pairs = glossed(tokens, lang, lexicon, overrides, forms, view, load_case_glosses(lang))
+    pairs = glossed(tokens, lang, lexicon, overrides, forms, view, load_form_glosses(lang))
     for (t, gloss), nxt in zip(pairs, tokens[1:] + [None]):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
@@ -203,7 +226,7 @@ def show(verse):
         print(f"{'id':<16}{'morph':<12}{'gloss':<26}{'lemma':<14}text")
         tokens = list(read_tsv(path))
         for t, gloss in glossed(tokens, lang, lexicon, overrides, forms, "full",
-                                load_case_glosses(lang)):
+                                load_form_glosses(lang)):
             if t["id"].startswith(verse + "."):
                 mark = "*" if t["id"] in overrides else ""
                 print(f"{t['id']:<16}{t['morph']:<12}{gloss + mark:<26}"

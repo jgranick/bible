@@ -60,7 +60,7 @@ Adverbs moved to make room: κάτω "downward", ὑποκάτω "underneath", �
 *kata* means "in line with" before an accusative and "against" before a genitive. These
 are opposite relations, and no single English phrase covered both: "in-line-with"
 reversed the genitive uses, and "down-along" did not fit them. Greek marks the difference
-in every instance by the case, so the unit glossed is the preposition with its case. The
+in every instance by the case, so the unit glossed is the preposition with its case (lines in `lexicon/grc.byform.tsv`). The
 choice is made by a form in the text, not by reading the verse.
 
 | Form | Uses | Gloss |

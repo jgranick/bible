@@ -11,7 +11,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
 | `patches/` | One line per correction to a source edition, with the reason. The only way to change what is in `text/`. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
-| `lexicon/<lang>.case.tsv` | One line per preposition and governed case, where the sense changes with case. |
+| `lexicon/<lang>.byform.tsv` | One line per word and grammatical form (case, number, gender), where English needs a different word for the form. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
@@ -32,8 +32,12 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   in a translation.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
+- **Ambiguity stays ambiguous.** Where the original leaves something open (what a phrase
+  attaches to, whom a pronoun refers to, middle or passive where the forms are the same),
+  the rendering leaves it open. Use a source's analysis only for what the grammar itself
+  settles; anything else it supplies is interpretation and is labelled as such.
 - **One form, one gloss.** A gloss may depend on a grammatical form that is in the text
-  (a preposition and the case it governs, in `lexicon/grc.case.tsv`), never on a reading
+  (a preposition and the case it governs, a pronoun's number and case; in `lexicon/grc.byform.tsv`), never on a reading
   of the verse.
 - **One gloss per word, chosen for generality.** A gloss is the word general enough that
   every use of the original word is a kind of it ("visit" for a verb used of both blessing
