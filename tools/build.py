@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from versification import Map  # noqa: E402
+import english  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 JOINERS = {"+", "\u05be"}          # joined morpheme, maqqef
@@ -24,6 +25,7 @@ DROP = {"\u05c3", "\u05c0", "\u05e4", "\u05e1",  # sof pasuq, paseq, paragraph m
 # semicolon, and the raised dot is a semicolon or colon. (Punctuation is the modern
 # editors'; the manuscripts have almost none.)
 PUNCT = {"\u037e": "?", ";": "?", "\u00b7": ";", "\u0387": ";"}
+HIDDEN = "*"                       # gloss of a word the plain view leaves out
 
 
 def read_tsv(path):
@@ -63,9 +65,9 @@ NOMINALS = set("N A P D R S K C F I X Q".split())   # Robinson classes that infl
 def form_tags(lang, morph, forms, view="full"):
     """Grammatical form as tags, per forms/<lang>.tsv. Unknown codes print as ?x.
 
-    full   verb form plus person/gender/number; case and plural/dual on nominals
+    full   verb form plus person/gender/number; case, plural/dual and degree on nominals
     forms  verb form only
-    plain  no tags
+    plain  no tags (the gloss itself is inflected instead; see inflect)
     """
     if view == "plain":
         return ""
@@ -109,14 +111,64 @@ def form_tags(lang, morph, forms, view="full"):
                 else:                                 # participle: case, number, gender
                     tags.append(forms.get(("case", last[0]), ""))
                     tags.append(forms.get(("number", last[1:2]), ""))
-        elif agree and parts[0] in NOMINALS and len(parts) >= 2:
-            m = re.search(r"([NGDAV])([SP])[MFN]?$", parts[-1])
+        elif agree and parts[0] in NOMINALS | {"ADV"} and len(parts) >= 2:
+            m = FEATURES.search(morph)
             tags = [forms.get(("case", m.group(1)), ""),
                     forms.get(("number", m.group(2)), "")] if m else []
+            tags.append(forms.get(("degree", degree_of(morph)), ""))
     return "".join("." + t for t in tags if t)
 
 
 FEATURES = re.compile(r"-\d?([NGDAV])([SP])([MFN])?(-\w+)?$")
+SUBJECT = {"1S": "I-", "2S": "you-", "1P": "we-", "2P": "you-all-", "3P": "they-"}
+
+
+def degree_of(morph):
+    """C (comparative) or S (superlative) on a Greek adjective or adverb, else ''."""
+    parts = morph.split("-")
+    return parts[-1] if len(parts) > 1 and parts[0] in ("A", "ADV") and parts[-1] in ("C", "S") else ""
+
+
+def inflect(lang, morph, gloss):
+    """The plain view: say in English what the form says, where that is mechanical.
+
+    noun        plural where the form is plural
+    adjective   comparative or superlative, where forms/eng.tsv gives one; plural only
+                for a gloss that file lists as a noun ("Jew", "sinner")
+    verb        the subject its ending names (I-, you-, we-, you-all-, they-; the third
+                person singular is left bare); be- and a past participle where the form
+                can only be passive; -ing for a participle
+    Never a tense. Where middle and passive are one form the gloss stays bare, and so
+    does a passive form the source calls deponent (passive in form, active in sense)."""
+    if lang != "grc" or not gloss or gloss.startswith("?"):
+        return gloss
+    parts = morph.split("-")
+    cls = parts[0]
+    if cls == "N":
+        m = FEATURES.search(morph)
+        return english.plural(gloss) if m and m.group(2) == "P" else gloss
+    if cls == "A" or cls == "ADV":
+        d = degree_of(morph)
+        if d:
+            return english.degree(gloss, "cmp" if d == "C" else "sup")
+        m = FEATURES.search(morph)
+        if m and m.group(2) == "P" and ("plural", gloss) in english.TABLE:
+            return english.plural(gloss)
+        return gloss
+    if cls == "V" and len(parts) >= 2:
+        tvm = parts[1].lstrip("2")
+        tense, voice, mood = tvm[0], tvm[1], tvm[2]
+        passive = voice == "P" and tense not in "PIRL"
+        ambiguous = voice in "MP" and tense in "PIRL"
+        if mood == "P":
+            if passive:
+                return english.participle(gloss)
+            return gloss if ambiguous else english.ing(gloss)
+        if passive:
+            gloss = "be-" + english.participle(gloss)
+        if len(parts) > 2 and parts[2][:1].isdigit():
+            gloss = SUBJECT.get(parts[2][:2], "") + gloss
+    return gloss
 
 
 def load_form_glosses(lang):
@@ -165,7 +217,10 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
     entry = lexicon.get(lex_key(lang, token))
     if entry is None:
         return f"?{token['lemma']}?" + tags
-    return (entry["translit"] if entry["render"] == "keep" else entry["gloss"]) + tags
+    gloss = entry["translit"] if entry["render"] == "keep" else entry["gloss"]
+    if view == "plain":
+        gloss = inflect(lang, token["morph"], gloss)
+    return gloss + tags
 
 
 def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
@@ -192,8 +247,14 @@ def literal_verses(lang, path, lexicon, view="full"):
     for (t, gloss), nxt in zip(pairs, tokens[1:] + [None]):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
-        out.append(gloss)
         after = t["after"]
+        if view == "plain" and gloss == HIDDEN:
+            # A word with no English of its own (the particle ἄν). The full view shows it.
+            punct = "".join(PUNCT.get(c, c) for c in after if c not in DROP)
+            if punct and out and out[-1].endswith(" "):
+                out[-1] = out[-1][:-1] + punct + " "
+            continue
+        out.append(gloss)
         # The source marks about 830 word boundaries as joined (no space, no maqqef).
         # The data keeps that as given; here a new word still starts after a space.
         new_word = nxt is not None and t["id"].split(".")[:4] != nxt["id"].split(".")[:4]

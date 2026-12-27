@@ -24,3 +24,5 @@ case	G	gen	genitive: of, from
 case	D	dat	dative: to, for, in, by
 case	A	acc	accusative: the object, or motion toward
 case	V	voc	vocative: address
+degree	C	cmp	comparative: more
+degree	S	sup	superlative: most
