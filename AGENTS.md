@@ -9,6 +9,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | Path | Rule |
 |---|---|
 | `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
+| `patches/` | One line per correction to a source edition, with the reason. The only way to change what is in `text/`. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `lexicon/<lang>.case.tsv` | One line per preposition and governed case, where the sense changes with case. |
 | `forms/` | One line per grammatical form: the tag it prints as. |

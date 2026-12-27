@@ -11,7 +11,8 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 
 | Layer | Path | One line is | Edited by |
 |---|---|---|---|
-| Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme | the importer only |
+| Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme, as the source gives it plus patches | the importer only |
+| Patches | `patches/<lang>.tsv` | one correction to the source edition | you |
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
@@ -44,6 +45,21 @@ jhn.1.1.5   λόγος   ,      λόγος   G3056   N-NSM
   joined to it, otherwise the punctuation.
 - Hebrew rows also carry `lxx` and `lxx_strong`: the Septuagint word that translates
   this Hebrew word, with its Greek Strong's number.
+
+### Patches
+
+Corrections to the source editions are a layer, not an overwrite, so every departure
+from the published data is visible and has a reason.
+
+```
+where                      set                        note
+lemma=ἑαυτοῦ strong=G0848  lemma=αὐτός strong=G0846   plain "them" filed under the reflexive
+```
+
+`where` selects tokens by column values (one token with `id=...`, or every token with
+the given values); `set` gives the corrected values. The importer applies them, so
+`text/` holds the patched result. `tools/check.py` confirms that source plus patches
+equals `text/`, and fails on a patch that no longer matches anything.
 
 ### Lexicon
 

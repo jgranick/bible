@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from books import BOOKS, BY_NAME, NUM, book_dir, lang_of  # noqa: E402
+from patches import Patches  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 csv.field_size_limit(10**9)
@@ -81,9 +82,13 @@ def import_greek(raw, selection):
     chapters = collections.defaultdict(list)
     glosses = collections.defaultdict(collections.Counter)
     used = set()
+    patches = Patches("grc")
     for r in rows(raw / "grc" / "macula-greek-SBLGNT.tsv"):
         book, ch, vs, word = parse_ref(r["ref"])
-        lemma = r["lemma"]
+        tok = patches.apply({
+            "id": f"{book.lower()}.{ch}.{vs}.{word}", "text": r["text"],
+            "lemma": r["lemma"], "strong": "G" + r["strong"].zfill(4), "morph": r["morph"]})
+        lemma = tok["lemma"]
         # The source encodes accents two ways (one passage uses the older code points).
         # Tokens keep the source spelling; the lexicon is keyed by the normalized form.
         key = unicodedata.normalize("NFC", lemma)
@@ -94,8 +99,8 @@ def import_greek(raw, selection):
             continue
         used.add(key)
         chapters[book, ch].append([
-            f"{book.lower()}.{ch}.{vs}.{word}", r["text"], after_code(r["after"]),
-            lemma, "G" + r["strong"].zfill(4), r["morph"],
+            tok["id"], tok["text"], after_code(r["after"]),
+            tok["lemma"], tok["strong"], tok["morph"],
         ])
     for (book, ch), lines in chapters.items():
         write_tsv(ROOT / "text" / "grc" / book_dir(book) / f"{ch:03d}.tsv",
