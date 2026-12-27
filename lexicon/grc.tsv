@@ -731,7 +731,7 @@ lemma	translit	render	gloss
 διάδημα	diadēma	gloss	diadems
 διάδοχος	diadochos	gloss	succeeded
 διάκονος	diakonos	gloss	servant
-διάκρισις	diakrisis	gloss	purpose of quarreling
+διάκρισις	diakrisis	gloss	discerning
 διάλεκτος	dialektos	gloss	language
 διάνοια	dianoia	gloss	intellect
 διάστημα	diastēma	gloss	interval
@@ -761,7 +761,7 @@ lemma	translit	render	gloss
 διακονέω	diakoneō	gloss	serve
 διακονία	diakonia	gloss	ministry
 διακούω	diakouō	gloss	give ~ ahearing
-διακρίνω	diakrinō	gloss	doubt
+διακρίνω	diakrinō	gloss	discern
 διακωλύω	diakōluō	gloss	prevent
 διακόσιοι	diakosioi	gloss	two hundred
 διαλέγομαι	dialegomai	gloss	converse
@@ -1078,8 +1078,8 @@ lemma	translit	render	gloss
 θάρσος	tharsos	gloss	courage
 θέατρον	theatron	gloss	theater
 θέλημα	thelēma	gloss	will
-θέλησις	thelēsis	gloss	will
-θέλω	thelō	gloss	want
+θέλησις	thelēsis	gloss	act-of-will
+θέλω	thelō	gloss	will
 θέρμη	thermē	gloss	heat
 θέρος	theros	gloss	summer
 θήκη	thēkē	gloss	sheath
@@ -1742,9 +1742,9 @@ lemma	translit	render	gloss
 μαθήτρια	mathētria	gloss	disciple
 μαθητής	mathētēs	gloss	disciples
 μαθητεύω	mathēteuō	gloss	train
-μακάριος	makarios	gloss	blessed
-μακαρίζω	makarizō	gloss	call ~ blessed
-μακαρισμός	makarismos	gloss	blessing
+μακάριος	makarios	gloss	fortunate
+μακαρίζω	makarizō	gloss	call-fortunate
+μακαρισμός	makarismos	gloss	fortunateness
 μακράν	makran	gloss	far
 μακροθυμέω	makrothumeō	gloss	be long-tempered
 μακροθυμία	makrothumia	gloss	long-temper
@@ -2219,7 +2219,7 @@ lemma	translit	render	gloss
 παροργίζω	parorgizō	gloss	provoke to anger
 παροργισμός	parorgismos	gloss	provocation to anger
 παροτρύνω	parotrunō	gloss	incite
-παρουσία	parousia	gloss	coming
+παρουσία	parousia	gloss	presence
 παροψίς	paropsis	gloss	dish
 παρρησία	parrēsia	gloss	openness
 παρρησιάζομαι	parrēsiazomai	gloss	speak boldly
@@ -5362,7 +5362,7 @@ lemma	translit	render	gloss
 ὑπόλειμμα	hupoleimma	gloss	remnant
 ὑπόμνησις	hupomnēsis	gloss	reminder
 ὑπόνοια	huponoia	gloss	suspicions
-ὑπόστασις	hupostasis	gloss	confidence
+ὑπόστασις	hupostasis	gloss	substance
 ὑστέρημα	husterēma	gloss	shortfall
 ὑστέρησις	husterēsis	gloss	poverty
 ὑστερέω	hustereō	gloss	lack
