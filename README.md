@@ -15,7 +15,7 @@ Currently imported: Genesis 1 (Hebrew) and John 1 (Greek) as a prototype.
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
 | Renderings | `renderings/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
-| Literal | `build/literal/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
+| Literal | `build/<view>/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
 
 `lang` is `grc` (Greek) or `hbo` (Hebrew). Book directories are numbered, e.g. `43-jhn`.
 
@@ -60,6 +60,15 @@ form of the original word, as tagged here: `said.NARR.3ms`, `be.JUSS.3ms`,
 nouns, adjectives and pronouns get a tag only when plural or dual. A blank tag prints
 nothing. Choosing "creates" or "created" belongs in a rendering.
 
+The build writes three views of the literal layer, from most to least detail. Nothing
+is lost by hiding: every view is regenerated from the same data.
+
+```
+full     and-say.NARR.3ms God.pl be.JUSS.3ms light and-be.NARR.3ms-light
+forms    and-say.NARR God be.JUSS light and-be.NARR-light
+plain    and-say God be light and-be-light
+```
+
 ### Overrides
 
 Same header for every file: `id`, `gloss`, `note`. Use the note for the reason or an
@@ -75,7 +84,7 @@ unchanged first, so every later blame line is your own change.
 
 ```
 tools/import.py GEN.1 JHN.1     # import chapters (or a book: ROM; or --all)
-tools/build.py                  # write build/literal/
+tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show jhn.1.1     # every layer for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent

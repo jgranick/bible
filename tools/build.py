@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fold the layers together.
 
-    tools/build.py                 # write build/literal/... for every imported chapter
+    tools/build.py                 # write build/{full,forms,plain}/... for every imported chapter
     tools/build.py show jhn.1.1    # print every layer for one verse
     tools/build.py where G0026     # every token whose lexicon key or LXX equivalent matches
 
@@ -45,8 +45,19 @@ def load_forms(lang):
     return {(r["slot"], r["code"]): r["tag"] for r in read_tsv(ROOT / "forms" / f"{lang}.tsv")}
 
 
-def form_tags(lang, morph, forms):
-    """Grammatical form as tags, per forms/<lang>.tsv. Unknown codes print as ?x."""
+VIEWS = ("full", "forms", "plain")
+
+
+def form_tags(lang, morph, forms, view="full"):
+    """Grammatical form as tags, per forms/<lang>.tsv. Unknown codes print as ?x.
+
+    full   verb form plus person/gender/number, and plural/dual on nominals
+    forms  verb form only
+    plain  no tags
+    """
+    if view == "plain":
+        return ""
+    agree = view == "full"
     def tag(slot, code):
         return forms.get((slot, code), "?" + code)
 
@@ -56,11 +67,13 @@ def form_tags(lang, morph, forms):
         if morph.startswith("V") and len(morph) >= 3:
             tags = [tag("stem", morph[1]), tag("type", morph[2])]
             rest = morph[3:]
-            if morph[2] in "rs":                      # participle: gender, number, state
+            if not agree:
+                pass
+            elif morph[2] in "rs":                    # participle: gender, number, state
                 tags.append(forms.get(("number", rest[1:2]), ""))
             elif rest[:1].isdigit():
                 tags.append(rest[:3])
-        elif morph[:1] in "NA" and len(morph) >= 4:
+        elif agree and morph[:1] in "NA" and len(morph) >= 4:
             tags = [forms.get(("number", morph[3]), "")]
     else:
         # Robinson codes: V-<tense><voice><mood>[-<person><number> | -<case><number><gender>]
@@ -68,20 +81,20 @@ def form_tags(lang, morph, forms):
         if parts[0] == "V" and len(parts) >= 2:
             tvm = parts[1].lstrip("2")
             tags = [tag("tense", tvm[0]), tag("mood", tvm[2]), tag("voice", tvm[1])]
-            if len(parts) > 2:
+            if agree and len(parts) > 2:
                 last = parts[2]
                 if last[0].isdigit():
                     tags.append(last.lower())
                 else:
                     tags.append(forms.get(("number", last[1:2]), ""))
-        elif parts[0] in ("N", "A", "P") and len(parts) >= 2:
+        elif agree and parts[0] in ("N", "A", "P") and len(parts) >= 2:
             last = parts[-1].lstrip("123")
             tags = [forms.get(("number", last[1:2]), "")]
     return "".join("." + t for t in tags if t)
 
 
-def gloss_of(token, lang, lexicon, overrides, forms=None):
-    tags = form_tags(lang, token["morph"], forms) if forms else ""
+def gloss_of(token, lang, lexicon, overrides, forms=None, view="full"):
+    tags = form_tags(lang, token["morph"], forms, view) if forms else ""
     if token["id"] in overrides:
         return overrides[token["id"]] + tags
     entry = lexicon.get(lex_key(lang, token))
@@ -90,14 +103,14 @@ def gloss_of(token, lang, lexicon, overrides, forms=None):
     return (entry["translit"] if entry["render"] == "keep" else entry["gloss"]) + tags
 
 
-def literal_verses(lang, path, lexicon):
+def literal_verses(lang, path, lexicon, view="full"):
     overrides = load_overrides(lang, path)
     forms = load_forms(lang)
     verses = collections.OrderedDict()
     for t in read_tsv(path):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
-        out.append(gloss_of(t, lang, lexicon, overrides, forms))
+        out.append(gloss_of(t, lang, lexicon, overrides, forms, view))
         after = t["after"]
         if after in JOINERS:
             out.append("-")
@@ -111,12 +124,13 @@ def build():
     lexicons = {}
     for lang, path in chapter_files():
         lexicon = lexicons.setdefault(lang, load_lexicon(lang))
-        out = ROOT / "build" / "literal" / path.parent.name / path.name
-        out.parent.mkdir(parents=True, exist_ok=True)
-        with open(out, "w", encoding="utf-8") as f:
-            for verse, text in literal_verses(lang, path, lexicon).items():
-                f.write(f"{verse}\t{text}\n")
-        print(out.relative_to(ROOT))
+        for view in VIEWS:
+            out = ROOT / "build" / view / path.parent.name / path.name
+            out.parent.mkdir(parents=True, exist_ok=True)
+            with open(out, "w", encoding="utf-8") as f:
+                for verse, text in literal_verses(lang, path, lexicon, view).items():
+                    f.write(f"{verse}\t{text}\n")
+            print(out.relative_to(ROOT))
 
 
 def show(verse):
@@ -134,7 +148,9 @@ def show(verse):
                 print(f"{t['id']:<16}{t['morph']:<12}"
                       f"{gloss_of(t, lang, lexicon, overrides, forms) + mark:<26}"
                       f"{t['lemma']:<14}{t['text']}")
-        print(f"\nliteral  {literal_verses(lang, path, lexicon).get(verse, '')}")
+        print()
+        for view in VIEWS:
+            print(f"{view:<8} {literal_verses(lang, path, lexicon, view).get(verse, '')}")
         for rdir in sorted((ROOT / "renderings").glob("*")):
             rpath = rdir / path.parent.name / path.name
             if rpath.exists():
