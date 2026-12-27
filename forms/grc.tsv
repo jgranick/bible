@@ -1,0 +1,21 @@
+slot	code	tag	meaning
+tense	P	PRES	present: ongoing
+tense	I	IMPF	imperfect: ongoing in the past
+tense	A	AOR	aorist: event viewed as a whole
+tense	F	FUT	future
+tense	R	PERF	perfect: completed with lasting result
+tense	L	PLUP	pluperfect
+voice	A		active
+voice	M	mid	middle: subject acts on or for itself
+voice	P	pass	passive
+voice	E	mp	middle or passive
+voice	D	mid	middle (deponent)
+voice	O	pass	passive (deponent)
+voice	N	mp	middle or passive (deponent)
+mood	I		indicative
+mood	S	SUBJ	subjunctive
+mood	O	OPT	optative
+mood	M	IMPV	imperative
+mood	N	INF	infinitive
+mood	P	PTCP	participle
+number	P	pl	plural

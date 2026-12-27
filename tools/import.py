@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Import chapters from the raw sources (see sources.md) into the repository layout.
+
+    tools/import.py GEN.1 JHN.1        # specific chapters
+    tools/import.py JHN                # a whole book
+    tools/import.py --all              # everything
+
+Writes:
+    text/<lang>/<book>/<chapter>.tsv        base tokens (regenerated, never hand-edited)
+    renderings/bsb/<book>/<chapter>.tsv     Berean Standard Bible, one verse per line
+    lexicon/<lang>.tsv                      adds seed lines for new lemmas only;
+                                            existing lines are never touched
+"""
+import argparse
+import collections
+import csv
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from books import BOOKS, BY_NAME, NUM, book_dir, lang_of  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+csv.field_size_limit(10**9)
+
+GREEK_LATIN = {
+    "α": "a", "β": "b", "γ": "g", "δ": "d", "ε": "e", "ζ": "z", "η": "ē", "θ": "th",
+    "ι": "i", "κ": "k", "λ": "l", "μ": "m", "ν": "n", "ξ": "x", "ο": "o", "π": "p",
+    "ρ": "r", "σ": "s", "ς": "s", "τ": "t", "υ": "u", "φ": "ph", "χ": "ch", "ψ": "ps",
+    "ω": "ō",
+}
+
+
+def translit_greek(word):
+    decomposed = unicodedata.normalize("NFD", word.lower())
+    rough = "\u0314" in decomposed
+    out = "".join(GREEK_LATIN.get(c, "") for c in decomposed)
+    if rough:
+        out = "rh" + out[1:] if out.startswith("r") else "h" + out
+    return out
+
+
+def rows(path):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        yield from csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
+
+
+def parse_ref(ref):
+    """'GEN 1:1!1' -> ('GEN', 1, 1, 1)"""
+    m = re.fullmatch(r"(\w+) (\d+):(\d+)!(\d+)", ref)
+    return m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4))
+
+
+def after_code(after):
+    """Source 'after' is '' (joined to next), ' ' (space) or punctuation.
+    We store '+' for joined, blank for a plain space, punctuation as itself."""
+    if after == "":
+        return "+"
+    return after.strip()
+
+
+def most_common(counter):
+    return counter.most_common(1)[0][0] if counter else ""
+
+
+def wanted(selection, book, chapter):
+    return selection is None or book in selection or (book, chapter) in selection
+
+
+def write_tsv(path, header, lines):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write("\t".join(header) + "\n")
+        for line in lines:
+            f.write("\t".join(line) + "\n")
+
+
+def import_greek(raw, selection):
+    chapters = collections.defaultdict(list)
+    glosses = collections.defaultdict(collections.Counter)
+    used = set()
+    for r in rows(raw / "grc" / "macula-greek-SBLGNT.tsv"):
+        book, ch, vs, word = parse_ref(r["ref"])
+        lemma = r["lemma"]
+        seed = r["english"] or re.sub(r"\s*\[.*?\]\s*", " ", r["gloss"]).strip(" -")
+        if seed:
+            glosses[lemma][seed] += 1
+        if not wanted(selection, book, ch):
+            continue
+        used.add(lemma)
+        chapters[book, ch].append([
+            f"{book.lower()}.{ch}.{vs}.{word}", r["text"], after_code(r["after"]),
+            lemma, "G" + r["strong"].zfill(4), r["morph"],
+        ])
+    for (book, ch), lines in chapters.items():
+        write_tsv(ROOT / "text" / "grc" / book_dir(book) / f"{ch:03d}.tsv",
+                  ["id", "text", "after", "lemma", "strong", "morph"], lines)
+    seeds = {l: [l, translit_greek(l), "gloss", most_common(glosses[l])] for l in used}
+    update_lexicon("grc", ["lemma", "translit", "render", "gloss"], seeds)
+    return len(chapters)
+
+
+def import_hebrew(raw, selection):
+    chapters = collections.defaultdict(list)
+    glosses = collections.defaultdict(collections.Counter)
+    fallback = collections.defaultdict(collections.Counter)
+    translits = collections.defaultdict(collections.Counter)   # form identical to lemma
+    loose = collections.defaultdict(collections.Counter)       # any inflected form
+    lemmas = {}
+    used = set()
+    for r in rows(raw / "hbo" / "macula-hebrew.tsv"):
+        book, ch, vs, word = parse_ref(r["ref"])
+        key = "H" + r["strongnumberx"]
+        lemmas.setdefault(key, r["stronglemma"] or r["lemma"])
+        if r["english"]:
+            glosses[key][r["english"]] += 1
+        elif r["gloss"]:
+            fallback[key][r["gloss"]] += 1
+        tr = r["transliteration"].strip("-:– ")
+        if tr:
+            bare = "".join(c for c in unicodedata.normalize("NFD", r["text"])
+                           if not 0x0591 <= ord(c) <= 0x05AF and c != "\u05bd")
+            (translits if bare == unicodedata.normalize("NFD", r["stronglemma"])
+             else loose)[key][tr] += 1
+        if not wanted(selection, book, ch):
+            continue
+        used.add(key)
+        # xml:id is o + 12 digits (last digit = morph within word); a trailing
+        # letter marks an article that is implied by the vowels but not written.
+        xid = r["xml:id"]
+        implied = "h" if len(xid) > 13 else ""
+        chapters[book, ch].append([
+            f"{book.lower()}.{ch}.{vs}.{word}.{xid[12]}{implied}", r["text"],
+            after_code(r["after"]) if not implied else "+",
+            lemmas[key], key, r["morph"], r["greek"],
+            "G" + r["greekstrong"].zfill(4) if r["greekstrong"] else "",
+        ])
+    for (book, ch), lines in chapters.items():
+        write_tsv(ROOT / "text" / "hbo" / book_dir(book) / f"{ch:03d}.tsv",
+                  ["id", "text", "after", "lemma", "strong", "morph", "lxx", "lxx_strong"],
+                  lines)
+    seeds = {k: [k, lemmas[k], most_common(translits[k]) or most_common(loose[k]), "gloss",
+                 most_common(glosses[k]) or most_common(fallback[k])] for k in used}
+    update_lexicon("hbo", ["strong", "lemma", "translit", "render", "gloss"], seeds)
+    return len(chapters)
+
+
+def update_lexicon(lang, header, seeds):
+    """Add lines for keys not yet present. Existing lines are yours and are kept as-is."""
+    path = ROOT / "lexicon" / f"{lang}.tsv"
+    existing = {}
+    if path.exists():
+        with open(path, encoding="utf-8") as f:
+            next(f)
+            for line in f:
+                existing[line.split("\t", 1)[0]] = line.rstrip("\n").split("\t")
+    for key, line in seeds.items():
+        existing.setdefault(key, line)
+    write_tsv(path, header, [existing[k] for k in sorted(existing)])
+
+
+def import_bsb(raw, selection):
+    chapters = collections.defaultdict(list)
+    with open(raw / "bsb" / "bsb.txt", encoding="utf-8-sig") as f:
+        for line in f:
+            m = re.match(r"(.+) (\d+):(\d+)\t(.*)", line.rstrip("\n"))
+            if not m or m.group(1) not in BY_NAME:
+                continue
+            book, ch, vs = BY_NAME[m.group(1)], int(m.group(2)), int(m.group(3))
+            if wanted(selection, book, ch):
+                chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", m.group(4).strip()])
+    for (book, ch), lines in chapters.items():
+        write_tsv(ROOT / "renderings" / "bsb" / book_dir(book) / f"{ch:03d}.tsv",
+                  ["id", "text"], lines)
+    return len(chapters)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    ap.add_argument("chapters", nargs="*", help="e.g. GEN.1 JHN.1 ROM")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--raw", type=Path, default=ROOT / "raw", help="directory of raw sources")
+    args = ap.parse_args()
+    if not args.all and not args.chapters:
+        ap.error("name chapters to import, or pass --all")
+
+    selection = None
+    if not args.all:
+        selection = set()
+        for spec in args.chapters:
+            book, _, ch = spec.upper().partition(".")
+            if book not in NUM:
+                ap.error(f"unknown book {book!r}; codes: {' '.join(c for c, _ in BOOKS)}")
+            selection.add((book, int(ch)) if ch else book)
+
+    def has(lang):
+        return selection is None or any(
+            lang_of(s if isinstance(s, str) else s[0]) == lang for s in selection)
+
+    if has("grc"):
+        print("greek chapters:  ", import_greek(args.raw, selection))
+    if has("hbo"):
+        print("hebrew chapters: ", import_hebrew(args.raw, selection))
+    print("bsb chapters:    ", import_bsb(args.raw, selection))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,24 @@
+slot	code	tag	meaning
+type	p	PFV	qatal: action viewed as a whole
+type	i	IPFV	yiqtol: action viewed as unfolding
+type	w	NARR	wayyiqtol: next step in a narrative chain
+type	q	CONS	weqatal: consequence or continuation
+type	j	JUSS	jussive: "let it..."
+type	h	COH	cohortative: "let me/us..."
+type	v	IMPV	imperative
+type	r	PTCP	active participle: "one doing"
+type	s	PTCP.pass	passive participle: "one being done to"
+type	c	INF	infinitive construct
+type	a	INF.abs	infinitive absolute
+stem	q		qal: simple
+stem	N	nif	niphal: passive or reflexive of simple
+stem	p	piel	piel: intensive or factitive
+stem	P	pual	pual: passive of piel
+stem	h	hif	hiphil: causative
+stem	H	hof	hophal: passive of causative
+stem	t	hitp	hithpael: reflexive or reciprocal
+stem	o	polel	polel: intensive (hollow roots)
+stem	O	polal	polal: passive of polel
+stem	r	hitpol	hithpolel: reflexive of polel
+number	p	pl	plural
+number	d	du	dual

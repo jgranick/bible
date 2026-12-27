@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Fold the layers together.
+
+    tools/build.py                 # write build/literal/... for every imported chapter
+    tools/build.py show jhn.1.1    # print every layer for one verse
+    tools/build.py where G0026     # every token whose lexicon key or LXX equivalent matches
+
+The literal layer is never stored: it is  text  x  lexicon  x  forms  (+ overrides).
+"""
+import collections
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+JOINERS = {"+", "\u05be"}          # joined morpheme, maqqef
+DROP = {"\u05c3", "\u05c0", "\u05e4", "\u05e1"}  # sof pasuq, paseq, paragraph marks
+
+
+def read_tsv(path):
+    with open(path, encoding="utf-8") as f:
+        header = next(f).rstrip("\n").split("\t")
+        for line in f:
+            yield dict(zip(header, line.rstrip("\n").split("\t")))
+
+
+def load_lexicon(lang):
+    return {next(iter(r.values())): r for r in read_tsv(ROOT / "lexicon" / f"{lang}.tsv")}
+
+
+def lex_key(lang, token):
+    return token["lemma"] if lang == "grc" else token["strong"]
+
+
+def chapter_files():
+    for path in sorted((ROOT / "text").glob("*/*/*.tsv")):
+        yield path.parts[-3], path
+
+
+def load_overrides(lang, path):
+    opath = ROOT / "overrides" / lang / path.parent.name / path.name
+    return {r["id"]: r["gloss"] for r in read_tsv(opath)} if opath.exists() else {}
+
+
+def load_forms(lang):
+    return {(r["slot"], r["code"]): r["tag"] for r in read_tsv(ROOT / "forms" / f"{lang}.tsv")}
+
+
+def form_tags(lang, morph, forms):
+    """Grammatical form as tags, per forms/<lang>.tsv. Unknown codes print as ?x."""
+    def tag(slot, code):
+        return forms.get((slot, code), "?" + code)
+
+    tags = []
+    if lang == "hbo":
+        # OSHB codes: V + stem + type + person/gender/number;  N/A + type + gender + number + state
+        if morph.startswith("V") and len(morph) >= 3:
+            tags = [tag("stem", morph[1]), tag("type", morph[2])]
+            rest = morph[3:]
+            if morph[2] in "rs":                      # participle: gender, number, state
+                tags.append(forms.get(("number", rest[1:2]), ""))
+            elif rest[:1].isdigit():
+                tags.append(rest[:3])
+        elif morph[:1] in "NA" and len(morph) >= 4:
+            tags = [forms.get(("number", morph[3]), "")]
+    else:
+        # Robinson codes: V-<tense><voice><mood>[-<person><number> | -<case><number><gender>]
+        parts = morph.split("-")
+        if parts[0] == "V" and len(parts) >= 2:
+            tvm = parts[1].lstrip("2")
+            tags = [tag("tense", tvm[0]), tag("mood", tvm[2]), tag("voice", tvm[1])]
+            if len(parts) > 2:
+                last = parts[2]
+                if last[0].isdigit():
+                    tags.append(last.lower())
+                else:
+                    tags.append(forms.get(("number", last[1:2]), ""))
+        elif parts[0] in ("N", "A", "P") and len(parts) >= 2:
+            last = parts[-1].lstrip("123")
+            tags = [forms.get(("number", last[1:2]), "")]
+    return "".join("." + t for t in tags if t)
+
+
+def gloss_of(token, lang, lexicon, overrides, forms=None):
+    tags = form_tags(lang, token["morph"], forms) if forms else ""
+    if token["id"] in overrides:
+        return overrides[token["id"]] + tags
+    entry = lexicon.get(lex_key(lang, token))
+    if entry is None:
+        return f"?{token['lemma']}?" + tags
+    return (entry["translit"] if entry["render"] == "keep" else entry["gloss"]) + tags
+
+
+def literal_verses(lang, path, lexicon):
+    overrides = load_overrides(lang, path)
+    forms = load_forms(lang)
+    verses = collections.OrderedDict()
+    for t in read_tsv(path):
+        verse = ".".join(t["id"].split(".")[:3])
+        out = verses.setdefault(verse, [])
+        out.append(gloss_of(t, lang, lexicon, overrides, forms))
+        after = t["after"]
+        if after in JOINERS:
+            out.append("-")
+        else:
+            punct = "".join(c for c in after if c not in DROP)
+            out.append(punct + " ")
+    return {v: "".join(parts).strip() for v, parts in verses.items()}
+
+
+def build():
+    lexicons = {}
+    for lang, path in chapter_files():
+        lexicon = lexicons.setdefault(lang, load_lexicon(lang))
+        out = ROOT / "build" / "literal" / path.parent.name / path.name
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with open(out, "w", encoding="utf-8") as f:
+            for verse, text in literal_verses(lang, path, lexicon).items():
+                f.write(f"{verse}\t{text}\n")
+        print(out.relative_to(ROOT))
+
+
+def show(verse):
+    book, ch, _ = verse.split(".")
+    for lang, path in chapter_files():
+        if not (path.parent.name.endswith("-" + book) and int(path.stem) == int(ch)):
+            continue
+        lexicon = load_lexicon(lang)
+        overrides = load_overrides(lang, path)
+        forms = load_forms(lang)
+        print(f"{'id':<16}{'morph':<12}{'gloss':<26}{'lemma':<14}text")
+        for t in read_tsv(path):
+            if t["id"].startswith(verse + "."):
+                mark = "*" if t["id"] in overrides else ""
+                print(f"{t['id']:<16}{t['morph']:<12}"
+                      f"{gloss_of(t, lang, lexicon, overrides, forms) + mark:<26}"
+                      f"{t['lemma']:<14}{t['text']}")
+        print(f"\nliteral  {literal_verses(lang, path, lexicon).get(verse, '')}")
+        for rdir in sorted((ROOT / "renderings").glob("*")):
+            rpath = rdir / path.parent.name / path.name
+            if rpath.exists():
+                for r in read_tsv(rpath):
+                    if r["id"] == verse:
+                        print(f"{rdir.name:<8} {r['text']}")
+
+
+def where(key):
+    for lang, path in chapter_files():
+        for t in read_tsv(path):
+            if key in (t["strong"], t["lemma"], t.get("lxx_strong")):
+                print(f"{t['id']:<16}{t['lemma']:<14}{t['text']:<14}{t.get('lxx', '')}")
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if not args:
+        build()
+    elif args[0] == "show" and len(args) == 2:
+        show(args[1])
+    elif args[0] == "where" and len(args) == 2:
+        where(args[1])
+    else:
+        sys.exit(__doc__)

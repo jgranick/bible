@@ -1,0 +1,99 @@
+# Bible
+
+Scripture as a repository: original words, a uniform rendering of each word, and
+interpreted readings on top, in plain files where every line is one decision, so
+`git blame` and `git diff` answer "who decided this, when, and why".
+
+Currently imported: Genesis 1 (Hebrew) and John 1 (Greek) as a prototype.
+
+## Layers
+
+| Layer | Path | One line is | Edited by |
+|---|---|---|---|
+| Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme | the importer only |
+| Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
+| Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
+| Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
+| Renderings | `renderings/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
+| Literal | `build/literal/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
+
+`lang` is `grc` (Greek) or `hbo` (Hebrew). Book directories are numbered, e.g. `43-jhn`.
+
+### Base text
+
+```
+id          text    after  lemma   strong  morph
+jhn.1.1.5   λόγος   ,      λόγος   G3056   N-NSM
+```
+
+- `id` is `book.chapter.verse.word`; Hebrew adds `.morpheme`, since prefixes such as
+  "in", "the" and "and" are separate tokens. A trailing `h` marks an article implied by
+  the vowels but not written (its `text` is empty).
+- `after` is what follows the token: blank for a space, `+` when the next morpheme is
+  joined to it, otherwise the punctuation.
+- Hebrew rows also carry `lxx` and `lxx_strong`: the Septuagint word that translates
+  this Hebrew word, with its Greek Strong's number.
+
+### Lexicon
+
+```
+lemma   translit  render  gloss
+λόγος   Logos     keep    word
+```
+
+`render` is `gloss` (print the gloss) or `keep` (leave the word symbolic and print
+`translit`). Greek is keyed by lemma, Hebrew by extended Strong's number (which
+separates homographs). Glosses and transliterations are seeds, taken from the most
+common gloss in the source data; they are yours to change. Re-running the importer
+adds lines for new lemmas and never touches existing ones.
+
+### Forms
+
+```
+slot   code   tag    meaning
+type   w      NARR   wayyiqtol: next step in a narrative chain
+```
+
+The literal layer never chooses an English tense. It prints the gloss followed by the
+form of the original word, as tagged here: `said.NARR.3ms`, `be.JUSS.3ms`,
+`hovering.piel.PTCP`, `God.pl`. Verbs get stem or voice, form, and person/gender/number;
+nouns, adjectives and pronouns get a tag only when plural or dual. A blank tag prints
+nothing. Choosing "creates" or "created" belongs in a rendering.
+
+### Overrides
+
+Same header for every file: `id`, `gloss`, `note`. Use the note for the reason or an
+issue reference. An override replaces the word, not the grammar: form tags still print.
+
+### Renderings
+
+`renderings/bsb` is the Berean Standard Bible as published. To start your own
+translation, copy it to a new directory (say `renderings/main`) and commit the copy
+unchanged first, so every later blame line is your own change.
+
+## Tools
+
+```
+tools/import.py GEN.1 JHN.1     # import chapters (or a book: ROM; or --all)
+tools/build.py                  # write build/literal/
+tools/build.py show jhn.1.1     # every layer for one verse
+tools/build.py where G0026      # every token matching a lemma, Strong's number,
+                                # or Septuagint equivalent
+```
+
+Python 3 standard library only. Raw sources and their licenses are in
+[sources.md](sources.md).
+
+## Known limits
+
+- Seed glosses for verbs still carry English inflection ("created", "said", "is"),
+  because they are the most common contextual gloss in the source. They need a pass to
+  bare forms ("create", "say", "be") so the tag alone carries the grammar.
+- Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
+  rendered.
+- Syntax trees (clause and phrase structure) exist in Macula but are not imported yet.
+- Token ids follow Hebrew verse numbering and `bsb` follows English numbering. They
+  agree in Genesis 1 and John 1 but differ elsewhere (Psalm titles, for example); a
+  mapping is needed before importing everything.
+- The Septuagint is present only as the per-word equivalents on Hebrew tokens, not as
+  its own text.
