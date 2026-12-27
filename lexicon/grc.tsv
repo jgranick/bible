@@ -672,7 +672,7 @@ lemma	translit	render	gloss
 δίς	dis	gloss	twice
 δίστομος	distomos	gloss	two-edged
 δίψος	dipsos	gloss	thirst
-δίψυχος	dipsuchos	gloss	double-minded
+δίψυχος	dipsuchos	gloss	two-souled
 δαίμων	daimōn	gloss	demons
 δαιμονίζομαι	daimonizomai	gloss	demon-possessed
 δαιμονιώδης	daimoniōdēs	gloss	demonic
@@ -1116,7 +1116,7 @@ lemma	translit	render	gloss
 θερμαίνομαι	thermainomai	gloss	warm himself
 θεωρέω	theōreō	gloss	see
 θεωρία	theōria	gloss	spectacle
-θεόπνευστος	theopneustos	gloss	inspired by god
+θεόπνευστος	theopneustos	gloss	God-breathed
 θεός	theos	gloss	God
 θεότης	theotēs	gloss	deity
 θεῖον	theion	gloss	sulfur
@@ -2384,11 +2384,11 @@ lemma	translit	render	gloss
 πλῆθος	plēthos	gloss	crowd
 πνέω	pneō	gloss	blow
 πνίγω	pnigō	gloss	choke
-πνευματικός	pneumatikos	gloss	spiritual
-πνευματικῶς	pneumatikōs	gloss	spiritually
-πνεῦμα	pneuma	gloss	Spirit
+πνευματικός	pneumatikos	gloss	of-breath
+πνευματικῶς	pneumatikōs	gloss	breath-wise
+πνεῦμα	pneuma	gloss	breath
 πνικτός	pniktos	gloss	strangled
-πνοή	pnoē	gloss	wind
+πνοή	pnoē	gloss	blowing
 ποίημα	poiēma	gloss	made
 ποίησις	poiēsis	gloss	what ~ does
 ποίμνη	poimnē	gloss	flock
@@ -3073,7 +3073,7 @@ lemma	translit	render	gloss
 σύμφορον	sumphoron	gloss	benefit
 σύμφυτος	sumphutos	gloss	united with
 σύμφωνος	sumphōnos	gloss	agreement
-σύμψυχος	sumpsuchos	gloss	united in spirit
+σύμψυχος	sumpsuchos	gloss	together-souled
 σύν	sun	gloss	together-with
 σύνδεσμος	sundesmos	gloss	bond
 σύνδουλος	sundoulos	gloss	fellow servant
@@ -3488,8 +3488,8 @@ lemma	translit	render	gloss
 ψηφίζω	psēphizō	gloss	calculate
 ψιθυρισμός	psithurismos	gloss	gossip
 ψιθυριστής	psithuristēs	gloss	gossips
-ψυχή	psuchē	gloss	life
-ψυχικός	psuchikos	gloss	natural
+ψυχή	psuchē	gloss	soul
+ψυχικός	psuchikos	gloss	of-soul
 ψυχρός	psuchros	gloss	cold
 ψωμίζω	psōmizō	gloss	feed
 ψωμίον	psōmion	gloss	piece of bread
@@ -4226,7 +4226,7 @@ lemma	translit	render	gloss
 ἄχρις	achris	gloss	as-far-as
 ἄχυρον	achuron	gloss	chaff
 ἄψινθος	apsinthos	gloss	wormwood
-ἄψυχος	apsuchos	gloss	lifeless
+ἄψυχος	apsuchos	gloss	soulless
 ἅγιος	hagios	gloss	Holy
 ἅλα	hala	gloss	salt
 ἅλας	halas	gloss	salt
@@ -4405,7 +4405,7 @@ lemma	translit	render	gloss
 ἐκπλήρωσις	ekplērōsis	gloss	completion
 ἐκπλήσσομαι	ekplēssomai	gloss	astonish
 ἐκπληρόω	ekplēroō	gloss	fulfill
-ἐκπνέω	ekpneō	gloss	breathe his last
+ἐκπνέω	ekpneō	gloss	breathe-out
 ἐκπορεύομαι	ekporeuomai	gloss	come
 ἐκπορνεύω	ekporneuō	gloss	indulge in sexual immorality
 ἐκπτύω	ekptuō	gloss	reject
@@ -4998,7 +4998,7 @@ lemma	translit	render	gloss
 ἰσχύω	ischuō	gloss	could
 ἰσότης	isotēs	gloss	equality
 ἰσότιμος	isotimos	gloss	as precious
-ἰσόψυχος	isopsuchos	gloss	like-minded
+ἰσόψυχος	isopsuchos	gloss	equal-souled
 ἰχθύδιον	ichthudion	gloss	small fish
 ἰχθύς	ichthus	gloss	fish
 ἰός	ios	gloss	venom
@@ -5123,7 +5123,7 @@ lemma	translit	render	gloss
 ὀλιγοπιστία	oligopistia	gloss	little-trust
 ὀλιγωρέω	oligōreō	gloss	regard lightly
 ὀλιγόπιστος	oligopistos	gloss	little-trusting
-ὀλιγόψυχος	oligopsuchos	gloss	fainthearted
+ὀλιγόψυχος	oligopsuchos	gloss	little-souled
 ὀλοθρευτής	olothreutēs	gloss	destroyer
 ὀλοθρεύω	olothreuō	gloss	destroyer
 ὀλολύζω	ololuzō	gloss	howl
