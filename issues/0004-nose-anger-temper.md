@@ -51,11 +51,24 @@ before the nose heats.
   Greek sense, "temperament", is real but older than these texts.
 - A parenthetical "(anger)" after "nose". Left out: the rendering stays literal.
 
+## The words around the nose
+
+| Hebrew | Uses | Was | Now |
+|---|---|---|---|
+| חָרָה *charah* | 94 | burn | grow hot |
+| חָרוֹן *charon* | 41 | fierce | heat |
+| אָרֵךְ *erekh* | 15 | slow | long |
+
+- *charah* appears beside the nose 56 times and beside the word "fire" never. The verb for
+  burning with fire is a different word, שָׂרַף *saraph* (117 uses, 58 beside "fire", none
+  beside the nose). Both had the gloss "burn"; Numbers 11:1 uses both in one sentence.
+- *charah* is used only of something heating in a person, sometimes with no body part
+  named ("it grew hot to Cain", Genesis 4:5).
+- *erekh* means long. "Slow" already interpreted the phrase "long of nose".
+- "Heat" for *charon* is shared with six rarer Hebrew words, and "long" with others. Not
+  yet separated.
+
 ## Open
 
-- The verb used with the nose, חָרָה *charah* (94 uses), has the seed "burn", shared with
-  seven other Hebrew words including the ordinary verb for burning with fire. *charah*
-  appears beside the nose 56 times and beside "fire" never. Its noun חָרוֹן *charon* (41
-  uses, 33 beside the nose) has the seed "fierce".
 - θυμόομαι *thymoomai* (1 use) and θυμομαχέω *thymomacheō* (1 use) still have "angry"
   seeds.
