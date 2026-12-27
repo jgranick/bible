@@ -86,9 +86,9 @@ Python 3 standard library only. Raw sources and their licenses are in
 
 ## Known limits
 
-- Seed glosses for verbs still carry English inflection ("created", "said", "is"),
-  because they are the most common contextual gloss in the source. They need a pass to
-  bare forms ("create", "say", "be") so the tag alone carries the grammar.
+- Verb glosses in Genesis 1 and John 1 have been reduced to bare forms ("create",
+  "say", "be"). Verbs imported later arrive as inflected seeds ("created") and need the
+  same pass.
 - Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
   rendered.
 - Syntax trees (clause and phrase structure) exist in Macula but are not imported yet.

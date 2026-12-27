@@ -8,7 +8,7 @@ H0259	אֶחָד	ʾeḥāḏ	gloss	one
 H0402	אׇכְלָה	ʾāḵəlāh	gloss	food
 H0413	אֶל	ʾel	gloss	to
 H0430	אֱלֹהִים	ʾĕlōhiym	gloss	God
-H0559	אָמַר	ʾāmar	gloss	said
+H0559	אָמַר	ʾāmar	gloss	say
 H0776	אֶרֶץ	ʾereṣ	gloss	land
 H0834	אֲשֶׁר	ʾăšer	gloss	that
 H0853	אֵת	ʾēṯ	gloss	with
@@ -18,8 +18,8 @@ H0922	בֹּהוּ	ḇōhû	gloss	empty
 H0929	בְּהֵמָה	bəhēmāh	gloss	animals
 H0996	בֵּין	bēyn	gloss	between
 H1242	בֹּקֶר	bōqer	gloss	morning
-H1254	בָּרָא	bārāʾ	gloss	created
-H1288	בָּרַךְ	bārûḵ	gloss	blessed
+H1254	בָּרָא	bārāʾ	gloss	create
+H1288	בָּרַךְ	bārûḵ	gloss	bless
 H1419	גָּדוֹל	gāḏôl	gloss	great
 H1710	דָּגָה	dāḡāh	gloss	fish
 H1823	דְּמוּת	dəmûṯ	gloss	likeness
@@ -43,10 +43,10 @@ H2896	טוֹב	ṭôḇ	gloss	good
 H3004	יַבָּשָׁה	yabbāšāh	gloss	dry ground
 H3117	יוֹם	yôm	gloss	day
 H3220	יָם	yām	gloss	sea
-H3318	יָצָא	yāṣāʾ	gloss	went out
+H3318	יָצָא	yāṣāʾ	gloss	go out
 H3418	יֶרֶק	yereq	gloss	green
 H3509a	כְּ	kə	gloss	like
-H3533	כָּבַשׁ	niḵbəšāh	gloss	subdued
+H3533	כָּבַשׁ	niḵbəšāh	gloss	subdue
 H3556	כּוֹכָב	kôḵāḇ	gloss	stars
 H3588	כִּי	kiy	gloss	for
 H3605	כֹּל	kōl	gloss	all
@@ -61,7 +61,7 @@ H3974	מָאוֹר	māʾôr	gloss	light
 H4150	מוֹעֵד	môʿēḏ	gloss	meeting
 H4325	מַיִם	mayim	gloss	water
 H4327	מִין		gloss	kind
-H4390	מָלֵא	mālēʾ	gloss	filled
+H4390	מָלֵא	mālēʾ	gloss	fill
 H4475	מֶמְשֶׁלֶת	memšeleṯ	gloss	dominion
 H4480	מִן	min	gloss	from
 H4723a	מִקְוֶה	miqwēh	gloss	gathering
@@ -71,7 +71,7 @@ H5105a	הוּא		gloss	us
 H5315	נֶפֶשׁ	nep̄eš	gloss	soul
 H5347	נְקֵבָה	nəqēḇāh	gloss	female
 H5414	נָתַן	nāṯan	gloss	give
-H5774	עוּף	ʿûp̄	gloss	flying
+H5774	עוּף	ʿûp̄	gloss	fly
 H5775	עוֹף	ʿôp̄	gloss	birds
 H5921	עַל	ʿal	gloss	on
 H6086	עֵץ	ʿēṣ	gloss	wood
@@ -79,20 +79,20 @@ H6153	עֶרֶב	ʿereḇ	gloss	evening
 H6212	עֵשֶׂב	ʿēśeḇ	gloss	grass
 H6213	עָשָׂה	ʿāśāh	gloss	do
 H6440	פָּנֶה	p̄ənēy	gloss	presence
-H6509	פָּרָה	pōrāṯ	gloss	fruitful
+H6509	פָּרָה	pōrāṯ	gloss	be fruitful
 H6529	פְּרִי	pəriy	gloss	fruit
 H6754	צֶלֶם	ṣelem	gloss	images
-H6960a	קָוָה	yiqqāwû	gloss	gathered
+H6960a	קָוָה	yiqqāwû	gloss	gather
 H6996a	קָטֹן	qāṭōn	gloss	small
-H7121	קָרָא	qārāʾ	gloss	called
+H7121	קָרָא	qārāʾ	gloss	call
 H7200	רָאָה	rāʾāh	gloss	see
 H7225	רֵאשִׁית	rēʾšiyṯ	gloss	beginning
 H7235	רָבָה	yarbeh	gloss	multiply
 H7243	רְבִיעִי	rəḇîʿiy	gloss	fourth
 H7287	רָדָה	rōḏiym	gloss	rule
 H7307	רוּחַ	rûᵃḥ	gloss	spirit
-H7363	רָחַף	məraḥep̄eṯ	gloss	hovering
-H7430	רָמַשׂ	rōmēś	gloss	moves
+H7363	רָחַף	məraḥep̄eṯ	gloss	hover
+H7430	רָמַשׂ	rōmēś	gloss	move
 H7431	רֶמֶשׂ	remeś	gloss	creeping things
 H7549	רָקִיעַ	rāqiyᵃʿ	gloss	expanse
 H7992	שְׁלִישִׁי	šəlîšiy	gloss	third

@@ -16,17 +16,17 @@ lemma	translit	render	gloss
 αἴρω	airō	gloss	take
 αἷμα	haima	gloss	blood
 αὐτός	autos	gloss	him
-βαπτίζω	baptizō	gloss	baptized
+βαπτίζω	baptizō	gloss	baptize
 βασιλεύς	basileus	gloss	king
 βλέπω	blepō	gloss	see
-βοάω	boaō	gloss	crying out
-γίνομαι	ginomai	gloss	happened
-γεννάω	gennaō	gloss	born
+βοάω	boaō	gloss	cry out
+γίνομαι	ginomai	gloss	happen
+γεννάω	gennaō	gloss	bear
 γινώσκω	ginōskō	gloss	know
-γράφω	graphō	gloss	written
+γράφω	graphō	gloss	write
 δέ	de	gloss	but
 δέκατος	dekatos	gloss	tenth
-δίδωμι	didōmi	gloss	given
+δίδωμι	didōmi	gloss	give
 διά	dia	gloss	through
 διδάσκαλος	didaskalos	gloss	teacher
 δόλος	dolos	gloss	deceit
@@ -34,39 +34,39 @@ lemma	translit	render	gloss
 δύναμαι	dunamai	gloss	can
 δύο	duo	gloss	two
 εἰ	ei	gloss	if
-εἰμί	eimi	gloss	is
+εἰμί	eimi	gloss	be
 εἰς	eis	gloss	to
 εἷς	heis	gloss	one
 εὐθύνω	euthunō	gloss	make straight
-εὑρίσκω	heuriskō	gloss	found
+εὑρίσκω	heuriskō	gloss	find
 ζητέω	zēteō	gloss	seek
 ζωή	zōē	gloss	life
 θέλημα	thelēma	gloss	will
 θέλω	thelō	gloss	want
-θεάομαι	theaomai	gloss	seen
+θεάομαι	theaomai	gloss	see
 θεός	theos	gloss	God
 καί	kai	gloss	and
 καθώς	kathōs	gloss	as
-καλέω	kaleō	gloss	called
+καλέω	kaleō	gloss	call
 καταβαίνω	katabainō	gloss	come down
-καταλαμβάνω	katalambanō	gloss	seizes
-κράζω	krazō	gloss	cried out
+καταλαμβάνω	katalambanō	gloss	seize
+κράζω	krazō	gloss	cry out
 κόλπος	kolpos	gloss	side
 κόσμος	kosmos	gloss	world
 κύριος	kurios	gloss	Lord
 κἀγώ	kagō	gloss	and I
-λέγω	legō	gloss	said
+λέγω	legō	gloss	say
 λαλέω	laleō	gloss	speak
 λαμβάνω	lambanō	gloss	receive
 λόγος	Logos	keep	word
 λύω	luō	gloss	untie
 μέγας	megas	gloss	great
-μένω	menō	gloss	abides
+μένω	menō	gloss	abide
 μέσος	mesos	gloss	midst
 μαθητής	mathētēs	gloss	disciples
 μαρτυρέω	martureō	gloss	testify
 μαρτυρία	marturia	gloss	testimony
-μεθερμηνεύω	methermēneuō	gloss	translated
+μεθερμηνεύω	methermēneuō	gloss	translate
 μονογενής	monogenēs	gloss	only
 νόμος	nomos	gloss	law
 οἶδα	oida	gloss	know
@@ -78,10 +78,10 @@ lemma	translit	render	gloss
 οὖν	oun	gloss	therefore
 οὗτος	houtos	gloss	this
 πάλιν	palin	gloss	again
-πέμπω	pempō	gloss	sent
+πέμπω	pempō	gloss	send
 πέραν	peran	gloss	other side
 παρά	para	gloss	from
-παραλαμβάνω	paralambanō	gloss	took
+παραλαμβάνω	paralambanō	gloss	take
 πατήρ	patēr	gloss	father
 περί	peri	gloss	about
 περιπατέω	peripateō	gloss	walk
@@ -103,26 +103,26 @@ lemma	translit	render	gloss
 σεαυτοῦ	seautou	gloss	yourself
 σκηνόω	skēnoō	gloss	dwell
 σκοτία	skotia	gloss	darkness
-στρέφω	strephō	gloss	turned
+στρέφω	strephō	gloss	turn
 συκῆ	sukē	gloss	fig tree
 σύ	su	gloss	you
 τέκνον	teknon	gloss	children
 τίς	tis	gloss	what
 τις	tis	gloss	some
 υἱός	huios	gloss	son
-φαίνω	phainō	gloss	appeared
-φανερόω	phaneroō	gloss	revealed
-φημί	phēmi	gloss	said
-φωνέω	phōneō	gloss	called
+φαίνω	phainō	gloss	appear
+φανερόω	phaneroō	gloss	reveal
+φημί	phēmi	gloss	say
+φωνέω	phōneō	gloss	call
 φωνή	phōnē	gloss	voice
-φωτίζω	phōtizō	gloss	enlightened
+φωτίζω	phōtizō	gloss	enlighten
 φῶς	phōs	gloss	light
 χάρις	charis	gloss	grace
 χωρίς	chōris	gloss	without
 ἀγαθός	agathos	gloss	good
 ἀδελφός	adelphos	gloss	brothers
-ἀκολουθέω	akoloutheō	gloss	followed
-ἀκούω	akouō	gloss	heard
+ἀκολουθέω	akoloutheō	gloss	follow
+ἀκούω	akouō	gloss	hear
 ἀλήθεια	alētheia	gloss	truth
 ἀληθινός	alēthinos	gloss	true
 ἀληθῶς	alēthōs	gloss	truly
@@ -130,18 +130,18 @@ lemma	translit	render	gloss
 ἀμήν	amēn	gloss	truly
 ἀμνός	amnos	gloss	lamb
 ἀνήρ	anēr	gloss	men
-ἀναβαίνω	anabainō	gloss	went up
-ἀνοίγω	anoigō	gloss	opened
+ἀναβαίνω	anabainō	gloss	go up
+ἀνοίγω	anoigō	gloss	open
 ἀντί	anti	gloss	for
-ἀποκρίνομαι	apokrinomai	gloss	answered
-ἀποστέλλω	apostellō	gloss	sent
+ἀποκρίνομαι	apokrinomai	gloss	answer
+ἀποστέλλω	apostellō	gloss	send
 ἀπό	apo	gloss	from
 ἀπόκρισις	apokrisis	gloss	answer
-ἀρνέομαι	arneomai	gloss	denied
+ἀρνέομαι	arneomai	gloss	deny
 ἀρχή	archē	gloss	beginning
 ἁμαρτία	hamartia	gloss	sin
 ἄγγελος	aggelos	gloss	angel
-ἄγω	agō	gloss	brought
+ἄγω	agō	gloss	bring
 ἄν	an	gloss	*
 ἄνθρωπος	anthrōpos	gloss	man
 ἄξιος	axios	gloss	worthy
@@ -151,16 +151,16 @@ lemma	translit	render	gloss
 ἐκ	ek	gloss	from
 ἐκεῖνος	ekeinos	gloss	that
 ἐκλεκτός	eklektos	gloss	elect
-ἐμβλέπω	emblepō	gloss	looked at
+ἐμβλέπω	emblepō	gloss	look at
 ἐν	en	gloss	in
-ἐξέρχομαι	exerchomai	gloss	went out
-ἐξηγέομαι	exēgeomai	gloss	told
+ἐξέρχομαι	exerchomai	gloss	go out
+ἐξηγέομαι	exēgeomai	gloss	tell
 ἐξουσία	exousia	gloss	authority
 ἐπί	epi	gloss	on
 ἐπαύριον	epaurion	gloss	next day
-ἐρωτάω	erōtaō	gloss	asked
+ἐρωτάω	erōtaō	gloss	ask
 ἑαυτοῦ	heautou	gloss	them
-ἑρμηνεύω	hermēneuō	gloss	means
+ἑρμηνεύω	hermēneuō	gloss	mean
 ἔμπροσθεν	emprosthen	gloss	before
 ἔρημος	erēmos	gloss	wilderness
 ἔρχομαι	erchomai	gloss	come
@@ -172,7 +172,7 @@ lemma	translit	render	gloss
 ἴδε	ide	gloss	look
 ἴδιος	idios	gloss	his own
 ἵνα	hina	gloss	so that
-ἵστημι	histēmi	gloss	standing
+ἵστημι	histēmi	gloss	stand
 Ἰησοῦς	iēsous	gloss	Jesus
 Ἰορδάνης	iordanēs	gloss	Jordan
 Ἰουδαῖος	ioudaios	gloss	jews
@@ -185,7 +185,7 @@ lemma	translit	render	gloss
 ὁ	ho	gloss	the
 ὁδός	hodos	gloss	way
 ὁμολογέω	homologeō	gloss	confess
-ὁράω	horaō	gloss	saw
+ὁράω	horaō	gloss	see
 ὄνομα	onoma	gloss	name
 ὅπου	hopou	gloss	where
 ὅς	hos	gloss	which
