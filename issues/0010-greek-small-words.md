@@ -73,11 +73,22 @@ with these (καίτοι "and-yet", τοίνυν "so-then", and so on).
 - ἵνα states purpose; ὥστε states result. Both were "so that".
 - εὐθύς is one word for "straight" (of a road) and "at once". "Straight" covers both.
 
+## Revisions after reading it
+
+- δέ is printed as a dash, "—". It marks a step without being a word of its own, and a
+  dash does that without adding "but" or "and".
+- Question words carry a question mark: τίς "who?" or "what?" (by gender), πῶς "how?",
+  ποῦ "where?", πότε "when?", πόθεν "where-from?", πόσος "how-much?", ποῖος "what-kind?".
+  This replaced the long phrases ("whereabouts", "at-what-time").
+- Greek punctuation is printed in its English equivalent: the Greek question mark (which
+  looks like a semicolon) as "?", and the raised dot as ";". The punctuation is the
+  modern editors'; the manuscripts have almost none.
+- The elision apostrophe is no longer printed after a gloss ("through’ him").
+
 ## Where this is weak
 
 - "No" for μή reads oddly as a plain negation ("no fear" works; "if no" less so). The
   choice between οὐ and μή mostly follows the mood of the verb, so some will judge the
   distinction not worth the oddness.
-- "Yet" for δέ, at 2,777 uses, changes the feel of nearly every paragraph.
-- The interrogatives (ποῦ, πότε) are distinguished from the relatives by longer phrases,
-  not by anything that marks them as questions.
+- μή at the head of a question cannot be given its own question mark ("no? want to
+  go?") without deciding where the clause begins, so it prints as plain "no".

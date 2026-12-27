@@ -18,7 +18,12 @@ from versification import Map  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 JOINERS = {"+", "\u05be"}          # joined morpheme, maqqef
-DROP = {"\u05c3", "\u05c0", "\u05e4", "\u05e1"}  # sof pasuq, paseq, paragraph marks
+DROP = {"\u05c3", "\u05c0", "\u05e4", "\u05e1",  # sof pasuq, paseq, paragraph marks
+        "\u2019"}                                # Greek elision mark: belongs to the spelling
+# Greek punctuation in its English equivalent: the Greek question mark looks like a
+# semicolon, and the raised dot is a semicolon or colon. (Punctuation is the modern
+# editors'; the manuscripts have almost none.)
+PUNCT = {"\u037e": "?", ";": "?", "\u00b7": ";", "\u0387": ";"}
 
 
 def read_tsv(path):
@@ -197,7 +202,7 @@ def literal_verses(lang, path, lexicon, view="full"):
         elif after in JOINERS:
             out.append("-")
         else:
-            punct = "".join(c for c in after if c not in DROP)
+            punct = "".join(PUNCT.get(c, c) for c in after if c not in DROP)
             out.append(punct + " ")
     return {v: "".join(parts).strip() for v, parts in verses.items()}
 

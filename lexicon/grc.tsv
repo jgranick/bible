@@ -648,7 +648,7 @@ lemma	translit	render	gloss
 δάκτυλος	daktulos	gloss	finger
 δάμαλις	damalis	gloss	heifer
 δάνειον	daneion	gloss	debt
-δέ	de	gloss	yet
+δέ	de	gloss	—
 δέησις	deēsis	gloss	prayer
 δέκα	deka	gloss	ten
 δέκατος	dekatos	gloss	tenth
@@ -2323,7 +2323,7 @@ lemma	translit	render	gloss
 πεῖρα	peira	gloss	trial
 πηγή	pēgē	gloss	springs
 πηδάλιον	pēdalion	gloss	rudders
-πηλίκος	pēlikos	gloss	what large
+πηλίκος	pēlikos	gloss	how-large?
 πηλός	pēlos	gloss	mud
 πιάζω	piazō	gloss	seize
 πιέζω	piezō	gloss	press down
@@ -2433,11 +2433,11 @@ lemma	translit	render	gloss
 ποτίζω	potizō	gloss	give ~ todrink
 ποταμοφόρητος	potamophorētos	gloss	swept away by a river
 ποταμός	potamos	gloss	river
-ποταπός	potapos	gloss	what sort of
+ποταπός	potapos	gloss	what-sort?
 πού	pou	gloss	somewhere
 πούς	pous	gloss	feet
-ποῖος	poios	gloss	what-kind
-ποῦ	pou	gloss	whereabouts
+ποῖος	poios	gloss	what-kind?
+ποῦ	pou	gloss	where?
 πράκτωρ	praktōr	gloss	officer
 πράσσω	prassō	gloss	do
 πρέπω	prepō	gloss	fit
@@ -2651,7 +2651,7 @@ lemma	translit	render	gloss
 πυρόομαι	puroomai	gloss	refine
 πωλέω	pōleō	gloss	sell
 πωρόω	pōroō	gloss	harden
-πόθεν	pothen	gloss	where ~ from
+πόθεν	pothen	gloss	where-from?
 πόλεμος	polemos	gloss	battle
 πόλις	polis	gloss	city
 πόμα	poma	gloss	drink
@@ -2661,8 +2661,8 @@ lemma	translit	render	gloss
 πόρρω	porrō	gloss	far
 πόρρωθεν	porrōthen	gloss	at a distance
 πόσις	posis	gloss	drink
-πόσος	posos	gloss	how much
-πότε	pote	gloss	at-what-time
+πόσος	posos	gloss	how-much?
+πότε	pote	gloss	when?
 πότερον	poteron	gloss	which-of-two
 πότος	potos	gloss	drinking parties
 πύθων	puthōn	gloss	divination
@@ -2677,7 +2677,7 @@ lemma	translit	render	gloss
 πῆχυς	pēchus	gloss	hour
 πῦρ	pur	gloss	fire
 πῶλος	pōlos	gloss	colt
-πῶς	pōs	gloss	how
+πῶς	pōs	gloss	how?
 ραββουνι	rabbouni	gloss	rabboni
 σάββατον	sabbaton	gloss	sabbath
 σάκκος	sakkos	gloss	sackcloth
@@ -3116,7 +3116,7 @@ lemma	translit	render	gloss
 τίλλω	tillō	gloss	pluck
 τίμιος	timios	gloss	precious
 τίνω	tinō	gloss	pay
-τίς	tis	gloss	what
+τίς	tis	gloss	what?
 τίτλος	titlos	gloss	inscription
 τακτός	taktos	gloss	appointed
 ταλαίπωρος	talaipōros	gloss	wretched
