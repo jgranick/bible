@@ -738,7 +738,7 @@ lemma	translit	render	gloss
 διάταγμα	diatagma	gloss	edict
 διάφορος	diaphoros	gloss	excellent
 διέξοδος	diexodos	gloss	where ~ exit
-διέρχομαι	dierchomai	gloss	come-through
+διέρχομαι	dierchomai	gloss	pass-through
 διήγησις	diēgēsis	gloss	narrative
 διαίρεσις	diairesis	gloss	varieties
 διαβάλλω	diaballō	gloss	charges ~ brought
@@ -945,8 +945,8 @@ lemma	translit	render	gloss
 εἰρηνοποιός	eirēnopoios	gloss	peacemakers
 εἰς	eis	gloss	into
 εἰσάγω	eisagō	gloss	bring
-εἰσέρχομαι	eiserchomai	gloss	come-into
-εἰσακούω	eisakouō	gloss	hear-into
+εἰσέρχομαι	eiserchomai	gloss	enter
+εἰσακούω	eisakouō	gloss	heed
 εἰσδέχομαι	eisdechomai	gloss	welcome
 εἰσκαλέομαι	eiskaleomai	gloss	invite ~ in
 εἰσπηδάω	eispēdaō	gloss	rush in
@@ -1209,7 +1209,7 @@ lemma	translit	render	gloss
 καθηγητής	kathēgētēs	gloss	instructors
 καθημερινός	kathēmerinos	gloss	daily
 καθοπλίζω	kathoplizō	gloss	fully armed
-καθοράω	kathoraō	gloss	see-down
+καθοράω	kathoraō	gloss	see-clearly
 καθό	katho	gloss	according to
 καθόλου	katholou	gloss	at all
 καθότι	kathoti	gloss	because
@@ -1274,7 +1274,7 @@ lemma	translit	render	gloss
 κατήγωρ	katēgōr	gloss	accuser
 κατήφεια	katēpheia	gloss	gloom
 καταβάλλω	kataballō	gloss	strike down
-καταβαίνω	katabainō	gloss	step-down
+καταβαίνω	katabainō	gloss	descend
 καταβαρέω	katabareō	gloss	burden
 καταβαρύνομαι	katabarunomai	gloss	very heavy
 καταβολή	katabolē	gloss	foundation
@@ -1322,7 +1322,7 @@ lemma	translit	render	gloss
 καταναρκάω	katanarkaō	gloss	burden
 κατανεύω	kataneuō	gloss	signal
 κατανοέω	katanoeō	gloss	consider
-καταντάω	katantaō	gloss	arrive
+καταντάω	katantaō	gloss	attain
 κατανύσσομαι	katanussomai	gloss	cut
 καταξιόω	kataxioō	gloss	consider worthy
 καταπέτασμα	katapetasma	gloss	curtain
@@ -2132,7 +2132,7 @@ lemma	translit	render	gloss
 παράλιος	paralios	gloss	seacoast
 παράπτωμα	paraptōma	gloss	trespasses
 παράσημος	parasēmos	gloss	figurehead
-παρέρχομαι	parerchomai	gloss	come-beside
+παρέρχομαι	parerchomai	gloss	pass-by
 παρέχω	parechō	gloss	cause
 παρίημι	pariēmi	gloss	droop
 παρίστημι	paristēmi	gloss	present
@@ -2142,7 +2142,7 @@ lemma	translit	render	gloss
 παραβιάζομαι	parabiazomai	gloss	urge ~ strongly
 παραβολή	parabolē	gloss	parable
 παραβολεύομαι	paraboleuomai	gloss	risk
-παραγίνομαι	paraginomai	gloss	happen-beside
+παραγίνομαι	paraginomai	gloss	arrive
 παραγγέλλω	paraggellō	gloss	command
 παραγγελία	paraggelia	gloss	instruction
 παραδέχομαι	paradechomai	gloss	accept
@@ -2151,7 +2151,7 @@ lemma	translit	render	gloss
 παραζηλόω	parazēloō	gloss	make ~ jealous
 παραθήκη	parathēkē	gloss	what has been entrusted
 παραθαλάσσιος	parathalassios	gloss	by the sea
-παραθεωρέω	paratheōreō	gloss	observe-beside
+παραθεωρέω	paratheōreō	gloss	pass-over
 παραινέω	paraineō	gloss	advise
 παραιτέομαι	paraiteomai	gloss	refuse
 παρακαθέζομαι	parakathezomai	gloss	sit
@@ -2198,7 +2198,7 @@ lemma	translit	render	gloss
 παρείσακτος	pareisaktos	gloss	secretly brought in
 παρεδρεύω	paredreuō	gloss	serve
 παρεισάγω	pareisagō	gloss	bring in
-παρεισέρχομαι	pareiserchomai	gloss	come-into-beside
+παρεισέρχομαι	pareiserchomai	gloss	enter-beside
 παρεισδύω	pareisduō	gloss	creep in unnoticed
 παρεισφέρω	pareispherō	gloss	diligence
 παρεκτός	parektos	gloss	outside-of
@@ -2498,7 +2498,7 @@ lemma	translit	render	gloss
 προμελετάω	promeletaō	gloss	meditate beforehand
 προμεριμνάω	promerimnaō	gloss	worry beforehand
 προνοέω	pronoeō	gloss	take thought
-προοράω	prooraō	gloss	see-before
+προοράω	prooraō	gloss	foresee
 προορίζω	proorizō	gloss	mark out beforehand
 προπάσχω	propaschō	gloss	already suffered
 προπάτωρ	propatōr	gloss	forefather
@@ -2514,7 +2514,7 @@ lemma	translit	render	gloss
 προσαγορεύω	prosagoreuō	gloss	designate
 προσαγωγή	prosagōgē	gloss	access
 προσαιτέω	prosaiteō	gloss	beg
-προσαναβαίνω	prosanabainō	gloss	step-up-toward
+προσαναβαίνω	prosanabainō	gloss	ascend-toward
 προσαναλίσκω	prosanaliskō	gloss	spend
 προσαναπληρόω	prosanaplēroō	gloss	supply
 προσανατίθημι	prosanatithēmi	gloss	consult
@@ -2529,7 +2529,7 @@ lemma	translit	render	gloss
 προσευχή	proseuchē	gloss	prayer
 προσεύχομαι	proseuchomai	gloss	pray
 προσηλόω	prosēloō	gloss	nail
-προσκαλέομαι	proskaleomai	gloss	call-toward
+προσκαλέομαι	proskaleomai	gloss	summon
 προσκαρτέρησις	proskarterēsis	gloss	perseverance
 προσκαρτερέω	proskartereō	gloss	devote
 προσκεφάλαιον	proskephalaion	gloss	cushion
@@ -2883,7 +2883,7 @@ lemma	translit	render	gloss
 συγκαλέω	sugkaleō	gloss	call-together
 συγκαλύπτω	sugkaluptō	gloss	cover up
 συγκατάθεσις	sugkatathesis	gloss	agreement
-συγκαταβαίνω	sugkatabainō	gloss	step-down-together
+συγκαταβαίνω	sugkatabainō	gloss	descend-together
 συγκατατίθεμαι	sugkatatithemai	gloss	consent
 συγκαταψηφίζομαι	sugkatapsēphizomai	gloss	add
 συγκεράννυμι	sugkerannumi	gloss	compose
@@ -2916,7 +2916,7 @@ lemma	translit	render	gloss
 συλλογίζομαι	sullogizomai	gloss	discuss
 συλλυπέομαι	sullupeomai	gloss	grieve
 συμβάλλω	sumballō	gloss	ponder
-συμβαίνω	sumbainō	gloss	step-together
+συμβαίνω	sumbainō	gloss	befall
 συμβασιλεύω	sumbasileuō	gloss	reign with
 συμβιβάζω	sumbibazō	gloss	hold together
 συμβουλεύω	sumbouleuō	gloss	plot
@@ -2934,7 +2934,7 @@ lemma	translit	render	gloss
 συμπίπτω	sumpiptō	gloss	collapse
 συμπαθέω	sumpatheō	gloss	sympathize with
 συμπαθής	sumpathēs	gloss	sympathetic
-συμπαραγίνομαι	sumparaginomai	gloss	happen-beside-together
+συμπαραγίνομαι	sumparaginomai	gloss	arrive-together
 συμπαρακαλέομαι	sumparakaleomai	gloss	mutually encouraged
 συμπαραλαμβάνω	sumparalambanō	gloss	take with
 συμπεριλαμβάνω	sumperilambanō	gloss	embrace
@@ -2971,7 +2971,7 @@ lemma	translit	render	gloss
 συναλίζομαι	sunalizomai	gloss	be with
 συναλλάσσω	sunallassō	gloss	reconcile
 συνανάκειμαι	sunanakeimai	gloss	guest
-συναναβαίνω	sunanabainō	gloss	step-up-together
+συναναβαίνω	sunanabainō	gloss	ascend-together
 συναναμίγνυμι	sunanamignumi	gloss	associate with
 συναναπαύομαι	sunanapauomai	gloss	refresh
 συναντάω	sunantaō	gloss	meet
@@ -2988,7 +2988,7 @@ lemma	translit	render	gloss
 συνδρομή	sundromē	gloss	rushed together
 συνείδησις	suneidēsis	gloss	conscience
 συνεγείρω	sunegeirō	gloss	raise with
-συνεισέρχομαι	suneiserchomai	gloss	come-into-together
+συνεισέρχομαι	suneiserchomai	gloss	enter-together
 συνεκλεκτός	suneklektos	gloss	chosen together with
 συνεπιμαρτυρέω	sunepimartureō	gloss	also testified
 συνεπιτίθεμαι	sunepitithemai	gloss	join in the attack
@@ -3011,7 +3011,7 @@ lemma	translit	render	gloss
 συνοικοδομέω	sunoikodomeō	gloss	build together
 συνομιλέω	sunomileō	gloss	talk with
 συνομορέω	sunomoreō	gloss	next door to
-συνοράω	sunoraō	gloss	see-together
+συνοράω	sunoraō	gloss	realize
 συνοχή	sunochē	gloss	distress
 συντάσσω	suntassō	gloss	direct
 συντέλεια	sunteleia	gloss	end
@@ -3693,7 +3693,7 @@ lemma	translit	render	gloss
 ἀναίρεσις	anairesis	gloss	death
 ἀναίτιος	anaitios	gloss	guiltless
 ἀναβάλλομαι	anaballomai	gloss	put ~ off
-ἀναβαίνω	anabainō	gloss	step-up
+ἀναβαίνω	anabainō	gloss	ascend
 ἀναβαθμός	anabathmos	gloss	steps
 ἀναβιβάζω	anabibazō	gloss	draw
 ἀναβλέπω	anablepō	gloss	look-up
@@ -3826,7 +3826,7 @@ lemma	translit	render	gloss
 ἀντιμισθία	antimisthia	gloss	penalty
 ἀντιπέρα	antipera	gloss	opposite
 ἀντιπίπτω	antipiptō	gloss	resist
-ἀντιπαρέρχομαι	antiparerchomai	gloss	pass by on the other side
+ἀντιπαρέρχομαι	antiparerchomai	gloss	pass-by-opposite
 ἀντιστρατεύομαι	antistrateuomai	gloss	wage war against
 ἀντιτάσσομαι	antitassomai	gloss	oppose
 ἀντλέω	antleō	gloss	draw
@@ -3851,7 +3851,7 @@ lemma	translit	render	gloss
 ἀπέκδυσις	apekdusis	gloss	putting off
 ἀπέναντι	apenanti	gloss	over-against
 ἀπέραντος	aperantos	gloss	endless
-ἀπέρχομαι	aperchomai	gloss	come-away
+ἀπέρχομαι	aperchomai	gloss	go-away
 ἀπέχω	apechō	gloss	receive
 ἀπαίδευτος	apaideutos	gloss	ignorant
 ἀπαίρω	apairō	gloss	take away
@@ -4632,7 +4632,7 @@ lemma	translit	render	gloss
 ἐπεγείρω	epegeirō	gloss	stir up
 ἐπειδή	epeidē	gloss	since
 ἐπειδήπερ	epeidēper	gloss	inasmuch as
-ἐπεισέρχομαι	epeiserchomai	gloss	come-into-upon
+ἐπεισέρχομαι	epeiserchomai	gloss	enter-upon
 ἐπεισαγωγή	epeisagōgē	gloss	introduced
 ἐπεκτείνομαι	epekteinomai	gloss	reach forward
 ἐπενδύομαι	ependuomai	gloss	put on
@@ -4649,10 +4649,10 @@ lemma	translit	render	gloss
 ἐπιγίνομαι	epiginomai	gloss	happen-upon
 ἐπιγαμβρεύω	epigambreuō	gloss	marry
 ἐπιγινώσκω	epiginōskō	gloss	recognize
-ἐπιγράφω	epigraphō	gloss	write-upon
+ἐπιγράφω	epigraphō	gloss	inscribe
 ἐπιγραφή	epigraphē	gloss	inscription
 ἐπιδέχομαι	epidechomai	gloss	acknowledge
-ἐπιδίδωμι	epididōmi	gloss	give-upon
+ἐπιδίδωμι	epididōmi	gloss	hand-to
 ἐπιδείκνυμι	epideiknumi	gloss	show
 ἐπιδημέω	epidēmeō	gloss	visitor
 ἐπιδιατάσσομαι	epidiatassomai	gloss	add to
@@ -5311,7 +5311,7 @@ lemma	translit	render	gloss
 ὑπερηφανία	huperēphania	gloss	pride
 ὑπερλίαν	huperlian	gloss	most eminent
 ὑπερνικάω	hupernikaō	gloss	more than conquerors
-ὑπεροράω	huperoraō	gloss	see-over
+ὑπεροράω	huperoraō	gloss	overlook
 ὑπεροχή	huperochē	gloss	superiority
 ὑπερπερισσεύω	huperperisseuō	gloss	abound all the more
 ὑπερπερισσῶς	huperperissōs	gloss	beyond measure

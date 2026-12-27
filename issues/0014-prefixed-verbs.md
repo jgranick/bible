@@ -45,12 +45,27 @@ The rule would give "give-beside". The owner chose "hand-over" as the clearer sy
 the prefix rule is a default, and it gives way where plainer English says the same
 thing. παράδοσις, the noun, still prints "tradition".
 
-## Where this is weak
+## Revision: plain English first
 
-- παρέρχομαι "come-beside" is opaque where English says "pass away" (Matthew 24:35).
-- συμβαίνω "step-together" is what English calls "happen" (Luke 24:14).
-- παραγίνομαι "happen-beside" is what English calls "arrive" (Matthew 2:1).
-- "Step" for -βαίνω is small for "go up to Jerusalem" and "ascend into heaven".
+The owner's rule: knowing the root matters less than a plain English term. Where one
+exists and is free, it replaced the assembled gloss:
+
+| Greek | Assembled | Now |
+|---|---|---|
+| εἰσέρχομαι | come-into | enter |
+| ἀπέρχομαι | come-away | go-away |
+| διέρχομαι, παρέρχομαι | come-through, come-beside | pass-through, pass-by |
+| ἀναβαίνω, καταβαίνω | step-up, step-down | ascend, descend |
+| συμβαίνω | step-together | befall |
+| παραγίνομαι | happen-beside | arrive (καταντάω moved from "arrive" to "attain") |
+| προσκαλέομαι | call-toward | summon |
+| εἰσακούω | hear-into | heed |
+| ἐπιγράφω, ἐπιδίδωμι | write-upon, give-upon | inscribe, hand-to |
+| προοράω, ὑπεροράω, συνοράω, καθοράω | see-before, see-over, see-together, see-down | foresee, overlook, realize, see-clearly |
+| παραθεωρέω | observe-beside | pass-over |
+
+The rest keep the assembled form, which is already plain ("come-out", "go-into",
+"call-upon", "look-up").
 
 ## Not done: these need a decision, not a rule
 
