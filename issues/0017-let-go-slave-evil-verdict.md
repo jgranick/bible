@@ -36,12 +36,16 @@ plural seed "children"), παιδίον "little-child", νήπιος "infant".
   (Hebrews 11:17), and of Jesus (John 1:14, 1:18, 3:16, 3:18; 1 John 4:9). Whether the
   second part says "born" or "of a kind" is contested; "one-and-only" says neither.
 
-## παῖς: "dependent"
+## παῖς: "dependant"
 
 παῖς (24) printed "servant" with διάκονος. It is a child of either sex (Matthew 2:16,
 Luke 8:54) and also a servant of any age ("David your παῖς", Acts 4:25; the centurion's
-παῖς, Matthew 8:6). The owner's word "dependent" is true of every use: one who belongs
+παῖς, Matthew 8:6). The owner's word is true of every use: one who belongs
 to and relies on a household's head. Which kind is left to the reader.
+
+It is spelled "dependant", the noun, because "dependent" reads as an adjective.
+"Child-or-dependent" was considered and not used: it lists two senses, where the gloss
+is meant to be one word that both are kinds of.
 
 ## Open
 
