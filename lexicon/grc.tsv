@@ -512,8 +512,8 @@ lemma	translit	render	gloss
 βιόω	bioō	gloss	live
 βλάπτω	blaptō	gloss	hurt
 βλάσφημος	blasphēmos	gloss	blasphemous
-βλέμμα	blemma	gloss	saw
-βλέπω	blepō	gloss	see
+βλέμμα	blemma	gloss	looking
+βλέπω	blepō	gloss	look
 βλαβερός	blaberos	gloss	harmful
 βλαστάνω	blastanō	gloss	sprout
 βλασφημέω	blasphēmeō	gloss	blaspheme
@@ -744,7 +744,7 @@ lemma	translit	render	gloss
 διαβάλλω	diaballō	gloss	charges ~ brought
 διαβαίνω	diabainō	gloss	step-through
 διαβεβαιόομαι	diabebaioomai	gloss	make confident assertions
-διαβλέπω	diablepō	gloss	see clearly
+διαβλέπω	diablepō	gloss	look-through
 διαγίνομαι	diaginomai	gloss	happen-through
 διαγγέλλω	diaggellō	gloss	proclaim
 διαγινώσκω	diaginōskō	gloss	determine
@@ -1095,7 +1095,7 @@ lemma	translit	render	gloss
 θαυμαστός	thaumastos	gloss	marvelous
 θαῦμα	thauma	gloss	wonder
 θεά	thea	gloss	goddess
-θεάομαι	theaomai	gloss	see
+θεάομαι	theaomai	gloss	gaze
 θεατρίζω	theatrizō	gloss	publicly exposed
 θειότης	theiotēs	gloss	divine nature
 θειώδης	theiōdēs	gloss	sulfur yellow
@@ -1114,7 +1114,7 @@ lemma	translit	render	gloss
 θερισμός	therismos	gloss	harvest
 θεριστής	theristēs	gloss	reapers
 θερμαίνομαι	thermainomai	gloss	warm himself
-θεωρέω	theōreō	gloss	see
+θεωρέω	theōreō	gloss	observe
 θεωρία	theōria	gloss	spectacle
 θεόπνευστος	theopneustos	gloss	God-breathed
 θεός	theos	gloss	God
@@ -1209,7 +1209,7 @@ lemma	translit	render	gloss
 καθηγητής	kathēgētēs	gloss	instructors
 καθημερινός	kathēmerinos	gloss	daily
 καθοπλίζω	kathoplizō	gloss	fully armed
-καθοράω	kathoraō	gloss	clearly seen
+καθοράω	kathoraō	gloss	see-down
 καθό	katho	gloss	according to
 καθόλου	katholou	gloss	at all
 καθότι	kathoti	gloss	because
@@ -2023,7 +2023,7 @@ lemma	translit	render	gloss
 οἰνοπότης	oinopotēs	gloss	drunkard
 οἰνοφλυγία	oinophlugia	gloss	drunkenness
 οἴκημα	oikēma	gloss	cell
-οἶδα	oida	gloss	know
+οἶδα	oida	gloss	be-aware
 οἶκος	oikos	gloss	house
 οἶμαι	oimai	gloss	suppose
 οἶνος	oinos	gloss	wine
@@ -2146,12 +2146,12 @@ lemma	translit	render	gloss
 παραγγέλλω	paraggellō	gloss	command
 παραγγελία	paraggelia	gloss	instruction
 παραδέχομαι	paradechomai	gloss	accept
-παραδίδωμι	paradidōmi	gloss	give-beside
+παραδίδωμι	paradidōmi	gloss	hand-over
 παραδειγματίζω	paradeigmatizō	gloss	hold ~ upto contempt
 παραζηλόω	parazēloō	gloss	make ~ jealous
 παραθήκη	parathēkē	gloss	what has been entrusted
 παραθαλάσσιος	parathalassios	gloss	by the sea
-παραθεωρέω	paratheōreō	gloss	overlook
+παραθεωρέω	paratheōreō	gloss	observe-beside
 παραινέω	paraineō	gloss	advise
 παραιτέομαι	paraiteomai	gloss	refuse
 παρακαθέζομαι	parakathezomai	gloss	sit
@@ -2498,7 +2498,7 @@ lemma	translit	render	gloss
 προμελετάω	promeletaō	gloss	meditate beforehand
 προμεριμνάω	promerimnaō	gloss	worry beforehand
 προνοέω	pronoeō	gloss	take thought
-προοράω	prooraō	gloss	foresee
+προοράω	prooraō	gloss	see-before
 προορίζω	proorizō	gloss	mark out beforehand
 προπάσχω	propaschō	gloss	already suffered
 προπάτωρ	propatōr	gloss	forefather
@@ -2761,7 +2761,7 @@ lemma	translit	render	gloss
 σκληρότης	sklērotēs	gloss	stubbornness
 σκληρύνω	sklērunō	gloss	harden
 σκολιός	skolios	gloss	crooked
-σκοπέω	skopeō	gloss	look
+σκοπέω	skopeō	gloss	keep-in-view
 σκοπός	skopos	gloss	goal
 σκορπίζω	skorpizō	gloss	scatter
 σκορπίος	skorpios	gloss	scorpions
@@ -3011,7 +3011,7 @@ lemma	translit	render	gloss
 συνοικοδομέω	sunoikodomeō	gloss	build together
 συνομιλέω	sunomileō	gloss	talk with
 συνομορέω	sunomoreō	gloss	next door to
-συνοράω	sunoraō	gloss	realize
+συνοράω	sunoraō	gloss	see-together
 συνοχή	sunochē	gloss	distress
 συντάσσω	suntassō	gloss	direct
 συντέλεια	sunteleia	gloss	end
@@ -3080,7 +3080,7 @@ lemma	translit	render	gloss
 σύνειμι	suneimi	gloss	be with
 σύνεσις	sunesis	gloss	understanding
 σύνιημι	suniēmi	gloss	understand
-σύνοιδα	sunoida	gloss	knowledge
+σύνοιδα	sunoida	gloss	be-aware-together
 σύντριμμα	suntrimma	gloss	ruin
 σύντροφος	suntrophos	gloss	who had been brought up with
 σύρω	surō	gloss	drag
@@ -3696,7 +3696,7 @@ lemma	translit	render	gloss
 ἀναβαίνω	anabainō	gloss	step-up
 ἀναβαθμός	anabathmos	gloss	steps
 ἀναβιβάζω	anabibazō	gloss	draw
-ἀναβλέπω	anablepō	gloss	receive ~ sight
+ἀναβλέπω	anablepō	gloss	look-up
 ἀναβοάω	anaboaō	gloss	cry out
 ἀναβολή	anabolē	gloss	delay
 ἀναγγέλλω	anaggellō	gloss	declare
@@ -3715,7 +3715,7 @@ lemma	translit	render	gloss
 ἀναζώννυμι	anazōnnumi	gloss	gird up
 ἀναθάλλω	anathallō	gloss	revive
 ἀναθεματίζω	anathematizō	gloss	curse
-ἀναθεωρέω	anatheōreō	gloss	look carefully
+ἀναθεωρέω	anatheōreō	gloss	observe-up
 ἀναιρέω	anaireō	gloss	kill
 ἀνακάμπτω	anakamptō	gloss	return
 ἀνακαίνωσις	anakainōsis	gloss	renewing
@@ -3887,7 +3887,7 @@ lemma	translit	render	gloss
 ἀπιστία	apistia	gloss	distrust
 ἀποβάλλω	apoballō	gloss	throw off
 ἀποβαίνω	apobainō	gloss	step-away
-ἀποβλέπω	apoblepō	gloss	look
+ἀποβλέπω	apoblepō	gloss	look-away
 ἀποβολή	apobolē	gloss	loss
 ἀπογίνομαι	apoginomai	gloss	die
 ἀπογράφω	apographō	gloss	register
@@ -4077,7 +4077,7 @@ lemma	translit	render	gloss
 ἀφιλάγαθος	aphilagathos	gloss	haters of good
 ἀφιλάργυρος	aphilarguros	gloss	not a lover of money
 ἀφομοιόω	aphomoioō	gloss	resemble
-ἀφοράω	aphoraō	gloss	see
+ἀφοράω	aphoraō	gloss	see-away
 ἀφορίζω	aphorizō	gloss	mark off
 ἀφορμή	aphormē	gloss	opportunity
 ἀφρίζω	aphrizō	gloss	foam
@@ -4460,7 +4460,7 @@ lemma	translit	render	gloss
 ἐμβαίνω	embainō	gloss	step-in
 ἐμβατεύω	embateuō	gloss	claim access to
 ἐμβιβάζω	embibazō	gloss	put
-ἐμβλέπω	emblepō	gloss	look at
+ἐμβλέπω	emblepō	gloss	look-in
 ἐμβριμάομαι	embrimaomai	gloss	sternly warned
 ἐμμένω	emmenō	gloss	continue
 ἐμμαίνομαι	emmainomai	gloss	enrage
@@ -4644,7 +4644,7 @@ lemma	translit	render	gloss
 ἐπιβαίνω	epibainō	gloss	step-upon
 ἐπιβαρέω	epibareō	gloss	be a burden
 ἐπιβιβάζω	epibibazō	gloss	put
-ἐπιβλέπω	epiblepō	gloss	look with favor
+ἐπιβλέπω	epiblepō	gloss	look-upon
 ἐπιβουλή	epiboulē	gloss	plot
 ἐπιγίνομαι	epiginomai	gloss	happen-upon
 ἐπιγαμβρεύω	epigambreuō	gloss	marry
@@ -4773,7 +4773,7 @@ lemma	translit	render	gloss
 ἐφευρετής	epheuretēs	gloss	inventors
 ἐφημερία	ephēmeria	gloss	division
 ἐφικνέομαι	ephikneomai	gloss	reach
-ἐφοράω	ephoraō	gloss	look on
+ἐφοράω	ephoraō	gloss	see-upon
 ἐχθές	echthes	gloss	yesterday
 ἐχθρός	echthros	gloss	enemies
 ἑαυτοῦ	heautou	gloss	self
@@ -5036,7 +5036,7 @@ lemma	translit	render	gloss
 ἴαμα	iama	gloss	healing
 ἴασις	iasis	gloss	cures
 ἴασπις	iaspis	gloss	jasper
-ἴδε	ide	gloss	look
+ἴδε	ide	gloss	see!
 ἴδιος	idios	gloss	his own
 ἴσος	isos	gloss	equal
 ἴσως	isōs	gloss	perhaps
@@ -5311,7 +5311,7 @@ lemma	translit	render	gloss
 ὑπερηφανία	huperēphania	gloss	pride
 ὑπερλίαν	huperlian	gloss	most eminent
 ὑπερνικάω	hupernikaō	gloss	more than conquerors
-ὑπεροράω	huperoraō	gloss	overlook
+ὑπεροράω	huperoraō	gloss	see-over
 ὑπεροχή	huperochē	gloss	superiority
 ὑπερπερισσεύω	huperperisseuō	gloss	abound all the more
 ὑπερπερισσῶς	huperperissōs	gloss	beyond measure

@@ -30,7 +30,7 @@ printed "come", and ἐξέρχομαι, εἰσέρχομαι and ἀπέρχο
 "go", hiding that all three are ἔρχομαι. The seed glosses also chose "come" or "go" per
 verb, which Greek does not do: καταβαίνω was "come down" and ἀναβαίνω "go up".
 
-## παραδίδωμι: "give-beside", was "betray"
+## παραδίδωμι: "hand-over", was "betray"
 
 119 uses. The seed "betray" was false in most of them: it printed "God betray them"
 (Romans 1:24), "betray the breath" (John 19:30), "betray for you-all in first" of
@@ -41,8 +41,9 @@ down a teaching. Whether a handing-over is a betrayal is left to the reader.
 
 A treacherous sense has its own word, προδότης "traitor" (Luke 6:16).
 
-"Hand-over" is the clearer English and was not used only because παρά is "beside"
-everywhere else. παράδοσις, the noun, still prints "tradition".
+The rule would give "give-beside". The owner chose "hand-over" as the clearer synonym:
+the prefix rule is a default, and it gives way where plainer English says the same
+thing. παράδοσις, the noun, still prints "tradition".
 
 ## Where this is weak
 
