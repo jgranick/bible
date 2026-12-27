@@ -112,12 +112,18 @@ def literal_verses(lang, path, lexicon, view="full"):
     overrides = load_overrides(lang, path)
     forms = load_forms(lang)
     verses = collections.OrderedDict()
-    for t in read_tsv(path):
+    tokens = list(read_tsv(path))
+    for t, nxt in zip(tokens, tokens[1:] + [None]):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
         out.append(gloss_of(t, lang, lexicon, overrides, forms, view))
         after = t["after"]
-        if after in JOINERS:
+        # The source marks about 830 word boundaries as joined (no space, no maqqef).
+        # The data keeps that as given; here a new word still starts after a space.
+        new_word = nxt is not None and t["id"].split(".")[:4] != nxt["id"].split(".")[:4]
+        if after == "+" and lang == "hbo" and new_word:
+            out.append(" ")
+        elif after in JOINERS:
             out.append("-")
         else:
             punct = "".join(c for c in after if c not in DROP)

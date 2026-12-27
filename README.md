@@ -105,6 +105,9 @@ Python 3 standard library only. Raw sources and their licenses are in
   same pass.
 - Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
   rendered.
+- The Hebrew source marks about 830 word boundaries as joined, with no space between
+  the words (Psalm 23:1, after "David", for example). `text/` keeps this as the source
+  gives it, so the round-trip check holds; the build puts the space back.
 - Syntax trees (clause and phrase structure) exist in Macula but are not imported yet.
 - Token ids follow Hebrew verse numbering and `bsb` follows English numbering. They
   agree in Genesis 1 and John 1 but differ elsewhere (Psalm titles, for example); a
