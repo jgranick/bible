@@ -53,7 +53,7 @@ Adverbs moved to make room: κάτω "downward", ὑποκάτω "underneath", �
   "alongside" and so beyond or contrary to.
 - *dia* with an accusative is "through" in the sense of on account of.
 - *eis* after "trust" is "trust into him" (John 3:16).
-- *pros* in John 1:1 is "the Logos was toward the God".
+- *pros* in John 1:1 is "the account was toward the God".
 
 ## Prepositions that change with case
 

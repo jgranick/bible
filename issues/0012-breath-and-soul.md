@@ -6,7 +6,7 @@
 |---|---|---|
 | πνεῦμα (379) | Spirit | breath |
 | πνευματικός, πνευματικῶς | spiritual, spiritually | of-breath, breath-wise |
-| πνοή (2) | wind | blowing |
+| πνοή (2) | wind | breathing |
 | θεόπνευστος, ἐκπνέω | inspired by god, breathe his last | God-breathed, breathe-out |
 | ψυχή (102) | life | soul |
 | ψυχικός | natural | of-soul |
@@ -45,12 +45,23 @@ which is narrower than the Greek word and is the reading the texts do not suppor
 - English "soul" carries later ideas (an immortal part separable from the body) that
   the word does not itself assert.
 
+## Hebrew aligned
+
+רוּחַ (and Aramaic רוּחַ) is "breath", was "spirit". "Spirit" failed there more plainly
+than in Greek: "to-spirit the-day" (Genesis 3:8), "God pass spirit on-the-land"
+(Genesis 8:1), "spirit great and-strong break mountain" (1 Kings 19:11), "chasing
+spirit" (Ecclesiastes 1:14). The Septuagint renders it by πνεῦμα about 280 times and by
+ἄνεμος "wind" about 25.
+
+נְשָׁמָה is "breathing", was "breath", and so is πνοή, the word the Septuagint uses for
+it (was "blowing").
+
+"Wind" fits the storm verses better than "breath" does, and "breath" fits "holy" and
+"of God" better than "wind" does. Neither covers both without strain; "breath" was
+chosen so the two testaments agree.
+
 ## Open
 
-- Hebrew רוּחַ is still "spirit" and נְשָׁמָה is "breath". The Septuagint renders
-  רוּחַ by πνεῦμα 261 times, so a verse quoted from the Old Testament now reads
-  "spirit" in Hebrew and "breath" in Greek. Aligning them means choosing a new word
-  for נְשָׁמָה.
 - ἅγιος prints "Holy" with a capital, and ὅσιος prints "holy".
 - ἐκψύχω ("breathe ~ last"), εὐψυχέω ("encourage"), ἀναψύχω ("refresh") are in the
   soul family and still carry seed glosses.

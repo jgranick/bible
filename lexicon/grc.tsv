@@ -1673,7 +1673,7 @@ lemma	translit	render	gloss
 λυχνία	luchnia	gloss	lampstand
 λόγιον	logion	gloss	oracles
 λόγιος	logios	gloss	eloquent
-λόγος	Logos	keep	word
+λόγος	Logos	gloss	account
 λόγχη	logchē	gloss	spear
 λύκος	lukos	gloss	wolves
 λύπη	lupē	gloss	sorrow
@@ -2388,7 +2388,7 @@ lemma	translit	render	gloss
 πνευματικῶς	pneumatikōs	gloss	breath-wise
 πνεῦμα	pneuma	gloss	breath
 πνικτός	pniktos	gloss	strangled
-πνοή	pnoē	gloss	blowing
+πνοή	pnoē	gloss	breathing
 ποίημα	poiēma	gloss	made
 ποίησις	poiēsis	gloss	what ~ does
 ποίμνη	poimnē	gloss	flock

@@ -65,7 +65,7 @@ equals `text/`, and fails on a patch that no longer matches anything.
 
 ```
 lemma   translit  render  gloss
-λόγος   Logos     keep    word
+γέεννα   Gehenna   keep   hell
 ```
 
 `render` is `gloss` (print the gloss) or `keep` (leave the word symbolic and print
