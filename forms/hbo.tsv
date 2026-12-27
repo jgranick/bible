@@ -17,8 +17,39 @@ stem	P	pual	pual: passive of piel
 stem	h	hif	hiphil: causative
 stem	H	hof	hophal: passive of causative
 stem	t	hitp	hithpael: reflexive or reciprocal
+stem	Q	qal.pass	qal passive
 stem	o	polel	polel: intensive (hollow roots)
 stem	O	polal	polal: passive of polel
 stem	r	hitpol	hithpolel: reflexive of polel
+stem	m	poel	poel: intensive variant
+stem	M	poal	poal: passive of poel
+stem	z	hitpoel	hithpoel: reflexive of poel
+stem	l	pilpel	pilpel: intensive by doubling
+stem	L	polpal	polpal: passive of pilpel
+stem	f	hitpalp	hithpalpel: reflexive of pilpel
+stem	k	palel	palel: intensive variant
+stem	K	pulal	pulal: passive of palel
+stem	i	pilel	pilel: intensive variant
+stem	j	pealal	pealal: intensive by repetition
+stem	D	nitp	nithpael: passive-reflexive
+stem	u	hotp	hothpaal: passive of hithpael
+stem	c	tifil	tiphil: causative variant
+stem	v	hisht	hishtaphel: reflexive (bow down)
+stem.arc	q		peal: simple
+stem.arc	Q	peil	peil: passive of simple
+stem.arc	u	hitpe	hithpeel: reflexive or passive of simple
+stem.arc	i	itpe	ithpeel: reflexive or passive of simple
+stem.arc	p	pael	pael: intensive
+stem.arc	P	itpa	ithpaal: reflexive of intensive
+stem.arc	M	hitpa	hithpaal: reflexive of intensive
+stem.arc	a	afel	aphel: causative
+stem.arc	h	hafel	haphel: causative
+stem.arc	H	hof	hophal: passive of causative
+stem.arc	s	safel	saphel: causative variant
+stem.arc	e	shafel	shaphel: causative variant
+stem.arc	t	hisht	hishtaphel: reflexive of causative
+stem.arc	o	polel	polel: intensive (hollow roots)
+stem.arc	r	hitpol	hithpolel: reflexive of polel
+stem.arc	z	itpoel	ithpoel: reflexive of poel
 number	p	pl	plural
 number	d	du	dual

@@ -8,6 +8,7 @@
 The literal layer is never stored: it is  text  x  lexicon  x  forms  (+ overrides).
 """
 import collections
+import re
 import sys
 from pathlib import Path
 
@@ -46,6 +47,7 @@ def load_forms(lang):
 
 
 VIEWS = ("full", "forms", "plain")
+NOMINALS = set("N A P D R S K C F I X Q".split())   # Robinson classes that inflect for number
 
 
 def form_tags(lang, morph, forms, view="full"):
@@ -63,9 +65,12 @@ def form_tags(lang, morph, forms, view="full"):
 
     tags = []
     if lang == "hbo":
-        # OSHB codes: V + stem + type + person/gender/number;  N/A + type + gender + number + state
+        # OSHB codes, after a language letter (H Hebrew, A Aramaic):
+        # V + stem + type + person/gender/number;  N/A + type + gender + number + state
+        stem_slot = "stem.arc" if morph[:1] == "A" else "stem"
+        morph = morph[1:]
         if morph.startswith("V") and len(morph) >= 3:
-            tags = [tag("stem", morph[1]), tag("type", morph[2])]
+            tags = [tag(stem_slot, morph[1]), tag("type", morph[2])]
             rest = morph[3:]
             if not agree:
                 pass
@@ -87,9 +92,9 @@ def form_tags(lang, morph, forms, view="full"):
                     tags.append(last.lower())
                 else:
                     tags.append(forms.get(("number", last[1:2]), ""))
-        elif agree and parts[0] in ("N", "A", "P") and len(parts) >= 2:
-            last = parts[-1].lstrip("123")
-            tags = [forms.get(("number", last[1:2]), "")]
+        elif agree and parts[0] in NOMINALS and len(parts) >= 2:
+            m = re.search(r"[NGDAV]([SP])[MFN]?$", parts[-1])
+            tags = [forms.get(("number", m.group(1)), "")] if m else []
     return "".join("." + t for t in tags if t)
 
 

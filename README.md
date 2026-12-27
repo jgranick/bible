@@ -26,6 +26,9 @@ id          text    after  lemma   strong  morph
 jhn.1.1.5   λόγος   ,      λόγος   G3056   N-NSM
 ```
 
+- `morph` is the Robinson code for Greek and the Open Scriptures code for Hebrew, whose
+  first letter is the language: `H` Hebrew, `A` Aramaic.
+
 - `id` is `book.chapter.verse.word`; Hebrew adds `.morpheme`, since prefixes such as
   "in", "the" and "and" are separate tokens. A trailing `h` marks an article implied by
   the vowels but not written (its `text` is empty).
@@ -88,6 +91,7 @@ tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show jhn.1.1     # every layer for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
+tools/check.py                  # rebuild the original text from text/ and compare to raw/
 ```
 
 Python 3 standard library only. Raw sources and their licenses are in

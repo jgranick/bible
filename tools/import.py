@@ -134,7 +134,7 @@ def import_hebrew(raw, selection):
         chapters[book, ch].append([
             f"{book.lower()}.{ch}.{vs}.{word}.{xid[12]}{implied}", r["text"],
             after_code(r["after"]) if not implied else "+",
-            lemmas[key], key, r["morph"], r["greek"],
+            lemmas[key], key, r["lang"] + r["morph"], r["greek"],
             "G" + r["greekstrong"].zfill(4) if r["greekstrong"] else "",
         ])
     for (book, ch), lines in chapters.items():
