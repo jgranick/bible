@@ -1162,7 +1162,7 @@ lemma	translit	render	gloss
 θυμιατήριον	thumiatērion	gloss	altar of incense
 θυμομαχέω	thumomacheō	gloss	very angry
 θυμόομαι	thumoomai	gloss	become ~ angry
-θυμός	thumos	gloss	wrath
+θυμός	thumos	gloss	temper
 θυρίς	thuris	gloss	window
 θυρεός	thureos	gloss	shield
 θυρωρός	thurōros	gloss	doorkeeper
@@ -1769,9 +1769,9 @@ lemma	translit	render	gloss
 μακαρίζω	makarizō	gloss	call ~ blessed
 μακαρισμός	makarismos	gloss	blessing
 μακράν	makran	gloss	far
-μακροθυμέω	makrothumeō	gloss	patient
-μακροθυμία	makrothumia	gloss	patience
-μακροθύμως	makrothumōs	gloss	patiently
+μακροθυμέω	makrothumeō	gloss	be long-tempered
+μακροθυμία	makrothumia	gloss	long-temper
+μακροθύμως	makrothumōs	gloss	long-temperedly
 μακροχρόνιος	makrochronios	gloss	long life
 μακρόθεν	makrothen	gloss	a distance
 μακρός	makros	gloss	far away
@@ -2248,8 +2248,8 @@ lemma	translit	render	gloss
 παρομοιάζω	paromoiazō	gloss	like
 παροξυσμός	paroxusmos	gloss	sharp disagreement
 παροξύνομαι	paroxunomai	gloss	provoke
-παροργίζω	parorgizō	gloss	make ~ angry
-παροργισμός	parorgismos	gloss	anger
+παροργίζω	parorgizō	gloss	provoke to anger
+παροργισμός	parorgismos	gloss	provocation to anger
 παροτρύνω	parotrunō	gloss	incite
 παρουσία	parousia	gloss	coming
 παροψίς	paropsis	gloss	dish
@@ -5192,9 +5192,9 @@ lemma	translit	render	gloss
 ὀπτός	optos	gloss	broiled
 ὀπώρα	opōra	gloss	fruit
 ὀρέγομαι	oregomai	gloss	aspire to
-ὀργή	orgē	gloss	wrath
-ὀργίζομαι	orgizomai	gloss	angry
-ὀργίλος	orgilos	gloss	quick-tempered
+ὀργή	orgē	gloss	anger
+ὀργίζομαι	orgizomai	gloss	anger
+ὀργίλος	orgilos	gloss	prone to anger
 ὀργυιά	orguia	gloss	fathoms
 ὀρεινός	oreinos	gloss	hill country
 ὀρθοποδέω	orthopodeō	gloss	straightforward
