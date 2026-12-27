@@ -24,3 +24,11 @@ Cherith Analytics glosses (CC BY 4.0).
 Macula's semantic-domain columns (`domain`, `ln`, `sdbh`, `lexdomain`, …) come from
 United Bible Societies data marked "used with permission", not openly licensed. The
 importer leaves them out.
+
+## Verse numbering
+
+`versification/eng.tsv` was derived here, not imported: by lining up the verses of the
+Berean Standard Bible against the original-language tokens book by book, with the known
+places where one side joins two verses. The standard mapping published at
+https://github.com/nida-institute/versification is CC BY-SA 4.0 (share-alike), so it was
+not copied; it was used only as a cross-check, and agrees with every pair it lists.

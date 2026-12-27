@@ -16,6 +16,7 @@ Testament, with the Berean Standard Bible as the baseline English rendering.
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
 | Renderings | `renderings/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
+| Verse numbering | `versification/eng.tsv` | one English verse paired with one original verse | you |
 | Literal | `build/<view>/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
 
 `lang` is `grc` (Greek) or `hbo` (Hebrew). Book directories are numbered, e.g. `43-jhn`.
@@ -84,6 +85,26 @@ issue reference. An override replaces the word, not the grammar: form tags still
 translation, copy it to a new directory (say `renderings/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
+### Verse numbering
+
+Token ids use the numbering of the original-language editions. English renderings use
+English numbering, which differs in about 2,000 verses: chapter breaks fall in different
+places, Psalm titles are their own verse in Hebrew, and some verses in English Bibles are
+not in our Greek edition.
+
+```
+eng        orig
+gen.31.55  gen.32.1
+psa.3.1    psa.3.1
+psa.3.1    psa.3.2
+mat.17.21
+```
+
+A verse listed nowhere has the same number in both. Several lines for one verse mean it
+spans several on the other side. A blank `orig` means the English verse has no text in
+our original edition. `tools/build.py show` takes original numbering and labels a
+rendering line with its English id when that differs.
+
 ## Tools
 
 ```
@@ -92,7 +113,8 @@ tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show jhn.1.1     # every layer for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
-tools/check.py                  # rebuild the original text from text/ and compare to raw/
+tools/check.py                  # rebuild the original text from text/ and compare to raw/;
+                                # confirm every rendering verse maps onto the original
 ```
 
 Python 3 standard library only. Raw sources and their licenses are in
@@ -109,8 +131,5 @@ Python 3 standard library only. Raw sources and their licenses are in
   the words (Psalm 23:1, after "David", for example). `text/` keeps this as the source
   gives it, so the round-trip check holds; the build puts the space back.
 - Syntax trees (clause and phrase structure) exist in Macula but are not imported yet.
-- Token ids follow Hebrew verse numbering and `bsb` follows English numbering. They
-  agree in Genesis 1 and John 1 but differ elsewhere (Psalm titles, for example); a
-  mapping is needed before importing everything.
 - The Septuagint is present only as the per-word equivalents on Hebrew tokens, not as
   its own text.

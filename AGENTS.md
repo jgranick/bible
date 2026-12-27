@@ -12,6 +12,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
+| `versification/` | One line per verse pair where English and original numbering differ. |
 | `renderings/bsb/` | The Berean Standard Bible as published. Never edit. |
 | `renderings/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
@@ -40,7 +41,8 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 ```
 tools/import.py GEN.1 JHN.1     # import chapters, a book (ROM), or --all
 tools/build.py                  # write build/full, build/forms, build/plain
-tools/build.py show gen.1.3     # every layer for one verse
+tools/build.py show gen.1.3     # every layer for one verse (original numbering)
+tools/check.py                  # round-trip against raw/ and verse-map coverage
 tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
 ```
 

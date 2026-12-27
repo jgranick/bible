@@ -2,7 +2,7 @@
 """Fold the layers together.
 
     tools/build.py                 # write build/{full,forms,plain}/... for every imported chapter
-    tools/build.py show jhn.1.1    # print every layer for one verse
+    tools/build.py show jhn.1.1    # print every layer for one verse (original numbering)
     tools/build.py where G0026     # every token whose lexicon key or LXX equivalent matches
 
 The literal layer is never stored: it is  text  x  lexicon  x  forms  (+ overrides).
@@ -11,6 +11,9 @@ import collections
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from versification import Map  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 JOINERS = {"+", "\u05be"}          # joined morpheme, maqqef
@@ -162,12 +165,16 @@ def show(verse):
         print()
         for view in VIEWS:
             print(f"{view:<8} {literal_verses(lang, path, lexicon, view).get(verse, '')}")
-        for rdir in sorted((ROOT / "renderings").glob("*")):
-            rpath = rdir / path.parent.name / path.name
-            if rpath.exists():
-                for r in read_tsv(rpath):
-                    if r["id"] == verse:
-                        print(f"{rdir.name:<8} {r['text']}")
+        # Renderings use English numbering, which can differ (even by chapter).
+        for eng in Map().to_eng(verse):
+            ech = int(eng.split(".")[1])
+            label = "" if eng == verse else f"[{eng}] "
+            for rdir in sorted((ROOT / "renderings").glob("*")):
+                rpath = rdir / path.parent.name / f"{ech:03d}.tsv"
+                if rpath.exists():
+                    for r in read_tsv(rpath):
+                        if r["id"] == eng:
+                            print(f"{rdir.name:<8} {label}{r['text']}")
 
 
 def where(key):

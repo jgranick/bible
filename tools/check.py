@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from books import NUM  # noqa: E402
+from versification import Map  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 csv.field_size_limit(10**9)
@@ -67,7 +68,34 @@ def main():
     print(f"{len(mine)} verses checked, {bad} differ; "
           f"{len(missing)} source verses missing from imported books "
           f"({len(books)} of {len(NUM)} books imported)")
+    bad += check_versification({".".join(v) for v in mine})
     sys.exit(1 if bad else 0)
+
+
+def check_versification(orig_verses):
+    """Every rendering verse must land on existing original verses, and every original
+    verse must be covered by each rendering."""
+    vmap = Map()
+    bad = 0
+    for rdir in sorted((ROOT / "renderings").glob("*")):
+        covered, verses = set(), 0
+        for path in sorted(rdir.glob("*/*.tsv")):
+            with open(path, encoding="utf-8") as f:
+                next(f)
+                for line in f:
+                    verses += 1
+                    eng = line.split("\t", 1)[0]
+                    targets = vmap.to_orig(eng)
+                    missing = [t for t in targets if t not in orig_verses]
+                    if missing:
+                        bad += 1
+                        print("NO ORIGINAL", rdir.name, eng, "->", missing)
+                    covered.update(targets)
+        uncovered = sorted(orig_verses - covered)
+        bad += len(uncovered)
+        print(f"{rdir.name}: {verses} verses map onto the original; "
+              f"{len(uncovered)} original verses uncovered {uncovered[:5]}")
+    return bad
 
 
 if __name__ == "__main__":
