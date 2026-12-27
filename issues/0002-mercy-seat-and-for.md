@@ -49,11 +49,6 @@ acting in their stead.
 - ἱλασμός *hilasmos* (1 John 2:2, 4:10) still has the seed "propitiation". Its one
   Septuagint alignment is סְלִיחָה *selichah*, forgiveness (Psalm 130:4). ἱλάσκομαι
   *hilaskomai* has the seed "merciful". The family is not yet uniform.
-- *chaphets* (73 uses) has the seed "delight". The Septuagint renders it with θέλω "want"
-  28 times and βούλομαι "intend" 15 times, and with a word for being pleased only twice.
-  The same verb is in "I *chaphets* steadfast love and not sacrifice" (Hosea 6:6), "I do
-  not *chaphets* the blood of bulls" (Isaiah 1:11), "sacrifice and offering you did not
-  *chaphets*" (Psalm 40:7) and "do I *chaphets* the death of the wicked?" (Ezekiel 18:23,
-  33:11). Whether its gloss should be "delight", "want" or "desire" is undecided.
+- *chaphets* in Isaiah 53:10 is taken up in issue 0003.
 - ὀργή *orgē* keeps the seed "wrath". The Hebrew words it translates are words of heat and
   anger (אַף *af* 82 times). Of its 36 New Testament uses, only 5 say "of God".
