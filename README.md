@@ -71,6 +71,11 @@ form of the original word, as tagged here: `said.NARR.3ms`, `be.JUSS.3ms`,
 nouns, adjectives and pronouns get a tag only when plural or dual. A blank tag prints
 nothing. Choosing "creates" or "created" belongs in a translation.
 
+Greek middle and passive share one form in the present, imperfect, perfect and
+pluperfect. The source labels each such verb middle or passive by interpretation; the
+rendering prints `mp` for all of them, and distinguishes `mid` from `pass` only in the
+aorist and future, where the forms differ.
+
 The build writes three views of the literal layer, from most to least detail. Nothing
 is lost by hiding: every view is regenerated from the same data.
 

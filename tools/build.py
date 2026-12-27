@@ -88,7 +88,13 @@ def form_tags(lang, morph, forms, view="full"):
         parts = morph.split("-")
         if parts[0] == "V" and len(parts) >= 2:
             tvm = parts[1].lstrip("2")
-            tags = [tag("tense", tvm[0]), tag("mood", tvm[2]), tag("voice", tvm[1])]
+            voice = tvm[1]
+            # Middle and passive are one and the same form in the present, imperfect,
+            # perfect and pluperfect. The source picks one by interpretation; print
+            # what the form itself says.
+            if tvm[0] in "PIRL" and voice != "A":
+                voice = "E"
+            tags = [tag("tense", tvm[0]), tag("mood", tvm[2]), tag("voice", voice)]
             if agree and len(parts) > 2:
                 last = parts[2]
                 if last[0].isdigit():
