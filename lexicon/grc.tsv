@@ -446,7 +446,6 @@ lemma	translit	render	gloss
 αὐτός	autos	gloss	him
 αὐτόφωρος	autophōros	gloss	
 αὐτόχειρ	autocheir	gloss	with their own hands
-αὐτός	autos	gloss	him
 αὐχέω	aucheō	gloss	boast
 αὐχμηρός	auchmēros	gloss	dark
 αὔξησις	auxēsis	gloss	growth
@@ -566,7 +565,6 @@ lemma	translit	render	gloss
 βότρυς	botrus	gloss	clusters
 βύσσινος	bussinos	gloss	fine linen
 βύσσος	bussos	gloss	fine linen
-βάλλω	ballō	gloss	throw
 βῆμα	bēma	gloss	tribunal
 γάγγραινα	gaggraina	gloss	gangrene
 γάζα	gaza	gloss	treasury
@@ -627,12 +625,10 @@ lemma	translit	render	gloss
 γράμμα	gramma	gloss	letters
 γράφω	graphō	gloss	write
 γραμματεύς	grammateus	gloss	scribes
-γραμματεύς	grammateus	gloss	scribes
 γραπτός	graptos	gloss	written
 γραφή	graphē	gloss	scripture
 γραώδης	graōdēs	gloss	old wives’
 γρηγορέω	grēgoreō	gloss	on the alert
-γράφω	graphō	gloss	write
 γυμνάζω	gumnazō	gloss	train
 γυμνασία	gumnasia	gloss	training
 γυμνιτεύω	gumniteuō	gloss	poorly clothed
@@ -641,7 +637,6 @@ lemma	translit	render	gloss
 γυνή	gunē	gloss	woman
 γυναικάριον	gunaikarion	gloss	gullible women
 γυναικεῖος	gunaikeios	gloss	wives
-γυνή	gunē	gloss	woman
 γωνία	gōnia	gloss	corner
 γόης	goēs	gloss	impostors
 γόμος	gomos	gloss	cargo
@@ -832,8 +827,6 @@ lemma	translit	render	gloss
 διδακτός	didaktos	gloss	taught
 διδασκαλία	didaskalia	gloss	teaching
 διδαχή	didachē	gloss	teaching
-διδάσκαλος	didaskalos	gloss	teacher
-διδάσκω	didaskō	gloss	teach
 διεγείρω	diegeirō	gloss	get up
 διενθυμέομαι	dienthumeomai	gloss	think
 διερμηνευτής	diermēneutēs	gloss	interpreter
@@ -929,8 +922,6 @@ lemma	translit	render	gloss
 δύσκολος	duskolos	gloss	hard
 δώδεκα	dōdeka	gloss	twelve
 δώρημα	dōrēma	gloss	gift
-δάκτυλος	daktulos	gloss	finger
-δέ	de	gloss	now
 δῆλος	dēlos	gloss	reveals
 δῆμος	dēmos	gloss	people
 δῶμα	dōma	gloss	housetop
@@ -947,7 +938,6 @@ lemma	translit	render	gloss
 εἰλικρίνεια	eilikrineia	gloss	sincerity
 εἰλικρινής	eilikrinēs	gloss	pure
 εἰμί	eimi	gloss	be
-εἰμί	eimi	gloss	stand
 εἰρήνη	eirēnē	gloss	peace
 εἰρηνεύω	eirēneuō	gloss	at peace
 εἰρηνικός	eirēnikos	gloss	peaceful
@@ -1112,7 +1102,6 @@ lemma	translit	render	gloss
 θεμέλιον	themelion	gloss	foundations
 θεμέλιος	themelios	gloss	foundation
 θεμελιόω	themelioō	gloss	found
-θεμέλιος	themelios	gloss	foundation
 θεοδίδακτος	theodidaktos	gloss	taught by god
 θεομάχος	theomachos	gloss	fighting against god
 θεοσέβεια	theosebeia	gloss	godliness
@@ -1226,7 +1215,6 @@ lemma	translit	render	gloss
 καθότι	kathoti	gloss	because
 καθώς	kathōs	gloss	as
 καθώσπερ	kathōsper	gloss	just as
-καθίζω	kathizō	gloss	sit down
 καινός	kainos	gloss	new
 καινότης	kainotēs	gloss	newness
 καιρός	kairos	gloss	time
@@ -1316,7 +1304,6 @@ lemma	translit	render	gloss
 κατακολουθέω	katakoloutheō	gloss	follow
 κατακρίνω	katakrinō	gloss	judge-against
 κατακρημνίζω	katakrēmnizō	gloss	throw ~ down
-κατακρίνω	katakrinō	gloss	condemn
 κατακυριεύω	katakurieuō	gloss	lord ~ over
 κατακόπτω	katakoptō	gloss	cut
 καταλέγω	katalegō	gloss	put on the list
@@ -1324,7 +1311,6 @@ lemma	translit	render	gloss
 καταλαλιά	katalalia	gloss	slander
 καταλαμβάνω	katalambanō	gloss	seize
 καταλείπω	kataleipō	gloss	leave
-καταλείπω	kataleipō	gloss	leave
 καταλιθάζω	katalithazō	gloss	stone
 καταλλάσσω	katallassō	gloss	reconcile
 καταλλαγή	katallagē	gloss	reconciliation
@@ -1392,7 +1378,6 @@ lemma	translit	render	gloss
 κατεφίστημι	katephistēmi	gloss	rise up against
 κατηγορέω	katēgoreō	gloss	accuse
 κατηγορία	katēgoria	gloss	accusation
-κατηγορέω	katēgoreō	gloss	accuse
 κατηχέω	katēcheō	gloss	teach
 κατισχύω	katischuō	gloss	prevail against
 κατιόομαι	katioomai	gloss	corrode
@@ -1404,7 +1389,6 @@ lemma	translit	render	gloss
 κατοπτρίζομαι	katoptrizomai	gloss	behold as in a mirror
 κατωτέρω	katōterō	gloss	under
 κατώτερος	katōteros	gloss	lower
-κατά	kata	gloss	by
 καυματίζω	kaumatizō	gloss	scorch
 καυστηριάζω	kaustēriazō	gloss	sear
 καυσόομαι	kausoomai	gloss	fire
@@ -1412,7 +1396,6 @@ lemma	translit	render	gloss
 καύσων	kausōn	gloss	scorching heat
 καύχημα	kauchēma	gloss	boast
 καύχησις	kauchēsis	gloss	boasting
-καί	kai	gloss	and
 καῦμα	kauma	gloss	heat
 καῦσις	kausis	gloss	burned
 κείρω	keirō	gloss	have ~ haircut off
@@ -1605,9 +1588,6 @@ lemma	translit	render	gloss
 κἀκεῖθεν	kakeithen	gloss	from there
 κἀκεῖνος	kakeinos	gloss	they
 κἄν	kan	gloss	even if
-κάτω	katō	gloss	down
-κύπτω	kuptō	gloss	bend
-κύριος	kurios	gloss	Lord
 κῆνσος	kēnsos	gloss	taxes
 κῆπος	kēpos	gloss	garden
 κῆρυξ	kērux	gloss	preacher
@@ -1648,7 +1628,6 @@ lemma	translit	render	gloss
 λατρεία	latreia	gloss	service
 λατρεύω	latreuō	gloss	serve
 λαός	laos	gloss	people
-λαός	laos	gloss	people
 λαῖλαψ	lailaps	gloss	storm
 λείπω	leipō	gloss	lack
 λεγιών	legiōn	gloss	legion
@@ -1703,8 +1682,6 @@ lemma	translit	render	gloss
 λύτρωσις	lutrōsis	gloss	redemption
 λύχνος	luchnos	gloss	lamp
 λύω	luō	gloss	untie
-λέγω	legō	gloss	say
-λίθος	lithos	gloss	stone
 λῃστής	lēstēs	gloss	robbers
 λῆμψις	lēmpsis	gloss	receiving
 λῆρος	lēros	gloss	nonsense
@@ -1868,7 +1845,6 @@ lemma	translit	render	gloss
 μηδείς	mēdeis	gloss	no one
 μηκέτι	mēketi	gloss	no longer
 μηκύνομαι	mēkunomai	gloss	grow
-μηκέτι	mēketi	gloss	no more
 μηλωτή	mēlōtē	gloss	sheepskins
 μηνύω	mēnuō	gloss	inform
 μηρός	mēros	gloss	thigh
@@ -1898,8 +1874,6 @@ lemma	translit	render	gloss
 μοιχαλίς	moichalis	gloss	adulterous
 μοιχεία	moicheia	gloss	adultery
 μοιχεύω	moicheuō	gloss	commit adultery
-μοιχεία	moicheia	gloss	adultery
-μοιχεύω	moicheuō	gloss	adultery
 μοιχός	moichos	gloss	adulterers
 μολυσμός	molusmos	gloss	defilement
 μολύνω	molunō	gloss	defile
@@ -1939,8 +1913,6 @@ lemma	translit	render	gloss
 μύριοι	murioi	gloss	ten thousand
 μύρον	muron	gloss	perfume
 μώλωψ	mōlōps	gloss	wounds
-μέσος	mesos	gloss	midst
-μόνος	monos	gloss	alone
 μᾶλλον	mallon	gloss	more
 μῆκος	mēkos	gloss	length
 μῦθος	muthos	gloss	myths
@@ -2013,7 +1985,6 @@ lemma	translit	render	gloss
 νύμφη	numphē	gloss	bride
 νύξ	nux	gloss	night
 νύσσω	nussō	gloss	pierce
-νόμος	nomos	gloss	law
 νῆσος	nēsos	gloss	island
 νῆστις	nēstis	gloss	hungry
 νῖκος	nikos	gloss	victory
@@ -2065,8 +2036,6 @@ lemma	translit	render	gloss
 οὐδέπω	oudepō	gloss	not yet
 οὐδαμῶς	oudamōs	gloss	by no means
 οὐδείς	oudeis	gloss	no one
-οὐδείς	oudeis	gloss	no one
-οὐδέ	oude	gloss	neither
 οὐκέτι	ouketi	gloss	no longer
 οὐκοῦν	oukoun	gloss	so
 οὐρά	oura	gloss	tails
@@ -2176,7 +2145,6 @@ lemma	translit	render	gloss
 παραγίνομαι	paraginomai	gloss	come
 παραγγέλλω	paraggellō	gloss	command
 παραγγελία	paraggelia	gloss	instruction
-παραγίνομαι	paraginomai	gloss	come
 παραδέχομαι	paradechomai	gloss	accept
 παραδίδωμι	paradidōmi	gloss	betray
 παραδειγματίζω	paradeigmatizō	gloss	hold ~ upto contempt
@@ -2279,7 +2247,6 @@ lemma	translit	render	gloss
 πειράζω	peirazō	gloss	tempt
 πειράω	peiraō	gloss	try
 πειρασμός	peirasmos	gloss	temptation
-πειράζω	peirazō	gloss	test
 πεισμονή	peismonē	gloss	persuasion
 πελεκίζω	pelekizō	gloss	behead
 πενθέω	pentheō	gloss	mourn
@@ -2452,7 +2419,6 @@ lemma	translit	render	gloss
 πονηρός	ponēros	gloss	evil
 πορεία	poreia	gloss	way
 πορεύομαι	poreuomai	gloss	go
-πορεύομαι	poreuomai	gloss	they went
 πορθέω	portheō	gloss	destroy
 πορισμός	porismos	gloss	means of gain
 πορνεία	porneia	gloss	sexual immorality
@@ -2489,7 +2455,6 @@ lemma	translit	render	gloss
 πρεσβυτέριον	presbuterion	gloss	council of elders
 πρεσβύτερος	presbuteros	gloss	elders
 πρεσβύτης	presbutēs	gloss	old man
-πρεσβύτερος	presbuteros	gloss	older
 πρεσβῦτις	presbutis	gloss	older women
 πρηνής	prēnēs	gloss	falling headlong
 προΐστημι	proistēmi	gloss	manage
@@ -2708,7 +2673,6 @@ lemma	translit	render	gloss
 πώποτε	pōpote	gloss	ever
 πώρωσις	pōrōsis	gloss	hardness
 πώς	pōs	gloss	somehow
-πάλιν	palin	gloss	again
 πᾶς	pas	gloss	all
 πῆχυς	pēchus	gloss	hour
 πῦρ	pur	gloss	fire
@@ -3123,7 +3087,6 @@ lemma	translit	render	gloss
 σύσσημον	sussēmon	gloss	signal
 σύσσωμος	sussōmos	gloss	of the same body
 σώφρων	sōphrōn	gloss	self-controlled
-σύ	su	gloss	you
 σῖτος	sitos	gloss	wheat
 σῦκον	sukon	gloss	figs
 σῴζω	sōzō	gloss	save
@@ -3285,7 +3248,6 @@ lemma	translit	render	gloss
 τύπος	tupos	gloss	example
 τύπτω	tuptō	gloss	beat
 τύφομαι	tuphomai	gloss	smolder
-τίς	tis	gloss	what
 υἱοθεσία	huiothesia	gloss	adoption
 υἱός	huios	gloss	son
 φάγος	phagos	gloss	glutton
@@ -3623,7 +3585,6 @@ lemma	translit	render	gloss
 ἀκοή	akoē	gloss	hearing
 ἀκολουθέω	akoloutheō	gloss	follow
 ἀκούω	akouō	gloss	hear
-ἀκούω	akouō	gloss	hear
 ἀκρίβεια	akribeia	gloss	strictly
 ἀκρίς	akris	gloss	locusts
 ἀκρασία	akrasia	gloss	self-indulgence
@@ -3767,15 +3728,14 @@ lemma	translit	render	gloss
 ἀνακράζω	anakrazō	gloss	cry out
 ἀνακρίνω	anakrinō	gloss	examine
 ἀνακύπτω	anakuptō	gloss	straighten up
-ἀνακύπτω	anakuptō	gloss	straighten up
 ἀναλίσκω	analiskō	gloss	consume
 ἀναλαμβάνω	analambanō	gloss	take up
 ἀναλογία	analogia	gloss	proportion
 ἀναλογίζομαι	analogizomai	gloss	consider
 ἀναλύω	analuō	gloss	return
+ἀναμάρτητος	anamartētos	gloss	without sin
 ἀναμένω	anamenō	gloss	wait for
 ἀναμιμνῄσκω	anamimnēskō	gloss	remember
-ἀναμάρτητος	anamartētos	gloss	without sin
 ἀνανήφω	ananēphō	gloss	come to ~ senses
 ἀνανεόω	ananeoō	gloss	renew
 ἀναντίρρητος	anantirrētos	gloss	undeniable
@@ -4024,7 +3984,6 @@ lemma	translit	render	gloss
 ἀπόστολος	apostolos	gloss	apostles
 ἀπόχρησις	apochrēsis	gloss	use
 ἀπώλεια	apōleia	gloss	loss
-ἀπό	apo	gloss	with
 ἀρά	ara	gloss	cursing
 ἀρέσκω	areskō	gloss	please
 ἀρήν	arēn	gloss	lambs
@@ -4154,7 +4113,6 @@ lemma	translit	render	gloss
 ἁμαρτάνω	hamartanō	gloss	sin
 ἁμαρτία	hamartia	gloss	sin
 ἁμαρτωλός	hamartōlos	gloss	sinners
-ἁμαρτάνω	hamartanō	gloss	sin
 ἁπαλός	hapalos	gloss	tender
 ἁπλοῦς	haplous	gloss	healthy
 ἁπλότης	haplotēs	gloss	generosity
@@ -4386,7 +4344,6 @@ lemma	translit	render	gloss
 ἐγκόπτω	egkoptō	gloss	hinder
 ἐγχρίω	egchriō	gloss	anoint
 ἐγώ	egō	gloss	me
-ἐγώ	egō	gloss	us
 ἐδαφίζω	edaphizō	gloss	crush ~ tothe ground
 ἐθίζω	ethizō	gloss	custom
 ἐθελοθρησκία	ethelothrēskia	gloss	self-made religion
@@ -4483,7 +4440,6 @@ lemma	translit	render	gloss
 ἐλαφρία	elaphria	gloss	lightly
 ἐλαφρός	elaphros	gloss	light
 ἐλαύνω	elaunō	gloss	drive
-ἐλαία	elaia	gloss	olives
 ἐλεάω	eleaō	gloss	have mercy on
 ἐλεήμων	eleēmōn	gloss	merciful
 ἐλεγμός	elegmos	gloss	reproof
@@ -4579,7 +4535,6 @@ lemma	translit	render	gloss
 ἐντυπόω	entupoō	gloss	chisel
 ἐντόπιος	entopios	gloss	people there
 ἐντός	entos	gloss	inside
-ἐντέλλομαι	entellomai	gloss	command
 ἐνυβρίζω	enubrizō	gloss	insult
 ἐνυπνιάζομαι	enupniazomai	gloss	dream
 ἐνωτίζομαι	enōtizomai	gloss	pay attention to
@@ -4628,7 +4583,6 @@ lemma	translit	render	gloss
 ἐξυπνίζω	exupnizō	gloss	wake ~ up
 ἐξωθέω	exōtheō	gloss	drive out
 ἐξώτερος	exōteros	gloss	outer
-ἐξέρχομαι	exerchomai	gloss	go away
 ἐπάγγελμα	epaggelma	gloss	promises
 ἐπάγω	epagō	gloss	bring
 ἐπάν	epan	gloss	when
@@ -4731,7 +4685,6 @@ lemma	translit	render	gloss
 ἐπιμαρτυρέω	epimartureō	gloss	testify
 ἐπιμελέομαι	epimeleomai	gloss	take care of
 ἐπιμελῶς	epimelōs	gloss	carefully
-ἐπιμένω	epimenō	gloss	persist in
 ἐπινεύω	epineuō	gloss	consent
 ἐπιορκέω	epiorkeō	gloss	swear falsely
 ἐπιούσιος	epiousios	gloss	daily
@@ -4794,7 +4747,6 @@ lemma	translit	render	gloss
 ἐποπτεύω	epopteuō	gloss	see
 ἐπουράνιος	epouranios	gloss	heavenly
 ἐπόπτης	epoptēs	gloss	eyewitnesses
-ἐπί	epi	gloss	in
 ἐρήμωσις	erēmōsis	gloss	desolation
 ἐρίζω	erizō	gloss	quarrel
 ἐρίφιον	eriphion	gloss	goats
@@ -4810,7 +4762,6 @@ lemma	translit	render	gloss
 ἐριθεία	eritheia	gloss	selfish ambition
 ἐρυθρός	eruthros	gloss	red
 ἐρωτάω	erōtaō	gloss	ask
-ἐρωτάω	erōtaō	gloss	question
 ἐσθής	esthēs	gloss	clothes
 ἐσθίω	esthiō	gloss	eat
 ἐσχάτως	eschatōs	gloss	at the point of death
@@ -5065,7 +5016,6 @@ lemma	translit	render	gloss
 ἱερόν	hieron	gloss	temple
 ἱερός	hieros	gloss	temple
 ἱερόσυλος	hierosulos	gloss	temple robbers
-ἱερόν	hieron	gloss	temple
 ἱκανός	hikanos	gloss	many
 ἱκανότης	hikanotēs	gloss	adequacy
 ἱκανόω	hikanoō	gloss	make ~ competent

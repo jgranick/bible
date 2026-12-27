@@ -145,6 +145,9 @@ Python 3 standard library only. Raw sources and their licenses are in
   ("cause ~ tobe born again").
 - Greek case and Hebrew construct state ("of") are in the `morph` column but not yet
   rendered.
+- The Greek source encodes accents two ways; John 7:53–8:11 uses older code points, so
+  50 lemmas there are spelled differently at the byte level. `text/` keeps the source
+  spelling and the lexicon is keyed by the normalized form.
 - The Hebrew source marks about 830 word boundaries as joined, with no space between
   the words (Psalm 23:1, after "David", for example). `text/` keeps this as the source
   gives it, so the round-trip check holds; the build puts the space back.

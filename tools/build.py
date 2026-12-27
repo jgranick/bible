@@ -10,6 +10,7 @@ The literal layer is never stored: it is  text  x  lexicon  x  forms  (+ overrid
 import collections
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -32,7 +33,8 @@ def load_lexicon(lang):
 
 
 def lex_key(lang, token):
-    return token["lemma"] if lang == "grc" else token["strong"]
+    """Greek is keyed by lemma, normalized because the source encodes accents two ways."""
+    return unicodedata.normalize("NFC", token["lemma"]) if lang == "grc" else token["strong"]
 
 
 def chapter_files():
@@ -184,9 +186,10 @@ def show(verse):
 
 
 def where(key):
+    key = unicodedata.normalize("NFC", key)
     for lang, path in chapter_files():
         for t in read_tsv(path):
-            if key in (t["strong"], t["lemma"], t.get("lxx_strong")):
+            if key in (t["strong"], unicodedata.normalize("NFC", t["lemma"]), t.get("lxx_strong")):
                 print(f"{t['id']:<16}{t['lemma']:<14}{t['text']:<14}{t.get('lxx', '')}")
 
 

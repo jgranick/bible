@@ -84,12 +84,15 @@ def import_greek(raw, selection):
     for r in rows(raw / "grc" / "macula-greek-SBLGNT.tsv"):
         book, ch, vs, word = parse_ref(r["ref"])
         lemma = r["lemma"]
+        # The source encodes accents two ways (one passage uses the older code points).
+        # Tokens keep the source spelling; the lexicon is keyed by the normalized form.
+        key = unicodedata.normalize("NFC", lemma)
         seed = r["english"] or re.sub(r"\s*\[.*?\]\s*", " ", r["gloss"]).strip(" -")
         if seed:
-            glosses[lemma][seed] += 1
+            glosses[key][seed] += 1
         if not wanted(selection, book, ch):
             continue
-        used.add(lemma)
+        used.add(key)
         chapters[book, ch].append([
             f"{book.lower()}.{ch}.{vs}.{word}", r["text"], after_code(r["after"]),
             lemma, "G" + r["strong"].zfill(4), r["morph"],
