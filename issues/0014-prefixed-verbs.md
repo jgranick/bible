@@ -30,6 +30,20 @@ printed "come", and ἐξέρχομαι, εἰσέρχομαι and ἀπέρχο
 "go", hiding that all three are ἔρχομαι. The seed glosses also chose "come" or "go" per
 verb, which Greek does not do: καταβαίνω was "come down" and ἀναβαίνω "go up".
 
+## παραδίδωμι: "give-beside", was "betray"
+
+119 uses. The seed "betray" was false in most of them: it printed "God betray them"
+(Romans 1:24), "betray the breath" (John 19:30), "betray for you-all in first" of
+passing on the gospel (1 Corinthians 15:3), and "love me and betray self over me"
+(Galatians 2:20). The verb is "give" with παρά: to hand over or hand on. The same word
+is used of Judas, of the Father (Romans 8:32), of Christ giving himself, and of handing
+down a teaching. Whether a handing-over is a betrayal is left to the reader.
+
+A treacherous sense has its own word, προδότης "traitor" (Luke 6:16).
+
+"Hand-over" is the clearer English and was not used only because παρά is "beside"
+everywhere else. παράδοσις, the noun, still prints "tradition".
+
 ## Where this is weak
 
 - παρέρχομαι "come-beside" is opaque where English says "pass away" (Matthew 24:35).
@@ -39,9 +53,6 @@ verb, which Greek does not do: καταβαίνω was "come down" and ἀναβ�
 
 ## Not done: these need a decision, not a rule
 
-- παραδίδωμι prints "betray" (119 uses). It is "give" with "beside": hand over. It is
-  used of Judas, of the Father giving up the Son, of handing down a tradition, and of
-  committing one's spirit.
 - ἀποδίδωμι ("give"), ἀνταποδίδωμι ("repay"): the prefix means "back" here.
 - ὑπάγω still prints "go"; ἥκω, φθάνω, δεῦρο and δεῦτε still print "come".
 - The ἄγω, λαμβάνω, δέχομαι, στέλλω and πέμπω families.
