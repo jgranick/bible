@@ -21,7 +21,9 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 
 Two words are used strictly. A **rendering** is mechanical: what the build compiles from
 the text, lexicon and forms, with no word chosen by hand for a particular verse. A
-**translation** is hand-written English, such as the Berean Standard Bible.
+**translation** is hand-written English, such as the Berean Standard Bible. Both are
+interpretation: the rendering's choices (each gloss, each tag, the edition itself) are
+made once per word and can be traced; a translation's are made per verse and cannot.
 
 `lang` is `grc` (Greek) or `hbo` (Hebrew). Book directories are numbered, e.g. `43-jhn`.
 
