@@ -55,13 +55,36 @@ Adverbs moved to make room: κάτω "downward", ὑποκάτω "underneath", �
 - *eis* after "trust" is "trust into him" (John 3:16).
 - *pros* in John 1:1 is "the Logos was toward the God".
 
+## Prepositions that change with case
+
+*kata* means "in line with" before an accusative and "against" before a genitive. These
+are opposite relations, and no single English phrase covered both: "in-line-with"
+reversed the genitive uses, and "down-along" did not fit them. Greek marks the difference
+in every instance by the case, so the unit glossed is the preposition with its case. The
+choice is made by a form in the text, not by reading the verse.
+
+| Form | Uses | Gloss |
+|---|---|---|
+| *kata* + accusative | 386 | down-along |
+| *kata* + genitive | 75 | down-on |
+| *meta* + genitive | 365 | with |
+| *meta* + accusative | 104 | after |
+
+- "Down-along": following the course of something. "Down-along the scriptures",
+  "down-along flesh", "down-along day", "down-along city and village".
+- "Down-on": "the flesh longs down-on the Spirit", "put you under oath down-on the living
+  God", "rushed down-on the steep bank".
+- The plain glosses "down" and "with" remain as the fallback where the build cannot tell
+  the case (9 uses of *kata*).
+
 ## Where this is weak
 
-- *meta* with an accusative means "after" (104 uses): "with these things" for "after
-  these things". No English word found that covers both "with" and "after".
-- *kata* is the boldest change: 386 uses read "according to" in English Bibles.
-- *apo* keeps plain "from", which no longer distinguishes it by image from *ek* "out-of"
-  as sharply as "away-from" would.
+- The governed case is found by looking at the next few words, not by parsing the
+  sentence. It is right in the great majority of places and will occasionally be wrong.
+- *apo* keeps plain "from", which does not distinguish it by image from *ek* "out-of" as
+  sharply as "away-from" would.
+- Other prepositions also shift with case (*dia*, *hypo*, *para*, *peri*, *epi*). Their
+  single glosses were judged general enough and have no case lines.
 
 ## Open
 

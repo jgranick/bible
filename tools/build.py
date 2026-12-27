@@ -111,14 +111,48 @@ def form_tags(lang, morph, forms, view="full"):
     return "".join("." + t for t in tags if t)
 
 
-def gloss_of(token, lang, lexicon, overrides, forms=None, view="full"):
+def load_case_glosses(lang):
+    """Glosses for a preposition that depend on the case it governs:
+    lexicon/<lang>.case.tsv, one line per (lemma, case)."""
+    path = ROOT / "lexicon" / f"{lang}.case.tsv"
+    if not path.exists():
+        return {}
+    return {(r["lemma"], r["case"]): r["gloss"] for r in read_tsv(path)}
+
+
+def governed_case(tokens, i):
+    """Case governed by the preposition at tokens[i]: that of the first case-bearing word
+    among the next four in the same verse. A heuristic, not a parse; when nothing is
+    found the preposition falls back to its plain lexicon gloss."""
+    verse = tokens[i]["id"].split(".")[:3]
+    for nxt in tokens[i + 1:i + 5]:
+        if nxt["id"].split(".")[:3] != verse:
+            break
+        m = re.search(r"-\d?([NGDAV])[SP][MFN]?(-\w+)?$", nxt["morph"])
+        if m:
+            return m.group(1)
+    return None
+
+
+def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_gloss=None):
     tags = form_tags(lang, token["morph"], forms, view) if forms else ""
     if token["id"] in overrides:
         return overrides[token["id"]] + tags
+    if case_gloss:
+        return case_gloss + tags
     entry = lexicon.get(lex_key(lang, token))
     if entry is None:
         return f"?{token['lemma']}?" + tags
     return (entry["translit"] if entry["render"] == "keep" else entry["gloss"]) + tags
+
+
+def glossed(tokens, lang, lexicon, overrides, forms, view, cases):
+    """Yield (token, gloss) for a chapter, resolving case-dependent prepositions."""
+    for i, t in enumerate(tokens):
+        cg = None
+        if cases and t["morph"] == "PREP":
+            cg = cases.get((lex_key(lang, t), governed_case(tokens, i)))
+        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, cg)
 
 
 def literal_verses(lang, path, lexicon, view="full"):
@@ -126,10 +160,11 @@ def literal_verses(lang, path, lexicon, view="full"):
     forms = load_forms(lang)
     verses = collections.OrderedDict()
     tokens = list(read_tsv(path))
-    for t, nxt in zip(tokens, tokens[1:] + [None]):
+    pairs = glossed(tokens, lang, lexicon, overrides, forms, view, load_case_glosses(lang))
+    for (t, gloss), nxt in zip(pairs, tokens[1:] + [None]):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
-        out.append(gloss_of(t, lang, lexicon, overrides, forms, view))
+        out.append(gloss)
         after = t["after"]
         # The source marks about 830 word boundaries as joined (no space, no maqqef).
         # The data keeps that as given; here a new word still starts after a space.
@@ -166,11 +201,12 @@ def show(verse):
         overrides = load_overrides(lang, path)
         forms = load_forms(lang)
         print(f"{'id':<16}{'morph':<12}{'gloss':<26}{'lemma':<14}text")
-        for t in read_tsv(path):
+        tokens = list(read_tsv(path))
+        for t, gloss in glossed(tokens, lang, lexicon, overrides, forms, "full",
+                                load_case_glosses(lang)):
             if t["id"].startswith(verse + "."):
                 mark = "*" if t["id"] in overrides else ""
-                print(f"{t['id']:<16}{t['morph']:<12}"
-                      f"{gloss_of(t, lang, lexicon, overrides, forms) + mark:<26}"
+                print(f"{t['id']:<16}{t['morph']:<12}{gloss + mark:<26}"
                       f"{t['lemma']:<14}{t['text']}")
         print()
         for view in VIEWS:

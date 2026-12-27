@@ -10,6 +10,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 |---|---|
 | `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
+| `lexicon/<lang>.case.tsv` | One line per preposition and governed case, where the sense changes with case. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
@@ -30,6 +31,9 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   in a translation.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
+- **One form, one gloss.** A gloss may depend on a grammatical form that is in the text
+  (a preposition and the case it governs, in `lexicon/grc.case.tsv`), never on a reading
+  of the verse.
 - **One gloss per word, chosen for generality.** A gloss is the word general enough that
   every use of the original word is a kind of it ("visit" for a verb used of both blessing
   and harm). The kind is left to the reader. Do not pick the commonest sense, and do not
