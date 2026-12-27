@@ -30,6 +30,10 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   in a translation.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
+- **One gloss per word, chosen for generality.** A gloss is the word general enough that
+  every use of the original word is a kind of it ("visit" for a verb used of both blessing
+  and harm). The kind is left to the reader. Do not pick the commonest sense, and do not
+  propose a gloss by counting how translations render it.
 - **Word choices belong to the owner.** Do not change which English word a lemma maps to,
   set a word to `keep`, or add overrides unless asked. Mechanical fixes (removing
   inflection from a seed gloss) are fine; say what you changed.
