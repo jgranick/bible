@@ -105,6 +105,12 @@ spans several on the other side. A blank `orig` means the English verse has no t
 our original edition. `tools/build.py show` takes original numbering and labels a
 rendering line with its English id when that differs.
 
+### Issues
+
+`issues/NNNN-name.md` records one translation question: the decision, the evidence for
+and against it, and what remains open. A commit that changes the lexicon for an issue
+names it, so blame on a gloss leads to the reasoning.
+
 ## Tools
 
 ```

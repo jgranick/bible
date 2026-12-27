@@ -12,6 +12,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
+| `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ. |
 | `renderings/bsb/` | The Berean Standard Bible as published. Never edit. |
 | `renderings/<other>/` | Hand-written translations, one verse per line. |

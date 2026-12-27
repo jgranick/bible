@@ -2121,7 +2121,7 @@ lemma	translit	render	gloss
 πίναξ	pinax	gloss	platter
 πίνω	pinō	gloss	drink
 πίπτω	piptō	gloss	fall
-πίστις	pistis	gloss	faith
+πίστις	pistis	gloss	trust
 παίζω	paizō	gloss	play
 παίω	paiō	gloss	strike
 παγίς	pagis	gloss	snare
@@ -2367,10 +2367,10 @@ lemma	translit	render	gloss
 πικρῶς	pikrōs	gloss	bitterly
 πινακίδιον	pinakidion	gloss	writing tablet
 πιπράσκω	pipraskō	gloss	sell
-πιστεύω	pisteuō	gloss	believe
+πιστεύω	pisteuō	gloss	trust
 πιστικός	pistikos	gloss	pure
 πιστόομαι	pistoomai	gloss	firmly believed
-πιστός	pistos	gloss	faithful
+πιστός	pistos	gloss	trustworthy
 πιότης	piotēs	gloss	rich
 πλάνη	planē	gloss	error
 πλάνος	planos	gloss	deceiver
@@ -3923,8 +3923,8 @@ lemma	translit	render	gloss
 ἀπερίτμητος	aperitmētos	gloss	uncircumcised
 ἀπερισπάστως	aperispastōs	gloss	without distraction
 ἀπεῖπον	apeipon	gloss	renounce
-ἀπιστέω	apisteō	gloss	not believe
-ἀπιστία	apistia	gloss	unbelief
+ἀπιστέω	apisteō	gloss	distrust
+ἀπιστία	apistia	gloss	distrust
 ἀποβάλλω	apoballō	gloss	throw off
 ἀποβαίνω	apobainō	gloss	turn out
 ἀποβλέπω	apoblepō	gloss	look
@@ -4225,7 +4225,7 @@ lemma	translit	render	gloss
 ἄξιος	axios	gloss	worthy
 ἄπειμι	apeimi	gloss	absent
 ἄπειρος	apeiros	gloss	unskilled
-ἄπιστος	apistos	gloss	unbelieving
+ἄπιστος	apistos	gloss	untrusting
 ἄπταιστος	aptaistos	gloss	stumbling
 ἄρα	ara	gloss	then
 ἄραφος	araphos	gloss	seamless
@@ -5170,9 +5170,9 @@ lemma	translit	render	gloss
 ὀκτώ	oktō	gloss	eight
 ὀλίγος	oligos	gloss	a few
 ὀλίγως	oligōs	gloss	scarcely
-ὀλιγοπιστία	oligopistia	gloss	little faith
+ὀλιγοπιστία	oligopistia	gloss	little-trust
 ὀλιγωρέω	oligōreō	gloss	regard lightly
-ὀλιγόπιστος	oligopistos	gloss	of little faith
+ὀλιγόπιστος	oligopistos	gloss	little-trusting
 ὀλιγόψυχος	oligopsuchos	gloss	fainthearted
 ὀλοθρευτής	olothreutēs	gloss	destroyer
 ὀλοθρεύω	olothreuō	gloss	destroyer
