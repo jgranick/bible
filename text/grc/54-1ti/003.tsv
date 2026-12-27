@@ -9,7 +9,7 @@ id	text	after	lemma	strong	morph
 1ti.3.1.8	καλοῦ		καλός	G2570	A-GSN
 1ti.3.1.9	ἔργου		ἔργον	G2041	N-GSN
 1ti.3.1.10	ἐπιθυμεῖ	.	ἐπιθυμέω	G1937	V-PAI-3S
-1ti.3.2.1	δεῖ		δέω	G1210	V-PAI-3S
+1ti.3.2.1	δεῖ		δεῖ	G1163	V-PAI-3S
 1ti.3.2.2	οὖν		οὖν	G3767	CONJ
 1ti.3.2.3	τὸν		ὁ	G3588	T-ASM
 1ti.3.2.4	ἐπίσκοπον		ἐπίσκοπος	G1985	N-ASM
@@ -66,7 +66,7 @@ id	text	after	lemma	strong	morph
 1ti.3.6.8	ἐμπέσῃ		ἐμπίπτω	G1706	V-2AAS-3S
 1ti.3.6.9	τοῦ		ὁ	G3588	T-GSM
 1ti.3.6.10	διαβόλου	.	διάβολος	G1228	A-GSM
-1ti.3.7.1	δεῖ		δέω	G1210	V-PAI-3S
+1ti.3.7.1	δεῖ		δεῖ	G1163	V-PAI-3S
 1ti.3.7.2	δὲ		δέ	G1161	CONJ
 1ti.3.7.3	καὶ		καί	G2532	CONJ
 1ti.3.7.4	μαρτυρίαν		μαρτυρία	G3141	N-ASF
@@ -165,7 +165,7 @@ id	text	after	lemma	strong	morph
 1ti.3.15.4	ἵνα		ἵνα	G2443	CONJ
 1ti.3.15.5	εἰδῇς		οἶδα	G1492	V-RAS-2S
 1ti.3.15.6	πῶς		πῶς	G4459	ADV
-1ti.3.15.7	δεῖ		δέω	G1210	V-PAI-3S
+1ti.3.15.7	δεῖ		δεῖ	G1163	V-PAI-3S
 1ti.3.15.8	ἐν		ἐν	G1722	PREP
 1ti.3.15.9	οἴκῳ		οἶκος	G3624	N-DSM
 1ti.3.15.10	θεοῦ		θεός	G2316	N-GSM

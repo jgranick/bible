@@ -60,7 +60,7 @@ id	text	after	lemma	strong	morph
 2ti.2.6.1	τὸν		ὁ	G3588	T-ASM
 2ti.2.6.2	κοπιῶντα		κοπιάω	G2872	V-PAP-ASM
 2ti.2.6.3	γεωργὸν		γεωργός	G1092	N-ASM
-2ti.2.6.4	δεῖ		δέω	G1210	V-PAI-3S
+2ti.2.6.4	δεῖ		δεῖ	G1163	V-PAI-3S
 2ti.2.6.5	πρῶτον		πρῶτος	G4412	ADV-S
 2ti.2.6.6	τῶν		ὁ	G3588	T-GPM
 2ti.2.6.7	καρπῶν		καρπός	G2590	N-GPM
@@ -318,7 +318,7 @@ id	text	after	lemma	strong	morph
 2ti.2.24.2	δὲ		δέ	G1161	CONJ
 2ti.2.24.3	κυρίου		κύριος	G2962	N-GSM
 2ti.2.24.4	οὐ		οὐ	G3756	PRT-N
-2ti.2.24.5	δεῖ		δέω	G1210	V-PAI-3S
+2ti.2.24.5	δεῖ		δεῖ	G1163	V-PAI-3S
 2ti.2.24.6	μάχεσθαι	,	μάχομαι	G3164	V-PNN
 2ti.2.24.7	ἀλλὰ		ἀλλά	G0235	CONJ
 2ti.2.24.8	ἤπιον		ἤπιος	G2261	A-ASM

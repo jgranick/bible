@@ -1,2 +1,15 @@
 where	set	note
 lemma=ἑαυτοῦ strong=G0848	lemma=αὐτός strong=G0846	The source files plain "them", "her" (αὐτούς, αὐτήν, αὐτάς; smooth breathing) under the reflexive pronoun. 493 tokens.
+lemma=δέω text=δεῖ	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=Δεῖ	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=δεῖν	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=δέῃ	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=δέον	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=δέοντα	lemma=δεῖ strong=G1163	The source files δεῖ "it is necessary" under δέω "bind"; its past ἔδει is already under δεῖ.
+lemma=δέω text=ἐδεήθην	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=δεόμενος	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=δεήθητε	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=Δεήθητε	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=ἐδεῖτο	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=ἐδεήθη	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
+lemma=δέω text=δεόμεθα	lemma=δέομαι strong=G1189	The source files δέομαι "beg" under δέω "bind".
