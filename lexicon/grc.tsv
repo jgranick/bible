@@ -877,13 +877,13 @@ lemma	translit	render	gloss
 δολιόω	dolioō	gloss	deceive
 δολόω	doloō	gloss	adulterate
 δοξάζω	doxazō	gloss	glorify
-δουλαγωγέω	doulagōgeō	gloss	make ~ slave
+δουλαγωγέω	doulagōgeō	gloss	lead-as-slave
 δουλεία	douleia	gloss	slavery
-δουλεύω	douleuō	gloss	serve
+δουλεύω	douleuō	gloss	be-slave
 δουλόω	douloō	gloss	enslave
 δοχή	dochē	gloss	banquet
-δούλη	doulē	gloss	servant
-δοῦλος	doulos	gloss	servant
+δούλη	doulē	gloss	slave-woman
+δοῦλος	doulos	gloss	slave
 δράκων	drakōn	gloss	dragon
 δράσσομαι	drassomai	gloss	catch
 δρέπανον	drepanon	gloss	sickle
@@ -1218,18 +1218,18 @@ lemma	translit	render	gloss
 καινός	kainos	gloss	new
 καινότης	kainotēs	gloss	newness
 καιρός	kairos	gloss	season
-κακία	kakia	gloss	malice
+κακία	kakia	gloss	badness
 κακοήθεια	kakoētheia	gloss	malice
-κακολογέω	kakologeō	gloss	speak evil of
+κακολογέω	kakologeō	gloss	speak-badly
 κακοπαθέω	kakopatheō	gloss	suffer hardship
 κακοπαθία	kakopathia	gloss	suffering
-κακοποιέω	kakopoieō	gloss	do evil
-κακοποιός	kakopoios	gloss	evildoers
+κακοποιέω	kakopoieō	gloss	do-bad
+κακοποιός	kakopoios	gloss	bad-doer
 κακουχέομαι	kakoucheomai	gloss	mistreat
-κακοῦργος	kakourgos	gloss	criminals
-κακός	kakos	gloss	evil
-κακόω	kakoō	gloss	harm
-κακῶς	kakōs	gloss	illness
+κακοῦργος	kakourgos	gloss	bad-worker
+κακός	kakos	gloss	bad
+κακόω	kakoō	gloss	treat-badly
+κακῶς	kakōs	gloss	badly
 καλάμη	kalamē	gloss	straw
 καλέω	kaleō	gloss	call
 καλλιέλαιος	kallielaios	gloss	cultivated olive tree
@@ -1288,7 +1288,7 @@ lemma	translit	render	gloss
 καταδίκη	katadikē	gloss	sentence of condemnation
 καταδικάζω	katadikazō	gloss	condemn
 καταδιώκω	katadiōkō	gloss	search for
-καταδουλόω	katadouloō	gloss	enslave
+καταδουλόω	katadouloō	gloss	enslave-utterly
 καταδυναστεύω	katadunasteuō	gloss	oppress
 καταθεματίζω	katathematizō	gloss	curse
 καταισχύνω	kataischunō	gloss	put to shame
@@ -1510,10 +1510,10 @@ lemma	translit	render	gloss
 κράτος	kratos	gloss	might
 κρέας	kreas	gloss	meat
 κρίθινος	krithinos	gloss	barley
-κρίμα	krima	gloss	judgment
+κρίμα	krima	gloss	verdict
 κρίνον	krinon	gloss	lilies
 κρίνω	krinō	gloss	judge
-κρίσις	krisis	gloss	judgment
+κρίσις	krisis	gloss	judging
 κραιπάλη	kraipalē	gloss	dissipation
 κρανίον	kranion	gloss	skull
 κρατέω	krateō	gloss	arrest
@@ -1525,9 +1525,9 @@ lemma	translit	render	gloss
 κρεμάννυμι	kremannumi	gloss	hang
 κρημνός	krēmnos	gloss	steep bank
 κριθή	krithē	gloss	barley
-κριτήριον	kritērion	gloss	judge
+κριτήριον	kritērion	gloss	law-court
 κριτής	kritēs	gloss	judge
-κριτικός	kritikos	gloss	judge
+κριτικός	kritikos	gloss	able-to-judge
 κρούω	krouō	gloss	knock
 κρυπτός	kruptos	gloss	secret
 κρυσταλλίζω	krustallizō	gloss	clear as crystal
@@ -1626,7 +1626,7 @@ lemma	translit	render	gloss
 λαξευτός	laxeutos	gloss	cut into the rock
 λατομέω	latomeō	gloss	cut
 λατρεία	latreia	gloss	service
-λατρεύω	latreuō	gloss	serve
+λατρεύω	latreuō	gloss	do-service
 λαός	laos	gloss	people
 λαῖλαψ	lailaps	gloss	storm
 λείπω	leipō	gloss	lack
@@ -1879,7 +1879,7 @@ lemma	translit	render	gloss
 μολύνω	molunō	gloss	defile
 μομφή	momphē	gloss	complaint
 μονή	monē	gloss	rooms
-μονογενής	monogenēs	gloss	only
+μονογενής	monogenēs	gloss	one-and-only
 μονόομαι	monoomai	gloss	leave alone
 μονόφθαλμος	monophthalmos	gloss	one eye
 μορφή	morphē	gloss	form
@@ -1923,7 +1923,7 @@ lemma	translit	render	gloss
 νέφος	nephos	gloss	cloud
 νή	nē	gloss	that is as certain
 νήθω	nēthō	gloss	spin
-νήπιος	nēpios	gloss	child
+νήπιος	nēpios	gloss	infant
 νήφω	nēphō	gloss	self-controlled
 νίκη	nikē	gloss	victory
 νίπτω	niptō	gloss	wash
@@ -1944,7 +1944,7 @@ lemma	translit	render	gloss
 νεότης	neotēs	gloss	youth
 νεόφυτος	neophutos	gloss	recent convert
 νεύω	neuō	gloss	motion
-νηπιάζω	nēpiazō	gloss	infant
+νηπιάζω	nēpiazō	gloss	be-infant
 νησίον	nēsion	gloss	small island
 νηστεία	nēsteia	gloss	fasting
 νηστεύω	nēsteuō	gloss	fast
@@ -2097,7 +2097,7 @@ lemma	translit	render	gloss
 παγιδεύω	pagideuō	gloss	trap
 παθητός	pathētos	gloss	suffer
 παιδάριον	paidarion	gloss	boy
-παιδίον	paidion	gloss	child
+παιδίον	paidion	gloss	little-child
 παιδίσκη	paidiskē	gloss	servant girl
 παιδαγωγός	paidagōgos	gloss	guardian
 παιδεία	paideia	gloss	child-training
@@ -2705,7 +2705,7 @@ lemma	translit	render	gloss
 σαλπιστής	salpistēs	gloss	trumpeters
 σανίς	sanis	gloss	planks
 σανδάλιον	sandalion	gloss	sandals
-σαπρός	sapros	gloss	bad
+σαπρός	sapros	gloss	rotten
 σαργάνη	sarganē	gloss	basket
 σαρδόνυξ	sardonux	gloss	sardonyx
 σαρκικός	sarkikos	gloss	material
@@ -3076,7 +3076,7 @@ lemma	translit	render	gloss
 σύμψυχος	sumpsuchos	gloss	together-souled
 σύν	sun	gloss	together-with
 σύνδεσμος	sundesmos	gloss	bond
-σύνδουλος	sundoulos	gloss	fellow servant
+σύνδουλος	sundoulos	gloss	fellow-slave
 σύνειμι	suneimi	gloss	be with
 σύνεσις	sunesis	gloss	understanding
 σύνιημι	suniēmi	gloss	understand
@@ -3101,7 +3101,7 @@ lemma	translit	render	gloss
 τάχιον	tachion	gloss	quickly
 τάχος	tachos	gloss	quickly
 τέ	te	gloss	and-too
-τέκνον	teknon	gloss	children
+τέκνον	teknon	gloss	child
 τέκτων	tektōn	gloss	carpenter’s
 τέλειος	teleios	gloss	perfect
 τέλος	telos	gloss	end
@@ -3276,7 +3276,7 @@ lemma	translit	render	gloss
 φανός	phanos	gloss	lanterns
 φαρμακεία	pharmakeia	gloss	sorcery
 φαρμακός	pharmakos	gloss	sorcerers
-φαῦλος	phaulos	gloss	evil
+φαῦλος	phaulos	gloss	base
 φείδομαι	pheidomai	gloss	spare
 φειδομένως	pheidomenōs	gloss	sparingly
 φεύγω	pheugō	gloss	flee
@@ -4062,7 +4062,7 @@ lemma	translit	render	gloss
 ἀτιμάζω	atimazō	gloss	treat ~ shamefully
 ἀτιμία	atimia	gloss	dishonor
 ἀτμίς	atmis	gloss	vapor
-ἀφίημι	aphiēmi	gloss	leave
+ἀφίημι	aphiēmi	gloss	let-go
 ἀφίσταμαι	aphistamai	gloss	depart
 ἀφαιρέω	aphaireō	gloss	take away
 ἀφανής	aphanēs	gloss	hidden
@@ -4215,7 +4215,7 @@ lemma	translit	render	gloss
 ἄτομος	atomos	gloss	moment
 ἄτοπος	atopos	gloss	wrong
 ἄφαντος	aphantos	gloss	invisible
-ἄφεσις	aphesis	gloss	forgiveness
+ἄφεσις	aphesis	gloss	letting-go
 ἄφθαρτος	aphthartos	gloss	imperishable
 ἄφιξις	aphixis	gloss	departure
 ἄφνω	aphnō	gloss	suddenly
