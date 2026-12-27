@@ -7,7 +7,7 @@
 
 Writes:
     text/<lang>/<book>/<chapter>.tsv        base tokens (regenerated, never hand-edited)
-    renderings/bsb/<book>/<chapter>.tsv     Berean Standard Bible, one verse per line
+    translations/bsb/<book>/<chapter>.tsv     Berean Standard Bible, one verse per line
     lexicon/<lang>.tsv                      adds seed lines for new lemmas only;
                                             existing lines are never touched
 """
@@ -180,7 +180,7 @@ def import_bsb(raw, selection):
             if wanted(selection, book, ch):
                 chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", m.group(4).strip()])
     for (book, ch), lines in chapters.items():
-        write_tsv(ROOT / "renderings" / "bsb" / book_dir(book) / f"{ch:03d}.tsv",
+        write_tsv(ROOT / "translations" / "bsb" / book_dir(book) / f"{ch:03d}.tsv",
                   ["id", "text"], lines)
     return len(chapters)
 

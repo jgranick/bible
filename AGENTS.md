@@ -14,17 +14,20 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ. |
-| `renderings/bsb/` | The Berean Standard Bible as published. Never edit. |
-| `renderings/<other>/` | Hand-written translations, one verse per line. |
+| `translations/bsb/` | The Berean Standard Bible as published. Never edit. |
+| `translations/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
 
 ## Principles
+
+- **"Rendering" means mechanical.** A rendering is compiled from the data by the build. A
+  translation is hand-written English. Do not use one word for the other.
 
 - **One line, one decision.** Keep every stored file line-oriented and stably sorted, so a
   change touches only the lines it means to. Do not reflow, re-sort or reformat files.
 - **Data layers never choose an English tense.** Verb glosses in the lexicon are bare forms
   ("create", not "created"). Grammar is carried by the form tags. Choosing a tense belongs
-  in a rendering.
+  in a translation.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
 - **Word choices belong to the owner.** Do not change which English word a lemma maps to,
@@ -58,6 +61,6 @@ tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint
 
 - A single line. No body, no co-author or other attribution trailer.
 - Keep mechanical changes (imports, tool changes) in separate commits from translation
-  decisions (lexicon, overrides, renderings), so blame on a decision points at a commit
+  decisions (lexicon, overrides, translations), so blame on a decision points at a commit
   that explains it.
 - Commit and push only when asked.

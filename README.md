@@ -5,7 +5,7 @@ interpreted readings on top, in plain files where every line is one decision, so
 `git blame` and `git diff` answer "who decided this, when, and why".
 
 All 66 books are imported: the Hebrew and Aramaic Old Testament and the Greek New
-Testament, with the Berean Standard Bible as the baseline English rendering.
+Testament, with the Berean Standard Bible as the baseline English translation.
 
 ## Layers
 
@@ -15,9 +15,13 @@ Testament, with the Berean Standard Bible as the baseline English rendering.
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
-| Renderings | `renderings/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
+| Translations | `translations/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
 | Verse numbering | `versification/eng.tsv` | one English verse paired with one original verse | you |
 | Literal | `build/<view>/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
+
+Two words are used strictly. A **rendering** is mechanical: what the build compiles from
+the text, lexicon and forms, with no word chosen by hand for a particular verse. A
+**translation** is hand-written English, such as the Berean Standard Bible.
 
 `lang` is `grc` (Greek) or `hbo` (Hebrew). Book directories are numbered, e.g. `43-jhn`.
 
@@ -63,7 +67,7 @@ The literal layer never chooses an English tense. It prints the gloss followed b
 form of the original word, as tagged here: `said.NARR.3ms`, `be.JUSS.3ms`,
 `hovering.piel.PTCP`, `God.pl`. Verbs get stem or voice, form, and person/gender/number;
 nouns, adjectives and pronouns get a tag only when plural or dual. A blank tag prints
-nothing. Choosing "creates" or "created" belongs in a rendering.
+nothing. Choosing "creates" or "created" belongs in a translation.
 
 The build writes three views of the literal layer, from most to least detail. Nothing
 is lost by hiding: every view is regenerated from the same data.
@@ -79,15 +83,15 @@ plain    and-say God be light and-be-light
 Same header for every file: `id`, `gloss`, `note`. Use the note for the reason or an
 issue reference. An override replaces the word, not the grammar: form tags still print.
 
-### Renderings
+### Translations
 
-`renderings/bsb` is the Berean Standard Bible as published. To start your own
-translation, copy it to a new directory (say `renderings/main`) and commit the copy
+`translations/bsb` is the Berean Standard Bible as published. To start your own
+translation, copy it to a new directory (say `translations/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
 ### Verse numbering
 
-Token ids use the numbering of the original-language editions. English renderings use
+Token ids use the numbering of the original-language editions. English translations use
 English numbering, which differs in about 2,000 verses: chapter breaks fall in different
 places, Psalm titles are their own verse in Hebrew, and some verses in English Bibles are
 not in our Greek edition.
@@ -103,7 +107,7 @@ mat.17.21
 A verse listed nowhere has the same number in both. Several lines for one verse mean it
 spans several on the other side. A blank `orig` means the English verse has no text in
 our original edition. `tools/build.py show` takes original numbering and labels a
-rendering line with its English id when that differs.
+translation line with its English id when that differs.
 
 ### Issues
 
@@ -120,7 +124,7 @@ tools/build.py show jhn.1.1     # every layer for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
-                                # confirm every rendering verse maps onto the original
+                                # confirm every translation verse maps onto the original
 ```
 
 Python 3 standard library only. Raw sources and their licenses are in

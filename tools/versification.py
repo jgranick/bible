@@ -1,5 +1,5 @@
 """Verse numbering. Token ids use the numbering of the original-language editions;
-English renderings use English numbering. versification/eng.tsv lists every verse where
+English translations use English numbering. versification/eng.tsv lists every verse where
 the two differ, one pair per line; a verse that appears nowhere in it has the same number
 in both. A blank `orig` means the English verse has no text in our original edition."""
 import collections

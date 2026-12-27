@@ -165,11 +165,11 @@ def show(verse):
         print()
         for view in VIEWS:
             print(f"{view:<8} {literal_verses(lang, path, lexicon, view).get(verse, '')}")
-        # Renderings use English numbering, which can differ (even by chapter).
+        # Translations use English numbering, which can differ (even by chapter).
         for eng in Map().to_eng(verse):
             ech = int(eng.split(".")[1])
             label = "" if eng == verse else f"[{eng}] "
-            for rdir in sorted((ROOT / "renderings").glob("*")):
+            for rdir in sorted((ROOT / "translations").glob("*")):
                 rpath = rdir / path.parent.name / f"{ech:03d}.tsv"
                 if rpath.exists():
                     for r in read_tsv(rpath):
