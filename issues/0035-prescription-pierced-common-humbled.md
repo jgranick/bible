@@ -51,7 +51,7 @@ Both are female servants and both printed "servant", the gloss of עֶבֶד. 1 
 uses the two together as different ranks: "behold handmaid-your to-maid to-wash feet".
 Which English word goes with which is a convention, not a claim about the words.
 
-## אִשֶּׁה "offering-by-fire": not changed
+## אִשֶּׁה: "fire-gift"
 
 For "fire": the word looks like a noun built on אֵשׁ "fire", and much of what it names
 is burned on the altar. Against: it is used of things that are not burned. The bread
@@ -61,5 +61,15 @@ offering for a miss, which is burned. The other derivation, a word for "gift", r
 on a related language (Ugaritic), not on Hebrew. In the text it stands 25 times beside
 "aroma" and 6 times as "bread-of". The Septuagint has no steady word for it.
 
-So "fire" is what the Hebrew form suggests and the uses do not confirm. The gloss is
-kept until the owner decides; "fire-gift" and "gift" are the alternatives.
+So "fire" is what the Hebrew form suggests and the uses do not confirm. The gloss was
+"offering-by-fire" and is now "fire-gift": it keeps the fire the form suggests and
+drops "offering-by", which claimed the thing was burned.
+
+The owner's reading, recorded as a reading: "the point of a fire is it consumes, so I
+suppose it is a gift which is meant to be consumed." Hebrew does say that fire "eats"
+(אָכַל, Leviticus 9:24), the same verb used of the priests with this word (Deuteronomy
+18:1), so the reading has the idiom on its side. It is not in the gloss, because the
+word itself does not say "consume".
+
+Against "fire-gift": "gift" is in neither derivation's Hebrew form if the word is from
+"fire"; it is there to make a noun of it.
