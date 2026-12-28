@@ -66,6 +66,14 @@ Against: "time-of battle and-time-of wholeness" (Ecclesiastes 3:8) makes the rea
 work out the contrast with war; greetings are stiff; the Septuagint puts εἰρήνη "peace"
 in 176 of 237 places, a question for the Greek word later.
 
+## shillum, shillem: "making-whole" (added)
+
+שִׁלּוּם was "retribution" and שִׁלֵּם "recompense". Both are the noun of the piel of
+שָׁלֵם, which prints "make-whole" (to repay, to make good a vow). "Retribution" adds a
+tone the root does not have; "repayment" was the plain alternative. The owner chose to
+keep the noun with its verb. Whether what is made whole is a debt, a wrong or a bribe
+(Micah 7:3) is left to the reader.
+
 ## wood
 
 עֵץ is the growing tree (Psalm 1:3), timber, a stick, and the wood a body is hung on
@@ -75,8 +83,6 @@ them, and English still calls standing trees "a wood". The Septuagint steadily p
 
 ## Open
 
-- שִׁלּוּם "retribution" and שִׁלֵּם "recompense" are from make-whole (repay) and are
-  still on their seed glosses.
 
 - Whether the offering names should carry a second word in parentheses, as
   "ascent(offering)". Not done: parentheses in the plain view mark a choice the form
