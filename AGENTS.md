@@ -46,6 +46,10 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   every use of the original word is a kind of it ("visit" for a verb used of both blessing
   and harm). The kind is left to the reader. Do not pick the commonest sense, and do not
   propose a gloss by counting how translations render it.
+- **An honest English word before a distinct one.** Two original words should not share
+  a gloss, but that matters less than each having the English word that is true of it.
+  Where the honest word is the same for both (οὐ and μή are both "not"), let them
+  share it, and say so in the issue file.
 - **Plain English before etymology.** Where a plain English word covers every use of the
   original, use it ("enter", "hand-over"), even if it hides how the original word is
   built. A gloss assembled from the word's parts ("come-out") is the fallback.

@@ -85,6 +85,18 @@ with these (καίτοι "and-yet", τοίνυν "so-then", and so on).
   modern editors'; the manuscripts have almost none.
 - The elision apostrophe is no longer printed after a gloss ("through’ him").
 
+## Revision: μή is "not"
+
+μή printed "no" to keep it apart from οὐ "not". Before a verb that read as "no fruit":
+"all branch in me no bringing fruit" (John 15:2). The owner's rule: no shared words is
+a good idea, but less important than an honest English name. Both words are "not".
+
+Little is lost. μή goes with what is not stated as fact (commands, conditions,
+purposes, participles), and the plain view already shows those verbs without a tense.
+The compounds keep their separate forms ("not-one" and "no-one", "not-even" and
+"no-even"), and the lexicon and the token table still show which word stands in the
+text.
+
 ## Where this is weak
 
 - "No" for μή reads oddly as a plain negation ("no fear" works; "if no" less so). The
