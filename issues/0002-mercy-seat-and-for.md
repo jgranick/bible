@@ -52,3 +52,11 @@ acting in their stead.
 - *chaphets* in Isaiah 53:10 is taken up in issue 0003.
 - ὀργή *orgē* keeps the seed "wrath". The Hebrew words it translates are words of heat and
   anger (אַף *af* 82 times). Of its 36 New Testament uses, only 5 say "of God".
+
+## Later: the rest of the family
+
+ἱλασμός (1 John 2:2, 4:10) is "mercy-making", was "propitiation"; ἱλάσκομαι (Luke 18:13,
+Hebrews 2:17) is "be-merciful". "Propitiation" names the appeasing of anger, which the
+word does not state. "Mercy-offering" was considered; "offering" is not in the word.
+Hebrew פָּגַע (Isaiah 53:6, 53:12) is "encounter", was "touch"; אָשָׁם (Isaiah 53:10) is
+"guilt", was "guilt offering".
