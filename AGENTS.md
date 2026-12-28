@@ -46,6 +46,11 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   every use of the original word is a kind of it ("visit" for a verb used of both blessing
   and harm). The kind is left to the reader. Do not pick the commonest sense, and do not
   propose a gloss by counting how translations render it.
+- **Hebrew first, then the Septuagint, then Greek.** A Hebrew word's gloss is chosen
+  from its own uses in the Hebrew text, never from the Greek word the Septuagint put
+  for it. The Septuagint is evidence in the other direction: where it steadily renders
+  a Hebrew word with one Greek word, that weighs toward giving the Greek word the
+  Hebrew word's gloss.
 - **An honest English word before a distinct one.** Two original words should not share
   a gloss, but that matters less than each having the English word that is true of it.
   Where the honest word is the same for both (οὐ and μή are both "not"), let them

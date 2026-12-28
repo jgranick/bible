@@ -33,8 +33,10 @@ text, so this is within "one form, one gloss".
   print the same word. "Trust" is already בָּטַח, and Psalm 78:22 sets the two side by
   side: "not they-hold-firm in-God and-not they-trust in-salvation-his".
 - Against "firmness" in Habakkuk 2:4: the Septuagint has πίστις and Paul quotes it so.
-- אֱמֶת is from the same root, and "truth" hides that. The Septuagint has ἀλήθεια for it
-  almost always, and "truth" is the gloss of ἀλήθεια.
+- אֱמֶת is from the same root, and "truth" hides that. It was first chosen because the
+  Septuagint has ἀλήθεια for it; the owner has since ruled that a Hebrew gloss is not
+  chosen from the Septuagint (AGENTS.md, "Hebrew first"), so it stands only if it is
+  true of the Hebrew uses, and is open.
 
 ### kabed
 
@@ -43,8 +45,8 @@ text, so this is within "one form, one gloss".
   13:2, Abram heavy in livestock; 1 Samuel 4:18, Eli old and heavy).
 - Exodus 20:12 now reads "give-weight father-your". Exodus 14:4 "I-be-heavy
   in-Pharaoh".
-- Open: כָּבוֹד is still "glory", after the Septuagint's δόξα. The Hebrew word is
-  weight; the Greek word is not.
+- Open: כָּבוֹד is still "glory", a seed that follows the Septuagint's δόξα. By the
+  "Hebrew first" rule it should be chosen from the Hebrew, where the word is weight.
 
 ### chesed
 
