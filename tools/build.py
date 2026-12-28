@@ -120,7 +120,8 @@ def form_tags(lang, morph, forms, view="full"):
 
 
 FEATURES = re.compile(r"-\d?([NGDAV])([SP])([MFN])?(-\w+)?$")
-SUBJECT = {"1S": "I-", "2S": "you-", "1P": "we-", "2P": "you-all-", "3P": "they-"}
+SUBJECT = {"1S": "I-", "2S": "you-", "1P": "we-", "2P": "you-all-", "3P": "they-",
+           "3S": "they-"}          # singular "they": the ending gives no gender
 
 
 def degree_of(morph):
@@ -132,13 +133,13 @@ def degree_of(morph):
 def stated_subject(tokens, i):
     """True where the verb at i has its subject stated beside it, so that the plain view
     need not repeat it as a prefix: a nominative pronoun of the verb's own person and
-    number ("I am", not "I I-am"), or for "they" any nominative plural. Looks only
+    number ("I am", not "I I-am"), or for a third person any nominative of its number. Looks only
     between the punctuation marks on either side; a heuristic, not a parse."""
     parts = tokens[i]["morph"].split("-")
     if parts[0] != "V" or len(parts) < 3 or not parts[2][:1].isdigit():
         return False
     pn = parts[2][:2]
-    want = (re.compile(r"-\d?NP[MFN]?(-\w+)?$") if pn == "3P"
+    want = (re.compile(rf"-\d?N{pn[1]}[MFN]?(-\w+)?$") if pn[0] == "3"
             else re.compile(rf"^P-{pn[0]}N{pn[1]}"))
     verse = tokens[i]["id"].split(".")[:3]
 
@@ -166,7 +167,8 @@ def inflect(lang, token, gloss, forms, stated=False):
     adjective   comparative or superlative, where forms/eng.tsv gives one; plural only
                 for a gloss that file lists as a noun ("Jew", "sinner")
     verb        the subject its ending names (I-, you-, we-, you-all-, they-; the third
-                person singular has none); in the indicative, the English tense of the
+                person singular is also "they-", since the ending gives no gender); in
+                the indicative, the English tense of the
                 Greek tense; be- and a past participle where the form can only be
                 passive; -ing for a participle
 
