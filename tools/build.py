@@ -231,8 +231,8 @@ def hebrew_inflect(token, gloss, forms, stated=False):
     verb      the subject its ending names, with its gender (I-, you-, he-, she-,
               they-), except on a command; be- and a past participle in a stem that can
               only be passive; -ing for a participle
-    No tense: these verb forms do not mark time. The niphal is passive or reflexive,
-    and stays bare. Construct state is handled by the caller (construct_of)."""
+    No tense: these verb forms do not mark time. The niphal is passive or reflexive
+    and prints get- and a past participle, which says either. Construct state is handled by the caller (construct_of)."""
     hebrew = token["morph"][:1] == "H"
     m = token["morph"][1:]
     if m[:1] == "N" and m[1:2] in ("c", "g"):
@@ -243,6 +243,15 @@ def hebrew_inflect(token, gloss, forms, stated=False):
     elif m[:1] == "V" and len(m) >= 3:
         passive = hebrew and m[1] in HEBREW_PASSIVE
         kind = m[2]
+        # The niphal is passive or reflexive, and the form does not say which. "get-"
+        # leaves that open ("get-hidden"). Not where the gloss already says the
+        # niphal's sense: a be- gloss, or a word listed under niphal-as-is.
+        middle = (hebrew and m[1] == "N" and not gloss.startswith("be-")
+                  and ("niphal-as-is", token["strong"]) not in forms)
+        if middle:
+            gloss = ("getting-" if kind in ("r", "s") else "get-") + english.participle(gloss)
+            if kind in ("r", "s"):
+                return gloss
         if kind == "s":
             return english.participle(gloss)
         if kind == "r":
@@ -478,7 +487,9 @@ def literal_verses(lang, path, lexicon, view="full"):
             # The full view shows it.
             punct = "".join(PUNCT.get(c, c) for c in after
                             if c not in DROP and c not in JOINERS)
-            if punct and out and out[-1].endswith(" "):
+            if out and out[-1] == "-" and after not in JOINERS:
+                out[-1] = punct + " "      # a hidden ending closes the word it is on
+            elif punct and out and out[-1].endswith(" "):
                 out[-1] = out[-1][:-1] + punct + " "
             continue
         out.append(gloss)

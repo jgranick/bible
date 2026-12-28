@@ -189,7 +189,10 @@ plain    and-say God toward-Moses I-be that I-be
   is left off where a noun or pronoun without a preposition stands in the word before
   or after the verb; an unmarked object there is taken for the subject.
 - **Passive.** `be-` and a past participle in the stems that can only be passive (pual,
-  hophal and their kin). The niphal is passive or reflexive and stays bare.
+  hophal and their kin). The niphal is passive or reflexive, and the form does not say which: it
+  prints `get-` and a past participle ("get-hidden"), which says either. Verbs whose
+  gloss already gives the niphal's sense ("fight", "swear", "remain") are listed in
+  `forms/hbo.tsv` under `niphal-as-is`.
 - **Construct.** A word in the construct state prints `-of`: "breath-of God",
   "on-presence-of the-waters".
 - **Plural.** Words that are plural in form and singular in sense are listed in
