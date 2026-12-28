@@ -54,8 +54,11 @@ of what the priest does "on" a person or on the altar, and of God coating iniqui
 of sin (Psalm 32:1).
 
 It is strained in Isaiah 28:18, "coat covenant-you with-death", where the sense is
-annulled. כַּפֹּרֶת stays "mercy seat" (issue 0002) and כֹּפֶר "ransom", so the family is
-not yet visibly one family.
+annulled. כַּפֹּרֶת, the lid of the ark, is "coating-lid" (was "mercy seat"), so the root shows:
+"sprinkle on-presence the-coating-lid" (Leviticus 16:14). "Lid" is supplied to tell it
+from the act. The Greek ἱλαστήριον stays "mercy seat" (issue 0002): that the Greek
+translators called the coating-lid a place of mercy is their reading of it, and the two
+glosses now show both. כֹּפֶר is still "ransom".
 
 To make room: חָמַר (Exodus 2:3) is "daub", שִׁרְיוֹן is "scale-armor".
 
