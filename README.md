@@ -122,6 +122,33 @@ forms    and-say.NARR God be.JUSS light and-be.NARR-light
 plain    and-say God be light and-be-light
 ```
 
+The Greek plain view says in English what the form says, wherever that is mechanical
+(`tools/english.py`). It never chooses a tense.
+
+```
+full     you-all.pl friend.pl me.gen be.PRES.2p
+plain    you-all friends me you-all-be
+```
+
+- A plural noun prints an English plural. Adjectives do not, except glosses that are
+  nouns in English ("Jew", "friend"), which `forms/eng.tsv` lists.
+- A verb is prefixed with the subject its ending names: `I-`, `you-`, `we-`, `you-all-`,
+  `they-`. The third person singular is left bare. A stated pronoun is not merged with
+  it: Greek "I I-be" is emphatic, and prints so.
+- A form that can only be passive prints `be-` and a past participle ("be-thrown").
+  Where middle and passive are one form, and where the source calls a passive form
+  deponent, the gloss stays bare.
+- A participle prints `-ing`, or the past participle when it can only be passive.
+- A comparative or superlative prints its English form where `forms/eng.tsv` gives one
+  ("greater"). The full view tags these `cmp` and `sup`.
+- A word glossed `*` (the particle ἄν) is left out of the plain view only.
+
+`forms/eng.tsv` holds the English forms that a rule cannot make: irregular plurals and
+participles, names that are plural in Greek and must not change ("Jerusalem"), and every
+comparative. Lexicon glosses are therefore singular nouns and bare verbs.
+
+Hebrew is not yet inflected in the plain view.
+
 ### Overrides
 
 Same header for every file: `id`, `gloss`, `note`. Use the note for the reason or an

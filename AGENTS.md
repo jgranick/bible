@@ -13,6 +13,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `lexicon/<lang>.byform.tsv` | One line per word and grammatical form (case, number, gender), where English needs a different word for the form. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
+| `forms/eng.tsv` | One line per English form a rule cannot make (irregular plural or participle, comparative, a name that does not pluralize). |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ. |
@@ -28,7 +29,8 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 - **One line, one decision.** Keep every stored file line-oriented and stably sorted, so a
   change touches only the lines it means to. Do not reflow, re-sort or reformat files.
 - **Data layers never choose an English tense.** Verb glosses in the lexicon are bare forms
-  ("create", not "created"). Grammar is carried by the form tags. Choosing a tense belongs
+  ("create", not "created") and noun glosses are singular ("disciple"); the build
+  inflects them from the form. Grammar is carried by the form tags. Choosing a tense belongs
   in a translation.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
