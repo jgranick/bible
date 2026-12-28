@@ -129,7 +129,37 @@ def degree_of(morph):
     return parts[-1] if len(parts) > 1 and parts[0] in ("A", "ADV") and parts[-1] in ("C", "S") else ""
 
 
-def inflect(lang, token, gloss, forms):
+def stated_subject(tokens, i):
+    """True where the verb at i has its subject stated beside it, so that the plain view
+    need not repeat it as a prefix: a nominative pronoun of the verb's own person and
+    number ("I am", not "I I-am"), or for "they" any nominative plural. Looks only
+    between the punctuation marks on either side; a heuristic, not a parse."""
+    parts = tokens[i]["morph"].split("-")
+    if parts[0] != "V" or len(parts) < 3 or not parts[2][:1].isdigit():
+        return False
+    pn = parts[2][:2]
+    want = (re.compile(r"-\d?NP[MFN]?(-\w+)?$") if pn == "3P"
+            else re.compile(rf"^P-{pn[0]}N{pn[1]}"))
+    verse = tokens[i]["id"].split(".")[:3]
+
+    def punct(t):
+        return any(c not in DROP and c != "+" for c in t["after"])
+
+    j = i - 1
+    while j >= 0 and tokens[j]["id"].split(".")[:3] == verse and not punct(tokens[j]):
+        if want.search(tokens[j]["morph"]):
+            return True
+        j -= 1
+    j = i
+    while not punct(tokens[j]) and j + 1 < len(tokens) \
+            and tokens[j + 1]["id"].split(".")[:3] == verse:
+        j += 1
+        if want.search(tokens[j]["morph"]):
+            return True
+    return False
+
+
+def inflect(lang, token, gloss, forms, stated=False):
     """The plain view: say in English what the form says, where that is mechanical.
 
     noun        plural where the form is plural
@@ -171,7 +201,7 @@ def inflect(lang, token, gloss, forms):
                 return english.participle(gloss)
             return gloss if ambiguous else english.ing(gloss)
         pn = parts[2][:2] if len(parts) > 2 and parts[2][:1].isdigit() else ""
-        subject = SUBJECT.get(pn, "")
+        subject = "" if stated else SUBJECT.get(pn, "")
         if ambiguous:
             return subject + gloss
         if mood != "I":
@@ -263,7 +293,7 @@ def governed_case(tokens, i):
 
 
 def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_gloss=None,
-             of=False):
+             of=False, stated=False):
     tags = form_tags(lang, token["morph"], forms, view) if forms else ""
     of = "of-" if of else ""
     if token["id"] in overrides:
@@ -275,7 +305,7 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
         return f"?{token['lemma']}?" + tags
     gloss = entry["translit"] if entry["render"] == "keep" else entry["gloss"]
     if view == "plain":
-        gloss = inflect(lang, token, gloss, forms)
+        gloss = inflect(lang, token, gloss, forms, stated)
     return of + gloss + tags
 
 
@@ -291,8 +321,10 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
                 m = FEATURES.search(t["morph"])
                 if m:
                     fg = form_gloss(lines, m.group(1), m.group(2), m.group(3))
-        of = view == "plain" and lang == "grc" and starts_genitive(tokens, i, lexicon)
-        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg, of)
+        plain = view == "plain" and lang == "grc"
+        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg,
+                          plain and starts_genitive(tokens, i, lexicon),
+                          plain and stated_subject(tokens, i))
 
 
 def literal_verses(lang, path, lexicon, view="full"):
