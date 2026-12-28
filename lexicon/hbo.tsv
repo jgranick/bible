@@ -434,7 +434,7 @@ H0410	אֵל	ʾēl	gloss	God
 H0410a	אֵל	ʾēl	gloss	power
 H0411	אֵל	ʾēl	gloss	these
 H0412	אֵל	**ʾēl	gloss	these
-H0413	אֶל	ʾel	gloss	to
+H0413	אֶל	ʾel	gloss	toward
 H0414	אֵלָא	ʾēlāʾ	gloss	Ela
 H0417	אֶלְגָּבִישׁ	ʾelgāḇiyš	gloss	hail
 H0418	אַלְמֻגִּים	ʾalgûmmiym	gloss	algum
@@ -902,8 +902,8 @@ H0851	אֶשְׁתְּמֹעַ	ʾeštəmōh	gloss	Eshtemoh
 H0851a	אֶשְׁתְּמֹעַ	ʾeštəmōᵃʿ	gloss	Eshtemoa
 H0851b	אֶשְׁתְּמֹעַ	ʾeštəmōᵃʿ	gloss	Eshtemoa
 H0852	אָת	ʾāṯayy	gloss	signs
-H0853	אֵת	ʾēṯ	gloss	with
-H0854	אֵת	ʾēṯ	gloss	with
+H0853	אֵת	ʾēṯ	gloss	*obj
+H0854	אֵת	ʾēṯ	gloss	along-with
 H0855	אֵת	ʾittiym	gloss	plowshares
 H0856	אֶתְבַּעַל	ʾeṯbaʿal	gloss	Ethbaal
 H0857	אָתָה	ʾāṯāh	gloss	come
@@ -6165,7 +6165,7 @@ H5700a	עֶגְלוֹן	ʿeḡlôn	gloss	Eglon
 H5701	עָגַם	ʿāḡəmāh	gloss	grieve
 H5702	עָגַן	tēʿāḡēnâ	gloss	refrain
 H5703	עַד	ʿaḏ	gloss	ever
-H5704	עַד	ʿaḏ	gloss	to
+H5704	עַד	ʿaḏ	gloss	until
 H5705	עַד	ʿaḏ	gloss	until
 H5706	עַד	ʿaḏ	gloss	prey
 H5707	עֵד	ʿēḏ	gloss	witness
