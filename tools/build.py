@@ -25,7 +25,7 @@ DROP = {"\u05c3", "\u05c0", "\u05e4", "\u05e1",  # sof pasuq, paseq, paragraph m
 # semicolon, and the raised dot is a semicolon or colon. (Punctuation is the modern
 # editors'; the manuscripts have almost none.)
 PUNCT = {"\u037e": "?", ";": "?", "\u00b7": ";", "\u0387": ";"}
-HIDDEN = "*"                       # gloss of a word the plain view leaves out
+HIDDEN = "*"                       # a gloss that starts so is left out of the plain view
 
 
 def read_tsv(path):
@@ -178,9 +178,11 @@ def inflect(lang, token, gloss, forms, stated=False):
     or participle prints no tense. Where middle and passive are one form the gloss
     stays bare, tense and all, because English cannot say it without choosing. A passive
     form the source calls deponent (passive in form, active in sense) prints as active.
-    Hebrew is not inflected: its verb forms do not mark time."""
-    if lang != "grc" or not gloss or gloss.startswith("?") or gloss[-1] in "?!*":
+    Hebrew and Aramaic go through hebrew_inflect: their verb forms do not mark time."""
+    if not gloss or gloss[0] in "?*" or gloss[-1] in "?!*":
         return gloss                              # "behold!" is a verb form used as a cry
+    if lang != "grc":
+        return hebrew_inflect(token, gloss, forms, stated)
     morph = token["morph"]
     parts = morph.split("-")
     cls = parts[0]
@@ -215,6 +217,90 @@ def inflect(lang, token, gloss, forms, stated=False):
             tense = {"R": "P", "L": "A"}.get(tense, tense)
         return subject + english.finite(gloss, tense, pn, passive)
     return gloss
+
+
+HEBREW_PASSIVE = set("PHQOML")    # pual, hophal, qal passive, polal, poal, polpal
+
+
+def hebrew_inflect(token, gloss, forms, stated=False):
+    """The plain view for Hebrew and Aramaic.
+
+    noun      plural where the form is plural or dual, unless forms/hbo.tsv lists the
+              word under plural-as-singular ("God", "presence")
+    verb      the subject its ending names, with its gender (I-, you-, he-, she-,
+              they-), except on a command; be- and a past participle in a stem that can
+              only be passive; -ing for a participle
+    No tense: these verb forms do not mark time. The niphal is passive or reflexive,
+    and stays bare. Construct state is handled by the caller (construct_of)."""
+    hebrew = token["morph"][:1] == "H"
+    m = token["morph"][1:]
+    if m[:1] == "N" and m[1:2] in ("c", "g"):
+        if m[3:4] in ("p", "d") and ("plural-as-singular", token["strong"]) not in forms:
+            return english.plural(gloss)
+    elif m[:1] == "V" and len(m) >= 3:
+        passive = hebrew and m[1] in HEBREW_PASSIVE
+        kind = m[2]
+        if kind == "s":
+            return english.participle(gloss)
+        if kind == "r":
+            return english.participle(gloss) if passive else english.ing(gloss)
+        if passive:
+            gloss = "be-" + english.participle(gloss)
+        if kind not in ("c", "a", "v") and not stated:
+            gloss = forms.get(("subject", m[3:6]), "") + gloss
+    return gloss
+
+
+def construct_of(tokens, i):
+    """True where the Hebrew word at i is in the construct state ("son-of", "house-of")
+    and is not followed by an attached pronoun, which already says whose it is."""
+    m = tokens[i]["morph"][1:]
+    state = (m[4:5] if m[:1] in ("N", "A")
+             else m[5:6] if m[:1] == "V" and m[2:3] in ("r", "s") else "")
+    if state != "c":
+        return False
+    nxt = tokens[i + 1] if i + 1 < len(tokens) else None
+    return not (nxt and nxt["morph"][1:2] == "S"
+                and nxt["id"].rsplit(".", 1)[0] == tokens[i]["id"].rsplit(".", 1)[0])
+
+
+def hebrew_stated(tokens, i):
+    """True where the subject of the finite verb at i stands in the word before or after
+    it, so the plain view need not repeat it: for a third person a noun or pronoun with
+    no preposition or object marker on it, for a first or second person the matching
+    pronoun. A heuristic over neighbouring words, not a parse: an unmarked object after
+    the verb is taken for a subject, and the prefix is then left off."""
+    m = tokens[i]["morph"][1:]
+    if m[:1] != "V" or not m[3:4].isdigit():
+        return False
+    person = m[3]
+    word = tokens[i]["id"].rsplit(".", 1)[0]
+    verse = tokens[i]["id"].split(".")[:3]
+
+    def neighbour(step):
+        j = i
+        while 0 <= j < len(tokens) and tokens[j]["id"].rsplit(".", 1)[0] == word:
+            j += step
+        if not (0 <= j < len(tokens)) or tokens[j]["id"].split(".")[:3] != verse:
+            return []
+        w = tokens[j]["id"].rsplit(".", 1)[0]
+        out = []
+        while 0 <= j < len(tokens) and tokens[j]["id"].rsplit(".", 1)[0] == w:
+            out.append(tokens[j]["morph"][1:])
+            j += step
+        return out if step > 0 else out[::-1]
+
+    for morphs in (neighbour(-1), neighbour(1)):
+        if any(x[:1] == "R" or x[:2] == "To" for x in morphs):
+            continue
+        head = [x for x in morphs if x[:1] not in ("C", "T", "S")]
+        if not head:
+            continue
+        if person == "3" and (head[0][:1] == "N" or head[0][:2] == "Pp" or head[0][:2] == "Pd"):
+            return True
+        if person != "3" and head[0][:3] == "Pp" + person:
+            return True
+    return False
 
 
 POSTPOSITIVE = {"δέ", "γάρ", "μέν", "οὖν", "τέ", "γέ"}
@@ -258,6 +344,28 @@ def starts_genitive(tokens, i, lexicon):
         return bool(nxt and nxt["morph"].startswith("N-")
                     and nxt["id"].split(".")[:3] == verse)
     return True
+
+
+SUFFIX = re.compile(r"^[HA]S(p([123][mfc][sp])|[dhn])")
+
+
+def suffix_gloss(tokens, i, forms):
+    """Gloss of a Hebrew or Aramaic suffix, from its form (forms/hbo.tsv), or None.
+
+    A pronoun attached to a noun, adjective, participle or infinitive is the possessor
+    ("wife-his"); attached to a finite verb, a preposition or the object marker it is
+    the object ("on-him", "give-him"). The directional ending is "-ward". The two
+    endings that only lengthen a verb form carry no meaning and are hidden."""
+    m = SUFFIX.match(tokens[i]["morph"])
+    if not m:
+        return None
+    if not m.group(2):
+        return forms.get(("suffix", m.group(1)))
+    host = tokens[i - 1] if i else None
+    same_word = host and host["id"].rsplit(".", 1)[0] == tokens[i]["id"].rsplit(".", 1)[0]
+    hm = host["morph"][1:] if same_word else ""
+    owner = hm[:1] in ("N", "A") or (hm[:1] == "V" and hm[2:3] in ("r", "s", "c"))
+    return forms.get(("suffix.of" if owner else "suffix.obj", m.group(2)))
 
 
 def load_form_glosses(lang):
@@ -326,7 +434,16 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
                 m = FEATURES.search(t["morph"])
                 if m:
                     fg = form_gloss(lines, m.group(1), m.group(2), m.group(3))
+        if lang == "hbo" and fg is None:
+            fg = suffix_gloss(tokens, i, forms)
         plain = view == "plain" and lang == "grc"
+        if view == "plain" and lang == "hbo":
+            gloss = gloss_of(t, lang, lexicon, overrides, forms, view, fg,
+                             stated=hebrew_stated(tokens, i))
+            if construct_of(tokens, i) and gloss[:1] not in "?*":
+                gloss += "-of"
+            yield t, gloss
+            continue
         yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg,
                           plain and starts_genitive(tokens, i, lexicon),
                           plain and stated_subject(tokens, i))
@@ -342,9 +459,11 @@ def literal_verses(lang, path, lexicon, view="full"):
         verse = ".".join(t["id"].split(".")[:3])
         out = verses.setdefault(verse, [])
         after = t["after"]
-        if view == "plain" and gloss == HIDDEN:
-            # A word with no English of its own (the particle ἄν). The full view shows it.
-            punct = "".join(PUNCT.get(c, c) for c in after if c not in DROP)
+        if view == "plain" and gloss.startswith(HIDDEN):
+            # A word with no English of its own (Greek ἄν, the Hebrew object marker).
+            # The full view shows it.
+            punct = "".join(PUNCT.get(c, c) for c in after
+                            if c not in DROP and c not in JOINERS)
             if punct and out and out[-1].endswith(" "):
                 out[-1] = out[-1][:-1] + punct + " "
             continue

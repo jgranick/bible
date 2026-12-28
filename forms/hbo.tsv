@@ -53,3 +53,56 @@ stem.arc	r	hitpol	hithpolel: reflexive of polel
 stem.arc	z	itpoel	ithpoel: reflexive of poel
 number	p	pl	plural
 number	d	du	dual
+suffix.of	1cs	my	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2ms	your	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2fs	your	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2cs	your	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3ms	his	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3fs	her	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3cs	its	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	1cp	our	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	1ms	my	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2mp	your-all	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2fp	your-all	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	2cp	your-all	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3mp	their	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3fp	their	pronoun attached to a noun, adjective, participle or infinitive
+suffix.obj	1cs	me	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2ms	you	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2fs	you	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2cs	you	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3ms	him	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3fs	her	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3cs	it	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	1cp	us	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	1ms	me	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2mp	you-all	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2fp	you-all	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	2cp	you-all	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3mp	them	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3fp	them	pronoun attached to a finite verb, a preposition or the object marker
+suffix	d	ward	directional ending: toward
+suffix	h	*	ending that lengthens a verb form; no meaning of its own
+suffix	n	*	ending that lengthens a verb form; no meaning of its own
+subject	1cs	I-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	1cp	we-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	2ms	you-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	2fs	you-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	2mp	you-all-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	2fp	you-all-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	3ms	he-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	3fs	she-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	3mp	they-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	3fp	they-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	3cp	they-	prefix for a verb whose subject is not stated beside it (plain view)
+plural-as-singular	H0430		God: plural in form, printed singular in the plain view
+plural-as-singular	H6440		presence: plural in form, printed singular in the plain view
+plural-as-singular	H0136		Lord: plural in form, printed singular in the plain view
+plural-as-singular	H2416		life: plural in form, printed singular in the plain view
+plural-as-singular	H5271		youth: plural in form, printed singular in the plain view
+plural-as-singular	H7356		compassion: plural in form, printed singular in the plain view
+plural-as-singular	H0835a		blessed: plural in form, printed singular in the plain view
+plural-as-singular	H4578		body: plural in form, printed singular in the plain view
+plural-as-singular	H3411		rear: plural in form, printed singular in the plain view
+plural-as-singular	H7848		acacia: plural in form, printed singular in the plain view
+plural-as-singular	H4682		unleavened bread: plural in form, printed singular in the plain view

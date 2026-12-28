@@ -30,9 +30,9 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   change touches only the lines it means to. Do not reflow, re-sort or reformat files.
 - **Data layers never choose an English tense.** Verb glosses in the lexicon are bare forms
   ("create", not "created") and noun glosses are singular ("disciple"). Grammar is
-  carried by the form tags. The one exception is the Greek plain view, which the build
-  inflects from the form: Greek marks time in the indicative, so an indicative prints
-  the matching English tense. Hebrew forms do not mark time and print none in any view.
+  carried by the form tags. The plain view is inflected by the build from the form
+  (plurals, subjects, passives). Tense is printed only for Greek indicatives, because
+  only there does the form mark time; Hebrew forms do not, and print none in any view.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
 - **Ambiguity stays ambiguous.** Where the original leaves something open (what a phrase

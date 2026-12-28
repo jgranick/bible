@@ -165,8 +165,33 @@ pasts and participles, names that are plural in Greek and must not change
 bare verbs. `forms/grc.tsv` lists, under `perfect-as-present`, a verb whose perfect is a
 present in sense (οἶδα).
 
-The full and forms views stay tenseless and carry the tags. Hebrew is not inflected in
-any view: its verb forms do not mark time.
+The full and forms views stay tenseless and carry the tags.
+
+The Hebrew and Aramaic plain view is inflected the same way, with these differences:
+
+```
+full     and-say.NARR.3ms God.pl toward-Moses be.IPFV.1cs that be.IPFV.1cs
+plain    and-say God toward-Moses I-be that I-be
+```
+
+- **No tense.** These verb forms do not mark time, so none is printed.
+- **Subject.** The ending gives gender, so the prefixes are `I-`, `you-`, `he-`, `she-`,
+  `they-` and so on (`forms/hbo.tsv`, under `subject`). A command has none. The prefix
+  is left off where a noun or pronoun without a preposition stands in the word before
+  or after the verb; an unmarked object there is taken for the subject.
+- **Passive.** `be-` and a past participle in the stems that can only be passive (pual,
+  hophal and their kin). The niphal is passive or reflexive and stays bare.
+- **Construct.** A word in the construct state prints `-of`: "breath-of God",
+  "on-presence-of the-waters".
+- **Plural.** Words that are plural in form and singular in sense are listed in
+  `forms/hbo.tsv` under `plural-as-singular` and print singular ("God", "presence",
+  "life"). "Heavens" and "waters" are left plural.
+- **Attached pronouns** are glossed from their form in every view: on a noun, adjective,
+  participle or infinitive the possessor ("wife-his"), on a finite verb, a preposition
+  or the object marker the object ("on-him", "give-him"). The directional ending is
+  "-ward".
+- **The object marker** אֵת has the gloss `*obj` and is left out of the plain view, like
+  any gloss that begins with `*`.
 
 ### Overrides
 
