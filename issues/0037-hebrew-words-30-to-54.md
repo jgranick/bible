@@ -72,12 +72,34 @@ for the offering), פֶּסֶל "carving".
 - **soothing** of the aroma (Genesis 8:21) is built on "rest". What it soothes is not
   said by the word.
 
+## Decided after discussion
+
+| Strong | Hebrew | Was | Now |
+|---|---|---|---|
+| H8435 | תּוֹלֵדוֹת | generation | birth (always plural: "births-of") |
+| H1342 | גָּאָה | exalt | rise |
+| H1347, H1346, H1344, H1348 | גָּאוֹן, גַּאֲוָה, גֵּאָה, גֵּאוּת | pride, majesty | rising |
+| H0553 | אָמֵץ | be-courageous | be-sturdy |
+| H0533, H0554 | אַמִּיץ, אָמֹץ | mighty, strong | sturdy |
+
+- **births.** The noun of "bear". "Generations" is the gloss of דּוֹר. The owner was
+  open to either.
+- **rising.** The verb is said of water (Ezekiel 47:5) and of a plant (Job 8:11); the
+  noun of waves (Job 38:11), of the Jordan (Jeremiah 12:5), of YHWH (Exodus 15:7) and
+  of Jacob, both hated (Amos 6:8) and loved (Psalm 47:4). "Pride" is false of waves,
+  and whether a rising is good is said by the verse. "Inflated" was considered: it
+  says the rising is empty, which is false of YHWH's. גֵּאֶה "proud" is not yet changed.
+- **be-sturdy.** "Courageous" is false of arms (Proverbs 31:17), of one people beside
+  another (Genesis 25:23) and of a heart made hard against the poor (Deuteronomy
+  15:7). "Be-strong" is the word beside it in "be-strong and-be-sturdy" (Joshua 1:9).
+  The owner leaned to "courageous"; changed on the evidence above, and easy to put
+  back.
+- **דַּל stays "weak".** "Lacking" was considered. It is true of the poor (Leviticus
+  14:21) and false of the house of Saul, which grows דַּל as David's grows strong
+  (2 Samuel 3:1), and of the smallest clan (Judges 6:15).
+
 ## Open
 
-- תּוֹלֵדוֹת prints "generations", the gloss of דּוֹר. It is the noun of "bear", and marks
-  the sections of Genesis.
 - גָּמַל "wean" is also to deal out to someone (Psalm 13:6).
-- אָמֵץ "be-courageous" is to be strong or hard (Deuteronomy 2:30).
-- גָּאוֹן "pride" is a rising or swelling (of the Jordan, Jeremiah 12:5).
 - נֵצַח "forever"; אֱנוֹשׁ "man"; שֶׂה "sheep" (one animal of the flock, sheep or goat).
 - Five words for hiding share "hide".
