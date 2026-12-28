@@ -257,6 +257,8 @@ def hebrew_inflect(token, gloss, forms, stated=False, by_stem=False):
         # A gloss that names a state ("be-heavy") in a stem that causes it: the piel
         # and hiphil print make-, their passives be-made-.
         if hebrew and gloss.startswith("be-") and m[1] in "phPH" and not by_stem:
+            if m[1] in "PH" and kind in ("r", "s"):
+                return "made-" + gloss[3:]      # participle: "made-humble"
             gloss = ("make-" if m[1] in "ph" else "be-made-") + gloss[3:]
             passive = False
         # A verb listed under hiphil-make: its causing stem makes someone else do what
