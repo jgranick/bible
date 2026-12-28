@@ -120,8 +120,6 @@ def form_tags(lang, morph, forms, view="full"):
 
 
 FEATURES = re.compile(r"-\d?([NGDAV])([SP])([MFN])?(-\w+)?$")
-SUBJECT = {"1S": "I-", "2S": "you-", "1P": "we-", "2P": "you-all-", "3P": "they-",
-           "3S": "they-"}          # singular "they": the ending gives no gender
 
 
 def degree_of(morph):
@@ -170,9 +168,9 @@ def inflect(lang, token, gloss, forms, stated=False):
     noun        plural where the form is plural
     adjective   comparative or superlative, where forms/eng.tsv gives one; plural only
                 for a gloss that file lists as a noun ("Jew", "sinner")
-    verb        the subject its ending names (I-, you-, we-, you-all-, they-; the third
-                person singular is also "they-", since the ending gives no gender); in
-                the indicative, the English tense of the
+    verb        the subject its ending names, as forms/grc.tsv gives it under "subject"
+                (I-, you-, they-; the third person singular is marked without being
+                named, since the ending gives no gender); in the indicative, the English tense of the
                 Greek tense; be- and a past participle where the form can only be
                 passive; -ing for a participle
 
@@ -207,7 +205,7 @@ def inflect(lang, token, gloss, forms, stated=False):
                 return english.participle(gloss)
             return gloss if ambiguous else english.ing(gloss)
         pn = parts[2][:2] if len(parts) > 2 and parts[2][:1].isdigit() else ""
-        subject = "" if stated else SUBJECT.get(pn, "")
+        subject = "" if stated else forms.get(("subject", pn), "")
         if ambiguous:
             return subject + gloss
         if mood != "I":

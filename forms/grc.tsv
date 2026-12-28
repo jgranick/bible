@@ -27,3 +27,9 @@ case	V	voc	vocative: address
 degree	C	cmp	comparative: more
 degree	S	sup	superlative: most
 perfect-as-present	οἶδα		perfect in form, present in sense: the plain view prints it as a present
+subject	1S	I-	prefix for a verb whose subject is not stated beside it (plain view)
+subject	2S	you-	
+subject	3S	(he/she/it)-	the ending says there is a subject, one person or thing, and not which
+subject	1P	we-	
+subject	2P	you-all-	
+subject	3P	they-	

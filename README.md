@@ -133,11 +133,11 @@ plain    you-all friends of-me you-all-are
 - **Nouns.** A plural noun prints an English plural. Adjectives do not, except glosses
   that are nouns in English ("Jew", "friend"), which `forms/eng.tsv` lists.
 - **Subject.** A verb is prefixed with the subject its ending names: `I-`, `you-`, `we-`,
-  `you-all-`, `they-`. The third person singular is also `they-`, because the ending
-  says "he", "she" or "it" without saying which; in the present its verb keeps the
-  singular ending ("they-lifts"), and the full view always gives the number. The prefix
-  is left off where the subject is stated in the same stretch between punctuation
-  ("I am", "the father loved").
+  `you-all-`, `they-`. A third person singular ending says there is a subject, one
+  person or thing, without saying which; it prints `(he/she/it)-`, and working out who
+  is meant is left to the reader. The prefixes are lines in `forms/grc.tsv` under
+  `subject`. A prefix is left off where the subject is stated in the same stretch
+  between punctuation ("I am", "the father loved").
 - **Tense.** An indicative verb prints the English tense of its Greek tense: present
   "abides", imperfect "was-abiding", aorist "abided", future "will-abide", perfect
   "has-abided", pluperfect "had-abided". Greek marks time only in the indicative, so a
