@@ -87,6 +87,15 @@ lemma  case  number  gender  gloss
 ἐγώ          P               us
 ```
 
+For Hebrew and Aramaic the form is the verb stem. `lexicon/hbo.byform.tsv` has one line
+per word and stem, and its gloss is inflected like any other:
+
+```
+strong  stem  gloss
+H0539   h     hold-firm      (the lexicon gloss, used for the other stems, is "be-firm")
+H3513   p     give-weight
+```
+
 A blank field matches anything, and the most specific matching line wins. Where no line
 matches, the plain lexicon gloss is used.
 

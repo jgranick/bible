@@ -374,12 +374,17 @@ def suffix_gloss(tokens, i, forms):
 def load_form_glosses(lang):
     """Glosses that depend on a grammatical form present in the text:
     lexicon/<lang>.byform.tsv, one line per (lemma, case, number, gender). A blank field
-    matches anything. For a preposition the case is the one it governs."""
+    matches anything. For a preposition the case is the one it governs.
+    lexicon/hbo.byform.tsv has one line per (word, verb stem) instead; its gloss takes
+    the place of the lexicon gloss and is inflected like it."""
     path = ROOT / "lexicon" / f"{lang}.byform.tsv"
     table = collections.defaultdict(list)
     if path.exists():
         for r in read_tsv(path):
-            table[r["lemma"]].append((r["case"], r["number"], r["gender"], r["gloss"]))
+            if "stem" in r:     # Hebrew and Aramaic: one line per (word, verb stem)
+                table[r["strong"]].append((r["stem"], "", "", r["gloss"]))
+            else:
+                table[r["lemma"]].append((r["case"], r["number"], r["gender"], r["gloss"]))
     return table
 
 
@@ -409,7 +414,7 @@ def governed_case(tokens, i):
 
 
 def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_gloss=None,
-             of=False, stated=False):
+             of=False, stated=False, base=None):
     tags = form_tags(lang, token["morph"], forms, view) if forms else ""
     of = "of-" if of else ""
     if token["id"] in overrides:
@@ -420,6 +425,8 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
     if entry is None:
         return f"?{token['lemma']}?" + tags
     gloss = entry["translit"] if entry["render"] == "keep" else entry["gloss"]
+    if base and entry["render"] != "keep":
+        gloss = base
     if view == "plain":
         gloss = inflect(lang, token, gloss, forms, stated)
     return of + gloss + tags
@@ -428,9 +435,12 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
 def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
     """Yield (token, gloss) for a chapter, resolving glosses that depend on form."""
     for i, t in enumerate(tokens):
-        fg = None
+        fg = base = None
         lines = byform.get(lex_key(lang, t)) if byform else None
-        if lines:
+        if lines and lang == "hbo":
+            if t["morph"][1:2] == "V":
+                base = form_gloss(lines, t["morph"][2:3], None, None)
+        elif lines:
             if t["morph"] == "PREP":
                 fg = form_gloss(lines, governed_case(tokens, i), None, None)
             else:
@@ -442,7 +452,7 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
         plain = view == "plain" and lang == "grc"
         if view == "plain" and lang == "hbo":
             gloss = gloss_of(t, lang, lexicon, overrides, forms, view, fg,
-                             stated=hebrew_stated(tokens, i))
+                             stated=hebrew_stated(tokens, i), base=base)
             if (construct_of(tokens, i) and gloss[:1] not in "?*"
                     and ("construct-bare", t["strong"]) not in forms):
                 gloss += "-of"
@@ -450,7 +460,7 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
             continue
         yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg,
                           plain and starts_genitive(tokens, i, lexicon),
-                          plain and stated_subject(tokens, i))
+                          plain and stated_subject(tokens, i), base=base)
 
 
 def literal_verses(lang, path, lexicon, view="full"):
