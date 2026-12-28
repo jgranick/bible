@@ -487,7 +487,8 @@ def literal_verses(lang, path, lexicon, view="full"):
             # The full view shows it.
             punct = "".join(PUNCT.get(c, c) for c in after
                             if c not in DROP and c not in JOINERS)
-            if out and out[-1] == "-" and after not in JOINERS:
+            if (out and out[-1] == "-" and after not in JOINERS
+                    and lang == "hbo" and t["morph"][1:2] == "S"):
                 out[-1] = punct + " "      # a hidden ending closes the word it is on
             elif punct and out and out[-1].endswith(" "):
                 out[-1] = out[-1][:-1] + punct + " "
