@@ -207,8 +207,8 @@ plain    and-say God toward-Moses I-be that I-be
    The dual of "nose" prints
   "nostrils" (`forms/eng.tsv`). "All" takes no `-of` (`construct-bare`).
 - **Attached pronouns** are glossed from their form in every view: on a noun, adjective,
-  participle or infinitive the possessor ("wife-his"), on a finite verb, a preposition
-  or the object marker the object ("on-him", "give-him"). The directional ending is
+  participle or infinitive the possessor ("wife-(his/its)"), on a finite verb, a preposition
+  or the object marker the object ("on-(him/it)"). The directional ending is
   "-ward".
 - **The object marker** אֵת has the gloss `*obj` and is left out of the plain view, like
   any gloss that begins with `*`.

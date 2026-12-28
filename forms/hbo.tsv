@@ -57,8 +57,8 @@ suffix.of	1cs	my	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	2ms	your	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	2fs	your	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	2cs	your	pronoun attached to a noun, adjective, participle or infinitive
-suffix.of	3ms	his	pronoun attached to a noun, adjective, participle or infinitive
-suffix.of	3fs	her	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3ms	(his/its)	pronoun attached to a noun, adjective, participle or infinitive
+suffix.of	3fs	(her/its)	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	3cs	its	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	1cp	our	pronoun attached to a noun, adjective, participle or infinitive
 suffix.of	1ms	my	pronoun attached to a noun, adjective, participle or infinitive
@@ -71,8 +71,8 @@ suffix.obj	1cs	me	pronoun attached to a finite verb, a preposition or the object
 suffix.obj	2ms	you	pronoun attached to a finite verb, a preposition or the object marker
 suffix.obj	2fs	you	pronoun attached to a finite verb, a preposition or the object marker
 suffix.obj	2cs	you	pronoun attached to a finite verb, a preposition or the object marker
-suffix.obj	3ms	him	pronoun attached to a finite verb, a preposition or the object marker
-suffix.obj	3fs	her	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3ms	(him/it)	pronoun attached to a finite verb, a preposition or the object marker
+suffix.obj	3fs	(her/it)	pronoun attached to a finite verb, a preposition or the object marker
 suffix.obj	3cs	it	pronoun attached to a finite verb, a preposition or the object marker
 suffix.obj	1cp	us	pronoun attached to a finite verb, a preposition or the object marker
 suffix.obj	1ms	me	pronoun attached to a finite verb, a preposition or the object marker

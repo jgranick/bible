@@ -39,6 +39,12 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   attaches to, whom a pronoun refers to, middle or passive where the forms are the same),
   the rendering leaves it open. Use a source's analysis only for what the grammar itself
   settles; anything else it supplies is interpretation and is labelled as such.
+- **Mechanize what the form settles; show the reader what it does not.** Whatever the
+  grammar decides, the build prints by rule. Where the form leaves a choice to the
+  reader, the rendering prints the choice instead of making it: "(he/it)-" for a
+  masculine verb with no subject beside it, "get-" for a stem that is passive or
+  reflexive. A decision that had to be made anyway (a gloss, a prefix that leans one
+  way) is recorded in `issues/` with what it leans toward.
 - **One form, one gloss.** A gloss may depend on a grammatical form that is in the text
   (a preposition and the case it governs, a pronoun's number and case; in `lexicon/grc.byform.tsv`), never on a reading
   of the verse.
