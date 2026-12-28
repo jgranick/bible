@@ -552,9 +552,9 @@ H0524	אֻמָּה	ʾummāh	gloss	nation
 H0525	אָמוֹן	ʾāmôn	gloss	master-workman
 H0526	אָמוֹן	ʾāmôn	gloss	Amon
 H0528	אָמוֹן	ʾāmôn	gloss	Amon
-H0529	אֱמוּן	ʾēmun	gloss	faithful
+H0529	אֱמוּן	ʾēmun	gloss	firm
 H0529a	אֱמוּן	ʾĕmûnēy	gloss	faithful
-H0530	אֱמוּנָה	ʾĕmûnāh	gloss	faithfulness
+H0530	אֱמוּנָה	ʾĕmûnāh	gloss	firmness
 H0531	אָמוֹץ	ʾāmôṣ	gloss	Amoz
 H0532	אָמִי	ʾāmiy	gloss	Ami
 H0533	אַמִּיץ	ʾammiyṣ	gloss	mighty
@@ -564,12 +564,12 @@ H0535a	אֲמֻלָה	ʾămulāh	gloss	sick
 H0536	אֻמְלַל	ʾumlal	gloss	languishing
 H0537	אֲמֵלָל	ʾămēlāliym	gloss	feeble
 H0538	אֲמָם	ʾămām	gloss	Amam
-H0539	אָמַן	neʾĕmān	gloss	believe
+H0539	אָמַן	neʾĕmān	gloss	be-firm
 H0539a	אָמַן	ʾōmēn	gloss	nurse
-H0540	אֲמַן	məhêman	gloss	trustworthy
+H0540	אֲמַן	məhêman	gloss	hold-firm
 H0542	אָמָּן	ʾāmmān	gloss	master
 H0543	אָמֵן	ʾāmēn	gloss	amen
-H0544	אֹמֶן	ʾōmen	gloss	trustworthiness
+H0544	אֹמֶן	ʾōmen	gloss	firmness
 H0545	אׇמְנָה	ʾomnāh	gloss	brought-up
 H0546	אׇמְנָה	ʾomnāh	gloss	really
 H0547	אֹמְנָה	ʾōmənôṯ	gloss	doorpost
@@ -602,7 +602,7 @@ H0568	אֲמַרְיָה	ʾămaryāh	gloss	Amariah
 H0568a	אֲמַרְיָהוּ	ʾămaryāhû	gloss	Amariah
 H0569	אַמְרָפֶל	ʾamrāp̄el	gloss	Amraphel
 H0570	אֶמֶשׁ	ʾemeš	gloss	last-night
-H0571	אֱמֶת	ʾĕmeṯ	gloss	faithfulness
+H0571	אֱמֶת	ʾĕmeṯ	gloss	truth
 H0572	אַמְתַּחַת	ʾamtaḥaṯ	gloss	sack
 H0573	אֲמִתַּי	ʾămittay	gloss	Amittai
 H0574a	אֵימְתָנִי	ʾēyməṯāniy	gloss	dreadful
@@ -2841,9 +2841,9 @@ H2612	חֹנֶף	ḥōnep̄	gloss	ungodliness
 H2613	חֲנֻפָּה	ḥănuppāh	gloss	ungodliness
 H2614	חָנַק	yyēḥānaq	gloss	hang
 H2615	חַנָּתֹן	ḥannāṯōn	gloss	Hannathon
-H2616	חָסַד	tiṯḥassāḏ	gloss	show ~ loyal
+H2616	חָסַד	tiṯḥassāḏ	gloss	be-kind
 H2616a	חָסַד		gloss	shame
-H2617	חֶסֶד	ḥeseḏ	gloss	steadfast-love
+H2617	חֶסֶד	ḥeseḏ	gloss	kindness
 H2617a	חֶסֶד	ḥeseḏ	gloss	disgrace
 H2618	חֶסֶד	ḥeseḏ	gloss	Hesed
 H2619	חֲסַדְיָה	ḥăsaḏyāh	gloss	Hasadiah
@@ -2851,7 +2851,7 @@ H2620	חָסָה	ḥāsâ	gloss	take-refuge
 H2621	חֹסָה	ḥōsāh	gloss	Hosah
 H2621a	חֹסָה	ḥōsāh	gloss	Hosah
 H2622	חָסוּת	ḥāsûṯ	gloss	shelter
-H2623	חָסִיד	ḥāsiyḏ	gloss	faithful
+H2623	חָסִיד	ḥāsiyḏ	gloss	kind-one
 H2624	חֲסִידָה	ḥăsîḏāh	gloss	stork
 H2625	חָסִיל	ḥāsiyl	gloss	caterpillar
 H2626	חֲסִין	ḥăsiyn	gloss	mighty
@@ -3798,8 +3798,8 @@ H3509e	הוּא		gloss	your
 H3510	כָּאַב	kōʾăḇiym	gloss	in-pain
 H3511	כְּאֵב	kəʾēḇ	gloss	pain
 H3512	כָּאָה	niḵʾēh	gloss	despondent
-H3513	כָּבֵד	niḵbāḏ	gloss	honor
-H3514	כֹּבֶד	kōḇeḏ	gloss	heavy
+H3513	כָּבֵד	niḵbāḏ	gloss	be-heavy
+H3514	כֹּבֶד	kōḇeḏ	gloss	heaviness
 H3515	כָּבֵד	kāḇēḏ	gloss	heavy
 H3516	כָּבֵד	kāḇēḏ	gloss	liver
 H3517	כְּבֵדֻת	ḵəḇēḏuṯ	gloss	difficulty
