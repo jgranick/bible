@@ -846,7 +846,7 @@ H0796	אַשְׁדּוֹדִי	ʾašdôḏî	gloss	Ashdod
 H0797	אַשְׁדֹּודִי	ʾašdôḏiyṯ	gloss	language-of-Ashdod
 H0798	אָשֵׁד	ʾašdōṯ	gloss	slope
 H0801	אִשֶּׁה	ʾiššeh	gloss	offering-by-fire
-H0802	אִשָּׁה	ʾiššāh	gloss	wife
+H0802	אִשָּׁה	ʾiššāh	gloss	woman
 H0803a	אָשְׁיָה		gloss	tower
 H0804	אַשּׁוּר	ʾaššûr	gloss	Assyria
 H0805	אֲשׁוּרִי	ʾăšûriy	gloss	Ashurite
@@ -959,7 +959,7 @@ H0901	בָּגוֹד	bāḡôḏāh	gloss	treacherous
 H0902	בִּגְוַי	biḡway	gloss	Bigvai
 H0903	בִּגְתָא	biḡṯāʾ	gloss	Bigtha
 H0904	בִּגְתָן	biḡṯān	gloss	Bigthan
-H0905	בַּד	baḏ	gloss	himself
+H0905	בַּד	baḏ	gloss	alone
 H0905a	בַּד	baddiym	gloss	pole
 H0906	בַּד	baḏ	gloss	linen
 H0907	בַּד		gloss	boast
@@ -2076,10 +2076,10 @@ H1927	הֲדָרָה	haḏraṯ	gloss	splendor
 H1929	הָהּ	hāẖ	gloss	alas
 H1930	הוֹ	hô	gloss	alas
 H1930a	הוּא		gloss	him
-H1931	הוּא	hûʾ	gloss	he
-H1931a	הִיא	hiyʾ	gloss	that
-H1931b	הִיא	hiyʾ	gloss	it
-H1932	הוּא	hûʾ	gloss	he
+H1931	הוּא	hûʾ	gloss	(he/it)
+H1931a	הִיא	hiyʾ	gloss	(she/it)
+H1931b	הִיא	hiyʾ	gloss	(she/it)
+H1932	הוּא	hûʾ	gloss	(he/it)
 H1933	הוה	hĕwēʾ	gloss	fall
 H1933a	הָוָה	hōweh	gloss	be
 H1934	הוה	lehĕwēʾ	gloss	be
@@ -2625,7 +2625,7 @@ H2424	חַיּוּת	ḥayyûṯ	gloss	living
 H2426	חֵיל	ḥēyl	gloss	rampart
 H2427	חִיל	ḥiyl	gloss	pain
 H2427a	חִילָה	ḥîlâ	gloss	pain
-H2428	חַיִל	ḥayil	gloss	army
+H2428	חַיִל	ḥayil	gloss	force
 H2428a	חֵילֵךְ	ḥêlēḵ	gloss	Helech
 H2429	חַיִל	ḥayil	gloss	power
 H2431	חֵילָם	ḥêlām	gloss	Helam
@@ -3493,7 +3493,7 @@ H3221	יַם	yamm	gloss	sea
 H3222	יֵמִם	yyēmim	gloss	hot-spring
 H3223	יְמוּאֵל	yəmûʾēl	gloss	Jemuel
 H3224	יְמִימָה	yəmîmāh	gloss	Jemimah
-H3225	יָמִין	yāmiyn	gloss	right-hand
+H3225	יָמִין	yāmiyn	gloss	right
 H3226	יָמִין	yāmiyn	gloss	Jamin
 H3228	יָמִינִי	yyāmîniy	gloss	Jaminite
 H3229	יִמְלָא	yimlāʾ	gloss	Imlah
@@ -3817,7 +3817,7 @@ H3528	כְּבָר	kəḇār	gloss	already
 H3529	כְּבָר	kəḇār	gloss	Chebar
 H3530	כִּבְרָה	kiḇraṯ	gloss	distance
 H3531	כְּבָרָה	kəḇārāh	gloss	sieve
-H3532	כֶּבֶשׂ	keḇeś	gloss	male-lamb
+H3532	כֶּבֶשׂ	keḇeś	gloss	lamb
 H3533	כָּבַשׁ	niḵbəšāh	gloss	subdue
 H3534	כֶּבֶשׁ	ḵeḇeš	gloss	footstool
 H3535	כִּבְשָׂה	kiḇśāh	gloss	ewe-lamb
@@ -4008,7 +4008,7 @@ H3706	כְּעֶנֶת	ḵəʿeneṯ	gloss	now
 H3707	כָּעַס	haḵʿiys	gloss	vex
 H3708	כַּעַס	kaʿas	gloss	vexation
 H3708a	כַּעַס	kāʿaś	gloss	vexation
-H3709	כַּף	kap̄	gloss	hand
+H3709	כַּף	kap̄	gloss	palm
 H3710	כֵּף	ḵēp̄iym	gloss	rock
 H3711	כָּפָה	yiḵpeh	gloss	soothe
 H3712	כִּפָּה	kippāh	gloss	palm-branch
@@ -4050,7 +4050,7 @@ H3739	כָּרָה	tiḵrû	gloss	bargain
 H3739a	כָּרָה	yyiḵreh	gloss	prepare
 H3740	כֵּרָה	kērāh	gloss	feast
 H3741	כָּרָה	kərōṯ	gloss	meadow
-H3742	כְּרוּב	kərûḇ	gloss	cherubim
+H3742	כְּרוּב	kərûḇ	gloss	cherub
 H3743	כְּרוּב	kərûḇ	gloss	Cherub
 H3744	כָּרוֹז	ḵārôz	gloss	herald
 H3745	כְּרַז	haḵrizû	gloss	issue-a-proclamation
@@ -4481,7 +4481,7 @@ H4147a	מֹוסֵרָה	môsērôṯ	gloss	bond
 H4148	מוּסָר	mûsār	gloss	discipline
 H4149	מוֹסֵרָה	môsērāh	gloss	Moserah
 H4149a	מֹסֵרוֹת	mōsērôṯ	gloss	Moseroth
-H4150	מוֹעֵד	môʿēḏ	gloss	meeting
+H4150	מוֹעֵד	môʿēḏ	gloss	appointment
 H4151	מוֹעָד		gloss	rank
 H4152	מוּעָדָה	mmûʿāḏāh	gloss	designated
 H4153	מוֹעַדְיָה	môʿaḏyāh	gloss	Moadiah
@@ -4631,7 +4631,7 @@ H4290	מַחְתֶּרֶת	mmaḥtereṯ	gloss	breaking-in
 H4291	מְטָא	yimṭēʾ	gloss	reach
 H4292	מַטְאֲטֵא	maṭʾăṭēʾ	gloss	broom
 H4293	מַטְבֵּחַ	maṭbēᵃḥ	gloss	place-of-slaughter
-H4294	מַטֶּה	maṭṭeh	gloss	tribe
+H4294	מַטֶּה	maṭṭeh	gloss	staff
 H4295	מַטָּה	maṭṭâ	gloss	bottom
 H4296	מִטָּה	miṭṭāh	gloss	bed
 H4297	מֻטֶּה	muṭṭeh	gloss	injustice
@@ -4849,7 +4849,7 @@ H4499	מְנוּסָה	mənûsāh	gloss	flee
 H4500	מָנוֹר	mənôr	gloss	beam
 H4501	מְנוֹרָה	mənôrāh	gloss	lampstand
 H4502	מִנְּזָרִים		gloss	guard
-H4503	מִנְחָה	minḥāh	gloss	grain-offering
+H4503	מִנְחָה	minḥāh	gloss	gift
 H4504	מִנְחָה	minḥāh	gloss	grain-offering
 H4505	מְנַחֵם	mənaḥēm	gloss	Menahem
 H4506	מָנַחַת	mānaḥaṯ	gloss	Manahath
@@ -4948,7 +4948,7 @@ H4589	מָעוֹר		gloss	nakedness
 H4590	מַעַזְיָה	maʿazyāh	gloss	Maaziah
 H4590a	מַעַזְיָהוּ	maʿazyāhû	gloss	Maaziah
 H4591	מָעַט	mmaməʿiyṭ	gloss	be-few
-H4592	מְעַט	məʿaṭ	gloss	a-little
+H4592	מְעַט	məʿaṭ	gloss	little
 H4593a	מְעֻטָּה	məʿuṭṭāh	gloss	grasped
 H4594	מַעֲטֶה	maʿăṭēh	gloss	garment
 H4595	מַעֲטֶפֶת	mmaʿăṭāp̄ôṯ	gloss	mantle
@@ -5278,7 +5278,7 @@ H4904	מִשְׁכָּב	miškāḇ	gloss	bed
 H4905	מַשְׂכִּיל	maśkiyl	gloss	maskil
 H4906	מַשְׂכִּית	maśkiyṯ	gloss	figured
 H4907	מִשְׁכַּן		gloss	dwelling
-H4908	מִשְׁכָּן	miškān	gloss	tabernacle
+H4908	מִשְׁכָּן	miškān	gloss	dwelling
 H4909	מַשְׂכֹּרֶת		gloss	wages
 H4910	מָשַׁל	māšal	gloss	rule
 H4911	מָשַׁל	məšōl	gloss	liken
@@ -5379,7 +5379,7 @@ H4998	נָאָה	naʾăwâ	gloss	beautiful
 H4999	נָוָה	nəʾôṯ	gloss	pasture
 H5000	נָאוֶה	nāʾweh	gloss	lovely
 H5001	נָאַם	yyinʾămû	gloss	say
-H5002	נְאֻם	nəʾum	gloss	declare
+H5002	נְאֻם	nəʾum	gloss	declaration
 H5003	נָאַף	mənāʾăp̄iym	gloss	commit-adultery
 H5004	נִאֻפִים	niʾûp̄iym	gloss	adultery
 H5005	נַאֲפוּפִים		gloss	adultery
@@ -6975,7 +6975,7 @@ H6438	פִּנָּה	pinnāh	gloss	corner
 H6439	פְּנוּאֵל	p̄ənûʾēl	gloss	Penuel
 H6439a	פְּנוּאֵל	pənûʾēl	gloss	Penuel
 H6439c	פְּנִיאֵל	pənîʾēl	gloss	Peniel
-H6440	פָּנֶה	p̄ənēy	gloss	presence
+H6440	פָּנֶה	p̄ənēy	gloss	face
 H6441	פְּנִימָה	pəniymâ	gloss	inside
 H6442	פְּנִימִי	pənîmiy	gloss	inner
 H6443	פְּנִינִים	pənîniym	gloss	jewel
@@ -8258,7 +8258,7 @@ H7623	שָׁבַח	hištabbēᵃḥ	gloss	glory
 H7623a	שָׁבַח	mašbiyḥa	gloss	still
 H7624	שְׁבַח	məšabbaḥ	gloss	praise
 H7625	שְׁבַט	šiḇṭēy	gloss	tribe
-H7626	שֵׁבֶט	šēḇeṭ	gloss	tribe
+H7626	שֵׁבֶט	šēḇeṭ	gloss	rod
 H7627	שְׁבָט	šəḇāṭ	gloss	Shebat
 H7628	שְׁבִי	šəḇiy	gloss	captivity
 H7628a	שְׁבִיָּה	šəḇiyyāh	gloss	captive
@@ -8822,7 +8822,7 @@ H8155	שָׁסַס	yyāšōssû	gloss	plunder
 H8156	שָׁסַע	šōsaʿaṯ	gloss	divide
 H8157	שֶׁסַע	šesaʿ	gloss	cleft
 H8158	שָׁסַף	yəšassēp̄	gloss	hack-to-pieces
-H8159	שָׁעָה	šāʿāh	gloss	look-away
+H8159	שָׁעָה	šāʿāh	gloss	gaze
 H8160	שָׁעָה	šāʿāh	gloss	moment
 H8161	שַׁעֲטָה	šaʿăṭaṯ	gloss	stamping
 H8162	שַׁעַטְנֵז	šaʿaṭnēz	gloss	material
@@ -8946,7 +8946,7 @@ H8264	שָׁקַק	šôqēq	gloss	charge
 H8264a	שֹׁוקֵק	šōqēqāh	gloss	long
 H8265	שָׂקַר	məśaqqərôṯ	gloss	seductive
 H8266	שָׁקַר	tišqōr	gloss	deal-falsely
-H8267	שֶׁקֶר	šeqer	gloss	lies
+H8267	שֶׁקֶר	šeqer	gloss	falsehood
 H8268	שֹׁקֶת	ššōqeṯ	gloss	trough
 H8269	שַׂר	śar	gloss	commander
 H8270	שֹׁר		gloss	body
@@ -9229,7 +9229,7 @@ H8545	תְּמוּרָה	təmûrāh	gloss	substitute
 H8546	תְּמוּתָה	ṯəmûṯāh	gloss	die
 H8547	תָּמַח	ṯāmaḥ	gloss	Temah
 H8548	תָּמִיד	tāmiyḏ	gloss	continually
-H8549	תָּמִים	tāmiym	gloss	without-defect
+H8549	תָּמִים	tāmiym	gloss	complete
 H8550	תֻּמִּים	tummiym	gloss	thummim
 H8551	תָּמַךְ	tāməḵû	gloss	hold
 H8552	תָּמַם	tōm	gloss	complete
