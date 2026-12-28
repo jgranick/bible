@@ -1,4 +1,4 @@
-# 0022: kipper, "make atonement" (open)
+# 0022: kipper is "coat"
 
 ## Question
 
@@ -42,9 +42,26 @@ uses ἐξιλάσκομαι, of the same family as ἱλαστήριον "mercy
   altar; strained in Genesis 32:20.
 - "atone": the traditional word, with no meaning outside this use.
 
-## Decided so far
+## Decision
 
-Nothing for the verb. With this issue: חַטָּאת (H2403) is "sin", was "sin offering". The
+כִּפֶּר is "coat", and כִּפֻּרִים "coating" (the "day of the coating"). The owner proposed
+"coat-with-a-barrier", from the pitch on the ark. "Coat" alone was used: the barrier is
+a reading of what the coating is for, and the verb does not state it.
+
+"Coat" is true of the pitch (Genesis 6:14), of Jacob's gift over Esau's face (32:20),
+of what the priest does "on" a person or on the altar, and of God coating iniquity
+(Psalm 78:38). It is distinct from כָּסָה "cover", the ordinary verb, which is also used
+of sin (Psalm 32:1).
+
+It is strained in Isaiah 28:18, "coat covenant-you with-death", where the sense is
+annulled. כַּפֹּרֶת stays "mercy seat" (issue 0002) and כֹּפֶר "ransom", so the family is
+not yet visibly one family.
+
+To make room: חָמַר (Exodus 2:3) is "daub", שִׁרְיוֹן is "scale-armor".
+
+## Also decided
+
+חַטָּאת (H2403) is "sin", was "sin offering". The
 word is both the sin and the offering for it; the seed printed "sin offering" where
 there is no offering ("to finish sin offering", Daniel 9:24). The Septuagint renders it
 ἁμαρτία "sin" 244 times of 293, offering or not, which bears on 2 Corinthians 5:21.
