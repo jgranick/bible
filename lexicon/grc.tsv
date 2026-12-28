@@ -755,8 +755,8 @@ lemma	translit	render	gloss
 διαζώννυμι	diazōnnumi	gloss	tie ~ around
 διαθήκη	diathēkē	gloss	covenant
 διαιρέω	diaireō	gloss	divide
-διακαθαίρω	diakathairō	gloss	clear
-διακαθαρίζω	diakatharizō	gloss	clear
+διακαθαίρω	diakathairō	gloss	clean-through
+διακαθαρίζω	diakatharizō	gloss	cleanse-through
 διακατελέγχομαι	diakatelegchomai	gloss	refute
 διακονέω	diakoneō	gloss	serve
 διακονία	diakonia	gloss	ministry
@@ -1203,7 +1203,7 @@ lemma	translit	render	gloss
 καθαρίζω	katharizō	gloss	cleanse
 καθαρισμός	katharismos	gloss	cleansing
 καθαρός	katharos	gloss	clean
-καθαρότης	katharotēs	gloss	purification
+καθαρότης	katharotēs	gloss	cleanness
 καθεξῆς	kathexēs	gloss	orderly
 καθεύδω	katheudō	gloss	sleep
 καθηγητής	kathēgētēs	gloss	instructor
@@ -3570,7 +3570,7 @@ lemma	translit	render	gloss
 ἀκάνθινος	akanthinos	gloss	of thorns
 ἀκέραιος	akeraios	gloss	innocent
 ἀκαίρως	akairōs	gloss	out of season
-ἀκαθαρσία	akatharsia	gloss	impurity
+ἀκαθαρσία	akatharsia	gloss	uncleanness
 ἀκαιρέομαι	akaireomai	gloss	have no opportunity
 ἀκατάγνωστος	akatagnōstos	gloss	that cannot be condemned
 ἀκατάκριτος	akatakritos	gloss	uncondemned
@@ -4373,7 +4373,7 @@ lemma	translit	render	gloss
 ἐκθαμβέομαι	ekthambeomai	gloss	alarm
 ἐκθαυμάζω	ekthaumazō	gloss	amaze
 ἐκκαίομαι	ekkaiomai	gloss	inflame
-ἐκκαθαίρω	ekkathairō	gloss	clean out
+ἐκκαθαίρω	ekkathairō	gloss	clean-out
 ἐκκεντέω	ekkenteō	gloss	pierce
 ἐκκλάω	ekklaō	gloss	break off
 ἐκκλίνω	ekklinō	gloss	turn aside
