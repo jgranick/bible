@@ -209,7 +209,8 @@ def inflect(lang, token, gloss, forms, stated=False):
         if ambiguous:
             return subject + gloss
         if mood != "I":
-            return subject + ("be-" + english.participle(gloss) if passive else gloss)
+            return subject + ("be-" + english.participle(gloss)
+                              if passive and not gloss.startswith("be-") else gloss)
         if ("perfect-as-present", lex_key(lang, token)) in forms:
             tense = {"R": "P", "L": "A"}.get(tense, tense)
         return subject + english.finite(gloss, tense, pn, passive)

@@ -155,7 +155,7 @@ def finite(gloss, tense, pn, passive=False):
     be_now = {"1S": "am", "3S": "is"}.get(pn, "are")
     be_past = "was" if pn in ("1S", "3S") else "were"
     have = "has" if pn == "3S" else "have"
-    if passive:
+    if passive and _pieces(gloss)[0] != "be":      # "be-merciful" is already a state
         pp = participle(gloss)
         return {"A": f"{be_past}-{pp}", "F": f"will-be-{pp}"}.get(tense, "be-" + pp)
     p = _pieces(gloss)
