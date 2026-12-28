@@ -2464,7 +2464,7 @@ lemma	translit	render	gloss
 προαιρέομαι	proaireomai	gloss	decide
 προαιτιάομαι	proaitiaomai	gloss	already charged
 προακούω	proakouō	gloss	hear about
-προαμαρτάνω	proamartanō	gloss	sin before
+προαμαρτάνω	proamartanō	gloss	miss-before
 προαύλιον	proaulion	gloss	porch
 προβάλλω	proballō	gloss	put out
 προβαίνω	probainō	gloss	step-before
@@ -3733,7 +3733,7 @@ lemma	translit	render	gloss
 ἀναλογία	analogia	gloss	proportion
 ἀναλογίζομαι	analogizomai	gloss	consider
 ἀναλύω	analuō	gloss	return
-ἀναμάρτητος	anamartētos	gloss	without sin
+ἀναμάρτητος	anamartētos	gloss	unmissing
 ἀναμένω	anamenō	gloss	wait for
 ἀναμιμνῄσκω	anamimnēskō	gloss	call-to-mind
 ἀνανήφω	ananēphō	gloss	come to ~ senses
@@ -4109,10 +4109,10 @@ lemma	translit	render	gloss
 ἁλιεύω	halieuō	gloss	fish
 ἁλληλουϊά	hallēlouia	gloss	hallelujah
 ἁλυκός	halukos	gloss	salt
-ἁμάρτημα	hamartēma	gloss	sin
-ἁμαρτάνω	hamartanō	gloss	sin
-ἁμαρτία	hamartia	gloss	sin
-ἁμαρτωλός	hamartōlos	gloss	sinner
+ἁμάρτημα	hamartēma	gloss	miss-act
+ἁμαρτάνω	hamartanō	gloss	miss
+ἁμαρτία	hamartia	gloss	miss
+ἁμαρτωλός	hamartōlos	gloss	misser
 ἁπαλός	hapalos	gloss	tender
 ἁπλοῦς	haplous	gloss	healthy
 ἁπλότης	haplotēs	gloss	generosity
