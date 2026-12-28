@@ -193,6 +193,12 @@ plain    and-say God toward-Moses I-be that I-be
   prints `get-` and a past participle ("get-hidden"), which says either. Verbs whose
   gloss already gives the niphal's sense ("fight", "swear", "remain") are listed in
   `forms/hbo.tsv` under `niphal-as-is`.
+- **Causing a state.** A gloss that names a state ("be-sick", "be-holy") prints `make-`
+  in the stems that cause it (piel, hiphil) and `be-made-` in their passives:
+  "make-sick", "be-made-holy". Whether the state is brought about or only declared
+  ("make-clean" of a priest's ruling) the form does not say, and "make-" leans to the
+  first. A word that needs its own gloss for a stem has a line in
+  `lexicon/hbo.byform.tsv`.
 - **Construct.** A word in the construct state prints `-of`: "breath-of God",
   "on-presence-of the-waters".
 - **Plural.** Words that are plural in form and singular in sense are listed in

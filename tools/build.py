@@ -162,7 +162,7 @@ def stated_subject(tokens, i):
     return False
 
 
-def inflect(lang, token, gloss, forms, stated=False):
+def inflect(lang, token, gloss, forms, stated=False, by_stem=False):
     """The plain view: say in English what the form says, where that is mechanical.
 
     noun        plural where the form is plural
@@ -182,7 +182,7 @@ def inflect(lang, token, gloss, forms, stated=False):
     if not gloss or gloss[0] in "?*" or gloss[-1] in "?!*":
         return gloss                              # "behold!" is a verb form used as a cry
     if lang != "grc":
-        return hebrew_inflect(token, gloss, forms, stated)
+        return hebrew_inflect(token, gloss, forms, stated, by_stem)
     morph = token["morph"]
     parts = morph.split("-")
     cls = parts[0]
@@ -222,7 +222,7 @@ def inflect(lang, token, gloss, forms, stated=False):
 HEBREW_PASSIVE = set("PHQOML")    # pual, hophal, qal passive, polal, poal, polpal
 
 
-def hebrew_inflect(token, gloss, forms, stated=False):
+def hebrew_inflect(token, gloss, forms, stated=False, by_stem=False):
     """The plain view for Hebrew and Aramaic.
 
     noun      plural where the form is plural or dual, unless forms/hbo.tsv lists the
@@ -231,6 +231,8 @@ def hebrew_inflect(token, gloss, forms, stated=False):
     verb      the subject its ending names, with its gender (I-, you-, he-, she-,
               they-), except on a command; be- and a past participle in a stem that can
               only be passive; -ing for a participle
+    A gloss that names a state ("be-sick") prints make- in the stems that cause the
+    state (piel, hiphil) and be-made- in their passives.
     No tense: these verb forms do not mark time. The niphal is passive or reflexive
     and prints get- and a past participle, which says either. Construct state is handled by the caller (construct_of)."""
     hebrew = token["morph"][:1] == "H"
@@ -246,8 +248,15 @@ def hebrew_inflect(token, gloss, forms, stated=False):
         # The niphal is passive or reflexive, and the form does not say which. "get-"
         # leaves that open ("get-hidden"). Not where the gloss already says the
         # niphal's sense: a be- gloss, or a word listed under niphal-as-is.
-        middle = (hebrew and m[1] == "N" and not gloss.startswith("be-")
+        # by_stem: the gloss was written for this stem (lexicon/hbo.byform.tsv) and
+        # already says what the stem does.
+        middle = (hebrew and m[1] == "N" and not gloss.startswith("be-") and not by_stem
                   and ("niphal-as-is", token["strong"]) not in forms)
+        # A gloss that names a state ("be-heavy") in a stem that causes it: the piel
+        # and hiphil print make-, their passives be-made-.
+        if hebrew and gloss.startswith("be-") and m[1] in "phPH" and not by_stem:
+            gloss = ("make-" if m[1] in "ph" else "be-made-") + gloss[3:]
+            passive = False
         if middle:
             gloss = ("getting-" if kind in ("r", "s") else "get-") + english.participle(gloss)
             if kind in ("r", "s"):
@@ -437,7 +446,7 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
     if base and entry["render"] != "keep":
         gloss = base
     if view == "plain":
-        gloss = inflect(lang, token, gloss, forms, stated)
+        gloss = inflect(lang, token, gloss, forms, stated, bool(base))
     return of + gloss + tags
 
 
