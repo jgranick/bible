@@ -51,6 +51,21 @@ so.
 Against: what kind of wholeness (peace with God, a shared meal, a vow made good) is
 disputed, and "wholeness" tells the reader less than any of them. That is the intent.
 
+## shalom: "wholeness" (added)
+
+שָׁלוֹם was "peace". It is asked about a battle (2 Samuel 11:7, "to-peace-of
+the-battle"), about a father's health (Genesis 43:27), and stands opposite harm, not
+war (Isaiah 45:7). Peace is a kind of being whole; the state of a battle is not a kind
+of peace. The owner chose "wholeness", with "wellness" considered: "wholeness" keeps
+the root in view beside be-whole, make-whole and whole. Aramaic שְׁלָם follows.
+
+It shares the word with שֶׁלֶם. The form tells them apart: the offering is plural in
+all but one of its 87 uses ("sacrifice-of wholenesses"); shalom is almost never plural.
+
+Against: "time-of battle and-time-of wholeness" (Ecclesiastes 3:8) makes the reader
+work out the contrast with war; greetings are stiff; the Septuagint puts εἰρήνη "peace"
+in 176 of 237 places, a question for the Greek word later.
+
 ## wood
 
 עֵץ is the growing tree (Psalm 1:3), timber, a stick, and the wood a body is hung on
@@ -60,12 +75,12 @@ them, and English still calls standing trees "a wood". The Septuagint steadily p
 
 ## Open
 
+- שִׁלּוּם "retribution" and שִׁלֵּם "recompense" are from make-whole (repay) and are
+  still on their seed glosses.
+
 - Whether the offering names should carry a second word in parentheses, as
   "ascent(offering)". Not done: parentheses in the plain view mark a choice the form
   leaves to the reader, and this would be a different use of them.
-- שָׁלוֹם is still "peace", though it is from the same root and is asked about a battle
-  (2 Samuel 11:7, "to-peace-of the-battle"). If it becomes "wholeness", שֶׁלֶם needs
-  another word.
 - The causing stem of a motion verb prints like the simple stem: "ascend ascents" is
   "make ascents ascend".
 - κύριος for YHWH on the Greek side waits for the Septuagint alignment pass.
