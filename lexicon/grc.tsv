@@ -399,7 +399,7 @@ lemma	translit	render	gloss
 αἰσχρότης	aischrotēs	gloss	filthiness
 αἰσχύνη	aischunē	gloss	shame
 αἰσχύνομαι	aischunomai	gloss	ashamed
-αἰτέω	aiteō	gloss	request
+αἰτέω	aiteō	gloss	ask-for
 αἰτία	aitia	gloss	cause
 αἰτίωμα	aitiōma	gloss	charge
 αἰφνίδιος	aiphnidios	gloss	unexpectedly
@@ -1131,7 +1131,7 @@ lemma	translit	render	gloss
 θλίβω	thlibō	gloss	afflict
 θλῖψις	thlipsis	gloss	affliction
 θνητός	thnētos	gloss	mortal
-θνῄσκω	thnēskō	gloss	decease
+θνῄσκω	thnēskō	gloss	die
 θορυβάζω	thorubazō	gloss	trouble
 θορυβέω	thorubeō	gloss	make a commotion
 θρέμμα	thremma	gloss	livestock
@@ -2023,7 +2023,7 @@ lemma	translit	render	gloss
 οἰνοπότης	oinopotēs	gloss	drunkard
 οἰνοφλυγία	oinophlugia	gloss	drunkenness
 οἴκημα	oikēma	gloss	cell
-οἶδα	oida	gloss	be-aware
+οἶδα	oida	gloss	know
 οἶκος	oikos	gloss	house
 οἶμαι	oimai	gloss	suppose
 οἶνος	oinos	gloss	wine
@@ -2978,7 +2978,7 @@ lemma	translit	render	gloss
 συναντιλαμβάνομαι	sunantilambanomai	gloss	help
 συναπάγομαι	sunapagomai	gloss	associate with
 συναποθνῄσκω	sunapothnēskō	gloss	die with
-συναποστέλλω	sunapostellō	gloss	send ~ with
+συναποστέλλω	sunapostellō	gloss	send-out-together
 συναπόλλυμαι	sunapollumai	gloss	lose with
 συναρμολογέομαι	sunarmologeomai	gloss	join together
 συναρπάζω	sunarpazō	gloss	seize
@@ -3080,7 +3080,7 @@ lemma	translit	render	gloss
 σύνειμι	suneimi	gloss	be with
 σύνεσις	sunesis	gloss	understanding
 σύνιημι	suniēmi	gloss	understand
-σύνοιδα	sunoida	gloss	be-aware-together
+σύνοιδα	sunoida	gloss	know-together
 σύντριμμα	suntrimma	gloss	ruin
 σύντροφος	suntrophos	gloss	who had been brought up with
 σύρω	surō	gloss	drag
@@ -3280,7 +3280,7 @@ lemma	translit	render	gloss
 φείδομαι	pheidomai	gloss	spare
 φειδομένως	pheidomenōs	gloss	sparingly
 φεύγω	pheugō	gloss	flee
-φημί	phēmi	gloss	affirm
+φημί	phēmi	gloss	say
 φθάνω	phthanō	gloss	arrive-ahead
 φθέγγομαι	phtheggomai	gloss	speak
 φθαρτός	phthartos	gloss	perishable
@@ -3791,7 +3791,7 @@ lemma	translit	render	gloss
 ἀνθρακιά	anthrakia	gloss	charcoal fire
 ἀνθρωπάρεσκος	anthrōpareskos	gloss	men-pleaser
 ἀνθρωποκτόνος	anthrōpoktonos	gloss	murderer
-ἀνθρώπινος	anthrōpinos	gloss	human
+ἀνθρώπινος	anthrōpinos	gloss	of-humans
 ἀνθύπατος	anthupatos	gloss	proconsul
 ἀνοίγω	anoigō	gloss	open
 ἀνοικοδομέω	anoikodomeō	gloss	rebuild
@@ -3939,7 +3939,7 @@ lemma	translit	render	gloss
 ἀποσκίασμα	aposkiasma	gloss	shadow
 ἀποσπάω	apospaō	gloss	draw
 ἀποστάσιον	apostasion	gloss	divorce
-ἀποστέλλω	apostellō	gloss	dispatch
+ἀποστέλλω	apostellō	gloss	send-out
 ἀποστασία	apostasia	gloss	forsake
 ἀποστεγάζω	apostegazō	gloss	remove
 ἀποστερέω	apostereō	gloss	defraud
@@ -4170,7 +4170,7 @@ lemma	translit	render	gloss
 ἄνηθον	anēthon	gloss	dill
 ἄνθος	anthos	gloss	flower
 ἄνθραξ	anthrax	gloss	coal
-ἄνθρωπος	anthrōpos	gloss	man
+ἄνθρωπος	anthrōpos	gloss	human
 ἄνιπτος	aniptos	gloss	unwashed
 ἄνοια	anoia	gloss	rage
 ἄνοιξις	anoixis	gloss	open
@@ -4395,7 +4395,7 @@ lemma	translit	render	gloss
 ἐκμυκτηρίζω	ekmuktērizō	gloss	ridicule
 ἐκνήφω	eknēphō	gloss	come to a sober
 ἐκνεύω	ekneuō	gloss	withdraw
-ἐκπέμπω	ekpempō	gloss	send out
+ἐκπέμπω	ekpempō	gloss	send-forth
 ἐκπίπτω	ekpiptō	gloss	run aground
 ἐκπειράζω	ekpeirazō	gloss	put ~ tothe test
 ἐκπερισσῶς	ekperissōs	gloss	emphatically
@@ -4560,7 +4560,7 @@ lemma	translit	render	gloss
 ἐξανατέλλω	exanatellō	gloss	spring up
 ἐξαπατάω	exapataō	gloss	deceive-thoroughly
 ἐξαπορέομαι	exaporeomai	gloss	despair
-ἐξαποστέλλω	exapostellō	gloss	dispatch-out
+ἐξαποστέλλω	exapostellō	gloss	send-away
 ἐξαρτίζω	exartizō	gloss	end
 ἐξαστράπτω	exastraptō	gloss	dazzle
 ἐξαυτῆς	exautēs	gloss	at once
