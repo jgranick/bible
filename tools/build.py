@@ -227,6 +227,7 @@ def hebrew_inflect(token, gloss, forms, stated=False):
 
     noun      plural where the form is plural or dual, unless forms/hbo.tsv lists the
               word under plural-as-singular ("God", "presence")
+    adjective plural only where forms/eng.tsv lists its gloss as a noun ("missers")
     verb      the subject its ending names, with its gender (I-, you-, he-, she-,
               they-), except on a command; be- and a past participle in a stem that can
               only be passive; -ing for a participle
@@ -237,6 +238,8 @@ def hebrew_inflect(token, gloss, forms, stated=False):
     if m[:1] == "N" and m[1:2] in ("c", "g"):
         if m[3:4] in ("p", "d") and ("plural-as-singular", token["strong"]) not in forms:
             return english.plural(gloss)
+    elif m[:1] == "A" and m[3:4] in ("p", "d") and ("plural", gloss) in english.TABLE:
+        return english.plural(gloss)
     elif m[:1] == "V" and len(m) >= 3:
         passive = hebrew and m[1] in HEBREW_PASSIVE
         kind = m[2]
@@ -440,7 +443,8 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
         if view == "plain" and lang == "hbo":
             gloss = gloss_of(t, lang, lexicon, overrides, forms, view, fg,
                              stated=hebrew_stated(tokens, i))
-            if construct_of(tokens, i) and gloss[:1] not in "?*":
+            if (construct_of(tokens, i) and gloss[:1] not in "?*"
+                    and ("construct-bare", t["strong"]) not in forms):
                 gloss += "-of"
             yield t, gloss
             continue
