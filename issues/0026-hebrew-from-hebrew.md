@@ -62,6 +62,14 @@ Leviticus 4:2 now reads "soul for she-miss in-error".
 - "Make-whole" for repaying is the plain sense in Exodus 21:34. Where the object is a
   person's deeds (Jeremiah 25:14) it reads less plainly than "repay".
 
+## Confirmed by the owner
+
+- תּוֹרָה "instruction". The owner's reason: "law", like "sin", is a word people
+  misunderstand; an instruction ("brush your teeth") is not the measure of whether one
+  is accepted. That reason is the owner's reading; the gloss rests on the Hebrew uses
+  above. Greek νόμος, the Septuagint's word for it, is still "law" and has not been
+  reviewed.
+
 ## Open
 
 - נָחַם "comfort" (Genesis 6:6 prints "and-comfort LORD"; the passive-reflexive stem is
