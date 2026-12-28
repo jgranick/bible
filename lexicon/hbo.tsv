@@ -3464,7 +3464,7 @@ H3193	יׇטְבָתָה	yāṭəḇāṯâ	gloss	Jotbathah
 H3194	יוּטָּה	yûṭṭāh	gloss	Juttah
 H3195	יְטוּר	yəṭûr	gloss	Jetur
 H3196	יַיִן	yayin	gloss	wine
-H3198	יָכַח	môḵiyᵃḥ	gloss	rebuke
+H3198	יָכַח	môḵiyᵃḥ	gloss	set-right
 H3199	יָכִין	yāḵiyn	gloss	Jachin
 H3200	יָכִינִי	yyāḵîniy	gloss	Jachinite
 H3201	יָכֹל	yāḵōl	gloss	can
@@ -7126,9 +7126,9 @@ H6582	פָּשַׁח		gloss	tear-to-pieces
 H6583	פַּשְׁחוּר	pašḥûr	gloss	Pashhur
 H6584	פָּשַׁט	pāšaṭ	gloss	strip
 H6585	פָּשַׂע	ʾep̄śəʿāh	gloss	march
-H6586	פָּשַׁע	pāšaʿ	gloss	rebel
+H6586	פָּשַׁע	pāšaʿ	gloss	breach
 H6587	פֶּשַׂע	p̄eśaʿ	gloss	step
-H6588	פֶּשַׁע	pešaʿ	gloss	transgression
+H6588	פֶּשַׁע	pešaʿ	gloss	breach
 H6589	פָּשַׂק	pōśēq	gloss	open-wide
 H6590	פְּשַׁר	məp̄aššar	gloss	interpret
 H6591	פְּשַׁר	pəšar	gloss	interpretation
@@ -8065,12 +8065,12 @@ H7447a	רָסִיס	rəsîsiym	gloss	piece
 H7448	רֶסֶן	resen	gloss	bridle
 H7449	רֶסֶן	resen	gloss	Resen
 H7450	רָסַס	rōs	gloss	moisten
-H7451	רַע	raʿ	gloss	evil
-H7451b	רָעָה	rāʿāh	gloss	evil
+H7451	רַע	raʿ	gloss	bad
+H7451b	רָעָה	rāʿāh	gloss	badness
 H7452	רֵעַ	rēᵃʿ	gloss	shouted
 H7453	רֵעַ	rēᵃʿ	gloss	neighbor
 H7454	רֵעַ		gloss	thought
-H7455	רֹעַ	rōᵃʿ	gloss	evil
+H7455	רֹעַ	rōᵃʿ	gloss	badness
 H7456	רָעֵב	rāʿēḇ	gloss	be-hungry
 H7457	רָעֵב	rāʿēḇ	gloss	hungry
 H7458	רָעָב	rāʿāḇ	gloss	famine
@@ -8107,7 +8107,7 @@ H7486	רַעַמְסֵס	raʿamsēs	gloss	Rameses
 H7487	רַעֲנַן	raʿnan	gloss	prospering
 H7488	רַעֲנָן	raʿănān	gloss	green
 H7488a	רָעַן	raʿănānâ	gloss	flourish
-H7489	רָעַע	yyēraʿ	gloss	be-evil
+H7489	רָעַע	yyēraʿ	gloss	be-bad
 H7489a	רָעַע	rōʿâ	gloss	break
 H7490	רְעַע	mərāʿaʿ	gloss	smash
 H7491	רָעַף	yirʿăp̄û	gloss	shower
@@ -8144,7 +8144,7 @@ H7519	רָצָא	rāṣôʾ	gloss	speed-forth
 H7520	רָצַד		gloss	look-with-envy
 H7521	רָצָה	rāṣāh	gloss	accept
 H7521a	רָצָה	yirṣû	gloss	enjoy
-H7522	רָצוֹן	rāṣôn	gloss	favor
+H7522	רָצוֹן	rāṣôn	gloss	pleasure
 H7523	רָצַח	rāṣaḥ	gloss	slay
 H7524	רֶצַח	reṣaḥ	gloss	shattering
 H7525	רִצְיָא	riṣyāʾ	gloss	Rizia
@@ -9116,8 +9116,8 @@ H8429	תְּוַהּ	təwaẖ	gloss	astonish
 H8430	תּוֹחַ	tôᵃḥ	gloss	Toah
 H8431	תּוֹחֶלֶת	tôḥeleṯ	gloss	hope
 H8432	תָּוֶךְ	tāweḵ	gloss	midst
-H8433	תּוֹכֵחָה	tôḵēḥāh	gloss	rebuke
-H8433a	תּוֹכַחַת	tôḵaḥaṯ	gloss	reproof
+H8433	תּוֹכֵחָה	tôḵēḥāh	gloss	setting-right
+H8433a	תּוֹכַחַת	tôḵaḥaṯ	gloss	setting-right
 H8434	תּוֹלָד	ṯôlāḏ	gloss	Tolad
 H8435	תּוֹלֵדוֹת	tôləḏōṯ	gloss	generation
 H8436	תִּילוֹן	**ṯîlôn	gloss	Tilon
@@ -9126,7 +9126,7 @@ H8438	תֹּולַעַת	tôlēʿāh	gloss	scarlet
 H8438b	תּוֹלָע	tôlāʿ	gloss	crimson
 H8439	תּוֹלָע	tôlāʿ	gloss	Tola
 H8440	תּוֹלָעִי	tôlāʿiy	gloss	Tolaite
-H8441	תּוֹעֵבַה	tôʿăḇaṯ	gloss	abomination
+H8441	תּוֹעֵבַה	tôʿăḇaṯ	gloss	abhorrence
 H8442	תּוֹעָה	tôʿāh	gloss	trouble
 H8443	תֹּועָפֹות	ṯôʿăp̄ōṯ	gloss	horn
 H8444	תֹּוצָאֹות	tōṣʾôṯ	gloss	ends
