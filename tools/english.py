@@ -166,6 +166,8 @@ def finite(gloss, tense, pn, passive=False):
     if tense == "P":
         return _verb(gloss, "third", _third_word) if pn == "3S" else gloss
     if tense == "I":
+        if TABLE.get(("third", p[0])) == p[0]:     # "can", "must": no -ing form
+            return _verb(gloss, "past", _past_word)
         return f"{be_past}-{ing(gloss)}"
     if tense == "A":
         return _verb(gloss, "past", _past_word)
