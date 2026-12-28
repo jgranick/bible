@@ -121,7 +121,7 @@ H0116	אֱדַיִן	ʾĕḏayin	gloss	then
 H0117	אַדִּיר	ʾaddiyr	gloss	mighty
 H0118	אֲדַלְיָא	ʾăḏalyāʾ	gloss	Adalia
 H0119	אָדֹם	məʾoddāmiym	gloss	dye-red
-H0120	אָדָם	ʾāḏām	gloss	man
+H0120	אָדָם	ʾāḏām	gloss	human
 H0121	אָדָם	ʾāḏām	gloss	Adam
 H0121a	אָדָם	**ʾāḏām	gloss	Adam
 H0122	אָדֹם	ʾāḏōm	gloss	red
@@ -129,7 +129,7 @@ H0123	אֱדוֹם	ʾĕḏôm	gloss	Edom
 H0124	אֹדֶם	ʾōḏem	gloss	carnelian
 H0125	אֲדַמְדָּם	ʾăḏamdām	gloss	reddish
 H0126	אַדְמָה	ʾaḏmāh	gloss	Admah
-H0127	אֲדָמָה	ʾăḏāmāh	gloss	land
+H0127	אֲדָמָה	ʾăḏāmāh	gloss	ground
 H0128	אֲדָמָה	ʾăḏāmāh	gloss	Adamah
 H0129a	נֶקֶב		gloss	Adami
 H0130	אֲדֹמִי	ʾăḏōmiy	gloss	Edomite
@@ -629,7 +629,7 @@ H0595	אָנֹכִי	ʾānōḵiy	gloss	I
 H0596	אָנַן	miṯʾōnəniym	gloss	complain
 H0597	אָנַס	ʾōnēs	gloss	compulsion
 H0598	אֲנַס	ʾānēs	gloss	difficult
-H0599	אָנַף	yyiṯʾannap̄	gloss	angry
+H0599	אָנַף	yyiṯʾannap̄	gloss	be-angry
 H0600	אֲנַף		gloss	face
 H0601	אֲנָפָה	ʾănāp̄āh	gloss	heron
 H0602	אָנַק	yeʾĕnōq	gloss	groan
@@ -1720,7 +1720,7 @@ H1612	גֶּפֶן	gep̄en	gloss	vine
 H1613	גֹּפֶר	ḡōp̄er	gloss	cypress
 H1614	גׇּפְרִית	gāp̄əriyṯ	gloss	sulfur
 H1615	גִּר	ḡir	gloss	chalk
-H1616	גֵּר	gēr	gloss	alien
+H1616	גֵּר	gēr	gloss	sojourner
 H1617	גֵּרָא	gērāʾ	gloss	Gera
 H1618	גָּרָב	gārāḇ	gloss	itching-disease
 H1619	גָּרֵב	gārēḇ	gloss	Gareb
@@ -2362,9 +2362,9 @@ H2190	זַעֲוָן	zaʿăwān	gloss	Zaavan
 H2191	זְעֵיר	zəʿēyr	gloss	a-little
 H2192	זְעֵיר	zəʿêrāh	gloss	little
 H2193	זָעַךְ	nizʿāḵû	gloss	extinguish
-H2194	זָעַם	zāʿam	gloss	angry
-H2195	זַעַם	zaʿam	gloss	indignation
-H2196	זָעַף	yyizʿap̄	gloss	angry
+H2194	זָעַם	zāʿam	gloss	denounce
+H2195	זַעַם	zaʿam	gloss	denunciation
+H2196	זָעַף	yyizʿap̄	gloss	rage
 H2196a	זָעַף	zōʿăp̄iym	gloss	trouble
 H2197	זַעַף	zaʿap̄	gloss	rage
 H2198	זָעֵף	zāʿēp̄	gloss	angry
@@ -2404,7 +2404,7 @@ H2229a	זָרַם	zōrəmû	gloss	pour-out
 H2230	זֶרֶם	zerem	gloss	storm
 H2231	זִרְמָה	zirmaṯ	gloss	seminal-emission
 H2232	זָרַע	zāraʿ	gloss	sow
-H2233	זֶרַע	zeraʿ	gloss	offspring
+H2233	זֶרַע	zeraʿ	gloss	seed
 H2234	זְרַע	zəraʿ	gloss	seed
 H2235	זֵרֹעִים	zzērōʿiym	gloss	vegetable
 H2235a	זֵרְעֹנִים	zērʿōniym	gloss	vegetable
@@ -2743,7 +2743,7 @@ H2530a	חֲמֻדֹות	ḥămuḏôṯ	gloss	precious
 H2531	חֶמֶד	ḥemeḏ	gloss	pleasant
 H2532	חֶמְדָּה	ḥemdāh	gloss	pleasant
 H2533	חֶמְדָּן	ḥemdān	gloss	Hemdan
-H2534	חֵמָה	ḥēmāh	gloss	wrath
+H2534	חֵמָה	ḥēmāh	gloss	heat
 H2534a	חֵמָה	ḥēmâ	gloss	wrath
 H2535	חַמָּה	ḥammāh	gloss	sun
 H2536	חַמּוּאֵל	ḥammûʾēl	gloss	Hammuel
@@ -2763,7 +2763,7 @@ H2549	חֲמִישִׁי	ḥămîšiy	gloss	fifth
 H2550	חָמַל	ḥāmal	gloss	spare
 H2551	חֶמְלָה	ḥemlaṯ	gloss	merciful
 H2551a	חֻמְלָה	ḥumlāh	gloss	compassion
-H2552	חָמַם	ḥam	gloss	hot
+H2552	חָמַם	ḥam	gloss	be-hot
 H2553	חַמָּן	ḥammāniym	gloss	incense-altar
 H2554	חָמַס	taḥmōsû	gloss	shake-off
 H2555	חָמָס	ḥāmās	gloss	violence
@@ -2825,7 +2825,7 @@ H2599	חֲנֹכִי	ḥănōḵiy	gloss	Hanochite
 H2600	חִנָּם	ḥinnām	gloss	without-cause
 H2601	חֲנַמְאֵל	ḥănamʾēl	gloss	Hanamel
 H2602	חֲנָמֵל	ḥănāmal	gloss	frost
-H2603	חָנַן	ḥānan	gloss	be-gracious
+H2603	חָנַן	ḥānan	gloss	favor
 H2603a	חָנַן	ḥannōṯiy	gloss	loathsome
 H2604	חֲנַן	miḥan	gloss	show-mercy
 H2605	חָנָן	ḥānān	gloss	Hanan
@@ -3000,7 +3000,7 @@ H2759	חֲרִישִׁי	ḥărîšiyṯ	gloss	scorching
 H2760	חָרַךְ	yaḥărōḵ	gloss	roast
 H2761	חֲרַךְ	hiṯḥāraḵ	gloss	singe
 H2762	חֲרַכִּים	ḥărakkiym	gloss	lattice
-H2763	חָרַם	haḥărēm	gloss	utterly-destroyed
+H2763	חָרַם	haḥărēm	gloss	devote
 H2763a	חָרַם	ḥārum	gloss	disfigure
 H2764	חֵרֶם	ḥērem	gloss	devoted-thing
 H2764a	חֵרֶם	ḥērem	gloss	net
@@ -3804,7 +3804,7 @@ H3515	כָּבֵד	kāḇēḏ	gloss	heavy
 H3516	כָּבֵד	kāḇēḏ	gloss	liver
 H3517	כְּבֵדֻת	ḵəḇēḏuṯ	gloss	difficulty
 H3518	כָּבָה	ṯiḵbeh	gloss	quench
-H3519	כָּבוֹד	kāḇôḏ	gloss	glory
+H3519	כָּבוֹד	kāḇôḏ	gloss	weight
 H3520	כְּבוּדָּה	kəḇûdāh	gloss	possession
 H3521	כָּבוּל	kāḇûl	gloss	Cabul
 H3522	כַּבּוֹן	ḵabôn	gloss	Cabbon
@@ -4005,8 +4005,8 @@ H3703	כָּסִפְיָא	ḵāsip̄yāʾ	gloss	Casiphia
 H3704	כֶּסֶת	kəsāṯôṯ	gloss	magic-band
 H3705	כְּעַן	kəʿan	gloss	now
 H3706	כְּעֶנֶת	ḵəʿeneṯ	gloss	now
-H3707	כָּעַס	haḵʿiys	gloss	provoke ~ toanger
-H3708	כַּעַס	kaʿas	gloss	provocation
+H3707	כָּעַס	haḵʿiys	gloss	vex
+H3708	כַּעַס	kaʿas	gloss	vexation
 H3708a	כַּעַס	kāʿaś	gloss	vexation
 H3709	כַּף	kap̄	gloss	hand
 H3710	כֵּף	ḵēp̄iym	gloss	rock
@@ -4731,7 +4731,7 @@ H4393	מְלֹא	məlōʾ	gloss	full
 H4394	מִלֻּאִים	milluʾiym	gloss	ordination
 H4395	מְלֵאָה	məlēʾāh	gloss	harvest
 H4396	מִלֻּאָה	milluʾaṯ	gloss	setting
-H4397	מַלְאָךְ	malʾāḵ	gloss	angel
+H4397	מַלְאָךְ	malʾāḵ	gloss	messenger
 H4398	מַלְאַךְ		gloss	angel
 H4399	מְלָאכָה	məlāʾḵāh	gloss	work
 H4400	מַלְאָכוּת	malʾăḵûṯ	gloss	message
@@ -5316,7 +5316,7 @@ H4938	מִשְׁעֵנָה	mašʿēnāh	gloss	support
 H4938a	מִשְׁעֶנֶת	mišʿeneṯ	gloss	staff
 H4939	מִשְׂפָּח	miśpāḥ	gloss	bloodshed
 H4940	מִשְׁפָּחָה	mišpaḥaṯ	gloss	clan
-H4941	מִשְׁפָּט	mišpāṭ	gloss	justice
+H4941	מִשְׁפָּט	mišpāṭ	gloss	judgment
 H4942	מִשְׁפְּתַיִם	mmišpəṯāyim	gloss	sheepfold
 H4943	מֶשֶׁק	mešeq	gloss	inherit
 H4944	מַשָּׁק	maššaq	gloss	swarm
@@ -6136,7 +6136,7 @@ H5674a	עָבַר	yyiṯʿabbār	gloss	very-angry
 H5675	עֲבַר	ʿăḇar	gloss	province-beyond
 H5676	עֵבֶר	ʿēḇer	gloss	beyond
 H5677	עֵבֶר	ʿēḇer	gloss	Eber
-H5678	עֶבְרָה	ʿeḇrāh	gloss	wrath
+H5678	עֶבְרָה	ʿeḇrāh	gloss	outburst
 H5679	עֲבָרָה	ʿăḇārāh	gloss	ford
 H5680	עִבְרִי	ʿiḇriy	gloss	Hebrew
 H5681	עִבְרִי	ʿiḇriy	gloss	Ibri
@@ -7209,7 +7209,7 @@ H6659	צָדוֹק	ṣāḏôq	gloss	Zadok
 H6660	צְדִיָּה	ṣəḏiyyāh	gloss	lying-in-wait
 H6661	צִדִּים	ṣṣiddiym	gloss	Ziddim
 H6662	צַדִּיק	ṣaddiyq	gloss	righteous
-H6663	צָדֵק	ʾaṣdiyq	gloss	righteous
+H6663	צָדֵק	ʾaṣdiyq	gloss	be-righteous
 H6664	צֶדֶק	ṣeḏeq	gloss	righteousness
 H6665	צִדְקָה	ṣiḏqāh	gloss	righteousness
 H6666	צְדָקָה	ṣəḏāqāh	gloss	righteousness
@@ -7520,7 +7520,7 @@ H6940	קַדְרוּת	qaḏrûṯ	gloss	blackness
 H6941	קְדֹרַנִּית	qəḏōranniyṯ	gloss	mourners
 H6942	קָדַשׁ	qāḏaš	gloss	be-holy
 H6943	קֶדֶשׁ	qeḏeš	gloss	Kedesh
-H6944	קֹדֶשׁ	qōḏeš	gloss	holy
+H6944	קֹדֶשׁ	qōḏeš	gloss	holiness
 H6945	קָדֵשׁ	qāḏēš	gloss	cult-prostitute
 H6946	קָדֵשׁ	qāḏēš	gloss	Kadesh
 H6947	קָדֵשׁ בַּרְנֵעַ		gloss	Kadesh
@@ -7697,7 +7697,7 @@ H7105	קָצִיר	qāṣiyr	gloss	harvest
 H7105a	קָצִיר	qāṣiyr	gloss	branch
 H7106	קָצַע	yaqṣiᵃʿ	gloss	scrape
 H7106a	קָצַע	məquṣʿōṯ	gloss	corner
-H7107	קָצַף	qāṣap̄	gloss	angry
+H7107	קָצַף	qāṣap̄	gloss	be-wrathful
 H7108	קְצַף	qəṣap̄	gloss	furious
 H7109	קְצַף	qəṣap̄	gloss	wrath
 H7110	קֶצֶף	qeṣep̄	gloss	wrath
@@ -8321,8 +8321,8 @@ H7679	שָׂגָא	maśgiyʾ	gloss	make ~ great
 H7680	שְׂגָא	yiśgēʾ	gloss	grow
 H7681	שָׁגֵה	šāḡēh	gloss	Shagee
 H7682	שָׂגַב	niśgāḇ	gloss	exalt
-H7683	שָׁגַג	šōḡēḡ	gloss	commit
-H7684	שְׁגָגָה	šəḡāḡāh	gloss	unintentional-wrong
+H7683	שָׁגַג	šōḡēḡ	gloss	err
+H7684	שְׁגָגָה	šəḡāḡāh	gloss	error
 H7685	שָׂגָה	yiśgeh	gloss	great
 H7686	שָׁגָה	mašgeh	gloss	stray
 H7687	שְׂגוּב	śəḡûḇ	gloss	Segub
@@ -8500,8 +8500,8 @@ H7849	שָׁטַח	yyišṭəḥû	gloss	spread ~ out
 H7850	שֹׁטֵט	šōṭēṭ	gloss	whip
 H7851	שִׁטִּים	ššiṭṭiym	gloss	Shittim
 H7852	שָׂטַם	yyiśṭōm	gloss	hold-a-grudge-against
-H7853	שָׂטַן	śōṭənēy	gloss	accuse
-H7854	שָׂטָן	śāṭān	gloss	satan
+H7853	שָׂטַן	śōṭənēy	gloss	oppose
+H7854	שָׂטָן	śāṭān	gloss	adversary
 H7855	שִׂטְנָה	śiṭnāh	gloss	accusation
 H7856	שִׂטְנָה	śiṭnāh	gloss	Sitnah
 H7857	שָׁטַף	šāṭap̄	gloss	overflow
@@ -8653,7 +8653,7 @@ H7996	שַׁלֶּכֶת	šalleḵeṯ	gloss	Shallecheth
 H7997	שָׁלַל	šālal	gloss	plunder
 H7997a	שָׁלַל	šōl	gloss	pull-out
 H7998	שָׁלָל	šālāl	gloss	spoil
-H7999	שָׁלֵם	yəšallēm	gloss	repay
+H7999	שָׁלֵם	yəšallēm	gloss	be-whole
 H8000	שְׁלֵם	šəlim	gloss	finish
 H8001	שְׁלָם	šəlām	gloss	prosperity
 H8002	שֶׁלֶם	šelem	gloss	fellowship-offering
@@ -9135,7 +9135,7 @@ H8447	תּוֹר	tōr	gloss	turn
 H8448	תּוֹר	ṯôr	gloss	standard
 H8449	תֹּור	ṯōriym	gloss	turtledove
 H8450	תּוֹר	ṯôrîn	gloss	cattle
-H8451	תּוֹרָה	tôrāh	gloss	law
+H8451	תּוֹרָה	tôrāh	gloss	instruction
 H8453	תּוֹשָׁב	tôšāḇ	gloss	temporary-resident
 H8454	תּוּשִׁיָּה	tûšiyyāh	gloss	sound-wisdom
 H8455	תּוֹתָח	ṯôṯāḥ	gloss	club
