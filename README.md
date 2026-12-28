@@ -184,8 +184,9 @@ plain    and-say God toward-Moses I-be that I-be
 ```
 
 - **No tense.** These verb forms do not mark time, so none is printed.
-- **Subject.** The ending gives gender, so the prefixes are `I-`, `you-`, `he-`, `she-`,
-  `they-` and so on (`forms/hbo.tsv`, under `subject`). A command has none. The prefix
+- **Subject.** The ending gives gender, so the prefixes are `I-`, `you-`, `(he/it)-`,
+  `(she/it)-`, `they-` and so on; Hebrew has no neuter, and a masculine or feminine
+  verb is also what a thing takes (`forms/hbo.tsv`, under `subject`). A command has none. The prefix
   is left off where a noun or pronoun without a preposition stands in the word before
   or after the verb; an unmarked object there is taken for the subject.
 - **Passive.** `be-` and a past participle in the stems that can only be passive (pual,

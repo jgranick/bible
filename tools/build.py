@@ -228,7 +228,7 @@ def hebrew_inflect(token, gloss, forms, stated=False, by_stem=False):
     noun      plural where the form is plural or dual, unless forms/hbo.tsv lists the
               word under plural-as-singular ("God", "presence")
     adjective plural only where forms/eng.tsv lists its gloss as a noun ("missers")
-    verb      the subject its ending names, with its gender (I-, you-, he-, she-,
+    verb      the subject its ending names, with its gender (I-, you-, (he/it)-, (she/it)-,
               they-), except on a command; be- and a past participle in a stem that can
               only be passive; -ing for a participle
     A gloss that names a state ("be-sick") prints make- in the stems that cause the
