@@ -139,8 +139,12 @@ def stated_subject(tokens, i):
     if parts[0] != "V" or len(parts) < 3 or not parts[2][:1].isdigit():
         return False
     pn = parts[2][:2]
-    want = (re.compile(rf"-\d?N{pn[1]}[MFN]?(-\w+)?$") if pn[0] == "3"
-            else re.compile(rf"^P-{pn[0]}N{pn[1]}"))
+    if pn == "3S":      # a neuter plural subject takes a singular verb in Greek
+        want = re.compile(r"-\d?N(S[MFN]?|PN)(-\w+)?$")
+    elif pn == "3P":
+        want = re.compile(r"-\d?NP[MFN]?(-\w+)?$")
+    else:
+        want = re.compile(rf"^P-{pn[0]}N{pn[1]}")
     verse = tokens[i]["id"].split(".")[:3]
 
     def punct(t):
