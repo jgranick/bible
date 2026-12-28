@@ -206,6 +206,8 @@ plain    and-say God toward-Moses I-be that I-be
   stem for the plain sense of their gloss ("tell", "throw", "strike") and some for an
   inner sense ("understand", "add"). A verb not listed prints the hiphil like the
   simple stem.
+- **"All" with a pronoun** prints "all-of-us", "all-of-them", not "all-our": the same
+  grammar in the order English needs. Listed under `suffix-as-of` in `forms/hbo.tsv`.
 - **Construct.** A word in the construct state prints `-of`: "breath-of God",
   "on-presence-of the-waters".
 - **Plural.** Words that are plural in form and singular in sense are listed in

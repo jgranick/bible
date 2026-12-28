@@ -383,7 +383,7 @@ def suffix_gloss(tokens, i, forms):
     """Gloss of a Hebrew or Aramaic suffix, from its form (forms/hbo.tsv), or None.
 
     A pronoun attached to a noun, adjective, participle or infinitive is the possessor
-    ("wife-his"); attached to a finite verb, a preposition or the object marker it is
+    ("wife-his"; after a word listed under suffix-as-of, "all-of-us"); attached to a finite verb, a preposition or the object marker it is
     the object ("on-him", "give-him"). The directional ending is "-ward". The two
     endings that only lengthen a verb form carry no meaning and are hidden."""
     m = SUFFIX.match(tokens[i]["morph"])
@@ -395,6 +395,11 @@ def suffix_gloss(tokens, i, forms):
     same_word = host and host["id"].rsplit(".", 1)[0] == tokens[i]["id"].rsplit(".", 1)[0]
     hm = host["morph"][1:] if same_word else ""
     owner = hm[:1] in ("N", "A") or (hm[:1] == "V" and hm[2:3] in ("r", "s", "c"))
+    # "all" with a pronoun: English says "all-of-us", not "all-our". Same grammar,
+    # the word order English needs. Listed under suffix-as-of in forms/hbo.tsv.
+    if same_word and ("suffix-as-of", host["strong"]) in forms:
+        obj = forms.get(("suffix.obj", m.group(2)))
+        return obj and "of-" + obj
     return forms.get(("suffix.of" if owner else "suffix.obj", m.group(2)))
 
 
