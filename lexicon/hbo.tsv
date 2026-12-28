@@ -542,7 +542,7 @@ H0514	אֶלְתְּקֵא	ʾeltəqēʾ	gloss	Eltekeh
 H0515	אֶלְתְּקֹן	ʾeltəqōn	gloss	Eltekon
 H0517	אֵם	ʾēm	gloss	mother
 H0518	אִם	ʾim	gloss	if
-H0519	אָמָה	ʾāmāh	gloss	servant
+H0519	אָמָה	ʾāmāh	gloss	handmaid
 H0520	אַמָּה	ʾammāh	gloss	cubit
 H0520a	אַמָּה	ʾammôṯ	gloss	foundation
 H0521	אַמָּה	ʾammiyn	gloss	cubit
@@ -2688,10 +2688,10 @@ H2487	חֲלִיפָה	ḥălîp̄ôṯ	gloss	change
 H2488	חֲלִיצָה		gloss	spoil
 H2489	חֵלְכָה	ḥēləḵāh	gloss	helpless
 H2489a	כָּאֶה	**kāʾiym	gloss	helpless
-H2490	חָלַל	hēḥēl	gloss	begin
+H2490	חָלַל	hēḥēl	gloss	be-common
 H2490a	חָלַל	ḥālal	gloss	pierce
 H2490b	חָלַל	məḥalləliym	gloss	play
-H2491	חָלָל	ḥālāl	gloss	slain
+H2491	חָלָל	ḥālāl	gloss	pierced-one
 H2491a	חָלָל	ḥālāl	gloss	defiled
 H2492	חָלַם	yaḥləmû	gloss	become-strong
 H2492a	חָלַם	ḥālam	gloss	dream
@@ -2938,9 +2938,9 @@ H2702	חֲצַר סוּסָה		gloss	Hazar
 H2703	חֲצַר עֵינוֹן		gloss	Hazar
 H2704	חֲצַר עֵינוֹן		gloss	Hazar
 H2705	חֲצַר שׁוּעָל		gloss	Hazar
-H2706	חֹק	ḥōq	gloss	statute
+H2706	חֹק	ḥōq	gloss	prescription
 H2707	חָקָה	məḥuqqeh	gloss	portray
-H2708	חֻקָּה	ḥuqqāh	gloss	statute
+H2708	חֻקָּה	ḥuqqāh	gloss	prescription
 H2709	חֲקוּפָא	ḥăqûp̄āʾ	gloss	Hakupha
 H2710	חָקַק	məḥōqēq	gloss	inscribe
 H2712	חֻקֹק		gloss	Hukkok
@@ -6535,8 +6535,8 @@ H6035	עָנָו	ʿănāwiym	gloss	humble
 H6036	עָנוּב	ʿānûḇ	gloss	Anub
 H6038	עֲנָוָה	ʿănāwāh	gloss	humility
 H6039	עֱנוּת	ʿĕnûṯ	gloss	affliction
-H6040	עֳנִי	ʿŏniy	gloss	affliction
-H6041	עָנִי	ʿāniy	gloss	poor
+H6040	עֳנִי	ʿŏniy	gloss	humbling
+H6041	עָנִי	ʿāniy	gloss	humbled
 H6042	עֻנִּי	ʿunniy	gloss	Unni
 H6043	עֲנָיָה	ʿănāyâ	gloss	Anaiah
 H6044	עָנִים	ʿāniym	gloss	Anim
@@ -8873,7 +8873,7 @@ H8195a	שְׁפִי	šəp̄iy	gloss	Shephi
 H8196	שְׁפוֹט	šəp̄ôṭ	gloss	judgment
 H8197	שְׁפוּפָם	šəp̄ûp̄ām	gloss	Shephupham
 H8197a	שְׁפוּפָן	šəp̄ûp̄ān	gloss	Shephuphan
-H8198	שִׁפְחָה	šip̄ḥāh	gloss	servant
+H8198	שִׁפְחָה	šip̄ḥāh	gloss	maid
 H8199	שָׁפַט	šāp̄aṭ	gloss	judge
 H8200	שְׁפַט	šāp̄əṭiyn	gloss	magistrate
 H8201	שֶׁפֶט	šəp̄āṭiym	gloss	judgment
