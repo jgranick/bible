@@ -233,6 +233,8 @@ def hebrew_inflect(token, gloss, forms, stated=False, by_stem=False):
               only be passive; -ing for a participle
     A gloss that names a state ("be-sick") prints make- in the stems that cause the
     state (piel, hiphil) and be-made- in their passives.
+    A verb listed under hiphil-make in forms/hbo.tsv prints make- in the hiphil and
+    be-made- in the hophal ("make-ascend").
     No tense: these verb forms do not mark time. The niphal is passive or reflexive
     and prints get- and a past participle, which says either. Construct state is handled by the caller (construct_of)."""
     hebrew = token["morph"][:1] == "H"
@@ -256,6 +258,13 @@ def hebrew_inflect(token, gloss, forms, stated=False, by_stem=False):
         # and hiphil print make-, their passives be-made-.
         if hebrew and gloss.startswith("be-") and m[1] in "phPH" and not by_stem:
             gloss = ("make-" if m[1] in "ph" else "be-made-") + gloss[3:]
+            passive = False
+        # A verb listed under hiphil-make: its causing stem makes someone else do what
+        # the gloss says ("make-ascend", "make-die"). Listed, not automatic, because
+        # many verbs use this stem for the plain sense of the gloss ("tell", "throw").
+        elif (hebrew and m[1] in "hH" and not by_stem
+              and ("hiphil-make", token["strong"]) in forms):
+            gloss = ("make-" if m[1] == "h" else "be-made-") + gloss
             passive = False
         if middle:
             gloss = ("getting-" if kind in ("r", "s") else "get-") + english.participle(gloss)

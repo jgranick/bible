@@ -200,6 +200,12 @@ plain    and-say God toward-Moses I-be that I-be
   ("make-clean" of a priest's ruling) the form does not say, and "make-" leans to the
   first. A word that needs its own gloss for a stem has a line in
   `lexicon/hbo.byform.tsv`.
+- **Causing an action.** A verb listed under `hiphil-make` in `forms/hbo.tsv` prints
+  `make-` in the hiphil and `be-made-` in the hophal: "make-ascend", "make-come-out",
+  "make-die", "be-made-die". The list is kept by hand, because many verbs use this
+  stem for the plain sense of their gloss ("tell", "throw", "strike") and some for an
+  inner sense ("understand", "add"). A verb not listed prints the hiphil like the
+  simple stem.
 - **Construct.** A word in the construct state prints `-of`: "breath-of God",
   "on-presence-of the-waters".
 - **Plural.** Words that are plural in form and singular in sense are listed in
