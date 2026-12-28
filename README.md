@@ -123,31 +123,47 @@ plain    and-say God be light and-be-light
 ```
 
 The Greek plain view says in English what the form says, wherever that is mechanical
-(`tools/english.py`). It never chooses a tense.
+(`tools/english.py`).
 
 ```
 full     you-all.pl friend.pl me.gen be.PRES.2p
-plain    you-all friends me you-all-be
+plain    you-all friends of-me you-all-are
 ```
 
-- A plural noun prints an English plural. Adjectives do not, except glosses that are
-  nouns in English ("Jew", "friend"), which `forms/eng.tsv` lists.
-- A verb is prefixed with the subject its ending names: `I-`, `you-`, `we-`, `you-all-`,
-  `they-`. The third person singular is left bare. A stated pronoun is not merged with
-  it: Greek "I I-be" is emphatic, and prints so.
-- A form that can only be passive prints `be-` and a past participle ("be-thrown").
-  Where middle and passive are one form, and where the source calls a passive form
-  deponent, the gloss stays bare.
-- A participle prints `-ing`, or the past participle when it can only be passive.
-- A comparative or superlative prints its English form where `forms/eng.tsv` gives one
-  ("greater"). The full view tags these `cmp` and `sup`.
-- A word glossed `*` (the particle ἄν) is left out of the plain view only.
+- **Nouns.** A plural noun prints an English plural. Adjectives do not, except glosses
+  that are nouns in English ("Jew", "friend"), which `forms/eng.tsv` lists.
+- **Subject.** A verb is prefixed with the subject its ending names: `I-`, `you-`, `we-`,
+  `you-all-`, `they-`. The third person singular has no prefix. A stated pronoun is not
+  merged with it: Greek "I I-am" is emphatic, and prints so.
+- **Tense.** An indicative verb prints the English tense of its Greek tense: present
+  "abides", imperfect "was-abiding", aorist "abided", future "will-abide", perfect
+  "has-abided", pluperfect "had-abided". Greek marks time only in the indicative, so a
+  subjunctive, imperative, infinitive or participle prints none ("in-order-that fruit
+  more bring"). The aorist views an event as a whole and is not always past; printing
+  it as a simple past is the one place this view leans on the usual case.
+- **Passive.** A form that can only be passive prints a form of "be" and a past
+  participle ("was-thrown", "be-thrown"). Where middle and passive are one form the
+  gloss stays bare, tense and all ("write" for "it is written"), because English cannot
+  say it without choosing. A passive form the source calls deponent prints as active.
+- **Participles** print `-ing`, or the past participle when the form can only be passive.
+- **Genitive.** "of-" is printed before a genitive phrase that no preposition governs:
+  "the father of-me", "the kingdom of-the heavens", "greater of-this". Phrases are
+  found from neighbouring words, not from a parse; where that cannot tell, nothing is
+  printed ("gospel Jesus Christ"). The dative gets no word: it is "to", "for", "in" or
+  "by", and the form does not say which.
+- **Degree.** A comparative or superlative prints its English form where `forms/eng.tsv`
+  gives one ("greater"). The full view tags these `cmp` and `sup`.
+- A word glossed `*` (the particle ἄν) is left out, and a gloss ending in `?` or `!`
+  is never inflected.
 
-`forms/eng.tsv` holds the English forms that a rule cannot make: irregular plurals and
-participles, names that are plural in Greek and must not change ("Jerusalem"), and every
-comparative. Lexicon glosses are therefore singular nouns and bare verbs.
+`forms/eng.tsv` holds the English forms that a rule cannot make: irregular plurals,
+pasts and participles, names that are plural in Greek and must not change
+("Jerusalem"), and every comparative. Lexicon glosses are therefore singular nouns and
+bare verbs. `forms/grc.tsv` lists, under `perfect-as-present`, a verb whose perfect is a
+present in sense (οἶδα).
 
-Hebrew is not yet inflected in the plain view.
+The full and forms views stay tenseless and carry the tags. Hebrew is not inflected in
+any view: its verb forms do not mark time.
 
 ### Overrides
 

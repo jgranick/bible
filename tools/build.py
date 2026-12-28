@@ -129,19 +129,25 @@ def degree_of(morph):
     return parts[-1] if len(parts) > 1 and parts[0] in ("A", "ADV") and parts[-1] in ("C", "S") else ""
 
 
-def inflect(lang, morph, gloss):
+def inflect(lang, token, gloss, forms):
     """The plain view: say in English what the form says, where that is mechanical.
 
     noun        plural where the form is plural
     adjective   comparative or superlative, where forms/eng.tsv gives one; plural only
                 for a gloss that file lists as a noun ("Jew", "sinner")
     verb        the subject its ending names (I-, you-, we-, you-all-, they-; the third
-                person singular is left bare); be- and a past participle where the form
-                can only be passive; -ing for a participle
-    Never a tense. Where middle and passive are one form the gloss stays bare, and so
-    does a passive form the source calls deponent (passive in form, active in sense)."""
-    if lang != "grc" or not gloss or gloss.startswith("?"):
-        return gloss
+                person singular has none); in the indicative, the English tense of the
+                Greek tense; be- and a past participle where the form can only be
+                passive; -ing for a participle
+
+    Greek marks time only in the indicative, so a subjunctive, imperative, infinitive
+    or participle prints no tense. Where middle and passive are one form the gloss
+    stays bare, tense and all, because English cannot say it without choosing. A passive
+    form the source calls deponent (passive in form, active in sense) prints as active.
+    Hebrew is not inflected: its verb forms do not mark time."""
+    if lang != "grc" or not gloss or gloss.startswith("?") or gloss[-1] in "?!*":
+        return gloss                              # "behold!" is a verb form used as a cry
+    morph = token["morph"]
     parts = morph.split("-")
     cls = parts[0]
     if cls == "N":
@@ -164,11 +170,59 @@ def inflect(lang, morph, gloss):
             if passive:
                 return english.participle(gloss)
             return gloss if ambiguous else english.ing(gloss)
-        if passive:
-            gloss = "be-" + english.participle(gloss)
-        if len(parts) > 2 and parts[2][:1].isdigit():
-            gloss = SUBJECT.get(parts[2][:2], "") + gloss
+        pn = parts[2][:2] if len(parts) > 2 and parts[2][:1].isdigit() else ""
+        subject = SUBJECT.get(pn, "")
+        if ambiguous:
+            return subject + gloss
+        if mood != "I":
+            return subject + ("be-" + english.participle(gloss) if passive else gloss)
+        if ("perfect-as-present", lex_key(lang, token)) in forms:
+            tense = {"R": "P", "L": "A"}.get(tense, tense)
+        return subject + english.finite(gloss, tense, pn, passive)
     return gloss
+
+
+POSTPOSITIVE = {"δέ", "γάρ", "μέν", "οὖν", "τέ", "γέ"}
+PHRASE_START = set("T P D R S K C F I X Q".split())   # article and pronoun classes
+
+
+def starts_genitive(tokens, i, lexicon):
+    """True where the token at i begins a genitive phrase that no preposition governs,
+    so that the plain view may print "of-" before it. A phrase is a run of genitive
+    words; a pronoun, or an article with its noun, after a noun begins a new one ("of-the
+    glory of-the God"). This is a heuristic over neighbouring words, not a parse: where
+    it cannot tell, it prints nothing."""
+    t = tokens[i]
+    m = FEATURES.search(t["morph"])
+    if not m or m.group(1) != "G":
+        return False
+    verse = t["id"].split(".")[:3]
+    j = i - 1
+    while j >= 0 and unicodedata.normalize("NFC", tokens[j]["lemma"]) in POSTPOSITIVE:
+        j -= 1
+    if j < 0 or tokens[j]["id"].split(".")[:3] != verse:
+        return True
+    prev = tokens[j]
+    if any(c not in DROP and c != "+" for c in prev["after"]):
+        return True                               # punctuation ends the phrase before it
+    if prev["morph"] == "PREP":
+        return False
+    entry = lexicon.get(lex_key("grc", prev))
+    if entry and re.search(r"(^|-)(of|from)$", entry["gloss"]):
+        return False                              # "in-sight-of", "apart-from"
+    pm = FEATURES.search(prev["morph"])
+    if not pm or pm.group(1) != "G":
+        return True
+    cls, prev_cls = t["morph"].split("-")[0], prev["morph"].split("-")[0]
+    if cls not in PHRASE_START or prev_cls not in (PHRASE_START | {"N", "A"}) - {"T"}:
+        return False
+    if cls == "T":
+        # A repeated article may only be adding a description to the same noun ("the
+        # life the of-the-age"). Count it as a new phrase only when a noun follows it.
+        nxt = tokens[i + 1] if i + 1 < len(tokens) else None
+        return bool(nxt and nxt["morph"].startswith("N-")
+                    and nxt["id"].split(".")[:3] == verse)
+    return True
 
 
 def load_form_glosses(lang):
@@ -208,19 +262,21 @@ def governed_case(tokens, i):
     return None
 
 
-def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_gloss=None):
+def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_gloss=None,
+             of=False):
     tags = form_tags(lang, token["morph"], forms, view) if forms else ""
+    of = "of-" if of else ""
     if token["id"] in overrides:
-        return overrides[token["id"]] + tags
+        return of + overrides[token["id"]] + tags
     if case_gloss:
-        return case_gloss + tags
+        return of + case_gloss + tags
     entry = lexicon.get(lex_key(lang, token))
     if entry is None:
         return f"?{token['lemma']}?" + tags
     gloss = entry["translit"] if entry["render"] == "keep" else entry["gloss"]
     if view == "plain":
-        gloss = inflect(lang, token["morph"], gloss)
-    return gloss + tags
+        gloss = inflect(lang, token, gloss, forms)
+    return of + gloss + tags
 
 
 def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
@@ -235,7 +291,8 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
                 m = FEATURES.search(t["morph"])
                 if m:
                     fg = form_gloss(lines, m.group(1), m.group(2), m.group(3))
-        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg)
+        of = view == "plain" and lang == "grc" and starts_genitive(tokens, i, lexicon)
+        yield t, gloss_of(t, lang, lexicon, overrides, forms, view, fg, of)
 
 
 def literal_verses(lang, path, lexicon, view="full"):
