@@ -65,11 +65,43 @@ difference is in the Hebrew.
 - **"thousand"** in Micah 5:1 prints singular, "in-thousand-of Judah", because the
   word is tagged as a number; the Hebrew is plural.
 
+## Five words settled with the owner
+
+| Strong | Hebrew | Was | Now |
+|---|---|---|---|
+| H8577 | תַּנִּין | sea-monster | dragon |
+| H0599 | אָנַף | be-angry | breathe-hard |
+| H6496 | פָּקִיד | officer | overseer |
+| H6490 | פִּקּוּדִים | precept | charge |
+| H3391 | יֶרַח | month | moon-cycle |
+
+- **תַּנִּין.** A land snake (Aaron's staff, Exodus 7:9, called "serpent" in 7:15;
+  parallel to cobras in Deuteronomy 32:33 and Psalm 91:13) and a great water creature
+  (Genesis 1:21, Psalm 74:13, Isaiah 27:1, Ezekiel 29:3). "Sea-monster" was false of
+  the first group; "serpent" is another word, beside it in Isaiah 27:1. The
+  Septuagint has "dragon", a great serpent, 13 times of 14. Modern English hears
+  wings and fire, which the word does not have.
+- **אָנַף.** A verb made from "nose", used only of God, twice beside the noun
+  (Psalm 2:12, Isaiah 12:1). "Be-angry" named an emotion, which issue 0004 declined to
+  do for the noun. "Breathe-hard" keeps the body and answers "long-of nostrils".
+  "Snort" was considered; it sounds derisive. Whether speakers still felt the image
+  is not known; the Septuagint says "was angered".
+- **פָּקִיד.** Always one set over others. From "visit" in its sense of looking to a
+  thing. The Septuagint mostly has the word later used for an overseer in the Greek
+  writings.
+- **פִּקּוּדִים.** Only in Psalms, beside commandment, instruction, prescription and
+  judgment. Things laid on someone to look to; the related פִּקָּדוֹן is a deposit.
+  Shares "charge" with מִשְׁמֶרֶת for now.
+- **יֶרַח.** The word for the moon with other vowels, used with the old month names
+  and in poetry; beside חֹדֶשׁ in 1 Kings 6:38. Bare "moon" was the first proposal;
+  the owner asked for "moon-cycle", which is true of every use (all are spans of time)
+  and keeps it apart from the moon itself.
+
 ## Open
 
-- תַּנִּין "sea-monster" (H8577): also what Aaron's staff becomes (Exodus 7:9).
-- פָּקִיד "officer" (H6496): from "visit", like פִּקּוּדִים.
-- אָנַף "be-angry" (H0599), the verb of "nose", kept in issue 0026.
-- יֶרַח "month" (H3391), the word for the moon with other vowels, shares "month"
-  with חֹדֶשׁ.
+- פְּקֻדָּה "visitation" (H6486) is also a post: "visitation-(his/its) take other"
+  (Psalm 109:8).
+- חֹדֶשׁ "month" (H2320), from "new", is about twenty times the new-moon day:
+  "behold-month tomorrow" (1 Samuel 20:5). "New-moon" would be true everywhere and
+  heavy in dates.
 - קַל "swift" (H7031), from "be light".
