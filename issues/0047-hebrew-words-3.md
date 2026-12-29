@@ -39,7 +39,15 @@ root. Shared English words are left for the correction pass.
   Whether it gives heart or takes it is left to the reader.
 - תְּשׁוּקָה stays "desire". The Septuagint has "turning" in all three places.
 
+## נָפַשׁ: "refresh-soul"
+
+The owner's decision: "refresh" alone does not say soul. The verb is made from נֶפֶשׁ
+"soul" and occurs only in the niphal, three times, each after work or weariness
+(Exodus 23:12, 31:17, 2 Samuel 16:14); it prints "be-soul-refreshed" by form. "Soul"
+is what the word says. "Refresh" is what the three settings share and is a reading:
+the form says only that something happens to the soul. The owner also weighed
+"ground-the-soul" and "soul-nurture", which add more than the settings give.
+
 ## Open
 
-- נָפַשׁ "refresh" (H5314): the verb of "soul"; of God in Exodus 31:17.
 - נְפִילִים "nephilim" (H5303): of "fall", kept as the word.
