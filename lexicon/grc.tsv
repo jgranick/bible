@@ -69,7 +69,7 @@ lemma	translit	render	gloss
 Δερβαῖος	derbaios	gloss	from derbe
 Δημήτριος	dēmētrios	gloss	Demetrius
 Δημᾶς	dēmas	gloss	Demas
-Διάβολος	diabolos	gloss	devil
+Διάβολος	diabolos	gloss	Slanderer
 Διονύσιος	dionusios	gloss	Dionysius
 Διοτρέφης	diotrephēs	gloss	Diotrephes
 Διόσκουροι	dioskouroi	gloss	Twin Brothers
@@ -725,7 +725,7 @@ lemma	translit	render	gloss
 δηνάριον	dēnarion	gloss	denarius
 διΐστημι	diistēmi	gloss	pass
 διά	dia	gloss	through
-διάβολος	diabolos	gloss	devil
+διάβολος	diabolos	gloss	slanderer
 διάγνωσις	diagnōsis	gloss	decision
 διάγω	diagō	gloss	lead-through
 διάδημα	diadēma	gloss	diadem
@@ -938,11 +938,11 @@ lemma	translit	render	gloss
 εἰλικρίνεια	eilikrineia	gloss	sincerity
 εἰλικρινής	eilikrinēs	gloss	pure
 εἰμί	eimi	gloss	be
-εἰρήνη	eirēnē	gloss	peace
-εἰρηνεύω	eirēneuō	gloss	at peace
-εἰρηνικός	eirēnikos	gloss	peaceful
-εἰρηνοποιέω	eirēnopoieō	gloss	make peace
-εἰρηνοποιός	eirēnopoios	gloss	peacemaker
+εἰρήνη	eirēnē	gloss	wholeness
+εἰρηνεύω	eirēneuō	gloss	be-in-wholeness
+εἰρηνικός	eirēnikos	gloss	of-wholeness
+εἰρηνοποιέω	eirēnopoieō	gloss	make-wholeness
+εἰρηνοποιός	eirēnopoios	gloss	wholeness-maker
 εἰς	eis	gloss	into
 εἰσάγω	eisagō	gloss	lead-in
 εἰσέρχομαι	eiserchomai	gloss	enter
@@ -1257,7 +1257,7 @@ lemma	translit	render	gloss
 κατάκειμαι	katakeimai	gloss	lie-down
 κατάκριμα	katakrima	gloss	judgment-against
 κατάκρισις	katakrisis	gloss	judgment-against
-κατάλαλος	katalalos	gloss	slanderer
+κατάλαλος	katalalos	gloss	speaker-against
 κατάλοιπος	kataloipos	gloss	rest
 κατάλυμα	kataluma	gloss	guest room
 κατάνυξις	katanuxis	gloss	stupor
@@ -1308,7 +1308,7 @@ lemma	translit	render	gloss
 κατακόπτω	katakoptō	gloss	cut
 καταλέγω	katalegō	gloss	put on the list
 καταλαλέω	katalaleō	gloss	speak-against
-καταλαλιά	katalalia	gloss	slander
+καταλαλιά	katalalia	gloss	speaking-against
 καταλαμβάνω	katalambanō	gloss	seize
 καταλείπω	kataleipō	gloss	leave-behind
 καταλιθάζω	katalithazō	gloss	stone
@@ -3680,7 +3680,7 @@ lemma	translit	render	gloss
 ἀνάψυξις	anapsuxis	gloss	refreshing
 ἀνέγκλητος	anegklētos	gloss	blameless
 ἀνέκλειπτος	anekleiptos	gloss	inexhaustible
-ἀνέλεος	aneleos	gloss	without mercy
+ἀνέλεος	aneleos	gloss	without-kindness
 ἀνένδεκτος	anendektos	gloss	impossible
 ἀνέρχομαι	anerchomai	gloss	come-up
 ἀνέχομαι	anechomai	gloss	put up with
@@ -3775,7 +3775,7 @@ lemma	translit	render	gloss
 ἀνεκδιήγητος	anekdiēgētos	gloss	indescribable
 ἀνεκλάλητος	aneklalētos	gloss	inexpressible
 ἀνεκτός	anektos	gloss	bearable
-ἀνελεήμων	aneleēmōn	gloss	unmerciful
+ἀνελεήμων	aneleēmōn	gloss	not-showing-kindness
 ἀνεμίζομαι	anemizomai	gloss	drive ~ bythe wind
 ἀνεξίκακος	anexikakos	gloss	patient
 ἀνεξεραύνητος	anexeraunētos	gloss	unsearchable
@@ -4440,8 +4440,8 @@ lemma	translit	render	gloss
 ἐλαφρία	elaphria	gloss	lightly
 ἐλαφρός	elaphros	gloss	light
 ἐλαύνω	elaunō	gloss	drive
-ἐλεάω	eleaō	gloss	have mercy on
-ἐλεήμων	eleēmōn	gloss	merciful
+ἐλεάω	eleaō	gloss	show-kindness
+ἐλεήμων	eleēmōn	gloss	showing-kindness
 ἐλεγμός	elegmos	gloss	reproof
 ἐλεεινός	eleeinos	gloss	pitiable
 ἐλεημοσύνη	eleēmosunē	gloss	alms
@@ -4836,7 +4836,7 @@ lemma	translit	render	gloss
 ἔλαιον	elaion	gloss	oil
 ἔλεγξις	elegxis	gloss	rebuke
 ἔλεγχος	elegchos	gloss	conviction
-ἔλεος	eleos	gloss	mercy
+ἔλεος	eleos	gloss	kindness
 ἔλευσις	eleusis	gloss	coming
 ἔμπορος	emporos	gloss	merchant
 ἔμπροσθεν	emprosthen	gloss	in-front-of
