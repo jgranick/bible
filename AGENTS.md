@@ -33,6 +33,10 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   carried by the form tags. The plain view is inflected by the build from the form
   (plurals, subjects, passives). Tense is printed only for Greek indicatives, because
   only there does the form mark time; Hebrew forms do not, and print none in any view.
+- **The reading view moves words; it never changes them.** `tools/reading.py` may
+  reorder the plain view's words and drop a marker English does not use, by a rule the
+  forms settle. Word choice stays in the lexicon, so every link between verses that
+  the plain view shows is still there.
 - **Nothing is lost by hiding.** Views with less detail are generated from the same data.
   Do not store a derived view, and do not drop source information to make output tidier.
 - **Ambiguity stays ambiguous.** Where the original leaves something open (what a phrase
@@ -80,6 +84,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 tools/import.py GEN.1 JHN.1     # import chapters, a book (ROM), or --all
 tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show gen.1.3     # every layer for one verse (original numbering)
+tools/reading.py                # write build/reading: the plain view in English order
 tools/check.py                  # round-trip against raw/ and verse-map coverage
 tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
 ```

@@ -252,6 +252,44 @@ spans several on the other side. A blank `orig` means the English verse has no t
 our original edition. `tools/build.py show` takes original numbering and labels a
 translation line with its English id when that differs.
 
+### The reading view
+
+`tools/reading.py` writes `build/reading/`, a fourth view made from the plain view's
+own words (Greek only so far). It puts words in English order by rule and drops
+markers English does not use. It may move a word or drop one; it never puts one word
+for another, so a word that is the same in two verses of the plain view is the same
+in the reading view.
+
+```
+plain    I am the vine the genuine, and the father of-me the farmer is;
+reading  I am the genuine vine, and my father is the farmer;
+```
+
+Each rule fires only on a pattern the forms settle, and leaves the plain order alone
+everywhere else:
+
+| Rule | Plain | Reading |
+|---|---|---|
+| γάρ, δέ, μέν, οὖν cannot begin a clause in Greek | the for yoke | for the yoke |
+| The article before a name | the Yeshua | Yeshua |
+| A genitive personal pronoun after a noun that has the article | the father of-me | my father |
+| An adjective after its noun with the article repeated | the vine the genuine | the genuine vine |
+| A stated subject after its verb | says him Yeshua | Yeshua says him |
+| "Be" after its predicate | my father the farmer is | my father is the farmer |
+
+Known limits:
+
+- The rules look at neighbouring words between two punctuation marks; they are not a
+  parse. Where a pattern is not met exactly, the plain order stays, so a verse can be
+  half tidied.
+- A name is a capitalized noun that is never plural in the text. A title that fits
+  that test keeps its article by a line in `forms/grc.tsv` (`article-kept`).
+- The possessive forms ("my", "you-all's") are `possessive` lines in `forms/eng.tsv`.
+- A subject moves only in a clause with one finite verb whose every nominative word
+  is in the one phrase, and never around "be" or "become", where a nominative may be
+  the predicate ("God was the account" stays as it stands).
+- Hebrew and Aramaic have no reading view yet.
+
 ### Issues
 
 `issues/NNNN-name.md` records one translation question: the decision, the evidence for
@@ -264,6 +302,8 @@ names it, so blame on a gloss leads to the reasoning.
 tools/import.py GEN.1 JHN.1     # import chapters (or a book: ROM; or --all)
 tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show jhn.1.1     # every layer for one verse
+tools/reading.py                # write build/reading (Greek): the plain view in English order
+tools/reading.py show jhn.15.1  # the plain and the reading line for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
