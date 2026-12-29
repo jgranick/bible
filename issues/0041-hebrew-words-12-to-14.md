@@ -108,8 +108,17 @@ owner's other suggestion, "new-moon-day", would be false of the spans, and Numbe
 "in-the-new-moon the-second in-seven-ten day to-the-new-moon" (Genesis 7:11). It now
 stands beside "moon-cycle" for יֶרַח.
 
+## פְּקֻדָּה: "overseeing"
+
+פְּקֻדָּה (H6486, 32 uses) was "visitation". About fifteen uses are a post or duty
+("overseeing-of Eleazar ... oil-of the-luminary", Numbers 4:16; "overseeing-(his/its)
+take other", Psalm 109:8), about twelve a time of reckoning ("to-day-of overseeing",
+Isaiah 10:3), and one or two are care ("overseeing-your keep breath-my", Job 10:12).
+"Visitation" was false of the first group. "Overseeing" matches פָּקִיד "overseer";
+"oversight" was avoided because it also means a mistake. Costs: "day-of overseeing"
+loses the sense of an arrival, and the verb is still "visit", so noun and verb no
+longer match in English (Numbers 16:29). Approved by the owner.
+
 ## Open
 
-- פְּקֻדָּה "visitation" (H6486) is also a post: "visitation-(his/its) take other"
-  (Psalm 109:8).
 - קַל "swift" (H7031), from "be light".
