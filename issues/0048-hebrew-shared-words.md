@@ -60,12 +60,44 @@ Left sharing after this batch: אִישׁ and מַת "man"; חוֹמָה and ק�
 words ("side" is true of צֵלָע in Genesis 2:21 and in the tabernacle; "rib" is not);
 the "heat" words.
 
+## Undone, third batch
+
+Seventy-two words used ten times or more, each given a word from its own root or its
+plain narrower sense. The word it shared stays with the more frequent partner.
+
+- English homonyms, where the shared word was never one meaning: חָלַץ "equip" (was
+  "arm", with the limb); גַּל "billow" (was "wave", with the verb); שִׁבֹּלֶת "grain-ear"
+  (was "ear"); קָדַד "bow-head" (was "bow", with the weapon).
+- From the root: מִשְׁמֶרֶת "keeping" (of "keep"; "charge" stays with פִּקּוּדִים);
+  מַשְׁחִית "ruiner" (of "ruin"; Exodus 12:23); שֹׁד "devastation"; תְּבוּאָה "income" (of
+  "come"); מָכוֹן "established-place"; נָדַב "volunteer" (of "willing"); מִזְרָק
+  "sprinkling-bowl"; חָצָה "halve"; שָׁחַר "seek-early" (of "daybreak"); שָׁלִישׁ
+  "third-man"; חֹזֶה "visionary"; מַעֲרֶכֶת "arrangement"; מוֹטָה "yoke-bar"; מִרְעֶה
+  "grazing"; בַּר "sifted-grain"; אֵימָה "dread"; מָעוֹז "strong-place"; מִשְׂגָּב
+  "high-stronghold"; עָב "thick-cloud"; פָּתִיל "twine"; אָזַר "belt"; צְעָקָה and זְעָקָה
+  "outcry"; שַׁוְעָה "cry-for-help"; רִנָּה "ringing-cry".
+- Butchering: טָבַח "butcher", טֶבַח and טִבְחָה "butchering" (Isaiah 53:7); "slaughter"
+  stays with שָׁחַט, the word of the sacrifices.
+- A narrower plain word: she-donkey, he-goat, couch, maul, socket, start, wake-up,
+  pathway, large-shield, open-wide, herbage, tender-grass, rope, infant, daybreak,
+  draw-back, board, encircle, set-down, lance, answer-in-song, await, spoil, plump,
+  goblet, brisket, share, angle, hire, sight, shake-off, pile, stream, stain, strew,
+  terebinth.
+- סֶרֶן "seren": the Philistine title, kept as the word.
+
 ## Waiting on the owner
 
-midst (תָּוֶךְ, קֶרֶב); time (עֵת, פַּעַם); strength (כֹּחַ, עֹז); wall (חוֹמָה, קִיר, גָּדֵר);
-man (אִישׁ, גֶּבֶר, אֱנוֹשׁ, מַת); valley (נַחַל, עֵמֶק, גַּיְא); chief (שַׂר, אַלּוּף);
-before (נֶגֶד, קֶדֶם, טֶרֶם); rock (צוּר, סֶלַע); destroy (שָׁמַד, שָׁדַד); burn (שָׂרַף, בָּעַר);
-do (עָשָׂה, פָּעַל); see (רָאָה, חָזָה); break (שָׁבַר, פָּרַר, נָתַק); end (קֵץ, אֶפֶס, כָּלָה);
-ruin (שָׁחַת, חׇרְבָּה); heat (חֵמָה, חָרוֹן, חֹם); deed (מַעֲשֶׂה, מַעֲלָל, עֲלִילָה);
-side (פֵּאָה, צֵלָע, צַד); work (מְלָאכָה, פֹּעַל); rain (מָטַר, גֶּשֶׁם);
-second (שֵׁנִי, מִשְׁנֶה); dry-up (יָבֵשׁ, חָרֵב); here (פֹּה, הֵנָּה).
+- Still from the first list: man (אִישׁ, מַת); wall (חוֹמָה, קִיר); end (קֵץ, אֶפֶס); side
+  (פֵּאָה, צֵלָע, צַד); heat (חֵמָה, חָרוֹן, חֹם); deed; ruin; dry-up; second; rain;
+  before; here; chief.
+- neighbor: רֵעַ is of the "companion" family; שָׁכֵן is of "dwell".
+- beginning: רֵאשִׁית (Genesis 1:1), of "head".
+- gift: מִנְחָה (the offering) and מַתָּנָה.
+- ransom: פָּדָה and כֹּפֶר, of "coat".
+- blow: תָּקַע, also of tent pegs and hands.
+- fool (כְּסִיל, אֱוִיל); rebel (מָרָה, מָרַד); rejoice and joy (שָׂמַח, שׂוּשׂ); escape (מָלַט,
+  פָּלַט); hide (six verbs); mighty (five words); people (עַם, לְאֹם); hope and wait
+  (יָחַל, תִּקְוָה, קָוָה); curse (אָרַר, אָלָה, קָבַב); pit (בּוֹר, שַׁחַת); south (three
+  words); majesty (הָדָר, הוֹד); judge (שָׁפַט, דִּין); curtain (יְרִיעָה, פָּרֹכֶת);
+  idol (גִּלּוּלִים, עָצָב); trouble (אָוֶן, עָכַר); firmness (אֱמוּנָה, שְׁרִרוּת).
+- English homonym left as it is: "bear" (to give birth, and the animal).
