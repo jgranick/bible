@@ -663,7 +663,7 @@ lemma	translit	render	gloss
 δέω	deō	gloss	bind
 δή	dē	gloss	indeed-now
 δήπου	dēpou	gloss	surely
-δίδραχμον	didrachmon	gloss	temple tax
+δίδραχμον	didrachmon	gloss	two-drachma
 δίδωμι	didōmi	gloss	give
 δίκαιος	dikaios	gloss	right
 δίκη	dikē	gloss	justice
@@ -887,12 +887,12 @@ lemma	translit	render	gloss
 δράκων	drakōn	gloss	dragon
 δράσσομαι	drassomai	gloss	catch
 δρέπανον	drepanon	gloss	sickle
-δραχμή	drachmē	gloss	coin
+δραχμή	drachmē	gloss	drachma
 δρόμος	dromos	gloss	course
 δυνάστης	dunastēs	gloss	mighty
 δυναμόω	dunamoō	gloss	strengthen
 δυνατέω	dunateō	gloss	be-able
-δυνατός	dunatos	gloss	possible
+δυνατός	dunatos	gloss	able
 δυσβάστακτος	dusbastaktos	gloss	hard to bear
 δυσεντέριον	dusenterion	gloss	dysentery
 δυσερμήνευτος	dusermēneutos	gloss	hard to explain
@@ -1022,14 +1022,14 @@ lemma	translit	render	gloss
 εὐτόνως	eutonōs	gloss	vehemently
 εὐφημία	euphēmia	gloss	good report
 εὐφορέω	euphoreō	gloss	very productive
-εὐφραίνω	euphrainō	gloss	celebrate
+εὐφραίνω	euphrainō	gloss	gladden
 εὐφροσύνη	euphrosunē	gloss	gladness
 εὐχάριστος	eucharistos	gloss	thankful
 εὐχή	euchē	gloss	vow
 εὐχαριστέω	eucharisteō	gloss	thank
 εὐχαριστία	eucharistia	gloss	thanksgiving
 εὐψυχέω	eupsucheō	gloss	be-well-souled
-εὐωδία	euōdia	gloss	aroma
+εὐωδία	euōdia	gloss	fragrance
 εὐώνυμος	euōnumos	gloss	left
 εὑρίσκω	heuriskō	gloss	find
 εὔθετος	euthetos	gloss	fit
@@ -1109,8 +1109,8 @@ lemma	translit	render	gloss
 θεοστυγής	theostugēs	gloss	haters of god
 θεράπων	therapōn	gloss	servant
 θερίζω	therizō	gloss	reap
-θεραπεία	therapeia	gloss	healing
-θεραπεύω	therapeuō	gloss	heal
+θεραπεία	therapeia	gloss	tending
+θεραπεύω	therapeuō	gloss	tend
 θερισμός	therismos	gloss	harvest
 θεριστής	theristēs	gloss	reaper
 θερμαίνομαι	thermainomai	gloss	warm himself
@@ -2015,7 +2015,7 @@ lemma	translit	render	gloss
 οἰκονομέω	oikonomeō	gloss	manager
 οἰκονομία	oikonomia	gloss	management
 οἰκονόμος	oikonomos	gloss	manager
-οἰκουμένη	oikoumenē	gloss	inhabited-earth
+οἰκουμένη	oikoumenē	gloss	inhabited-land
 οἰκουργός	oikourgos	gloss	busy at home
 οἰκτίρμων	oiktirmōn	gloss	compassionate
 οἰκτίρω	oiktirō	gloss	have compassion on
@@ -2318,7 +2318,7 @@ lemma	translit	render	gloss
 περιφέρω	peripherō	gloss	carry-about
 περιφρονέω	periphroneō	gloss	disregard
 περπερεύομαι	perpereuomai	gloss	boast
-πετεινόν	peteinon	gloss	bird
+πετεινόν	peteinon	gloss	flyer
 πετρῶδες	petrōdes	gloss	rocky ground
 πεῖρα	peira	gloss	trial
 πηγή	pēgē	gloss	spring
@@ -2828,7 +2828,7 @@ lemma	translit	render	gloss
 στίγμα	stigma	gloss	mark
 στίλβω	stilbō	gloss	radiant
 στασιαστής	stasiastēs	gloss	rebel
-στατήρ	statēr	gloss	coin
+στατήρ	statēr	gloss	stater
 σταυρός	stauros	gloss	cross
 σταυρόω	stauroō	gloss	crucify
 σταφυλή	staphulē	gloss	grape
@@ -3087,7 +3087,7 @@ lemma	translit	render	gloss
 σύσσημον	sussēmon	gloss	signal
 σύσσωμος	sussōmos	gloss	of the same body
 σώφρων	sōphrōn	gloss	self-controlled
-σῖτος	sitos	gloss	wheat
+σῖτος	sitos	gloss	grain
 σῦκον	sukon	gloss	fig
 σῴζω	sōzō	gloss	save
 σῶμα	sōma	gloss	body
@@ -3348,7 +3348,7 @@ lemma	translit	render	gloss
 φυγή	phugē	gloss	flight
 φυλάσσω	phulassō	gloss	guard
 φυλή	phulē	gloss	tribe
-φυλακή	phulakē	gloss	prison
+φυλακή	phulakē	gloss	guard
 φυλακίζω	phulakizō	gloss	imprison
 φυλακτήριον	phulaktērion	gloss	phylactery
 φυσίωσις	phusiōsis	gloss	arrogance
@@ -3555,7 +3555,7 @@ lemma	translit	render	gloss
 ἀδικία	adikia	gloss	wrongness
 ἀδυνατέω	adunateō	gloss	impossible
 ἀδόκιμος	adokimos	gloss	debased
-ἀδύνατος	adunatos	gloss	impossible
+ἀδύνατος	adunatos	gloss	unable
 ἀεί	aei	gloss	at-all-times
 ἀετός	aetos	gloss	eagle
 ἀθέμιτος	athemitos	gloss	unlawful
@@ -4048,9 +4048,9 @@ lemma	translit	render	gloss
 ἀσφαλής	asphalēs	gloss	facts
 ἀσφαλίζω	asphalizō	gloss	make secure
 ἀσφαλῶς	asphalōs	gloss	under guard
-ἀσχήμων	aschēmōn	gloss	unpresentable
-ἀσχημονέω	aschēmoneō	gloss	act improperly
-ἀσχημοσύνη	aschēmosunē	gloss	shameless act
+ἀσχήμων	aschēmōn	gloss	unseemly
+ἀσχημονέω	aschēmoneō	gloss	act-unseemly
+ἀσχημοσύνη	aschēmosunē	gloss	unseemliness
 ἀσωτία	asōtia	gloss	dissipation
 ἀσύμφωνος	asumphōnos	gloss	disagreed
 ἀσύνετος	asunetos	gloss	without understanding
@@ -4161,7 +4161,7 @@ lemma	translit	render	gloss
 ἄμπελος	ampelos	gloss	vine
 ἄμφοδον	amphodon	gloss	street
 ἄμωμον	amōmon	gloss	spice
-ἄμωμος	amōmos	gloss	blameless
+ἄμωμος	amōmos	gloss	unblemished
 ἄν	an	gloss	*
 ἄναλος	analos	gloss	deprived of ~ saltcontent
 ἄνεμος	anemos	gloss	wind
@@ -4986,7 +4986,7 @@ lemma	translit	render	gloss
 Ἡρῳδιανοί	hērōdianoi	gloss	Herodian
 Ἡρῴδης	hērōdēs	gloss	Herod
 Ἤρ	ēr	gloss	Er
-ἰάομαι	iaomai	gloss	cure
+ἰάομαι	iaomai	gloss	heal
 ἰατρός	iatros	gloss	physician
 ἰδιώτης	idiōtēs	gloss	untrained
 ἰδού	idou	gloss	behold!
@@ -5156,7 +5156,7 @@ lemma	translit	render	gloss
 ὀρφανός	orphanos	gloss	orphan
 ὀρχέομαι	orcheomai	gloss	dance
 ὀρύσσω	orussō	gloss	dig
-ὀσμή	osmē	gloss	fragrance
+ὀσμή	osmē	gloss	aroma
 ὀστέον	osteon	gloss	bone
 ὀστράκινος	ostrakinos	gloss	clay
 ὀσφῦς	osphus	gloss	loin

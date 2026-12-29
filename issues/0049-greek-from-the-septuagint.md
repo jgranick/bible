@@ -142,6 +142,57 @@ decided each (2026-12-29). The reason is kept with each, for and against.
   and "gossip" were readings of the verses. σπερμολόγος, which had "babbler", takes
   its root, **"seed-picker"** (Acts 17:18).
 
+## Second survey: glosses that were false of some uses (2026-12-29)
+
+The survey was run again after the changes above: 135 steady pairs still differed.
+Most differ rightly (the Greek word says something else, or the two glosses differ
+only in form). These were changed, each because the old gloss was false in a verse
+that has the word, and the new one is the Hebrew word's gloss or the Greek word's
+own root:
+
+| Greek | Was | Now | Why |
+|---|---|---|---|
+| φυλακή | prison | guard | From φυλάσσω "guard". "Prison" was false of the night watches (Matthew 14:25, Luke 2:8). Shared with φύλαξ and the verb; same root. |
+| δυνατός, ἀδύνατος | possible, impossible | able, unable | From δύναμαι. "Possible" was false of persons (Luke 1:49, 24:19; Romans 15:1; Acts 14:8). |
+| εὐφραίνω | celebrate | gladden | With εὐφροσύνη "gladness". "Celebrate" was false of 2 Corinthians 2:2. |
+| ὀσμή | fragrance | aroma | רֵיחַ "aroma" (100% / 98%). It is also the smell of death (2 Corinthians 2:16). |
+| εὐωδία | aroma | fragrance | Its own root, "good smell"; ὀσμὴ εὐωδίας prints "aroma of-fragrance". |
+| δίδραχμον, δραχμή, στατήρ | temple tax, coin, coin | two-drachma, drachma, stater | The Greek words kept. "Temple tax" was a reading of Matthew 17:24, not the word. |
+| ἀσχημοσύνη, ἀσχήμων, ἀσχημονέω | shameless act, unpresentable, act improperly | unseemliness, unseemly, act-unseemly | One root, one family. "Shameless act" was false of Revelation 16:15. |
+| ἄμωμος | blameless | unblemished | From μῶμος "blemish"; תָּמִים of a sacrificial animal. ἄμεμπτος keeps "blameless". |
+| πετεινόν | bird | flyer | From πέτομαι "fly", and עוֹף "flyer" (94% / 88%). ὄρνεον keeps "bird". |
+| σῖτος | wheat | grain | דָּגָן "grain" (95%). In Revelation 6:6 it stands beside barley and means wheat; "grain" is the wider word and is true there too. |
+| ἰάομαι, ἴαμα | cure, healing | heal, healing | רָפָא "heal" (90% / 90%). |
+| θεραπεύω, θεραπεία | heal, healing | tend, tending | The word is to attend or serve, and so to treat the sick. "Heal" was false of Acts 17:25 (God is not θεραπεύεται by human hands) and of Luke 12:42 (a household's staff). It leaves the outcome unsaid where the Greek leaves it unsaid; ἰάομαι says "heal" where the text says it (Luke 9:11 has both). |
+| οἰκουμένη | inhabited-earth | inhabited-land | Follows γῆ "land". |
+
+In Hebrew, אֶשֶׁר H0835a "happy" follows H0835 "fortunate"; they are one word.
+
+Left as they are because the Greek word says something else: καιρός "season",
+ἀποστέλλω "send-out", παρακαλέω "encourage", θηρίον "beast", ναός "sanctuary",
+πρόβατον "sheep", θύρα "door", φυλή "tribe", μήν "month", ἐκδίκησις "doing-justice",
+ματαιότης "futility", σωτήριος "saving", παραβολή "parable" and ἄβυσσος "abyss" (the
+Greek words themselves). καθαρίζω stays "cleanse" because καθαίρω holds "make-clean"
+(John 15:2).
+
+Waiting on the owner:
+
+- γένος "family" is false of "kinds of tongues" (1 Corinthians 12:10) and "this kind"
+  (Mark 9:29). "Kind" is true of every use but is already the adjective χρηστός;
+  "kin" fits the people and not the fish.
+- Names: Ἰησοῦς prints "Jesus" where it is Joshua (Acts 7:45, Hebrews 4:8), and
+  Ἰούδας prints "Judas" where it is Judah (Revelation 5:5). Each is one name in
+  Greek.
+- βιβλίον "scroll" against סֵפֶר "book" (90% / 97%); it is also the divorce document
+  of Matthew 19:7.
+- προσήλυτος "convert" against גֵּר "sojourner" (76% / 82%); "proselyte" is the Greek
+  word kept.
+- ψάλλω "sing" shares with ᾄδω in the same verse (Ephesians 5:19); זָמַר is
+  "sing-praises".
+- πλανάω "lead-astray": the passive prints "be-led-astray" of a sheep that strays
+  (Matthew 18:12); תָּעָה is "wander".
+- ὁλοκαύτωμα "burnt-offering" against עֹלָה "ascent"; the Greek says "wholly burnt".
+
 ## Kept as the owner said
 
 συναγωγή "synagogue" and ᾅδης "hades" stay as the Greek words.
