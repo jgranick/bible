@@ -85,19 +85,53 @@ plain narrower sense. The word it shared stays with the more frequent partner.
   terebinth.
 - סֶרֶן "seren": the Philistine title, kept as the word.
 
+## The owner's rule for this pass
+
+"I don't want to force ourselves to stretch to pick a different word for its own sake,
+though preserving roots where possible and such is helpful." So a shared word is undone
+only where the word's own root gives it one, where the shared word is false of some of
+its uses, or where the English is two words spelled alike. Otherwise the two share,
+and that is recorded here.
+
+Under it, eight separations of the third batch were put back, being synonyms only:
+path (נְתִיבָה), scatter (פָּזַר), heap (עֲרֵמָה), flow (נָזַל), set (יָצַג), corner
+(מִקְצֹועַ), spear (רֹמַח), portion (מָנָה). Two that had made new collisions were also put
+back: אֵימָה "terror" (not "dread", which is פַּחַד) and אֶתְנַן "wages" (not "hire").
+
+## Undone, fourth batch
+
+| Word | Was | Now | Ground |
+|---|---|---|---|
+| תָּקַע H8628 | blow | thrust | false: Jael and the peg (Judges 4:21), Ehud's sword, pitching a tent, striking hands; the horn is "thrust in". Shares with נָדַח |
+| עָצוּם H6099 | mighty | numerous | root: "be-numerous" |
+| אַדִּיר H0117 | mighty | glorious | root: "be-glorious" |
+| תִּקְוָה H8615, מִקְוֶה H4723 | hope | waiting | root: "wait"; "hope" stays with יָחַל |
+| אֹרֶךְ H0753 | long | length | a noun; "long" is the adjective |
+| כָּסַף H3700 | long | long-for | homonym with the adjective |
+| נָכַל H5230 | plot | deal-craftily | homonym with a plot of land |
+| שָׁקַק H8264 | charge | rush-about | homonym with the owner's "charge" |
+| חמשׁ H2571 | arm | equip | homonym with the limb |
+| תְּשׁוּבָה H8666 | turn | return | root: "return" |
+| מַהְפֵּכָה H4114 | overthrow | overturning | root: "overturn" |
+| מַעֲמָד H4612 | station | standing-place | root: "stand" |
+| מִכְוָה H4348 | burn | scorch | root: "scorch" |
+| רְכֻלָּה H7404 | trade | peddling | root: "peddle" |
+| בַּהֶרֶת H0934 | spot | bright-spot | root: "bright" |
+| עָרֹב H6157 | swarm | mixed-swarm | root: "mix"; "swarm" is שָׁרַץ |
+| זֶרֶם H2230 | storm | downpour | root: "pour" |
+| שָׂרַר H8323 | rule | be-chief | root: "chief" |
+| אָיֹם H0366 | dreadful | terrifying | with אֵימָה "terror" |
+
+## Left sharing, by the rule
+
+heat (חֵמָה of "be-hot", חָרוֹן of "grow hot": each has its root's word); deed; rain;
+fool; rejoice and joy; escape; hide; people; curse; pit; south; majesty; judge;
+curtain; trouble; firmness; wall; end; side; man (אִישׁ, מַת); second; before; here;
+chief; gift; lead and bear (English homonyms of different word classes); "step"
+(מַעֲלָה is of "ascend", but "ascent" is the offering's word).
+
 ## Waiting on the owner
 
-- Still from the first list: man (אִישׁ, מַת); wall (חוֹמָה, קִיר); end (קֵץ, אֶפֶס); side
-  (פֵּאָה, צֵלָע, צַד); heat (חֵמָה, חָרוֹן, חֹם); deed; ruin; dry-up; second; rain;
-  before; here; chief.
 - neighbor: רֵעַ is of the "companion" family; שָׁכֵן is of "dwell".
-- beginning: רֵאשִׁית (Genesis 1:1), of "head".
-- gift: מִנְחָה (the offering) and מַתָּנָה.
-- ransom: פָּדָה and כֹּפֶר, of "coat".
-- blow: תָּקַע, also of tent pegs and hands.
-- fool (כְּסִיל, אֱוִיל); rebel (מָרָה, מָרַד); rejoice and joy (שָׂמַח, שׂוּשׂ); escape (מָלַט,
-  פָּלַט); hide (six verbs); mighty (five words); people (עַם, לְאֹם); hope and wait
-  (יָחַל, תִּקְוָה, קָוָה); curse (אָרַר, אָלָה, קָבַב); pit (בּוֹר, שַׁחַת); south (three
-  words); majesty (הָדָר, הוֹד); judge (שָׁפַט, דִּין); curtain (יְרִיעָה, פָּרֹכֶת);
-  idol (גִּלּוּלִים, עָצָב); trouble (אָוֶן, עָכַר); firmness (אֱמוּנָה, שְׁרִרוּת).
-- English homonym left as it is: "bear" (to give birth, and the animal).
+- ransom: כֹּפֶר is of "coat".
+- פַּעַם "occasion" is false of footsteps (Song 7:2).
