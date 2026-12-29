@@ -57,10 +57,22 @@ H1331 "virginity", H6049 "soothsay", H2720 "ruined".
   its Aramaic cousin means reliable.
 - **"happening"** removes "fate", which claims something decides it.
 
+## שַׁבָּתוֹן: "sabbath-pause"
+
+The owner's word. The seed "complete-rest" had neither part in the Hebrew: "complete"
+came from reading "sabbath-of shabbaton" as a superlative, and "rest" from the
+Septuagint (ἀνάπαυσις); rest is the word of another root (נוּחַ). The word is "sabbath"
+with an abstract ending, from "stop". "Sabbath-" keeps the root in sight, since
+"sabbath" is itself kept as a loan word. "Pause" was preferred to "rest". It leans
+toward a stop that ends, which is true of all eleven uses (weekly day, festival days,
+the land's seventh year), though the verb "stop" is also used of things that stop for
+good. "Sabbath-of sabbath-pause" repeats itself as the Hebrew does.
+
+The owner also judged that "rush" the verb (צָלַח) and "rush" the plant (סוּף) do not
+confuse, as in English; they stay shared.
+
 ## Open
 
 - קָדֵשׁ "cult-prostitute" (H6945): the word is "holy-one" with other vowels. What such
   a person did is argued; the gloss asserts it.
-- עֲצֶרֶת "solemn-assembly" (H6116), from "restrain". שַׁבָּתוֹן "complete-rest" (H7677),
-  from "stop". קַדְמֹנִי "east" (H6931), from "before".
-- צָלַח "rush" (H6743a) is a verb; סוּף "rush" is a plant. For the correction pass.
+- עֲצֶרֶת "solemn-assembly" (H6116), from "restrain". קַדְמֹנִי "east" (H6931), from "before".
