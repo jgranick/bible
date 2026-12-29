@@ -93,11 +93,39 @@ material." That is a reading; the heavens are stretched "like a tent" in Isaiah 
 with another verb. Against it: Job 37:18 has the skies spread-out "strong like a cast
 mirror", with this verb.
 
+## Four words settled with the owner
+
+| Strong | Hebrew | Was | Now |
+|---|---|---|---|
+| H0178 | אוֹב | medium | ob |
+| H7036 | קָלוֹן | shame | slightness |
+| H5036 | נָבָל | fool | disgraceful-one |
+| H2154 | זִמָּה | lewdness | scheme |
+
+- **אוֹב.** The thing consulted, never the person: it is "in" a man or woman
+  (Leviticus 20:27), a woman is its "mistress" (1 Samuel 28:7), one divines "in" it
+  (28:8), its voice comes from the ground (Isaiah 29:4), and Manasseh "does" one
+  (2 Kings 21:6). Read as a spirit, as a ritual pit, or as a skin bottle (the spelling
+  of "wineskins" in Job 32:19; the Septuagint's "belly-talker"). Kept as the Hebrew
+  word because the three are not decided. The owner's impression was "ghostly-spirit"
+  or "ungodly-spirit"; not used, because "spirit" takes the first theory, "ungodly"
+  adds a verdict the word does not carry by itself (the verdict is in the commands
+  around it), and "spirit" is the word this lexicon gave up for רוּחַ.
+- **קָלוֹן.** The opposite of "weight" (Hosea 4:7, Habakkuk 2:16, Proverbs 3:35,
+  Isaiah 22:18), from "be light"; the verb is "slight" and its noun "slighting". A
+  standing in others' eyes, not a feeling, so not "shame". The owner offered "thin,
+  sparse, hollow, wanting, gaunt"; "slight" is the English word that is both of little
+  weight and thin, and it keeps the family. "Hollow" and "wanting" are other images
+  (empty, lacking) with Hebrew words of their own. Weak in Jeremiah 13:26 and
+  Nahum 3:5, where it is bodily exposure.
+- **נָבָל.** Not a word about wit: defined in Isaiah 32:6 by what he does to the
+  hungry, set against "willing" in 32:5, used of a rapist (2 Samuel 13:13). Aligned
+  with its noun "disgraceful-thing". It is a judging word because the Hebrew is.
+- **זִמָּה.** About twenty uses are sexual; Job 17:11, Proverbs 21:27, Isaiah 32:7 and
+  Hosea 6:9 are not. From the root of "plan". "Scheme" leans bad in Job 17:11, where
+  the word is Job's own hopes. The verb and מְזִמָּה stay "plan", being used of YHWH.
+
 ## Open
 
-- אוֹב "medium" (H0178): the thing consulted, not the person; "divine in-the-medium"
-  (1 Samuel 28:8).
-- עָצָב "idol" (H6091), from "shape" or from "pain". קָלוֹן "shame" (H7036), from "be
-  light", the opposite of "weight". נָבָל "fool" (H5036), a moral word more than one of
-  wit. נָדַב "move" (H5068). זִמָּה "lewdness" (H2154). יֹוצֵר (H3335a) prints
-  "forming", not "potter".
+- עָצָב "idol" (H6091), from "shape" or from "pain". נָדַב "move" (H5068), the verb of
+  "willing". יֹוצֵר (H3335a) prints "forming", not "potter".
