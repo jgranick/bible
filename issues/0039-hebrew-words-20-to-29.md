@@ -56,6 +56,14 @@ Seed glosses made to match their word class, in a separate commit: H1124 "build"
 "rebuild"), H1100 "worthlessness" (was "worthless"), H4805 "rebellion" (was
 "rebellious").
 
+## אֲרוֹן: "chest"
+
+אֲרוֹן (H0727) was "ark", the same as תֵּבָה (H8392). It is also Joseph's coffin
+(Genesis 50:26) and the box with a hole in its lid for silver (2 Kings 12:10), so
+"chest" is true of every use and "ark" is not. תֵּבָה, Noah's vessel and Moses' basket,
+keeps "ark". The Septuagint uses one word for both in Genesis and Exodus; that is a
+question for the Greek pass. Approved by the owner.
+
 ## What these lean toward
 
 - **"desire" for חָמַד in the tenth word.** "Covet" names a fault; the Hebrew verb is
@@ -79,8 +87,6 @@ Not changed. Each is a place where the present gloss is doubtful:
   Septuagint has "corruption" in Psalm 16:10, quoted in Acts 2:27.
 - קֶדֶם "east" (H6924): also time long past ("God-of קֶדֶם", Deuteronomy 33:27). "Front"
   covers both and is hard to read.
-- אֲרוֹן and תֵּבָה are both "ark". The first is also a coffin and a money chest; the
-  second is Noah's vessel and Moses' basket.
 - רָדָה "rule" (H7287), the verb of Genesis 1:26, shares "rule" with מָשַׁל.
 - שָׁבוּעַ "week" (H7620): a unit of seven; whether days or years is the question in
   Daniel 9:24.
