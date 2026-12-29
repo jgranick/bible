@@ -34,6 +34,32 @@ Each of these had its own word from its root or its plain sense.
 "Slay" stays with רָצַח, the verb of the commandment (Exodus 20:13) and of the one who
 kills in error (Numbers 35:11); "murder" would be false of the second.
 
+## Undone with the owner, second batch
+
+| Word | Was | Now | It shared with |
+|---|---|---|---|
+| גֶּבֶר H1397 | man | strong-man | אִישׁ "man"; of "be-strong" |
+| אֱנוֹשׁ H0582 | man | mortal | אִישׁ "man" |
+| קֶרֶב H7130 | midst | inside | תָּוֶךְ "midst"; also the inward parts |
+| פַּעַם H6471 | time | occasion | עֵת "time". False of the ten or so uses that are footsteps (Song 7:2); "time" was too |
+| כֹּחַ H3581 | strength | power | עֹז "strength", which keeps it beside עַז "strong". The owner approved "might" for עֹז; that is גְּבוּרָה's word, so the other of the pair was moved instead |
+| סֶלַע H5553 | rock | crag | צוּר "rock" |
+| נַחַל H5158 | valley | streambed | גַּיְא "valley" |
+| עֵמֶק H6010 | valley | deep-valley | of "deep" |
+| גָּדֵר H1447 | wall | fence | חוֹמָה and קִיר "wall", which still share |
+| חָזָה H2372 | see | envision | רָאָה "see"; its noun is "vision". Leans toward inward sight (Exodus 24:11) |
+| פָּעַל H6466 | do | work | עָשָׂה "do"; its noun is "work" |
+| בָּעַר H1197 | burn | be-ablaze | שָׂרַף "burn"; the causing stems print "make-ablaze". The bush is ablaze and not eaten (Exodus 3:2) |
+| שָׁדַד H7703 | destroy | devastate | שָׁמַד "destroy" |
+| פָּרַר H6565 | break | annul | שָׁבַר "break"; mostly of covenants |
+| נָתַק H5423 | break | tear-off | שָׁבַר "break" |
+| כָּלָה H3617 | end | finishing | קֵץ "end"; noun of "finish" |
+
+Left sharing after this batch: אִישׁ and מַת "man"; חוֹמָה and קִיר "wall"; קֵץ and אֶפֶס
+"end" ("nothing" is אֱלִיל's, and "ends of the land" is no nothing); the three "side"
+words ("side" is true of צֵלָע in Genesis 2:21 and in the tabernacle; "rib" is not);
+the "heat" words.
+
 ## Waiting on the owner
 
 midst (תָּוֶךְ, קֶרֶב); time (עֵת, פַּעַם); strength (כֹּחַ, עֹז); wall (חוֹמָה, קִיר, גָּדֵר);
