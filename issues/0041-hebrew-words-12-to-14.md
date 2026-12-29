@@ -97,11 +97,19 @@ difference is in the Hebrew.
   the owner asked for "moon-cycle", which is true of every use (all are spans of time)
   and keeps it apart from the moon itself.
 
+## חֹדֶשׁ: "new-moon"
+
+חֹדֶשׁ (H2320, 283 uses) was "month". It is from "new". About twenty times it is the
+day the moon is new, where "month" was false: "behold-new-moon tomorrow"
+(1 Samuel 20:5), "new-moon and-sabbath" (Isaiah 1:13). The rest are the span counted
+from one new moon to the next, and dates within it. "New-moon" is true of both; the
+owner's other suggestion, "new-moon-day", would be false of the spans, and Numbers
+10:10 calls the day itself "heads-of new-moons". Cost: dates are heavier,
+"in-the-new-moon the-second in-seven-ten day to-the-new-moon" (Genesis 7:11). It now
+stands beside "moon-cycle" for יֶרַח.
+
 ## Open
 
 - פְּקֻדָּה "visitation" (H6486) is also a post: "visitation-(his/its) take other"
   (Psalm 109:8).
-- חֹדֶשׁ "month" (H2320), from "new", is about twenty times the new-moon day:
-  "behold-month tomorrow" (1 Samuel 20:5). "New-moon" would be true everywhere and
-  heavy in dates.
 - קַל "swift" (H7031), from "be light".
