@@ -26,12 +26,20 @@ root. Shared English words are left for the correction pass.
 | פַּרְדֵּס H6508 | forest | park | |
 | others | | | expectation, be-small, pressure, restraint, surplus, terror, roaming, strait, unite, healing, rule, trusting, weightiness, division, servitude, deep, ceasing, musing, glimpse, hidden-thing, deck, hang, testing, heavy-drink, be-in-labor, dreadful, saying, leanness, bereavement, companion, treading-down, navel, necklace, bitter-thing, blow, knock, fullness, marker, slaughtering, drip, squash, boil, contempt, murmuring |
 
+## Settled with the owner
+
+- עִצָּבוֹן "hardship" (was "pain"). One noun for the woman's sentence and the man's
+  (Genesis 3:16, 3:17) and for the work of hands (5:29). It parts from the "pain"
+  nouns of the same root, which stand beside it in 3:16.
+- נָקַב "pierce" (was "blaspheme") in Leviticus 24:11 and 16, as the verb is glossed
+  everywhere else. The same verb names by name (Numbers 1:17). Whether the man cursed
+  the Name or pronounced it is an old dispute and is left open.
+- כֹּמֶר "komer" (was "idolatrous-priest"). "Idolatrous" came from the context.
+- לָבַב "hearten" (was "get-understanding"). The verb of "heart" (Song 4:9, Job 11:12).
+  Whether it gives heart or takes it is left to the reader.
+- תְּשׁוּקָה stays "desire". The Septuagint has "turning" in all three places.
+
 ## Open
 
-- תְּשׁוּקָה "desire" (H8669): Genesis 3:16, 4:7, Song 7:11. The Septuagint has "turning".
-- עִצָּבוֹן "pain" (H6093): Genesis 3:16, 3:17, 5:29; pain or toil.
 - נָפַשׁ "refresh" (H5314): the verb of "soul"; of God in Exodus 31:17.
-- נָקַב "blaspheme" (H5344a): Leviticus 24:11 and 16; the same verb as "pierce" and as naming.
-- כֹּמֶר "idolatrous-priest" (H3649): "idolatrous" is from the context.
 - נְפִילִים "nephilim" (H5303): of "fall", kept as the word.
-- לָבַב "get-understanding" (H3823): the verb of "heart" (Song 4:9).
