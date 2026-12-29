@@ -130,8 +130,18 @@ curtain; trouble; firmness; wall; end; side; man (אִישׁ, מַת); second; b
 chief; gift; lead and bear (English homonyms of different word classes); "step"
 (מַעֲלָה is of "ascend", but "ascent" is the offering's word).
 
+## Not kept for familiarity
+
+The owner: "I don't want to preserve a reading just because of familiarity. Part of the
+point is disambiguating." Two root-based changes had been held back because the verses
+are well known. They are made:
+
+- רֵעַ "companion" (was "neighbor"), with the rest of its family. Leviticus 19:18 reads
+  "and-you-love to-companion-your like-you". "Neighbor" stays with שָׁכֵן, of "dwell".
+- כֹּפֶר "coating" (was "ransom"), of "coat" (issue 0026), as כִּפֻּרִים. It is what is
+  given for a life (Exodus 21:30, 30:12) and what a judge is bought with (1 Samuel
+  12:3). "Ransom" stays with פָּדָה.
+
 ## Waiting on the owner
 
-- neighbor: רֵעַ is of the "companion" family; שָׁכֵן is of "dwell".
-- ransom: כֹּפֶר is of "coat".
-- פַּעַם "occasion" is false of footsteps (Song 7:2).
+- פַּעַם "occasion" is false of footsteps (Song 7:2); no one word found for both.
