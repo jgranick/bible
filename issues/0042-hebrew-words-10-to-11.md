@@ -1,0 +1,66 @@
+# Hebrew words used 10 or 11 times, glossed from Hebrew use
+
+The last tier taken by frequency: 179 words. Below this the words are rare enough
+that the correction pass for shared English words comes first.
+
+## Decision
+
+| Strong | Hebrew | Was | Now | Why |
+|---|---|---|---|---|
+| H6175 | עָרוּם | prudent | shrewd | the serpent (Genesis 3:1) and the wise of Proverbs are the same word; "prudent" was true only of the second |
+| H7306a | רוח | smell | breathe-in | the verb of "breath"; "and-breathe-in YHWH aroma-of the-soothing" (Genesis 8:21) |
+| H2836 | חָשַׁק | band | be-attached | a verb; "be-attached YHWH in-you-all" (Deuteronomy 7:7); the causing stem bands pillars, "make-attached" (Exodus 38:28) |
+| H3049 | יִדְּעֹנִי | spiritist | knowing-one | from "know"; always beside "ob" |
+| H4745 | מִקְרֶה | fate | happening | the noun of "happen"; "and-happen happening-(her/its)" (Ruth 2:3) |
+| H8307 | שְׁרִרוּת | stubbornness | firmness | always "of heart"; the root is firm |
+| H4938a | מִשְׁעֶנֶת | staff | leaning-staff | from "lean"; "staff" is another word; "rod-your and-leaning-staff-your" (Psalm 23:4) |
+| H1878 | דָּשֵׁן | receive-ashes | be-fat | the noun is "fatness"; "you-make-fat in-the-oil head-my" (Psalm 23:5) |
+| H5480 | סוּךְ | anoint | rub-oil | on one's own body after washing; "anoint" is another verb |
+| H5172 | נָחַשׁ | divine | read-omens | "divine" is another verb |
+| H1856 | דָּקַר | thrust-through | stab | Zechariah 12:10 |
+| H6363 | פֶּטֶר | first-offspring | opener | from "open"; "opener-of all-womb" (Exodus 13:2) |
+| H8544 | תְּמוּנָה | form | shape | "form" is a verb here; Exodus 20:4 |
+| H3504 | יִתְרוֹן | advantage | surplus | from "remain over"; Ecclesiastes 1:3 |
+| H6141 | עִקֵּשׁ | crooked | twisted | beside "crooked" in Deuteronomy 32:5 |
+| H2087 | זָדוֹן | pride | arrogance | the adjective is "arrogant" |
+| H8419 | תַּהְפֻּכֹות | perverse | overturning | from "overturn"; a noun |
+| H7649 | שָׂבֵעַ | full | satisfied | from "satisfy"; "full" is another word |
+| H0119 | אָדֹם | dye-red | be-red | skins are "made-red" |
+| H2342 | חוּל | dancer | whirl | a verb: dancers, a storm, a sword |
+| H6315a | פּוּחַ | utter | puff | of the day, of lies, of contempt |
+| H5042 | נָבַע | pour-out | gush | a spring; speech |
+| H5181 | נָחֵת | bend | come-down | arrows, a hand |
+| H6026 | עָנֹג | delight | luxuriate | the adjective is "delicate" |
+| H1602 | גָּעַל | abhor | loathe | "abhor" is another verb |
+| H0213 | אוּץ | hasty | urge | a verb |
+| H1443 | גָּדַר | mason | wall-up | a verb; the noun is "wall" |
+| H6561 | פָּרַק | break | tear-off | earrings, a yoke |
+| H8362 | שָׁתַל | plant | transplant | "plant" is another verb |
+| H4288 | מְחִתָּה | ruin | shattering | from "be-shattered" |
+| H0632 | אִסָּר | pledge | binding | from "bind" |
+| H8263 | שֶׁקֶץ | detestable | detestation | a noun |
+| H4565 | מִסְתָּר | secret | hiding-place | from "hide" |
+| H3608 | כֶּלֶא | prison | confinement | from "confine" |
+| H7075 | קִנְיָן | goods | acquisition | from "acquire" |
+
+Seed glosses fixed in a separate commit: H3365 "be-precious", H4079 "contention",
+H1331 "virginity", H6049 "soothsay", H2720 "ruined".
+
+## What these lean toward
+
+- **"shrewd"** takes no side on the serpent: the word is praise in Proverbs. It is
+  also one letter from "naked" in the verse before (Genesis 2:25), a play English
+  does not carry.
+- **"breathe-in"** rests on the verb sharing its root with "breath". Isaiah 11:3,
+  "and-breathe-in-(his/its) in-fear-of YHWH", is obscure in Hebrew too.
+- **"firmness" of heart.** Every use is blame in context. The word itself is not, and
+  its Aramaic cousin means reliable.
+- **"happening"** removes "fate", which claims something decides it.
+
+## Open
+
+- קָדֵשׁ "cult-prostitute" (H6945): the word is "holy-one" with other vowels. What such
+  a person did is argued; the gloss asserts it.
+- עֲצֶרֶת "solemn-assembly" (H6116), from "restrain". שַׁבָּתוֹן "complete-rest" (H7677),
+  from "stop". קַדְמֹנִי "east" (H6931), from "before".
+- צָלַח "rush" (H6743a) is a verb; סוּף "rush" is a plant. For the correction pass.
