@@ -137,7 +137,7 @@ lemma	translit	render	gloss
 Κυρήνιος	kurēnios	gloss	Quirinius
 Κυρηναῖος	kurēnaios	gloss	Cyrene
 Κωσάμ	kōsam	gloss	Cosam
-Κόρε	kore	gloss	Korah’s
+Κόρε	kore	gloss	Korah
 Κόρινθος	korinthos	gloss	Corinth
 Κύπριος	kuprios	gloss	of Cyprus
 Κύπρος	kupros	gloss	Cyprus
@@ -378,9 +378,9 @@ lemma	translit	render	gloss
 Χίος	chios	gloss	Chios
 Χαλδαῖος	chaldaios	gloss	Chaldean
 Χανάαν	chanaan	gloss	Canaan
-Χαναναῖος	chananaios	gloss	canaanite
+Χαναναῖος	chananaios	gloss	Canaanite
 Χαρράν	charran	gloss	Haran
-Χερούβ	cheroub	gloss	cherubim
+Χερούβ	cheroub	gloss	cherub
 Χλόη	chloē	gloss	Chloe’s
 Χοραζίν	chorazin	gloss	Chorazin
 Χουζᾶς	chouzas	gloss	Chuza
@@ -398,7 +398,7 @@ lemma	translit	render	gloss
 αἰσχρός	aischros	gloss	shameful
 αἰσχρότης	aischrotēs	gloss	filthiness
 αἰσχύνη	aischunē	gloss	shame
-αἰσχύνομαι	aischunomai	gloss	ashamed
+αἰσχύνομαι	aischunomai	gloss	be-ashamed
 αἰτέω	aiteō	gloss	ask-for
 αἰτία	aitia	gloss	cause
 αἰτίωμα	aitiōma	gloss	charge
@@ -644,7 +644,7 @@ lemma	translit	render	gloss
 γῆ	gē	gloss	earth
 γῆρας	gēras	gloss	old age
 δάκνω	daknō	gloss	bite
-δάκρυον	dakruon	gloss	tear
+δάκρυον	dakruon	gloss	teardrop
 δάκτυλος	daktulos	gloss	finger
 δάμαλις	damalis	gloss	heifer
 δάνειον	daneion	gloss	debt
@@ -655,7 +655,7 @@ lemma	translit	render	gloss
 δένδρον	dendron	gloss	tree
 δέομαι	deomai	gloss	beg
 δέος	deos	gloss	awe
-δέρμα	derma	gloss	skins,
+δέρμα	derma	gloss	skin
 δέρω	derō	gloss	beat
 δέσμη	desmē	gloss	bundle
 δέσμιος	desmios	gloss	prisoner
@@ -701,7 +701,7 @@ lemma	translit	render	gloss
 δεκτός	dektos	gloss	acceptable
 δελεάζω	deleazō	gloss	entice
 δεξιολάβος	dexiolabos	gloss	spearmen
-δεξιός	dexios	gloss	right hand
+δεξιός	dexios	gloss	right
 δερμάτινος	dermatinos	gloss	leather
 δεσμεύω	desmeuō	gloss	tie up
 δεσμοφύλαξ	desmophulax	gloss	jailer
@@ -737,7 +737,7 @@ lemma	translit	render	gloss
 διάστημα	diastēma	gloss	interval
 διάταγμα	diatagma	gloss	edict
 διάφορος	diaphoros	gloss	excellent
-διέξοδος	diexodos	gloss	where ~ exit
+διέξοδος	diexodos	gloss	outgoing
 διέρχομαι	dierchomai	gloss	pass-through
 διήγησις	diēgēsis	gloss	narrative
 διαίρεσις	diairesis	gloss	variety
@@ -1938,7 +1938,7 @@ lemma	translit	render	gloss
 νεκρός	nekros	gloss	dead
 νεκρόω	nekroō	gloss	dead
 νεφέλη	nephelē	gloss	cloud
-νεφρός	nephros	gloss	mind
+νεφρός	nephros	gloss	kidney
 νεωκόρος	neōkoros	gloss	temple keeper
 νεωτερικός	neōterikos	gloss	youthful
 νεότης	neotēs	gloss	youth
@@ -2430,7 +2430,7 @@ lemma	translit	render	gloss
 ποσάκις	posakis	gloss	how often
 ποτέ	pote	gloss	sometime
 ποτήριον	potērion	gloss	cup
-ποτίζω	potizō	gloss	give ~ todrink
+ποτίζω	potizō	gloss	give-drink
 ποταμοφόρητος	potamophorētos	gloss	swept away by a river
 ποταμός	potamos	gloss	river
 ποταπός	potapos	gloss	what-sort?
@@ -3044,7 +3044,7 @@ lemma	translit	render	gloss
 σφραγίζω	sphragizō	gloss	seal
 σφραγίς	sphragis	gloss	seal
 σφυδρόν	sphudron	gloss	ankle
-σφόδρα	sphodra	gloss	greatly
+σφόδρα	sphodra	gloss	very
 σχίζω	schizō	gloss	tear
 σχίσμα	schisma	gloss	division
 σχεδόν	schedon	gloss	almost
@@ -3222,7 +3222,7 @@ lemma	translit	render	gloss
 τροφή	trophē	gloss	nourishment
 τροφός	trophos	gloss	nursing mother
 τροχιά	trochia	gloss	path
-τροχός	trochos	gloss	course
+τροχός	trochos	gloss	wheel
 τρυγάω	trugaō	gloss	pick
 τρυγών	trugōn	gloss	turtledove
 τρυμαλιά	trumalia	gloss	eye
@@ -3984,7 +3984,7 @@ lemma	translit	render	gloss
 ἀπόστολος	apostolos	gloss	apostle
 ἀπόχρησις	apochrēsis	gloss	use
 ἀπώλεια	apōleia	gloss	loss
-ἀρά	ara	gloss	cursing
+ἀρά	ara	gloss	curse
 ἀρέσκω	areskō	gloss	please
 ἀρήν	arēn	gloss	lamb
 ἀργέω	argeō	gloss	idle
@@ -5107,7 +5107,7 @@ lemma	translit	render	gloss
 Ἱεράπολις	hierapolis	gloss	Hierapolis
 Ἱεροσολυμίτης	hierosolumitēs	gloss	people of Jerusalem
 Ἱεροσόλυμα	hierosoluma	gloss	Jerusalem
-ὀγδοήκοντα	ogdoēkonta	gloss	eighty four
+ὀγδοήκοντα	ogdoēkonta	gloss	eighty
 ὀδούς	odous	gloss	tooth
 ὀδυνάομαι	odunaomai	gloss	anxiously
 ὀδυρμός	odurmos	gloss	mourning
@@ -5381,7 +5381,7 @@ lemma	translit	render	gloss
 ὕσσωπος	hussōpos	gloss	hyssop
 ὕστερον	husteron	gloss	later
 ὕστερος	husteros	gloss	later
-ὕψιστος	hupsistos	gloss	most high
+ὕψιστος	hupsistos	gloss	highest
 ὕψος	hupsos	gloss	on high
 ὕψωμα	hupsōma	gloss	height
 ὗς	hus	gloss	sow
@@ -5416,11 +5416,11 @@ lemma	translit	render	gloss
 ῥάβδος	rhabdos	gloss	staff
 ῥάκος	rhakos	gloss	cloth
 ῥάπισμα	rhapisma	gloss	slap
-ῥέω	rheō	gloss	say
+ῥέω	rheō	gloss	flow
 ῥήγνυμι	rhēgnumi	gloss	burst
 ῥήτωρ	rhētōr	gloss	attorney
 ῥίζα	rhiza	gloss	root
-ῥίπτω	rhiptō	gloss	helpless
+ῥίπτω	rhiptō	gloss	throw
 ῥαββί	rhabbi	gloss	rabbi
 ῥαβδίζω	rhabdizō	gloss	beat with rods
 ῥαβδοῦχος	rhabdouchos	gloss	police
