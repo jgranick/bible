@@ -40,11 +40,25 @@ root. Shared English words are left for the correction pass.
 - "Honor" in Leviticus 19:15 leaves it to the reader that honoring the great in court is partiality.
 - "Be-in-heat" in Psalm 51:7 is the animal word of Genesis 30:38; "conceive" is another verb.
 
+## Settled with the owner
+
+- שָׂרָף "burning-one" (was "seraph"). The noun of "burn". Five of seven uses are snakes
+  (Numbers 21:6, 21:8, Deuteronomy 8:15, Isaiah 14:29, 30:6); "seraph" put the beings
+  of Isaiah 6 into them. Whether those beings are serpent-shaped is argued and is not
+  in the word.
+- קֹהֶלֶת "assembler" (was "teacher"). A feminine participle of "assemble". What is
+  assembled, people or sayings, is left open. The Septuagint kept the root.
+- רָכִיל "peddling" (was "slander"). Of "peddle". That the goods are talk comes from the
+  context; that the talk is false is not said.
+- קְרִי "encounter" (was "hostility"). Of "happen" or "meet"; only in Leviticus 26.
+  Read as opposition, or as treating what God does as chance. "Encounter" holds both;
+  the Septuagint has "sideways".
+- לְבָנָה "white-one" (was "moon"). By form; always paired with חַמָּה "heat". "Moon" is
+  יָרֵחַ.
+- רְעוּת "shepherding" (was "chasing"). Leans toward the Hebrew verb "shepherd", which
+  takes the same object in Hosea 12:2, over an Aramaic word for "desire" (the
+  Septuagint: "choice"). רַעְיוֹן (H7475) still prints "chasing".
+
 ## Open
 
-- שָׂרָף "seraph" (H8314): one word for the snakes of Numbers 21:6 and the beings of
-  Isaiah 6; the noun of "burn".
-- קֹהֶלֶת "teacher" (H6953): of "assemble".
-- רָכִיל "slander" (H7400): of "peddle".
-- קְרִי "hostility" (H7147), of "happen". רְעוּת "chasing" (H7469).
-- לְבָנָה "moon" stands beside חַמָּה "heat" (Isaiah 24:23) and is "white-one" by form.
+- רַעְיוֹן "chasing" (H7475), the sister word of רְעוּת.
