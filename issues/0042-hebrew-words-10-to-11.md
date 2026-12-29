@@ -71,8 +71,32 @@ good. "Sabbath-of sabbath-pause" repeats itself as the Hebrew does.
 The owner also judged that "rush" the verb (צָלַח) and "rush" the plant (סוּף) do not
 confuse, as in English; they stay shared.
 
+## קָדֵשׁ: "hallowed-one"
+
+Confirmed by the owner. The seed "cult-prostitute" asserted what such a person did. The
+word is the root "holy" in another noun pattern: by form a person set apart. Three
+passages set it beside whoring (Genesis 38:15 and 21, Hosea 4:14, Deuteronomy 23:18
+and 19) and the rest say only that such people were, and were removed. Whether the
+office was sexual is argued; the cognate Akkadian and Ugaritic words name temple
+personnel. The Septuagint wavers (πόρνη, τετελεσμένος, a transliteration). "Hallow" is
+the English verb of "holy", so the root shows and the word is not confused with קָדוֹשׁ
+"holy". The owner asked about "unholy-one": that adds a verdict and reverses the form.
+The masculine and the feminine share the entry and the gloss.
+
+## עֲצֶרֶת: "restraint"
+
+Confirmed by the owner. The noun of "restrain". "Solemn" was not in the word and
+"assembly" is one reading of it: a day of holding back from work, or people held
+together. "Restraint" leaves the kind open. It reads strangely in Jeremiah 9:1
+("restraint-of betraying"), where a group of people is meant.
+
+## קַדְמֹנִי: "former"
+
+Confirmed by the owner. The adjective of קֶדֶם "before". "East" was false of the five
+uses about time (Isaiah 43:18, Malachi 3:4). In the five about place (the east gate,
+the east sea, paired with "last" for the west) the reader takes "former" as place, as
+with "before".
+
 ## Open
 
-- קָדֵשׁ "cult-prostitute" (H6945): the word is "holy-one" with other vowels. What such
-  a person did is argued; the gloss asserts it.
-- עֲצֶרֶת "solemn-assembly" (H6116), from "restrain". קַדְמֹנִי "east" (H6931), from "before".
+None from this tier.
