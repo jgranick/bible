@@ -47,13 +47,31 @@ root. Shared English words are left for the correction pass.
 - "Keep" in Leviticus 19:18 and Nahum 1:2 names no grudge or wrath; the verb has no object there.
 - "Whoredom" follows the gloss "whore" already chosen for the verb.
 
+## Settled with the owner
+
+- דִּבָּה "whispering" (was "slander"). The root is murmuring; the word twice takes the
+  adjective "bad" (Genesis 37:2, Numbers 14:37), so alone it is no verdict, and nothing
+  says Joseph's was false.
+- יָקַע "be-wrenched" (was "hang"). The simple stem is Jacob's hip (Genesis 32:26) and a
+  soul turning from someone (Jeremiah 6:8). The causing stem is an execution whose
+  method is unknown; "make-wrenched" names none.
+- רְפָאִים "rephaim" (was "dead"). Always beside the ordinary word for the dead, so not
+  that word. The same spelling as the Rephaim people. The root is "heal" or "slacken";
+  the Septuagint guesses giants, earth-born and physicians. Kept as the word, lowercase.
+- זָלַל "be-cheap" (was "glutton"). The opposite of "precious" (Jeremiah 15:19) and of
+  "honour" (Lamentations 1:8). Eating is not in the word. The owner offered
+  "be-frivolous", which suits the four uses beside the drinker but not Lamentations 1:8
+  and 1:11, where Jerusalem is held cheap, not frivolous.
+- קְרָב "close-fight" (was "battle"). Noun of "come-near"; stands beside מִלְחָמָה "battle"
+  in Job 38:23 and Psalm 144:1.
+- שָׁלַשׁ "triple" (was "three-year-old"). A verb made from "three". The age of the animals
+  in Genesis 15:9 is one reading.
+- אָמַן "foster" (was "nurse"), the participle, of the root "be-firm". "Nurse" was false
+  of Mordecai, of Ahab's sons' guardians and of kings.
+- לֶקַח stays "teaching". The noun of "take": what is taken in. The owner offered
+  "instruct" and "instill"; "instruction" is תּוֹרָה, and "instill" names the giver's side
+  where the root names the receiver's.
+
 ## Open
 
-- דִּבָּה "slander" (H1681): takes the adjective "bad" (Genesis 37:2, Numbers 14:37), which
-  suggests the word alone is a report or whisper.
-- יָקַע "hang" (H3363): also Jacob's hip put out of joint (Genesis 32:26).
-- רְפָאִים "dead" (H7496): the same word as the Rephaim people; elsewhere a name is kept.
-- לֶקַח "teaching" (H3948), from "take". קְרָב "battle" (H7128), from "come-near".
-- זָלַל "glutton" (H2151): a verb, to be cheap or worthless; prints "gluttoning".
-- שָׁלַשׁ "three-year-old" (H8027): a verb, to do a third time or divide in three.
-- אָמַן "nurse" (H0539a), of "be-firm". אֲרֻבָּה "window" (H0699). יַעֲנָה "horned-owl" (H3284).
+- אֲרֻבָּה "window" (H0699). יַעֲנָה "horned-owl" (H3284).
