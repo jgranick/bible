@@ -247,7 +247,7 @@ H0234	אַזְכָּרָה	ʾazkārāh	gloss	memorial-portion
 H0235	אָזַל	ʾāzal	gloss	be-gone
 H0236	אֲזַל	ʾăzal	gloss	go
 H0237	אֶזֶל	ʾāzel	gloss	Ezel
-H0238	אָזַן	haʾăziynû	gloss	listen
+H0238	אָזַן	haʾăziynû	gloss	give-ear
 H0239	אָזַן	ʾizzēn	gloss	weigh
 H0240	אָזֵן		gloss	utensil
 H0241	אֹזֶן	ʾōzen	gloss	ear
@@ -2179,9 +2179,9 @@ H2022	הַר	har	gloss	mountain
 H2023	הֹר	hōr	gloss	Hor
 H2024	הָרָא	hārāʾ	gloss	Hara
 H2025	הַרְאֵל	harʾēl	gloss	altar-hearth
-H2026	הָרַג	hāraḡ	gloss	slay
-H2027	הֶרֶג	hereḡ	gloss	slaying
-H2028	הֲרֵגָה	hărēḡāh	gloss	slaying
+H2026	הָרַג	hāraḡ	gloss	kill
+H2027	הֶרֶג	hereḡ	gloss	killing
+H2028	הֲרֵגָה	hărēḡāh	gloss	killing
 H2029	הָרָה	hārāh	gloss	conceive
 H2030	הָרָה	hārāh	gloss	pregnant
 H2031	הַרְהֹר	harhōrîn	gloss	image
@@ -2388,7 +2388,7 @@ H2215	זָרַב	yəzōrəḇû	gloss	heat
 H2216	זְרֻבָּבֶל	zərubbāḇel	gloss	Zerubbabel
 H2217	זְרֻבָּבֶל	zərubbāḇel	gloss	Zerubbabel
 H2218	זֶרֶד	zereḏ	gloss	Zered
-H2219	זָרָה	ʾĕzāreh	gloss	scatter
+H2219	זָרָה	ʾĕzāreh	gloss	winnow
 H2219a	זָרָה	zēriyṯā	gloss	search-out
 H2220	זְרוֹעַ	zərôᵃʿ	gloss	arm
 H2221	זֵרוּעַ	zērûᵃʿ	gloss	sowing
@@ -3590,7 +3590,7 @@ H3316	יִפְתָּח	yip̄tāḥ	gloss	Jephthah
 H3316a	יִפְתָּח	yip̄tāḥ	gloss	Iphtah
 H3318	יָצָא	yāṣāʾ	gloss	come-out
 H3319	יצא	šêṣîʾ	gloss	complete
-H3320	יָצַב	hiṯyaṣṣēḇ	gloss	stand
+H3320	יָצַב	hiṯyaṣṣēḇ	gloss	take-stand
 H3321	יְצַב	yaṣṣāḇāʾ	gloss	know-the-truth
 H3322	יָצַג	yyaṣṣēḡ	gloss	set
 H3323	יִצְהָר	yiṣhār	gloss	fresh-oil
@@ -3778,7 +3778,7 @@ H3495	יִתְמָה	yiṯmāh	gloss	Ithmah
 H3496	יַתְנִיאֵל	yaṯnîʾēl	gloss	Jathniel
 H3497	יִתְנָן	yiṯnān	gloss	Ithnan
 H3498	יָתַר	nnôṯāriym	gloss	be-left-over
-H3499	יֶתֶר	yeṯer	gloss	rest
+H3499	יֶתֶר	yeṯer	gloss	leftover
 H3499a	יֶתֶר	yeṯer	gloss	bowstring
 H3500	יֶתֶר	yeṯer	gloss	Jether
 H3501	יִתְרָא	yiṯrāʾ	gloss	Ithra
@@ -4279,7 +4279,7 @@ H3946	לַקּוּם	laqqûm	gloss	Lakkum
 H3947	לָקַח	lāqaḥ	gloss	take
 H3948	לֶקַח	leqaḥ	gloss	teaching
 H3949	לִקְחִי	liqḥiy	gloss	Likhi
-H3950	לָקַט	yəlaqqēṭ	gloss	gather
+H3950	לָקַט	yəlaqqēṭ	gloss	pick-up
 H3951	לֶקֶט	leqeṭ	gloss	gleaning
 H3952	לָקַק	yālōq	gloss	lap
 H3953	לָקַשׁ	yəlaqqēšû	gloss	glean
@@ -4552,7 +4552,7 @@ H4213	מִזְעָר	mizʿār	gloss	little
 H4214	מִזְרֶה	mizreh	gloss	fork
 H4215	מְזָרִים	mməzāriym	gloss	scattering-wind
 H4216	מַזָּרוֹת	mazzārôṯ	gloss	constellations
-H4217	מִזְרָח	mizrāḥ	gloss	east
+H4217	מִזְרָח	mizrāḥ	gloss	dawning
 H4218	מִזְרָע	mizraʿ	gloss	sown-thing
 H4219	מִזְרָק	mizrāq	gloss	basin
 H4220	מֵחַ	mēḥiym	gloss	fat-animal
@@ -4681,7 +4681,7 @@ H4343	מַכְבֵּנָה	maḵbēnāh	gloss	Machbenah
 H4344	מַכְבַּנַּי	maḵbannay	gloss	Machbannai
 H4345	מִכְבָּר	miḵbār	gloss	grating
 H4346	מַכְבֵּר	mmaḵbēr	gloss	bed-cover
-H4347	מַכָּה	makkāh	gloss	blow
+H4347	מַכָּה	makkāh	gloss	strike
 H4348	מִכְוָה	mmiḵwāh	gloss	burn
 H4349	מָכוֹן	māḵôn	gloss	place
 H4350	מְכוֹנָה	mməḵōnôṯ	gloss	base
@@ -5038,7 +5038,7 @@ H4673	מַצָּב	maṣṣaḇ	gloss	garrison
 H4674	מֻצָּב	muṣṣāḇ	gloss	tower
 H4675	מִצָּבָה	mmaṣṣāḇāh	gloss	garrison
 H4675a	מִן	miṣṣāḇāh	gloss	guard
-H4676	מַצֵּבָה	maṣṣēḇāh	gloss	pillar
+H4676	מַצֵּבָה	maṣṣēḇāh	gloss	standing-stone
 H4677	מְצֹבָיָה	mməṣōḇāyāh	gloss	Mezobaite
 H4678	מַצֶּבֶת	maṣṣeḇeṯ	gloss	pillar
 H4678a	מַצֶּבֶת	maṣṣeḇeṯ	gloss	stump
@@ -6209,7 +6209,7 @@ H5737	עָדַר	yēʿāḏēr	gloss	hoe
 H5737a	עָדַר	neʿdār	gloss	be-lacking
 H5737b	עָדַר	ʿăḏōr	gloss	help
 H5738	עֶדֶר	ʿāḏer	gloss	Eder
-H5739	עֵדֶר	ʿēḏer	gloss	flock
+H5739	עֵדֶר	ʿēḏer	gloss	drove
 H5740	עֵדֶר	ʿēḏer	gloss	Eder
 H5740a	עֵדֶר	ʿēḏer	gloss	Eder
 H5741	עַדְרִיאֵל	ʿaḏrîʾēl	gloss	Adriel
@@ -6250,7 +6250,7 @@ H5772a	עֹנָה		gloss	marital-right
 H5773	עִוְעִים	ʿiwʿiym	gloss	confusion
 H5774	עוּף	ʿûp̄	gloss	fly
 H5774a	תְּעוּפָה		gloss	darkness
-H5775	עוֹף	ʿôp̄	gloss	bird
+H5775	עוֹף	ʿôp̄	gloss	flyer
 H5776	עוֹף	ʿôp̄	gloss	bird
 H5777	עֹופֶרֶת	ʿôp̄ereṯ	gloss	lead
 H5778	עֵיפַי	**ʿêp̄ay	gloss	Ephai
@@ -8927,7 +8927,7 @@ H8244	שָׂקַד	niśqaḏ	gloss	bind
 H8245	שָׁקַד	šāqaḏ	gloss	stay-awake
 H8246	מְשֻׁקָּד	məšuqqāḏiym	gloss	shape-like-almond-blossoms
 H8247	שָׁקֵד	šāqēḏ	gloss	almond
-H8248	שָׁקָה	hašqôṯ	gloss	water
+H8248	שָׁקָה	hašqôṯ	gloss	give-drink
 H8250	שִׁקּוּי	šiqqûy	gloss	drink
 H8251	שִׁקּוּץ	šiqqûṣ	gloss	detestable-thing
 H8252	שָׁקַט	šāqaṭ	gloss	quiet
