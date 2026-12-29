@@ -517,7 +517,7 @@ lemma	translit	render	gloss
 βλαβερός	blaberos	gloss	harmful
 βλαστάνω	blastanō	gloss	sprout
 βλασφημέω	blasphēmeō	gloss	blaspheme
-βλασφημία	blasphēmia	gloss	slander
+βλασφημία	blasphēmia	gloss	blasphemy
 βλητέος	blēteos	gloss	must be put
 βοάω	boaō	gloss	call-loudly
 βοή	boē	gloss	cry
@@ -741,7 +741,7 @@ lemma	translit	render	gloss
 διέρχομαι	dierchomai	gloss	pass-through
 διήγησις	diēgēsis	gloss	narrative
 διαίρεσις	diairesis	gloss	variety
-διαβάλλω	diaballō	gloss	charges ~ brought
+διαβάλλω	diaballō	gloss	denounce
 διαβαίνω	diabainō	gloss	step-through
 διαβεβαιόομαι	diabebaioomai	gloss	make confident assertions
 διαβλέπω	diablepō	gloss	look-through
@@ -899,8 +899,8 @@ lemma	translit	render	gloss
 δυσκόλως	duskolōs	gloss	hard
 δυσμή	dusmē	gloss	west
 δυσνόητος	dusnoētos	gloss	hard to understand
-δυσφημέω	dusphēmeō	gloss	slander
-δυσφημία	dusphēmia	gloss	slander
+δυσφημέω	dusphēmeō	gloss	speak-ill
+δυσφημία	dusphēmia	gloss	ill-report
 δωδέκατος	dōdekatos	gloss	twelfth
 δωδεκάφυλον	dōdekaphulon	gloss	twelve tribe
 δωρέομαι	dōreomai	gloss	give
@@ -2415,8 +2415,8 @@ lemma	translit	render	gloss
 πολύς	polus	gloss	many
 πολύσπλαγχνος	polusplagchnos	gloss	compassionate
 πολύτιμος	polutimos	gloss	of great value
-πονηρία	ponēria	gloss	wickedness
-πονηρός	ponēros	gloss	evil
+πονηρία	ponēria	gloss	badness
+πονηρός	ponēros	gloss	bad
 πορεία	poreia	gloss	way
 πορεύομαι	poreuomai	gloss	go
 πορθέω	portheō	gloss	destroy
@@ -2797,7 +2797,7 @@ lemma	translit	render	gloss
 σπαταλάω	spatalaō	gloss	live for pleasure
 σπείρω	speirō	gloss	sow
 σπεκουλάτωρ	spekoulatōr	gloss	executioner
-σπερμολόγος	spermologos	gloss	babbler
+σπερμολόγος	spermologos	gloss	seed-picker
 σπεύδω	speudō	gloss	hurry
 σπεῖρα	speira	gloss	cohort
 σπιλάς	spilas	gloss	blemish
@@ -3315,9 +3315,9 @@ lemma	translit	render	gloss
 φιλότεκνος	philoteknos	gloss	love their children
 φιμόω	phimoō	gloss	silent
 φλογίζω	phlogizō	gloss	set on fire
-φλυαρέω	phluareō	gloss	slander
+φλυαρέω	phluareō	gloss	babble
 φλόξ	phlox	gloss	flame
-φλύαρος	phluaros	gloss	gossip
+φλύαρος	phluaros	gloss	babbler
 φοβέομαι	phobeomai	gloss	fear
 φοβερός	phoberos	gloss	fearful
 φονεύς	phoneus	gloss	murderer

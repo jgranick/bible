@@ -84,13 +84,53 @@ decided each (2026-12-29). The reason is kept with each, for and against.
   brightness and has nothing of heaviness in it; and 2 Corinthians 4:17 has "weight
   (βάρος) of δόξα", which "weight of weight" would destroy.
 
-## Still open
+## Decided by the owner, second round (2026-12-29)
 
-- πονηρός "evil" for רַע "bad" (68% / 79%); κακός already holds "bad".
-- θρόνος "throne" for כִּסֵּא "chair"; κύριος "lord" for יְהוָה.
-- διαβάλλω (once, Luke 16:1) still has its seed "charges ~ brought". "Slander" would
-  say the charge was false, which the verse does not say.
-- βλασφημία, δυσφημία and φλυαρέω are also glossed "slander".
+- πονηρός **"bad"**, πονηρία **"badness"**, shared with κακός and κακία. The Septuagint
+  splits the one Hebrew word רַע "bad" between the two Greek words: the adjective
+  goes mostly to πονηρός (202) and sometimes to κακός (67), the noun mostly to κακός
+  and κακία; 79% of πονηρός in the Septuagint comes from רַע. On its own the Greek
+  word is from πόνος "toil, pain" and means bad in effect (burdensome, harmful,
+  worthless), as κακός is bad in kind. Neither carries the weight English "evil"
+  has: the "evil eye" of Matthew 6:23 and 20:15 is a stingy one, and the fruit of
+  Matthew 7:17 is bad fruit.
+  Considered and not taken: "harmful", from the root, which would keep the two
+  apart but is narrower than the word (Luke 6:22, a name thrown out as worthless);
+  and "evil", which is distinct but puts in an English weight the Hebrew behind the
+  word does not have.
+  Cost, accepted under the rule in issue 0048 (the honest word before a distinct
+  one): two verses have both words side by side and print them alike. Revelation
+  16:2 ἕλκος κακὸν καὶ πονηρόν prints "sore bad and bad"; 1 Corinthians 5:8 κακίας καὶ
+  πονηρίας prints "of-badness and of-badness". The Greek differs there; the full
+  view shows the two lemmas.
+  Left open by the form and kept open: τοῦ πονηροῦ in Matthew 6:13 is masculine or
+  neuter ("the bad one" or "what is bad"); it prints "from the bad".
+- θρόνος stays **"throne"**, not כִּסֵּא "chair". The Hebrew word is also an ordinary
+  seat (1 Samuel 1:9, 2 Kings 4:10), which is why it is "chair". The Greek word in
+  the New Testament is a seat of rule in all 62 uses, Greek has καθέδρα for an
+  ordinary seat, and "throne" is the Greek word itself carried into English, as
+  with συναγωγή and ᾅδης.
+- κύριος stays **"lord"**, lower case. The Septuagint puts it for יְהוָה 5,427 times
+  but also for אָדוֹן "lord" 168 times, and the New Testament uses it of masters,
+  husbands, "sir" (John 4:11, Acts 16:30) and God alike; the form does not say
+  which, so the rendering does not. What this flattens is visible where a
+  quotation stands beside its source: Psalm 110:1 "declaration-of YHWH to-lord-my",
+  Matthew 22:44 "said lord the lord of-me". A view that shows the Hebrew behind a
+  quotation would recover it; the lexicon cannot.
+- διαβάλλω **"denounce"** (once, Luke 16:1). The verb is "throw-across": to bring a
+  hostile report, true or false. The manager is not said to be innocent, so
+  "slander" would decide what the verse leaves open; "accuse" belongs to κατηγορέω.
+  Cost: the verb and its noun διάβολος "slanderer" no longer look related in
+  English. The noun keeps "slanderer" because its uses of people (1 Timothy 3:11)
+  are of false talk.
+- The other words that printed "slander" each take their own word:
+  βλασφημία **"blasphemy"**, to match its verb "blaspheme" and adjective
+  "blasphemous" (the Greek word kept; it is also said of speech against people,
+  Titus 3:2). δυσφημία **"ill-report"** and δυσφημέω **"speak-ill"**, from the root;
+  it stands against εὐφημία in 2 Corinthians 6:8. φλυαρέω **"babble"** and φλύαρος
+  **"babbler"** (3 John 10, 1 Timothy 5:13), which is what the word says; "slander"
+  and "gossip" were readings of the verses. σπερμολόγος, which had "babbler", takes
+  its root, **"seed-picker"** (Acts 17:18).
 
 ## Kept as the owner said
 
