@@ -578,7 +578,7 @@ lemma	translit	render	gloss
 γένεσις	genesis	gloss	birth
 γένημα	genēma	gloss	crop
 γέννημα	gennēma	gloss	brood
-γένος	genos	gloss	family
+γένος	genos	gloss	genus
 γέρων	gerōn	gloss	old
 γίνομαι	ginomai	gloss	become
 γαζοφυλάκιον	gazophulakion	gloss	treasury
@@ -2509,7 +2509,7 @@ lemma	translit	render	gloss
 προσάγω	prosagō	gloss	lead-toward
 προσέρχομαι	proserchomai	gloss	come-toward
 προσέχω	prosechō	gloss	beware
-προσήλυτος	prosēlutos	gloss	convert
+προσήλυτος	prosēlutos	gloss	proselyte
 προσαίτης	prosaitēs	gloss	beggar
 προσαγορεύω	prosagoreuō	gloss	designate
 προσαγωγή	prosagōgē	gloss	access
@@ -3437,10 +3437,10 @@ lemma	translit	render	gloss
 χρεοφειλέτης	chreopheiletēs	gloss	debtor
 χρηματίζω	chrēmatizō	gloss	warn
 χρηματισμός	chrēmatismos	gloss	divine response
-χρηστεύομαι	chrēsteuomai	gloss	be-kind
+χρηστεύομαι	chrēsteuomai	gloss	be-good
 χρηστολογία	chrēstologia	gloss	smooth talk
-χρηστός	chrēstos	gloss	kind
-χρηστότης	chrēstotēs	gloss	kindness
+χρηστός	chrēstos	gloss	good
+χρηστότης	chrēstotēs	gloss	goodness
 χρονίζω	chronizō	gloss	delay
 χρονοτριβέω	chronotribeō	gloss	spend time
 χρυσίον	chrusion	gloss	gold
@@ -3466,7 +3466,7 @@ lemma	translit	render	gloss
 χόρτος	chortos	gloss	grass
 χώρα	chōra	gloss	country
 χῶρος	chōros	gloss	northwest
-ψάλλω	psallō	gloss	sing
+ψάλλω	psallō	gloss	psalm
 ψίξ	psix	gloss	crumb
 ψαλμός	psalmos	gloss	psalm
 ψευδάδελφος	pseudadelphos	gloss	false brother
@@ -3994,7 +3994,7 @@ lemma	translit	render	gloss
 ἀργύριον	argurion	gloss	silver-coin
 ἀρεσκεία	areskeia	gloss	pleasing
 ἀρεστός	arestos	gloss	pleasing
-ἀρετή	aretē	gloss	goodness
+ἀρετή	aretē	gloss	excellence
 ἀριθμέω	arithmeō	gloss	number
 ἀριθμός	arithmos	gloss	number
 ἀριστάω	aristaō	gloss	dine
@@ -5181,7 +5181,7 @@ lemma	translit	render	gloss
 ὁδοιπορέω	hodoiporeō	gloss	be on their journey
 ὁδοιπορία	hodoiporia	gloss	journey
 ὁδός	hodos	gloss	way
-ὁλοκαύτωμα	holokautōma	gloss	burnt-offering
+ὁλοκαύτωμα	holokautōma	gloss	whole-burning
 ὁλοκληρία	holoklēria	gloss	perfect health
 ὁλοτελής	holotelēs	gloss	completely
 ὁλόκληρος	holoklēros	gloss	whole

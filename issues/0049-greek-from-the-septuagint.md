@@ -175,23 +175,42 @@ Left as they are because the Greek word says something else: καιρός "seaso
 Greek words themselves). καθαρίζω stays "cleanse" because καθαίρω holds "make-clean"
 (John 15:2).
 
-Waiting on the owner:
+Decided by the owner from that list (2026-12-29):
 
-- γένος "family" is false of "kinds of tongues" (1 Corinthians 12:10) and "this kind"
-  (Mark 9:29). "Kind" is true of every use but is already the adjective χρηστός;
-  "kin" fits the people and not the fish.
-- Names: Ἰησοῦς prints "Jesus" where it is Joshua (Acts 7:45, Hebrews 4:8), and
-  Ἰούδας prints "Judas" where it is Judah (Revelation 5:5). Each is one name in
-  Greek.
-- βιβλίον "scroll" against סֵפֶר "book" (90% / 97%); it is also the divorce document
-  of Matthew 19:7.
-- προσήλυτος "convert" against גֵּר "sojourner" (76% / 82%); "proselyte" is the Greek
-  word kept.
-- ψάλλω "sing" shares with ᾄδω in the same verse (Ephesians 5:19); זָמַר is
-  "sing-praises".
+- γένος **"genus"** (plural "genera"). "Family" was false of "kinds of tongues"
+  (1 Corinthians 12:10) and "this kind" (Mark 9:29). "Kind" is true of every use, but
+  the owner wants it clear of "kindness", and it is ambiguous in "his kind we are"
+  (Acts 17:28). "Type" is another Greek word's English form (τύπος). "Genus" is the
+  same word through Latin, means nothing else in English, and is true of people,
+  fish and tongues alike. It reads clinical; that is the cost.
+- χρηστός **"good"**, χρηστότης **"goodness"**, χρηστεύομαι **"be-good"**. "Kind" was
+  false of wine (Luke 5:39) and a yoke (Matthew 11:30). The word is "good to use", and
+  of a person good-natured; the Septuagint has it for טוֹב (Psalm 34:8, quoted in
+  1 Peter 2:3). The owner proposed "good-kindness"; not taken, because the "kind"
+  half is the part that is false of the wine. "Mild" was considered: distinct, but
+  narrower than the word (Romans 3:12). Shared with ἀγαθός under the rule in issue
+  0048. Cost: Galatians 5:22 has χρηστότης beside ἀγαθωσύνη and prints "goodness,
+  goodness". This also ends the sharing of "kindness" with ἔλεος. ἀρετή, which had
+  "goodness" as a seed, is "excellence".
+- ψάλλω **"psalm"**, the bare verb of ψαλμός. Ephesians 5:19 pairs nouns and verbs
+  by root (ψαλμοῖς ... ᾠδαῖς, ᾄδοντες καὶ ψάλλοντες) and now prints "psalms and hymns
+  and songs ... singing and psalming". The owner proposed "performing-songs"; not
+  taken, because "songs" is ᾠδή's word in the same verse and "performing" adds an
+  audience. "Sing-psalms" was also set aside: the word began as plucking a string,
+  and whether the New Testament means voice, instrument or both is disputed; the
+  bare verb does not decide.
+- προσήλυτος **"proselyte"**, the Greek word kept. "Convert" was a reading; "sojourner"
+  is what גֵּר means, not what this word says.
+- ὁλοκαύτωμα **"whole-burning"**, what the Greek says; עֹלָה "ascent" is another
+  picture.
+
+Still waiting:
+
+- βιβλίον "scroll" against סֵפֶר "book" (90% / 97%); the Greek stays, and the Hebrew
+  word, which is also a letter and a deed, is the one to revisit.
 - πλανάω "lead-astray": the passive prints "be-led-astray" of a sheep that strays
-  (Matthew 18:12); תָּעָה is "wander".
-- ὁλοκαύτωμα "burnt-offering" against עֹלָה "ascent"; the Greek says "wholly burnt".
+  (Matthew 18:12). The form is middle or passive alike.
+- Names: see issue 0050.
 
 ## Kept as the owner said
 
