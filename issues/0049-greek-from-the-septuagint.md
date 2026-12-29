@@ -103,6 +103,16 @@ decided each (2026-12-29). The reason is kept with each, for and against.
   16:2 ἕλκος κακὸν καὶ πονηρόν prints "sore bad and bad"; 1 Corinthians 5:8 κακίας καὶ
   πονηρίας prints "of-badness and of-badness". The Greek differs there; the full
   view shows the two lemmas.
+  Etymology, kept apart from the gloss: πονηρός is formed from πόνος "toil, pain"
+  (itself glossed "pain"), and its oldest sense is "toil-laden, in a sorry state".
+  The owner asked whether "toil" or "pain" should be the gloss, as an observation
+  where "bad" is a judgment. Not taken, because it is false of the uses: the slave
+  of Matthew 25:26 is πονηρός and lazy in one breath; the Septuagint uses the word
+  for figs that cannot be eaten (Jeremiah 24:2-8), bad water (2 Kings 2:19) and a
+  poor animal (Leviticus 27:10); and it stands as the opposite of "good" (Matthew
+  5:45, 12:35). The word is an evaluation, as רַע is; "bad" keeps it without the
+  weight of "evil". Where the root would read well ("the days are πονηραί",
+  Ephesians 5:16; the sore of Revelation 16:2) the reader has it from this note.
   Left open by the form and kept open: τοῦ πονηροῦ in Matthew 6:13 is masculine or
   neuter ("the bad one" or "what is bad"); it prints "from the bad".
 - θρόνος stays **"throne"**, not כִּסֵּא "chair". The Hebrew word is also an ordinary
