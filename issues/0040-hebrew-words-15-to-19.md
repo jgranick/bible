@@ -83,11 +83,18 @@ H4801 "distance", H8217 "low".
   is not agreed. "Soften" takes no side between those two but is still an image the
   gloss chose.
 
+## רָקִיעַ stays "expanse"
+
+Its verb is "spread-out", used of beating metal thin (Exodus 39:3) and of spreading the
+land (Isaiah 42:5). Whether the noun is a beaten sheet or a spread space is the old
+argument between "firmament" and "expanse". The owner keeps "expanse": "I suspect it's
+more the stretching (or the space created within a tent) than actually about a firm
+material." That is a reading; the heavens are stretched "like a tent" in Isaiah 40:22,
+with another verb. Against it: Job 37:18 has the skies spread-out "strong like a cast
+mirror", with this verb.
+
 ## Open
 
-- רָקִיעַ "expanse" (H7549): its verb is "spread-out", used of beating metal thin. Whether
-  the noun is a beaten sheet or a spread space is the old argument between "firmament"
-  and "expanse".
 - אוֹב "medium" (H0178): the thing consulted, not the person; "divine in-the-medium"
   (1 Samuel 28:8).
 - עָצָב "idol" (H6091), from "shape" or from "pain". קָלוֹן "shame" (H7036), from "be
