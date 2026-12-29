@@ -478,7 +478,7 @@ H0454	אֶלְיְהוֹעֵינַי	ʾelyəhôʿênay	gloss	Eliehoenai
 H0454a	אֶלְיוֹעֵינַי	ʾelyôʿênay	gloss	Elioenai
 H0455	אֶלְיַחְבָּא	ʾelyaḥbāʾ	gloss	Eliahba
 H0456	אֱלִיחֹרֶף	ʾĕlîḥōrep̄	gloss	Elihoreph
-H0457	אֱלִיל	ʾĕliyl	gloss	idol
+H0457	אֱלִיל	ʾĕliyl	gloss	nothing
 H0458	אֱלִימֶלֶךְ	ʾĕlîmeleḵ	gloss	Elimelech
 H0459	אִלֵּין	ʾillēyn	gloss	these
 H0460	אֶלְיָסָף	ʾelyāsāp̄	gloss	Eliasaph
@@ -7499,8 +7499,8 @@ H6920	קַדַּחַת	qqaddaḥaṯ	gloss	fever
 H6921	קָדִים	qāḏiym	gloss	east
 H6922	קַדִּישׁ	qaddiyš	gloss	holy
 H6923	קָדַם	qiddəmû	gloss	come-before
-H6924	קֶדֶם	qeḏem	gloss	east
-H6924a	קֵדֶם	qqeḏem	gloss	east
+H6924	קֶדֶם	qeḏem	gloss	before
+H6924a	קֵדֶם	qqeḏem	gloss	before
 H6925	קֳדָם	qŏḏām	gloss	before
 H6926	קִדְמָה	qiḏmaṯ	gloss	east
 H6927	קַדְמָה	qqaḏmaṯ	gloss	former-state
@@ -7889,7 +7889,7 @@ H7284	רְגַשׁ	hargišû	gloss	come-by-agreement
 H7285	רֶגֶשׁ	rāḡeš	gloss	throng
 H7285a	רִגְשָׁה	riḡšaṯ	gloss	scheming
 H7286	רָדַד	yyāreḏ	gloss	subdue
-H7287	רָדָה	rōḏiym	gloss	rule
+H7287	רָדָה	rōḏiym	gloss	hold-sway
 H7287a	רָדָה	rāḏāh	gloss	scrape-out
 H7288	רַדַּי	radday	gloss	Raddai
 H7289	רְדִיד	rəḏîḏiym	gloss	cloak
@@ -8250,10 +8250,10 @@ H7617	שָׁבָה	šāḇāh	gloss	take-captive
 H7618	שְׁבוֹ	šəḇô	gloss	agate
 H7619	שְׁבוּאֵל	šəḇûʾēl	gloss	Shebuel
 H7619a	שׁוּבָאֵל	šûḇāʾēl	gloss	Shubael
-H7620	שָׁבוּעַ	šāḇûᵃʿ	gloss	week
+H7620	שָׁבוּעַ	šāḇûᵃʿ	gloss	set-of-seven
 H7621	שְׁבוּעָה	šəḇûʿāh	gloss	oath
-H7622	שְׁבוּת	šəḇûṯ	gloss	fortune
-H7622a	שְׁבִית	**šəḇiyṯ	gloss	fortune
+H7622	שְׁבוּת	šəḇûṯ	gloss	(captivity/returning)
+H7622a	שְׁבִית	**šəḇiyṯ	gloss	(captivity/returning)
 H7623	שָׁבַח	hištabbēᵃḥ	gloss	glory
 H7623a	שָׁבַח	mašbiyḥa	gloss	still
 H7624	שְׁבַח	məšabbaḥ	gloss	praise
@@ -8516,7 +8516,7 @@ H7866	שִׁיאֹן	šîʾōn	gloss	Shion
 H7867	שִׂיב	śaḇətî	gloss	gray
 H7868	שָׂב	śāḇēy	gloss	elder
 H7869	שֵׂיב		gloss	age
-H7870	שִׁיבָה	šîḇaṯ	gloss	fortune
+H7870	שִׁיבָה	šîḇaṯ	gloss	returning
 H7871	שִׁיבָה		gloss	stayed
 H7872	שֵׂיבָה	śêḇāh	gloss	old-age
 H7873	שִׂיג	śiyḡ	gloss	wandered-away

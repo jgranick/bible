@@ -77,21 +77,50 @@ question for the Greek pass. Approved by the owner.
 - **"murmur" and "muse"** print Psalm 1:2 as "in-instruction-(his/its) (he/it)-murmur".
   "Meditate" suggests silent thought; the Hebrew verb is a low sound.
 
+## Six words settled with the owner
+
+| Strong | Hebrew | Was | Now |
+|---|---|---|---|
+| H7622, H7622a | שְׁבוּת, שְׁבִית | fortune | (captivity/returning) |
+| H7287 | רָדָה | rule | hold-sway |
+| H7620 | שָׁבוּעַ | week | set-of-seven |
+| H6924, H6924a | קֶדֶם, קֵדֶם | east | before |
+| H0457 | אֱלִיל | idol | nothing |
+
+- **שְׁבוּת.** Always in "return the שְׁבוּת of someone". The noun is from "take captive"
+  ("return the captivity": the Septuagint nearly always, and the spelling שְׁבִית is
+  plainly captivity in Numbers 21:29) or from "return" itself ("return the returning":
+  Job 42:10, of a man never captive). The form does not settle it, so both are printed.
+  "Fortune" was neither.
+  שִׁיבָה (H7870), once in the same phrase (Psalm 126:1), is spelled as a noun of
+  "return" and is glossed "returning"; many read it as a slip for שְׁבוּת.
+- **רָדָה.** Used of the human over the animals (Genesis 1:26), enemies, overseers of
+  labor, a king "from-sea until-sea". Not harsh in itself: Leviticus 25:43 adds
+  "in-harshness". מָשַׁל keeps "rule". Leans toward a neutral reading of Genesis 1:26;
+  the older lexicons give "tread down" on the strength of Joel 4:13, which may be
+  another root.
+- **שָׁבוּעַ.** A unit of seven, from "seven". Daniel 10:2 adds "days", so the bare
+  word does not say what is counted; English "week" can only be days and so decided
+  Daniel 9:24.
+- **קֶדֶם.** Literally the front. East is the front because one faces the sunrise
+  ("Aram from-before and-Philistines from-back", Isaiah 9:11); the past is what came
+  before. "Before" serves both and matches the verb "come-before". Cost: Genesis 2:8
+  no longer says "east" outright. מִזְרָח and קָדִים keep "east".
+- **אֱלִיל.** Objects of silver and gold in Isaiah 2:20, but not objects in Job 13:4,
+  Zechariah 11:17 or Jeremiah 14:14. What the uses share is being worth nothing. The
+  owner suggested "trinket", true of the first group only. The derivation (a small
+  "god", or from "not") is uncertain and is not in the gloss.
+- **יוֹבֵל** stays "yobel". "Ram-horn" is false in Joshua 6:5 ("horn-of the-yobel");
+  "ram" is the old reading but rests on a derivation the text does not state, and the
+  Septuagint read "release".
+- **שַׁחַת** stays "pit".
+
 ## Open
 
 Not changed. Each is a place where the present gloss is doubtful:
 
-- שְׁבוּת "fortune" (H7622): in "turn the שְׁבוּת" it is read either as "captivity" (from
-  "take captive") or as "turning" (from "return"). Contested.
 - שַׁחַת "pit" (H7845): read as "pit" (from "sink") or "corruption" (from "ruin"); the
   Septuagint has "corruption" in Psalm 16:10, quoted in Acts 2:27.
-- קֶדֶם "east" (H6924): also time long past ("God-of קֶדֶם", Deuteronomy 33:27). "Front"
-  covers both and is hard to read.
-- רָדָה "rule" (H7287), the verb of Genesis 1:26, shares "rule" with מָשַׁל.
-- שָׁבוּעַ "week" (H7620): a unit of seven; whether days or years is the question in
-  Daniel 9:24.
-- אֱלִיל "idol" (H0457): also "physicians-of אֱלִיל" (Job 13:4), where it is
-  worthlessness.
 - פִּקּוּדִים "precept" (H6490): from "visit"; no gloss yet shows it.
 - נִדָּה "impurity" (H5079), נֵזֶר "separation" (H5145, also a crown), סוֹד "council"
   (H5475, also a confidence), כָּחַשׁ "cringe" (H3584, mostly deny or deceive),
