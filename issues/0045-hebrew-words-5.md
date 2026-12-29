@@ -23,11 +23,19 @@ root. Shared English words are left for the correction pass.
 | מַרְבִּית H4768 | profit | increase | of "multiply", as תַּרְבִּית |
 | others | | | town, pinch, twine, dripping, luxury, interpretation, suckle, missile, station, bend, growl, weariness, beam, pounded, place-of-feet, sickness, nest, proportion, unjust-one, leap, set-border, purse, muddy, vine-branch, beat-out, drag, tongs, unripe-grape, scorching, fig-cake, fawn, raised-place |
 
+## Settled with the owner
+
+- פַּס "palm" (was "many-color"). The flat of the hand or foot, as its Aramaic twin.
+  "Many colours" is the Septuagint's guess; a tunic reaching palms and soles is the
+  other old one. "Tunic-of palms" leaves it to the reader.
+- עָקַב "grab-heel" (was "deceive"). The verb of "heel" and the play on Jacob's name
+  (Genesis 27:36, Hosea 12:4, Jeremiah 9:3). It reads badly in Job 37:4, where the sense
+  is to hold back.
+- חָרוּץ "sharp" (was "diligent"). Of "cut"; always set against "slackness".
+- חֶלֶד "lifetime" (was "world"). Leans toward time (Psalm 39:6) over place (Psalm 49:2).
+- פָּטַר "let-out" (was "elude"). Lets out water, frees from duty, opens flowers; its
+  noun is "opener".
+
 ## Open
 
-- פַּס "many-color" (H6446): Joseph's tunic. The word is the flat of the hand or foot;
-  "many-color" is the Septuagint's.
-- עָקַב "deceive" (H6117): the verb of "heel" and of Jacob's name.
-- חָרוּץ "diligent" (H2742e): of "cut"; sharp or decisive.
-- חֶלֶד "world" (H2465): a lifetime in Psalm 39:6.
-- פָּטַר "elude" (H6362), of "opener".
+None from this tier.
