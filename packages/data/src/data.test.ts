@@ -11,6 +11,8 @@ import {
   loadBooks,
   loadChapter,
   loadConcordance,
+  loadDictionary,
+  loadDictionarySources,
   loadLexicon,
   parseReference,
   parseVerseId,
@@ -73,6 +75,12 @@ describe('the export', () => {
     const verses = await loadConcordance(library, 'grc', 'λόγος');
     expect(verses).toContain('jhn.1.1');
     expect(concordanceShard('λόγος')).toBeLessThan(64);
+    const said = await loadDictionary(library, 'grc', 'λόγος');
+    const sources = await loadDictionarySources(library);
+    expect(said.map((e) => e.source)).toEqual(['strong', 'dodson', 'abbott-smith']);
+    expect(said.every((e) => sources[e.source]?.credit)).toBe(true);
+    // Our text does not split "son" where Brown, Driver and Briggs do: both parts are shown.
+    expect((await loadDictionary(library, 'hbo', 'H1121')).filter((e) => e.source === 'bdb').map((e) => e.id)).toEqual(['H1121a', 'H1121b']);
     expect(foldSearchText('בָּרָא')).toBe('ברא');
   });
 });

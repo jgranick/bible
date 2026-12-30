@@ -18,6 +18,7 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
 | Translations | `translations/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
 | Verse numbering | `versification/eng.tsv` | one English verse paired with one original verse | you |
+| Dictionaries | `dictionaries/<name>.<lang>.tsv` | one entry of a public dictionary, by Strong's number | `tools/dictionaries.py` only |
 | Literal | `build/<view>/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
 
 Two words are used strictly. A **rendering** is mechanical: what the build compiles from
@@ -373,6 +374,23 @@ Known limits:
 and against it, and what remains open. A commit that changes the lexicon for an issue
 names it, so blame on a gloss leads to the reasoning.
 
+### Dictionaries
+
+`dictionaries/` holds public dictionaries as their authors wrote them, one entry per line:
+
+| File | Columns |
+|---|---|
+| `strong.grc.tsv`, `strong.hbo.tsv` | `strong`, `lemma`, `translit`, `derivation`, `definition`, `kjv` (the King James renderings Strong lists) |
+| `bdb.index.hbo.tsv` | `strong` (with the letter where Brown-Driver-Briggs splits a number), `bdb` (its entry), `lemma`, `class`, `short` |
+| `bdb.hbo.tsv` | `bdb`, `entry` |
+| `dodson.grc.tsv` | `strong`, `brief`, `longer` |
+| `abbott-smith.grc.tsv` | `strong`, `lemma`, `gloss`, `entry` |
+
+Entry text marks `**bold**` and `*italic*` and writes a line break as a backslash and
+"n". A dictionary is evidence to weigh, cited by name in an issue file like any other
+source. It is not a layer of the rendering: the build never reads it, and the reader
+shows it apart from the gloss. Sources and licenses are in [sources.md](sources.md).
+
 ## Tools
 
 ```
@@ -385,6 +403,7 @@ tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
                                 # confirm every translation verse maps onto the original
+tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 ```
 
@@ -430,6 +449,15 @@ What the reader does:
 - **A word's detail**: as written, its lemma and Strong's number, the uniform gloss, its
   grammatical form in words, the glosses that depend on a form
   (`lexicon/*.byform.tsv`, `grc.byvoice.tsv`), and the issue files that name it.
+- **Dictionaries**, under a word's detail: what Strong, Brown-Driver-Briggs (Hebrew),
+  Dodson and Abbott-Smith (Greek) say of it, each under its own name with its credit.
+  They are their authors' accounts and no gloss here is taken from them. They are looked
+  up by Strong's number: where a dictionary splits a number our text does not ("son",
+  H1121a and H1121b), every part is shown, and the Brown-Driver-Briggs transcription is
+  unfinished at its source, so some entries are brief.
+- **Supplied pronouns set apart.** Where the form leaves the reader a choice,
+  "(he/she/it)-lifts", the choice is drawn dimmed and slanted without its brackets. The
+  data and copied text keep the brackets.
 - **Every place a word stands** (the concordance), by book, each verse shown in the
   current view with the word marked.
 - **A verse's detail** (select its number): all three views, the original, and each
@@ -456,6 +484,8 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and the translation's verses that cover it. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
+| `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |
+| `dictionaries.json` | The name and credit of each dictionary. |
 | `morph.json` | Each grammar code in words, from `forms/`. |
 | `issues.json`, `issues/*.md` | The issue files. |
 | `sources.md` | A copy of [sources.md](sources.md), shown as the app's "Sources and licenses" page. |

@@ -18,6 +18,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ. |
+| `dictionaries/` | Written by `tools/dictionaries.py` only, from public dictionaries. Other people's accounts of a word, shown under their names. Never hand-edit, and never take a gloss from them. |
 | `translations/bsb/` | The Berean Standard Bible as published. Never edit. |
 | `translations/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
@@ -89,6 +90,7 @@ tools/build.py show gen.1.3     # every layer for one verse (original numbering)
 tools/reading.py                # write build/reading: the plain view in English order
 tools/check.py                  # round-trip against raw/ and verse-map coverage
 tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
+tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 npm run data && npm run dev     # compile everything and open the reader
 npm test && npm run typecheck   # after any change under packages/ or apps/

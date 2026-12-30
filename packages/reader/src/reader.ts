@@ -5,6 +5,8 @@ import {
   loadBooks,
   loadChapter,
   loadConcordance,
+  loadDictionary,
+  loadDictionarySources,
   loadIssueText,
   loadIssues,
   loadLexicon,
@@ -420,7 +422,7 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
     const span = h(
       'span',
       { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
-      original && lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text,
+      ...(original ? [lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
     );
     nodes.push(span, after);
   }
@@ -609,8 +611,53 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
     if (entry?.issues.length) {
       detail.append(h('h3', null, 'Notes on this word'), issueList(app, entry.issues));
     }
+    detail.append(dictionarySection(app, lang, key));
   });
   return box;
+}
+
+/**
+ * What the public dictionaries say of the word, each under its own name and closed until
+ * asked for, except the first. They are other people's accounts: nothing above comes from them.
+ */
+function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
+  const box = h('div', { class: 'dictionaries' });
+  void Promise.all([loadDictionary(app.library, lang, key), loadDictionarySources(app.library)])
+    .then(([entries, sources]) => {
+      if (!entries.length) return;
+      box.append(h('h3', null, 'Dictionaries'), h('p', { class: 'dim small' }, 'What others have written of this word. The gloss above is not taken from them.'));
+      entries.forEach((entry, index) => {
+        const source = sources[entry.source];
+        const body = h('div', { class: 'dict-body' });
+        for (const [label, text] of entry.parts) {
+          if (label) body.append(h('h4', null, label));
+          for (const line of text.split('\n')) body.append(h('p', null, ...markedNodes(line)));
+        }
+        if (source) body.append(h('p', { class: 'dim small' }, source.credit));
+        const lemma = entry.lemma ? [' ', h('span', { lang: lang === 'grc' ? 'grc' : 'he' }, h('bdi', null, entry.lemma))] : [];
+        box.append(h('details', { open: index === 0 ? '' : null }, h('summary', null, h('strong', null, source?.name ?? entry.source), h('span', { class: 'dim' }, ' · ' + entry.id, ...lemma)), body));
+      });
+    })
+    .catch(() => undefined);
+  return box;
+}
+
+/** Dictionary text as nodes: **bold** and *italic* are the only marks it carries. */
+function markedNodes(text: string): (Node | string)[] {
+  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).map((piece) => {
+    if (piece.length > 4 && piece.startsWith('**') && piece.endsWith('**')) return h('strong', null, piece.slice(2, -2));
+    if (piece.length > 2 && piece.startsWith('*') && piece.endsWith('*')) return h('em', null, piece.slice(1, -1));
+    return piece;
+  });
+}
+
+/**
+ * A gloss as nodes. Where the form leaves the reader a choice of pronoun, "(he/she/it)-",
+ * the choice is set dimmed and slanted without its brackets, so it reads as supplied and
+ * the word itself stands out. The data keeps the brackets; only the drawing changes.
+ */
+function glossNodes(gloss: string): (Node | string)[] {
+  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/).map((piece, index) => (index % 2 ? h('i', { class: 'supplied' }, piece.replace(/[()]/g, '')) : piece));
 }
 
 function issueList(app: App, files: readonly string[]): HTMLElement {
@@ -672,7 +719,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
     if (!top.childNodes.length && lang === 'hbo') top.dir = 'rtl';
     top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), (after ?? ' ').trim());
     if (bottom.childElementCount) bottom.append('-');
-    bottom.append(h('span', { class: cls + (gloss === undefined ? ' unsaid' : ''), dataset: data }, gloss ?? full.replace(/^\*/, '')));
+    bottom.append(h('span', { class: cls + (gloss === undefined ? ' unsaid' : ''), dataset: data }, ...glossNodes(gloss ?? full.replace(/^\*/, ''))));
     // Anything but an empty "after" ends the word: a space, punctuation, or the maqqef.
     if (after !== '') top = bottom = null;
   });
@@ -730,6 +777,7 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
     article.append(h('h3', null, 'Glosses that depend on the form'), h('ul', { class: 'forms' }, ...entry.forms.map(([form, gloss, note]) => h('li', null, h('span', { class: 'code' }, form), ' → ', h('strong', null, gloss), note ? h('span', { class: 'dim' }, ' — ' + note) : null))));
   }
   if (entry?.issues.length) article.append(h('h3', null, 'Notes on this word'), issueList(app, entry.issues));
+  article.append(dictionarySection(app, lang, key));
 
   // Verses by book, so a reader can see where the word gathers and jump there.
   const byBook = new Map<string, string[]>();

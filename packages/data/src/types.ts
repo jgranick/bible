@@ -54,6 +54,22 @@ export interface LexiconEntry {
   readonly issues: readonly string[];
 }
 
+/** What one public dictionary says of a word. It is its author's account, not this repository's gloss. */
+export interface DictionaryEntry {
+  /** The dictionary, a key of the dictionary sources. */
+  readonly source: string;
+  /** The Strong's number the entry is filed under, which may be a part ("H1121a") of the word's. */
+  readonly id: string;
+  readonly lemma: string;
+  /** Labelled passages; the first has no label. Text marks **bold** and *italic* and breaks lines. */
+  readonly parts: readonly (readonly [label: string, text: string])[];
+}
+
+export interface DictionarySource {
+  readonly name: string;
+  readonly credit: string;
+}
+
 export interface IssueRef {
   readonly file: string;
   readonly title: string;

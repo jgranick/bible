@@ -13,6 +13,9 @@ views, and is never stored:
     lexicon.<lang>.json        one entry per word: lemma, transliteration, gloss, count,
                                the glosses that depend on a form, the issues that name it
     conc/<lang>/<nn>.json      every verse a word stands in, in 64 files by word key
+    dict/<lang>/<nn>.json      what the public dictionaries say of a word, each entry
+                               under its dictionary's name, in 64 files by word key
+    dictionaries.json          the name and credit of each dictionary
     morph.json                 what each grammar code means, from forms/
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
@@ -42,6 +45,75 @@ SHARDS = 64
 def shard(key):
     """The concordance file a word key is in. The app computes the same number."""
     return sum(ord(c) for c in key) % SHARDS
+
+
+# The dictionaries, in the order the app shows them. They are other people's accounts of a
+# word, printed under their names; no gloss here is taken from them.
+DICTIONARIES = {
+    "strong": {"name": "Strong",
+               "credit": "James Strong, Dictionaries of the Hebrew and Greek words, 1890. Public domain."},
+    "bdb": {"name": "Brown, Driver, Briggs",
+            "credit": "Brown, Driver and Briggs, Hebrew and English Lexicon, 1906 (public domain), "
+                      "as transcribed so far by the Open Scriptures Hebrew Bible Project, CC BY 4.0."},
+    "dodson": {"name": "Dodson",
+               "credit": "John Jeffrey Dodson, Greek-English Lexicon, 2010. Public domain."},
+    "abbott-smith": {"name": "Abbott-Smith",
+                     "credit": "G. Abbott-Smith, Manual Greek Lexicon of the New Testament, 1922 "
+                               "(public domain), as edited in the Translators Brief lexicon of "
+                               "Extended Strongs for Greek, STEPBible.org and Tyndale House, CC BY 4.0."},
+}
+
+
+def dictionary_entries(lang):
+    """Strong's number -> the entries for it, each {source, id, lemma, parts: [[label, text]]}."""
+    folder = build.ROOT / "dictionaries"
+    found = collections.defaultdict(list)
+
+    def rows(name):
+        path = folder / name
+        if not path.exists():
+            return
+        for r in build.read_tsv(path):
+            # A stored line break is a backslash and an "n".
+            yield {k: v.replace("\\n", "\n") for k, v in r.items()}
+
+    for r in rows(f"strong.{lang}.tsv"):
+        parts = [["", r["definition"]], ["Derivation", r["derivation"]], ["King James renderings", r["kjv"]]]
+        found[r["strong"]].append({"source": "strong", "id": r["strong"], "lemma": r["lemma"],
+                                   "parts": [p for p in parts if p[1]]})
+    if lang == "hbo":
+        text = {r["bdb"]: r["entry"] for r in rows("bdb.hbo.tsv")}
+        for r in rows("bdb.index.hbo.tsv"):
+            if r["bdb"] in text:
+                found[r["strong"]].append({"source": "bdb", "id": r["strong"], "lemma": r["lemma"],
+                                           "parts": [["", text[r["bdb"]]]]})
+    else:
+        for r in rows("dodson.grc.tsv"):
+            found[r["strong"]].append({"source": "dodson", "id": r["strong"], "lemma": "",
+                                       "parts": [["", r["longer"] or r["brief"]]]})
+        for r in rows("abbott-smith.grc.tsv"):
+            found[r["strong"]].append({"source": "abbott-smith", "id": r["strong"], "lemma": r["lemma"],
+                                       "parts": [["", r["entry"]]]})
+    return found
+
+
+def dictionary_for(found, strong):
+    """The entries for one of our words. A number the dictionaries split into "a", "b", ...
+    where our text does not gets every part, and one our text splits where a dictionary does
+    not gets the whole: which is meant is left for the reader to see."""
+    order = list(DICTIONARIES)
+    base = re.sub(r"[a-z]$", "", strong)
+    out = []
+    for source in order:
+        for number in (strong, base):
+            hits = [e for e in found.get(number, []) if e["source"] == source]
+            if hits:
+                break
+        else:
+            hits = [e for letter in "abcdefghij" for e in found.get(strong + letter, [])
+                    if e["source"] == source] if strong == base else []
+        out.extend(hits)
+    return out
 
 
 def plain_items(lang, tokens, pairs):
@@ -278,12 +350,17 @@ def main():
                                     if k not in ("gloss", "note") and c and c != cells[0])
                     byform[cells[0]].append([form, gloss, r.get("note", "") or ""])
         entries = []
+        dictionaries, dict_shards = dictionary_entries(lang), collections.defaultdict(dict)
         for key, n in counts[lang].items():
             row = lexicon.get(key, {})
             strong = strongs[lang][key].most_common(1)[0][0]
             lemma = row.get("lemma", key)
             files = sorted(set(named.get(unicodedata.normalize("NFC", lemma), [])
                                + named.get(strong, []) + named.get(key, [])))
+            if re.fullmatch(r"[GH]\d{4}[a-z]?", strong):
+                said = dictionary_for(dictionaries, strong)
+                if said:
+                    dict_shards[shard(key)][key] = said
             entries.append({"key": key, "lemma": lemma, "translit": row.get("translit", ""),
                             "gloss": row.get("gloss", ""), "render": row.get("render", ""),
                             "strong": strong, "count": n,
@@ -291,6 +368,11 @@ def main():
         entries.sort(key=lambda e: (-e["count"], e["key"]))
         (OUT / f"lexicon.{lang}.json").write_text(
             json.dumps(entries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        (OUT / "dict" / lang).mkdir(parents=True)
+        for n in range(SHARDS):
+            (OUT / "dict" / lang / f"{n:02d}.json").write_text(
+                json.dumps(dict_shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8")
         shards = collections.defaultdict(dict)
         for key, verses in concordance[lang].items():
             shards[shard(key)][key] = verses
@@ -300,6 +382,8 @@ def main():
                 json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
                 encoding="utf-8")
 
+    (OUT / "dictionaries.json").write_text(
+        json.dumps(DICTIONARIES, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "morph.json").write_text(
         json.dumps(morphs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     books = [{"code": code.lower(), "dir": book_dir(code), "name": name, "lang": lang_of(code),

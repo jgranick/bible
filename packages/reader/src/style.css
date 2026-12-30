@@ -662,6 +662,39 @@
   font: 14px/1.5 var(--sans);
 }
 
+.supplied {
+  opacity: 0.55;
+}
+
+.dictionaries details {
+  border-top: 1px solid var(--rule);
+  padding: 8px 0;
+}
+
+.dictionaries summary {
+  cursor: pointer;
+  font: 14px var(--sans);
+}
+
+.dict-body {
+  font: 14px/1.55 var(--sans);
+  padding-top: 4px;
+}
+
+.dict-body p {
+  margin: 4px 0;
+}
+
+.dict-body h4 {
+  font: 600 12px var(--sans);
+  color: var(--dim);
+  margin: 10px 0 0;
+}
+
+.small {
+  font-size: 12.5px;
+}
+
 .kept {
   list-style: none;
   padding: 0;

@@ -8,11 +8,23 @@ repository layout. Fetched 2026-12-27.
 | `grc/macula-greek-SBLGNT.tsv` | SBL Greek New Testament with lemmas, morphology, glosses | CC BY 4.0 | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) `8423afe`, file `SBLGNT/tsv/macula-greek-SBLGNT.tsv`, sha256 `7f71504f…` |
 | `hbo/macula-hebrew.tsv` | Westminster Leningrad Codex, split into morphemes, with lemmas, morphology, glosses and the Septuagint equivalent of each word | CC BY 4.0 | [Clear-Bible/macula-hebrew](https://github.com/Clear-Bible/macula-hebrew) `47db250`, file `WLC/tsv/macula-hebrew.tsv` (Git LFS), sha256 `965cb059…` |
 | `bsb/bsb.txt` | Berean Standard Bible | Public domain | <https://bereanbible.com/bsb.txt>, sha256 `2ac3af1d…` |
+| `strongs/strongsgreek.xml` | Strong's Dictionary of the Greek words (1890), XML by Ulrik Petersen | Public domain | [openscriptures/strongs](https://github.com/openscriptures/strongs) `0acd2f2`, file `greek/StrongsGreekDictionaryXML_1.4/strongsgreek.xml`, sha256 `df928f01…` (fetched 2026-12-30) |
+| `hebrewlexicon/HebrewStrong.xml` | Strong's Dictionary of the Hebrew words (1890), corrected | Text public domain; files CC BY 4.0 | [openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon) `21c9add`, sha256 `a628f4f8…` (fetched 2026-12-30) |
+| `hebrewlexicon/BrownDriverBriggs.xml`, `LexicalIndex.xml` | Brown, Driver and Briggs, Hebrew and English Lexicon (1906), as transcribed so far, and the index from Strong's numbers to its entries | Text public domain; files CC BY 4.0 | same repository and pin, sha256 `2b52658a…`, `8f7a605c…` |
+| `dodson/dodson.csv` | John Jeffrey Dodson, Greek-English Lexicon (2010) | Public domain (CC0) | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) `74f7035`, sha256 `46951bf8…` (fetched 2026-12-30) |
+| `step/TBESG.txt` | Translators Brief lexicon of Extended Strongs for Greek: Abbott-Smith's Manual Greek Lexicon (1922, public domain) edited to Strong's numbers, a few entries supplied from Middle Liddell or by STEPBible | CC BY 4.0 | [STEPBible/STEPBible-Data](https://github.com/STEPBible/STEPBible-Data) `5de0a47`, file `Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt`, sha256 `734a5b64…` (fetched 2026-12-30) |
+
+`tools/dictionaries.py` converts the dictionary files into `dictionaries/`. They are shown
+in the reader under their authors' names and decide nothing here: no gloss is taken from them.
 
 ## Required attribution
 
 - MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/
 - MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/
+- Open Scriptures Hebrew Bible Project, Hebrew Lexicon, https://github.com/openscriptures/HebrewLexicon (CC BY 4.0)
+- Tyndale House, Cambridge and STEPBible.org, data from https://STEPBible.github.io/STEPBible-Data (CC BY 4.0).
+  Changes made here: one line kept per Strong's number (the first), its markup reduced to
+  bold, italic and line breaks, scripture reference links flattened to text.
 
 Macula in turn builds on the SBLGNT (Logos Bible Software / SBL), the Westminster
 Leningrad Codex, the Open Scriptures Hebrew Bible (CC BY 4.0), the Groves Center
@@ -24,6 +36,16 @@ Cherith Analytics glosses (CC BY 4.0).
 Macula's semantic-domain columns (`domain`, `ln`, `sdbh`, `lexdomain`, …) come from
 United Bible Societies data marked "used with permission", not openly licensed. The
 importer leaves them out.
+Three dictionary files that looked usable are not:
+
+- STEPBible's brief Hebrew lexicon (TBESH) is "based on Abridged BDB by Online Bible", and
+  its own header says "Permission should be gained from Online Bible before these
+  definitions are applied in any project".
+- The same outline is the `<list>` of each entry in `openscriptures/strongs`
+  `hebrew/StrongHebrewG.xml`, so that file is not used either; Strong's Hebrew comes from
+  `openscriptures/HebrewLexicon` instead.
+- The JSON files in `openscriptures/strongs` are marked CC BY-SA (share-alike). The XML
+  they were made from is public domain, and that is what is imported.
 
 ## Verse numbering
 
