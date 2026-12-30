@@ -255,7 +255,7 @@ translation line with its English id when that differs.
 ### The reading view
 
 `tools/reading.py` writes `build/reading/`, a fourth view made from the plain view's
-own words (Greek only so far). It puts words in English order by rule and drops
+own words. It puts words in English order by rule and drops
 markers English does not use. It may move a word or drop one; it never puts one word
 for another, so a word that is the same in two verses of the plain view is the same
 in the reading view.
@@ -266,7 +266,7 @@ reading  I am the genuine vine, and my father is the farmer;
 ```
 
 Each rule fires only on a pattern the forms settle, and leaves the plain order alone
-everywhere else:
+everywhere else. Greek:
 
 | Rule | Plain | Reading |
 |---|---|---|
@@ -277,9 +277,26 @@ everywhere else:
 | A stated subject after its verb | says him Yeshua | Yeshua says him |
 | "Be" after its predicate | my father the farmer is | my father is the farmer |
 
+Hebrew joins small words onto the next one, and the plain view shows each join with a
+hyphen. The reading view prints each part as a word of its own ("and-in-heart-your"
+becomes "and in your heart"; the ending "-ward" stays joined), then applies:
+
+```
+plain    and-form YHWH God the-human dust from-the-ground and-blow in-nostrils-(his/its) breathing-of life and-be the-human to-soul living
+reading  and YHWH God form the human dust from the ground and blow in (his/its) nostrils breathing-of life and the human be to living soul
+```
+
+| Rule | Plain | Reading |
+|---|---|---|
+| A pronoun attached to a noun | heart-your | your heart |
+| An adjective after its noun, agreeing in gender, number and definiteness | the-luminary the-great | the great luminary |
+| "This" with the article after its noun | the-day the-this | this day |
+| The subject after a narrative verb (wayyiqtol) | and-say God | and God say |
+| Aramaic "the", attached after its noun | king-the | the king |
+
 Known limits:
 
-- The rules look at neighbouring words between two punctuation marks; they are not a
+- The rules look at neighbouring words (in Greek, between two punctuation marks); they are not a
   parse. Where a pattern is not met exactly, the plain order stays, so a verse can be
   half tidied.
 - A name is a capitalized noun that is never plural in the text. A title that fits
@@ -288,7 +305,25 @@ Known limits:
 - A subject moves only in a clause with one finite verb whose every nominative word
   is in the one phrase, and never around "be" or "become", where a nominative may be
   the predicate ("God was the account" stays as it stands).
-- Hebrew and Aramaic have no reading view yet.
+- Hebrew: a subject moves only after the narrative verb form, in the third person,
+  where a definite phrase with no preposition or object marker follows and agrees
+  with the verb. In narrative a definite object has the object marker, so the phrase
+  is the subject; a definite object written without the marker would be moved by
+  mistake. Poetry, and the other verb forms, keep the plain order.
+- Hebrew: a name has no gender or kind in the data, and a place after a verb is where
+  one goes ("and descend Joppa"). A name moves as a subject only where the text shows
+  a person: it never takes "-ward", and it stands before "son-of" somewhere or
+  follows a narrative verb at least twice. Rare names stay where they are.
+- Hebrew: a subject stays where "and" with another noun follows it, or a noun with an
+  attached pronoun ("Sarai his wife" or "Jonah his wages"): the forms do not say
+  where the subject ends.
+- Hebrew: an adjective stays after its noun where it could describe the word before
+  ("breath-of God bad"), where "from" follows it (a comparison), and where noun and
+  adjective differ in definiteness (a statement: "the light good"). A pronoun on a
+  participle or infinitive stays, since it may be subject or object.
+- Hebrew: a noun and adjective with no article, side by side and agreeing, are read
+  as one phrase ("soul living" as "living soul"). They could rarely be a statement.
+- Hebrew has no verb "be" in such statements and the reading view adds none.
 
 ### Issues
 
@@ -302,7 +337,7 @@ names it, so blame on a gloss leads to the reasoning.
 tools/import.py GEN.1 JHN.1     # import chapters (or a book: ROM; or --all)
 tools/build.py                  # write build/full, build/forms, build/plain
 tools/build.py show jhn.1.1     # every layer for one verse
-tools/reading.py                # write build/reading (Greek): the plain view in English order
+tools/reading.py                # write build/reading: the plain view in English order
 tools/reading.py show jhn.15.1  # the plain and the reading line for one verse
 tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent

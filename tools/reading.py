@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The reading view: the plain view with its words put in English order, by rule.
 
-    tools/reading.py                 # write build/reading/... for every Greek chapter
+    tools/reading.py                 # write build/reading/... for every chapter
     tools/reading.py show jhn.15.1   # the plain and the reading line for one verse
 
 It is made from the plain view's own words and is never stored. A rule here may move a
@@ -19,9 +19,18 @@ everywhere else:
     subject after its verb  "says him Yeshua"         -> "Yeshua says him"
     "be" after its predicate "my father the farmer is" -> "my father is the farmer"
 
-The rules look at neighbouring words between two punctuation marks. They are not a
-parse. Greek only: the Hebrew plain view joins its words differently and has no
-reading view yet.
+Hebrew joins small words onto the next one, and the plain view shows each join with a
+hyphen ("and-in-heart-your"). The reading view prints every part as a word of its own
+and then applies the Hebrew rules:
+
+    attached pronoun        "heart your"              -> "your heart"
+    adjective after noun    "the luminary the great"  -> "the great luminary"
+    "this" after noun       "the day the this"        -> "this day"
+    subject after its verb  "and say God"             -> "and God say"
+    Aramaic attached "the"  "king the"                -> "the king"
+
+The rules look at neighbouring words (in Greek, between two punctuation marks). They
+are not a parse.
 """
 import collections
 import sys
@@ -234,6 +243,228 @@ def copulas(seg):
         return
 
 
+# ---------------------------------------------------------------- Hebrew and Aramaic
+
+HEBREW = "hbo"
+FROM = {"H4480", "H4480a", "H4480b"}        # "from" after an adjective compares: "good from gold"
+
+
+class HWord:
+    def __init__(self, token, gloss):
+        self.token, self.gloss = token, gloss
+        self.m = token["morph"][1:]
+        self.hebrew = token["morph"][:1] == "H"
+        self.word = token["id"].rsplit(".", 1)[0]
+        self.strong = token["strong"]
+        self.hidden = gloss.startswith(build.HIDDEN)
+
+    def nominal(self):
+        return self.m[:1] in ("N", "A") and len(self.m) >= 5
+
+    def agrees(self, other):
+        """Same gender and number (dual counts as plural; "both" matches either)."""
+        g, o = self.gender(), other.gender()
+        plural = lambda x: x.number() in ("p", "d")
+        return (g == o or g in "bc" or o in "bc") and plural(self) == plural(other)
+
+    def gender(self):                   # a pronoun's code has one more letter before it
+        return self.m[3:4] if self.m[:1] == "P" else self.m[2:3]
+
+    def number(self):
+        return self.m[4:5] if self.m[:1] == "P" else self.m[3:4]
+
+
+def load_persons():
+    """Names that may be moved as the subject of a narrative verb. A name has no gender
+    or kind in the data, and a place after a verb of motion is where one goes ("and
+    descend Joppa"). So a name counts only where the text itself shows a person: it
+    never takes the ending "-ward", and it either stands before "son-of"/"daughter-of"
+    somewhere or follows a narrative verb in the third person singular at least twice."""
+    ward, after, child = set(), collections.Counter(), set()
+    for lang, path in build.chapter_files():
+        if lang != HEBREW:
+            continue
+        prev = None
+        tokens = list(build.read_tsv(path))
+        for i, t in enumerate(tokens):
+            m = t["morph"][1:]
+            nxt = tokens[i + 1] if i + 1 < len(tokens) else None
+            if m[:2] == "Np":
+                if nxt and nxt["morph"][1:3] == "Sd":
+                    ward.add(t["strong"])
+                if nxt and nxt["morph"][1:3] == "Nc" and nxt["morph"][4:6] == "sc" \
+                        and nxt["strong"][:5] in ("H1121", "H1323"):
+                    child.add(t["strong"])
+                if prev and prev[:1] == "V" and prev[2:3] == "w" and prev[3:4] == "3" \
+                        and prev[5:6] == "s":
+                    after[t["strong"]] += 1
+            prev = m
+    return {s for s in set(after) | child if s not in ward and (s in child or after[s] >= 2)}
+
+
+def noun_phrase(seg, i, forms, persons):
+    """A definite noun phrase starting at i, in the Hebrew order: (end, head) or None.
+    A name; an article and its noun; a noun in the construct state before either;
+    each with the adjectives and "this" that follow it with the article. Not a noun
+    with an attached pronoun: as an object it often has no object marker ("and give
+    her wages")."""
+    if i >= len(seg):
+        return None
+    w = seg[i]
+    if w.m[:2] == "Np":
+        return (i + 1, w) if w.strong in persons else None
+    if w.m[:2] == "Td" and i + 1 < len(seg) and seg[i + 1].m[:2] == "Nc" \
+            and seg[i + 1].m[4:5] == "a":
+        head, e = seg[i + 1], i + 2
+    elif w.m[:2] == "Nc" and w.m[4:5] == "c" and not (
+            i + 1 < len(seg) and seg[i + 1].word == w.word):
+        rest = noun_phrase(seg, i + 1, forms, persons | {seg[i + 1].strong}
+                           if i + 1 < len(seg) else persons)
+        return (rest[0], w) if rest else None
+    elif w.m[:2] == "Nc" and ("definite-alone", w.strong) in forms:
+        return i + 1, w
+    else:
+        return None
+    while e + 1 < len(seg) and seg[e].m[:2] == "Td" and seg[e + 1].hebrew \
+            and (seg[e + 1].m[:1] == "A" or seg[e + 1].m[:2] == "Pd") \
+            and seg[e + 1].agrees(head):
+        e += 2
+    return e, head
+
+
+def hebrew_subjects(seg, tokens, index, forms, persons):
+    """The subject of a narrative verb stands after it: "and say God" -> "and God say".
+    Only for the verb form that continues a story, in the third person, where the next
+    words are a definite noun phrase with no preposition or object marker, agreeing
+    with the verb in gender and number. In narrative a definite object has the object
+    marker, so such a phrase is the subject. Left alone where "and" and another noun
+    follow, or a noun with an attached pronoun ("Sarai his wife" or "Jonah his
+    wages"), since the forms do not say where the subject ends."""
+    v = 0
+    while v < len(seg):
+        verb = seg[v]
+        v += 1
+        m = verb.m
+        if not (verb.hebrew and m[:1] == "V" and m[2:3] == "w" and m[3:4] == "3"
+                and build.hebrew_stated(tokens, index[id(verb.token)])):
+            continue
+        j = v
+        while j < len(seg) and seg[j].word == verb.word:      # a pronoun on the verb
+            j += 1
+        found = noun_phrase(seg, j, forms, persons)
+        if not found:
+            continue
+        e, head = found
+        if head.m[:2] == "Nc":
+            singular = (head.m[3:4] == "s" or ("plural-as-singular", head.strong) in forms)
+            if (m[5:6] == "s") != singular or not (
+                    m[4:5] == head.m[2:3] or head.m[2:3] in "bc" or m[4:5] == "c"):
+                continue
+        elif m[5:6] != "s":
+            continue
+        while True:                                            # "YHWH God", "David the king"
+            more = noun_phrase(seg, e, forms, persons)
+            if not more:
+                break
+            e = more[0]
+        if e < len(seg) and seg[e].m[:1] == "C" and e + 1 < len(seg) \
+                and seg[e + 1].m[:1] in ("N", "T", "P"):
+            continue
+        if e + 1 < len(seg) and seg[e].m[:1] == "N" and seg[e + 1].m[:2] == "Sp" \
+                and seg[e + 1].word == seg[e].word:
+            continue
+        phrase = seg[j:e]
+        del seg[j:e]
+        at = v - 1
+        seg[at:at] = phrase
+        v = at + len(phrase) + 1
+
+
+def hebrew_phrases(seg):
+    """Inside one noun phrase: an attached pronoun moves before its noun ("heart your"
+    -> "your heart"); an adjective that follows its noun and agrees with it in gender,
+    number and definiteness moves before it, and its repeated article drops ("the
+    luminary the great" -> "the great luminary"); "this" with the article moves first
+    and both articles drop ("the day the this" -> "this day"). Aramaic attaches "the"
+    after its noun; it moves before."""
+    i = 0
+    while i < len(seg):
+        n = seg[i]
+        if not (n.m[:1] == "N" and n.m[:2] != "Np") and not (n.m[:1] == "A" and n.hebrew):
+            i += 1
+            continue
+        if not n.hebrew:
+            if i + 1 < len(seg) and seg[i + 1].word == n.word and not seg[i + 1].hidden \
+                    and (seg[i + 1].m[:2] == "Td" or (
+                        seg[i + 1].m[:2] == "Sp" and n.m[:1] == "N"
+                        and not seg[i + 1].gloss.startswith("of-"))):
+                seg.insert(i, seg.pop(i + 1))
+                i += 1
+            i += 1
+            continue
+        art = i > 0 and seg[i - 1].m[:2] == "Td" and not seg[i - 1].hidden
+        e = i + 1
+        suffix = (e < len(seg) and seg[e].m[:2] == "Sp" and seg[e].word == n.word
+                  and not seg[e].gloss.startswith("of-") and not seg[e].hidden)
+        if suffix:
+            e += 1
+        adjectives, this = [], []
+        chained = (i - art > 0 and seg[i - art - 1].m[:1] == "N" and seg[i - art - 1].nominal()
+                   and seg[i - art - 1].m[4:5] == "c")
+        while n.m[:1] == "N" and n.m[4:5] == "a" or (n.m[:1] == "N" and suffix):
+            definite = art or suffix
+            k = e + 1 if definite else e
+            if k >= len(seg) or (definite and seg[e].m[:2] != "Td"):
+                break
+            a = seg[k]
+            if not (a.hebrew and a.agrees(n) and a.word != n.word):
+                break
+            if chained and a.agrees(seg[i - art - 1]):
+                break                             # could describe the word before: left open
+            if a.m[:2] == "Pd" and art:
+                this.append(a)
+            elif a.m[:1] == "A" and a.m[4:5] == "a" and not (
+                    k + 1 < len(seg) and (seg[k + 1].strong in FROM
+                                          or seg[k + 1].word == a.word)):
+                adjectives.append(a)
+            else:
+                break
+            e = k + 1
+        start = i - art
+        front = ([] if this and art else [seg[i - 1]] if art else []) + this
+        if suffix:
+            front.append(seg[i + 1])
+        new = front + adjectives + [n]
+        seg[start:e] = new
+        i = start + len(new)
+
+
+def hebrew_verses(path, lexicon, persons):
+    overrides = build.load_overrides(HEBREW, path)
+    forms = build.load_forms(HEBREW)
+    tokens = list(build.read_tsv(path))
+    index = {id(t): i for i, t in enumerate(tokens)}
+    pairs = build.glossed(tokens, HEBREW, lexicon, overrides, forms, "plain",
+                          build.load_form_glosses(HEBREW))
+    verses = collections.OrderedDict()
+    for t, gloss in pairs:
+        verses.setdefault(".".join(t["id"].split(".")[:3]), []).append(HWord(t, gloss))
+    out = collections.OrderedDict()
+    for verse, seg in verses.items():
+        hebrew_subjects(seg, tokens, index, forms, persons)
+        hebrew_phrases(seg)
+        parts = []
+        for w in seg:
+            if w.hidden:
+                continue
+            if w.m[:2] == "Sd" and parts:         # "-ward" is an ending, not a word
+                parts[-1] += "-" + w.gloss
+            else:
+                parts.append(w.gloss)
+        out[verse] = " ".join(parts)
+    return out
+
+
 def reading_verses(path, lexicon, names):
     overrides = build.load_overrides(LANG, path)
     forms = build.load_forms(LANG)
@@ -267,28 +498,38 @@ def reading_verses(path, lexicon, names):
     return out
 
 
-def greek_chapters():
-    return [path for lang, path in build.chapter_files() if lang == LANG]
+class Reader:
+    """Loads each language's lexicon and name lists once."""
+
+    def __init__(self):
+        self.loaded = {}
+
+    def verses(self, lang, path):
+        if lang not in self.loaded:
+            self.loaded[lang] = (build.load_lexicon(lang),
+                                 load_names() if lang == LANG else load_persons())
+        lexicon, names = self.loaded[lang]
+        return (reading_verses if lang == LANG else hebrew_verses)(path, lexicon, names)
 
 
 def write():
-    lexicon, names = build.load_lexicon(LANG), load_names()
-    for path in greek_chapters():
+    reader = Reader()
+    for lang, path in build.chapter_files():
         out = build.ROOT / "build" / "reading" / path.parent.name / path.name
         out.parent.mkdir(parents=True, exist_ok=True)
         with open(out, "w", encoding="utf-8") as f:
-            for verse, text in reading_verses(path, lexicon, names).items():
+            for verse, text in reader.verses(lang, path).items():
                 f.write(f"{verse}\t{text}\n")
         print(out.relative_to(build.ROOT))
 
 
 def show(verse):
     book, ch, _ = verse.split(".")
-    for path in greek_chapters():
+    for lang, path in build.chapter_files():
         if path.parent.name.endswith("-" + book) and int(path.stem) == int(ch):
-            lexicon = build.load_lexicon(LANG)
-            print(f"{'plain':<8} {build.literal_verses(LANG, path, lexicon, 'plain').get(verse, '')}")
-            print(f"{'reading':<8} {reading_verses(path, lexicon, load_names()).get(verse, '')}")
+            lexicon = build.load_lexicon(lang)
+            print(f"{'plain':<8} {build.literal_verses(lang, path, lexicon, 'plain').get(verse, '')}")
+            print(f"{'reading':<8} {Reader().verses(lang, path).get(verse, '')}")
 
 
 if __name__ == "__main__":
