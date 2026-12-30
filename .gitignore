@@ -8,3 +8,4 @@ apps/*/src-tauri/target/
 apps/*/src-tauri/gen/
 apps/*/android/
 apps/*/ios/
+reference/
