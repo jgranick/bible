@@ -17,6 +17,7 @@ everywhere else:
     possessive pronoun      "the father of-me"        -> "my father"
     repeated-article adj.   "the vine the genuine"    -> "the genuine vine"
     possessive adjective    "the love the my"         -> "my love"
+    adjective, no article   "fruit more"              -> "more fruit"
     article and participle  "the me hating"           -> "the hating me"
     object before its verb  "my father hates"         -> "hates my father"
     subject after its verb  "says him Yeshua"         -> "Yeshua says him"
@@ -31,6 +32,12 @@ and then applies the Hebrew rules:
     "this" after noun       "the day the this"        -> "this day"
     subject after its verb  "and say God"             -> "and God say"
     Aramaic attached "the"  "king the"                -> "the king"
+
+The Hebrew text has no punctuation. Its accents mark where the reading tradition
+pauses, and the reading view prints "/" at the main pause of each verse (atnah; in
+Psalms, Job and Proverbs also ole). A pause is not a clause boundary ("in beginning
+create God / the heavens and the land"), so it is not printed as punctuation. It is
+the tradition's division, not the consonants': the plain view does not print it.
 
 The rules look at neighbouring words (in Greek, between two punctuation marks). They
 are not a parse.
@@ -49,6 +56,8 @@ SECOND_POSITION = {"δέ", "γάρ", "μέν", "οὖν"}     # cannot stand fir
 PERSONAL = {"ἐγώ", "σύ", "αὐτός"}
 COPULA = {"εἰμί"}
 LINKING = {"εἰμί", "γίνομαι", "ὑπάρχω"}           # a nominative after these may be a predicate
+COMPARING = {"ὡς", "ὥσπερ", "καθώς", "ὡσεί", "καθάπερ"}   # "as the branch": not the verb's subject
+PREDICATE_ADJ = {"πᾶς", "ἅπας", "ὅλος", "μόνος"}  # stand outside the noun phrase in Greek too
 
 
 class Word:
@@ -166,6 +175,32 @@ def attributives(seg):
         i += 1
 
 
+def bare_adjectives(seg):
+    """An adjective straight after a noun that has no article, agreeing with it:
+    "fruit more" -> "more fruit". Not in the nominative, where the adjective may be
+    what is said of the noun ("blessed [is] man"); not where the adjective has words
+    of its own after it ("man full of-trust"); not for "all", "whole" and "alone"."""
+    i = 0
+    while i + 1 < len(seg):
+        noun, adj = seg[i], seg[i + 1]
+        prev = seg[i - 1] if i else None
+        nxt = seg[i + 2] if i + 2 < len(seg) else None
+        if (noun.cls == "N" and adj.cls == "A" and noun.case in ("G", "D", "A")
+                and noun.gender and adj.gender and noun.agrees(adj)
+                and not noun.lemma[:1].isupper() and adj.lemma not in PREDICATE_ADJ
+                and not (prev is not None and prev.cls in ("T", "A", "N", "D", "S")
+                         and prev.agrees(noun))
+                and not (nxt is not None and nxt.cls in ("T", "N", "A", "P", "D", "S", "V")
+                         and nxt.case in ("G", "D"))
+                and not (nxt is not None and nxt.cls in ("N", "A") and nxt.agrees(noun))):
+            if noun.gloss.startswith("of-") and not adj.gloss.startswith("of-"):
+                noun.gloss = noun.gloss[3:]
+                adj.gloss = "of-" + adj.gloss
+            seg[i], seg[i + 1] = adj, noun
+            i += 1
+        i += 1
+
+
 def possessive_adjectives(seg):
     """ "The love the my" -> "my love": the possessive adjective (ἐμός, σός, ἡμέτερος,
     ὑμέτερος) after its noun with the article repeated. English "my" already says
@@ -189,13 +224,15 @@ def bracketed_participles(seg):
     """Greek puts what belongs to a participle between it and its article: "the me
     hating" -> "the hating me". The participle moves next to the article. Only where
     the words between are pronouns, adverbs or a preposition with its pronoun, so that
-    none of them could be what the article belongs to."""
+    none of them could be what the article belongs to, or a noun that does not agree
+    with the article ("the fruit bringing" -> "the bringing fruit")."""
     for i, art in enumerate(seg):
         if art.cls != "T":
             continue
         k = i + 1
         while k < len(seg) and k <= i + 4 and (
-                seg[k].cls in ("P", "ADV", "PREP", "PRT-N", "PRT") and not seg[k].agrees(art)):
+                seg[k].cls in ("P", "ADV", "PREP", "PRT-N", "PRT", "N", "A", "T")
+                and not participle(seg[k]) and not seg[k].agrees(art)):
             k += 1
         if i + 1 < k < len(seg) and participle(seg[k]) and seg[k].agrees(art):
             seg.insert(i + 1, seg.pop(k))
@@ -274,6 +311,8 @@ def subject_of(seg, lo, hi):
     if not nominative or nominative[0] < v or seg[nominative[0]].cls not in ("T", "N"):
         return
     s = nominative[0]
+    if s > lo and seg[s - 1].lemma in COMPARING:
+        return                                    # "was-thrown outside as the branch"
     e = phrase_end(seg, s)
     if e is None or e >= hi or nominative[-1] > e:
         return
@@ -318,6 +357,7 @@ def copulas(seg):
 
 HEBREW = "hbo"
 FROM = {"H4480", "H4480a", "H4480b"}        # "from" after an adjective compares: "good from gold"
+PAUSE = {"\u0591", "\u05ab"}                # atnah, and ole (the larger pause in Psalms, Job, Proverbs)
 
 
 class HWord:
@@ -521,18 +561,30 @@ def hebrew_verses(path, lexicon, persons):
     for t, gloss in pairs:
         verses.setdefault(".".join(t["id"].split(".")[:3]), []).append(HWord(t, gloss))
     out = collections.OrderedDict()
-    for verse, seg in verses.items():
-        hebrew_subjects(seg, tokens, index, forms, persons)
-        hebrew_phrases(seg)
-        parts = []
-        for w in seg:
-            if w.hidden:
-                continue
-            if w.m[:2] == "Sd" and parts:         # "-ward" is an ending, not a word
-                parts[-1] += "-" + w.gloss
-            else:
-                parts.append(w.gloss)
-        out[verse] = " ".join(parts)
+    for verse, words in verses.items():
+        halves, pause = [[]], None                # the verse, cut after each pausing word
+        for w in words:
+            if pause and w.word != pause:
+                halves.append([])
+                pause = None
+            halves[-1].append(w)
+            if w.hebrew and PAUSE & set(w.token["text"]):
+                pause = w.word
+        texts = []
+        for seg in halves:
+            hebrew_subjects(seg, tokens, index, forms, persons)
+            hebrew_phrases(seg)
+            parts = []
+            for w in seg:
+                if w.hidden:
+                    continue
+                if w.m[:2] == "Sd" and parts:     # "-ward" is an ending, not a word
+                    parts[-1] += "-" + w.gloss
+                else:
+                    parts.append(w.gloss)
+            if parts:
+                texts.append(" ".join(parts))
+        out[verse] = " / ".join(texts)
     return out
 
 
@@ -561,6 +613,7 @@ def reading_verses(path, lexicon, names):
             possessives(seg)
             possessive_adjectives(seg)
             attributives(seg)
+            bare_adjectives(seg)
             bracketed_participles(seg)
             subjects(seg)
             objects(seg)

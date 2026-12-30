@@ -280,7 +280,9 @@ everywhere else. Greek:
 | A genitive personal pronoun after a noun that has the article | the father of-me | my father |
 | An adjective after its noun with the article repeated | the vine the genuine | the genuine vine |
 | A possessive adjective after its noun with the article repeated | the love the my | my love |
+| An adjective straight after a noun with no article, outside the nominative | fruit more | more fruit |
 | What belongs to a participle, between it and its article | the me hating | the hating me |
+| A noun that does not agree with the article, between it and its participle | the fruit bringing | the bringing fruit |
 | A stated subject after its verb | says him Yeshua | Yeshua says him |
 | An object straight before its verb | my father hates | hates my father |
 | "Be" after its predicate | my father the farmer is | my father is the farmer |
@@ -301,6 +303,13 @@ reading  and YHWH God form the human dust from the ground and blow in (his/its) 
 | "This" with the article after its noun | the-day the-this | this day |
 | The subject after a narrative verb (wayyiqtol) | and-say God | and God say |
 | Aramaic "the", attached after its noun | king-the | the king |
+| The main pause of the verse (the accent atnah; in Psalms, Job and Proverbs also ole) | | / |
+
+The Hebrew text has no punctuation. The "/" is where the reading tradition's accents
+pause, which is not always a clause boundary ("in beginning create God / the heavens
+and the land"), so it is not printed as a comma or semicolon. It is the tradition's
+division, not the consonants', and the plain view does not print it. The rules above
+do not move a word across it.
 
 Known limits:
 
@@ -313,6 +322,16 @@ Known limits:
 - A subject moves only in a clause with one finite verb whose every nominative word
   is in the one phrase, and never around "be" or "become", where a nominative may be
   the predicate ("God was the account" stays as it stands).
+- A nominative phrase after "as" or "just-as" is not moved as the subject ("was-thrown
+  outside as the branch").
+- An adjective with no article moves before its noun only outside the nominative
+  (where it may be what is said of the noun), and not where it has words of its own
+  after it ("full of-trust") or is "all", "whole" or "alone". Where the noun carried
+  "of-", the adjective now carries it ("of-many waters").
+- Still in the plain order: an object before an infinitive ("not can fruit bring"),
+  since an accusative there may be the infinitive's subject; a genitive pronoun before
+  its noun ("abide of-him in the love"), since some verbs take a genitive object; and
+  a dative, which the plain view prints with no "to" ("I-have-spoken you-all").
 - An object moves only in a clause whose one verb is finite, since a participle or
   infinitive could own it, and never a neuter, whose form does not tell object from
   subject.
