@@ -68,6 +68,13 @@ changes with its case (Ἰησοῦς, Ἰησοῦ, Ἰησοῦν); and shown 
 visibly matches the Hebrew name behind it, which the shared gloss "Yeshua" was chosen to
 show. Latin letters ("Iēsous") were offered and not chosen.
 
+The owner's reason for these two and no more: each is "an invitation to the feature, and
+an opportunity for the reader to substitute their own word without picking sides": not
+Yahweh, G-d, YHWH or God, not Jesus, Joshua or Yeshua, "just let the speaker fill it
+in". It works without reading the letters, because the word stays a symbol. יָהּ, the
+short form of the first name, was considered and left as "Yah". The grammar the build
+prints before a word ("of-") stays in English before the original.
+
 ## Open
 
 - The other Hebrew names still have their English spellings (Judah, not Yehudah;
