@@ -9,6 +9,7 @@
   --accent: #8a3b12;
   --accent-soft: #f3e3d6;
   --same: #f6edd9;
+  --said: #b3261e;
   --shadow: 0 10px 40px rgb(40 30 10 / 16%);
   --reading-size: 19px;
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', 'Noto Serif', Georgia, serif;
@@ -36,6 +37,7 @@
   --accent: #d2564a;
   --accent-soft: #40211d;
   --same: #2c2618;
+  --said: #ec8076;
   --shadow: 0 10px 40px rgb(0 0 0 / 55%);
   color-scheme: dark;
 }
@@ -702,6 +704,11 @@
 
 .supplied {
   opacity: 0.55;
+}
+
+/* Words an editor marks as words of Jesus, when the reader asks for them. */
+.red-letters .wj {
+  color: var(--said);
 }
 
 .dictionaries details {

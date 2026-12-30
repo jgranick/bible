@@ -446,7 +446,7 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
     }
     const span = h(
       'span',
-      { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : '') + (tok[5] ? ' added' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
+      { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : '') + (tok[5] ? ' added' : '') + (verse.wj?.includes(token) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
       ...(original ? [lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
     );
     nodes.push(span, after);
@@ -463,7 +463,12 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
   const lines = (verse.tr[name] ?? []).filter((line) => line[1]);
   if (!lines.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
   const nodes: (Node | string)[] = [];
-  for (const [eng, text, words] of lines) {
+  for (const [eng, text, words, speech] of lines) {
+    const said = (from: number): string => (speech?.some(([a, b]) => a <= from && from < b) ? ' wj' : '');
+    const plain = (from: number, to: number): (Node | string)[] => {
+      const out = pieces(text.slice(from, to));
+      return said(from) && out.length ? [h('span', { class: 'wj' }, ...out)] : out;
+    };
     // Where English numbering differs, say which English verse this is.
     if (eng !== id) nodes.push(h('span', { class: 'eng-ref' }, eng.split('.').slice(1).join(':')), ' ');
     const supplied = app.translations[name]?.supplied === true;
@@ -482,14 +487,14 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
     };
     let at = 0;
     for (const [start, end, strong, token] of words ?? []) {
-      nodes.push(...pieces(text.slice(at, start)));
+      nodes.push(...plain(at, start));
       const tok = token >= 0 ? verse.tokens[token] : undefined;
       // A tagged word points at the word of this verse with its number, and opens it like any other.
-      if (tok) nodes.push(h('span', { class: 'w', dataset: { v: String(verse.n), t: String(token), k: tok[1] } }, ...pieces(text.slice(start, end))));
-      else nodes.push(h('span', { class: 'far', dataset: { strong }, title: `${strong}: not a word of this verse in our text` }, ...pieces(text.slice(start, end))));
+      if (tok) nodes.push(h('span', { class: 'w' + said(start), dataset: { v: String(verse.n), t: String(token), k: tok[1] } }, ...pieces(text.slice(start, end))));
+      else nodes.push(h('span', { class: 'far' + said(start), dataset: { strong }, title: `${strong}: not a word of this verse in our text` }, ...pieces(text.slice(start, end))));
       at = end;
     }
-    nodes.push(...pieces(text.slice(at)), ' ');
+    nodes.push(...plain(at, text.length), ' ');
   }
   return nodes;
 }
@@ -521,7 +526,7 @@ function renderChapter(app: App): void {
   const view = app.settings.view;
   const book = app.books.find((b) => b.code === chapter.book);
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
-  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses ? '' : ' no-glosses') + (rtl ? ' rtl' : '') });
+  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses ? '' : ' no-glosses') + (rtl ? ' rtl' : '') + (app.settings.redLetters ? ' red-letters' : '') });
   const heading = h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter)));
   if (view === 'interlinear') {
     const title = app.settings.glosses ? 'Hide the glosses and read the original alone' : 'Show the plain gloss under each word';
@@ -787,7 +792,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
       line.append(h('span', { class: 'unit' + (verse.tokens[index]?.[5] ? ' added' : '') }, top, bottom));
     }
     const data = { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) };
-    const cls = 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '');
+    const cls = 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '') + (verse.wj?.includes(index) ? ' wj' : '');
     const gloss = glosses.get(index);
     if (!top.childNodes.length && lang === 'hbo') top.dir = 'rtl';
     top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), (after ?? ' ').trim());
@@ -804,7 +809,7 @@ function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null
   const line = h('span', { class: 'source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null });
   verse.tokens.forEach(([text, key, , , after], index) => {
     // `after` is absent from a chapter file exported before the field was added.
-    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
+    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '') + (verse.wj?.includes(index) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
   });
   return line;
 }
@@ -1011,6 +1016,8 @@ function openSettings(app: App): void {
       }),
       choice('Glosses in the interlinear', settings.glosses ? 'on' : 'off', [['on', 'Shown'], ['off', 'Hidden']], (v) => (settings.glosses = v === 'on')),
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
+      choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
+      ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
       choice('Verses', settings.verses, [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses = v)),
       ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );

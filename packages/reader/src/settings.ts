@@ -13,6 +13,8 @@ export interface Settings {
   script: 'original' | 'translit';
   /** Show the translation under each verse of the reading and plain views. */
   parallel: boolean;
+  /** Draw in red the words an editor marks as words of Jesus. Off unless asked for. */
+  redLetters: boolean;
   /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
   glosses: boolean;
   /**
@@ -39,6 +41,7 @@ export function defaultSettings(): Settings {
     originals: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
+    redLetters: false,
     glosses: true,
     hebrewOrder: 'ltr',
     verses: 'lines',
@@ -63,6 +66,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
+  if (typeof saved.redLetters === 'boolean') settings.redLetters = saved.redLetters;
   if (saved.verses === 'lines' || saved.verses === 'inline' || saved.verses === 'none') settings.verses = saved.verses;
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;

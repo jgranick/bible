@@ -71,8 +71,12 @@ alone with its source.
 What is taken is narrow on purpose: a word Scrivener's Textus Receptus has, the SBL
 edition lacks, and the source counts as changing a translation. Not taken: differences of
 spelling or word order, a word the Textus Receptus has in place of another, what the SBL
-edition has and the Textus Receptus lacks, and 108 words in verses the two number
-differently (the doxology of Romans among them).
+edition has and the Textus Receptus lacks, 108 words in verses the two number
+differently (the doxology of Romans among them), and the notes that stand after the
+letters ("to the Colossians, written from Rome through Tychicus"), which are an editor's
+and not part of the letter. A passage the source counts as absent from the SBL edition
+but which our text has (John 7:53 to 8:11, the long ending of Mark) is ours already and
+is not added again.
 
 ### Patches
 
@@ -267,7 +271,10 @@ italics) and `¶` the start of one of its paragraphs. Neither is edited. The Kin
 files have a third column, `strong`: the words its source tags with a Strong's number, as
 `start-end=number` over the characters of `text` (`7-16=H7225`). The tagging is the
 source's, is not complete, and in the New Testament follows the Greek text the King James
-was made from, which is not ours. To start your own
+was made from, which is not ours. A fourth column, `wj`, lists as `start-end` over the
+same characters what the source marks as words of Jesus. That marking is its editors'
+judgment of who is speaking (it marks John 3:16-21, where others end the speech at 3:15);
+no manuscript marks it. To start your own
 translation, copy it to a new directory (say `translations/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
@@ -499,9 +506,13 @@ What the reader does:
   up by Strong's number: where a dictionary splits a number our text does not ("son",
   H1121a and H1121b), every part is shown, and the Brown-Driver-Briggs transcription is
   unfinished at its source, so some entries are brief.
-- **Words only the Textus Receptus has** are drawn faded in every view, and a verse made
+- **Words only the Textus Receptus has** are drawn faded between ⟦ ⟧ in every view, and a verse made
   of them is a faded line. A word's detail names the edition. King James words that had
   no counterpart in our text link to them.
+- **Words of Jesus in red**, off unless turned on in the settings. The marking is the
+  King James source's, an editor's judgment, and the setting says so. Our own words take
+  the marking of the King James words linked to them by Strong's number; a word with no
+  link takes that of the linked word before it.
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
   "(he/she/it)-lifts", the choice is drawn dimmed and slanted without its brackets. The
   data and copied text keep the brackets.
@@ -528,7 +539,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | File | Contents |
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
-| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them and then `[start, end]` for each run it marks as words of Jesus; and under `wj` the tokens of the verse that take that marking. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |

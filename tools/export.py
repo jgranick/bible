@@ -60,7 +60,10 @@ TRANSLATIONS = {
     "kjv": {"name": "King James Version", "short": "KJV",
             "credit": "King James Version, 1769 text. Public domain outside the United Kingdom. "
                       "Slanted words are those its translators supplied. Its words are linked "
-                      "to ours by the Strong's numbers eBible.org tags them with.", "supplied": True},
+                      "to ours by the Strong's numbers eBible.org tags them with.", "supplied": True,
+            "speech": "Words of Jesus as the eBible.org King James files mark them: an editor's "
+                      "judgment of who is speaking, which no manuscript marks. Our words take "
+                      "the marking of the King James words linked to them."},
 }
 
 # The dictionaries, in the order the app shows them. They are other people's accounts of a
@@ -274,7 +277,7 @@ def main():
         if (name, bdir, ch) not in translation_cache:
             path = build.ROOT / "translations" / name / bdir / f"{ch:03d}.tsv"
             translation_cache[name, bdir, ch] = (
-                {r["id"]: (r["text"], r.get("strong", "")) for r in build.read_tsv(path)}
+                {r["id"]: (r["text"], r.get("strong", ""), r.get("wj", "")) for r in build.read_tsv(path)}
                 if path.exists() else {})
         return translation_cache[name, bdir, ch]
 
@@ -334,6 +337,7 @@ def main():
             ritems = reading_items(read.get(verse, []))
             link = lambda items: [[g, at[t["id"]] if t else -1, trail] for g, t, trail in items]
             eng = {name: [] for name in TRANSLATIONS}
+            votes, marked, covered, length = collections.Counter(), False, 0, 0
             # A verse only another edition has is one the verse map says our text lacks;
             # the translations number it as that edition does.
             added = all(t.get("edition") for t in vtokens)
@@ -342,9 +346,14 @@ def main():
                     found = translation(name, bdir, int(e.split(".")[1])).get(e)
                     if found is None:
                         continue
-                    text, tagged = found
+                    text, tagged, speech = found
+                    said = [[int(x) for x in s.split("-")] for s in speech.split()]
+                    if "speech" in TRANSLATIONS[name]:
+                        marked = marked or bool(said)
+                        covered += sum(b - a for a, b in said)
+                        length += len(text)
                     if not tagged:
-                        eng[name].append([e, text])
+                        eng[name].append([e, text] + ([[], said] if said else []))
                         continue
                     # A word the translation tags with a Strong's number points at the token
                     # of this verse with that number: the first such word at the first such
@@ -359,9 +368,23 @@ def main():
                         token = here[min(met[number], len(here) - 1)] if here else -1
                         met[number] += 1
                         spans.append([int(start), int(end), number, token])
-                    eng[name].append([e, text, spans])
+                        if token >= 0 and "speech" in TRANSLATIONS[name]:
+                            votes[token] += 1 if any(a <= int(start) < b for a, b in said) else -1
+                    eng[name].append([e, text, spans] + ([said] if said else []))
+            # Our words take the marking of the translation's words linked to them; a word
+            # with no link takes that of the linked word before it, or of the first after.
+            red = []
+            if marked:
+                state = None
+                decided = [votes[i] > 0 if i in votes else None for i in range(len(vtokens))]
+                first = next((d for d in decided if d is not None), covered * 2 > length)
+                for i, d in enumerate(decided):
+                    state = d if d is not None else (first if state is None else state)
+                    if state:
+                        red.append(i)
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
-                           "plain": link(pitems), "reading": link(ritems), "tr": eng})
+                           "plain": link(pitems), "reading": link(ritems), "tr": eng,
+                           **({"wj": red} if red else {})})
         out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"book": bdir.split("-")[1], "chapter": int(path.stem),

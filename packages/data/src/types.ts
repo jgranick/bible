@@ -33,7 +33,7 @@ export type ViewWord = readonly [gloss: string, token: number, after: string];
 export type TaggedWord = readonly [start: number, end: number, strong: string, token: number];
 
 /** [English verse id, text], and the tagged words where the translation has them. */
-export type TranslationVerse = readonly [id: string, text: string, words?: readonly TaggedWord[]];
+export type TranslationVerse = readonly [id: string, text: string, words?: readonly TaggedWord[], speech?: readonly (readonly [start: number, end: number])[]];
 
 export interface Verse {
   readonly n: number;
@@ -42,6 +42,8 @@ export interface Verse {
   readonly reading: readonly ViewWord[];
   /** By translation, its verses that cover this one. */
   readonly tr: Readonly<Record<string, readonly TranslationVerse[]>>;
+  /** Tokens an editor marks as words of Jesus (see the translation that has `speech`). */
+  readonly wj?: readonly number[];
 }
 
 export interface Chapter {
@@ -89,6 +91,8 @@ export interface TranslationSource {
   readonly credit: string;
   /** The text brackets the words its translators supplied. */
   readonly supplied?: boolean;
+  /** What its marking of words of Jesus is and whose judgment, where it has one. */
+  readonly speech?: string;
 }
 
 export interface IssueRef {
