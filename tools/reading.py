@@ -16,6 +16,9 @@ everywhere else:
     article before a name   "the Yeshua"              -> "Yeshua"
     possessive pronoun      "the father of-me"        -> "my father"
     repeated-article adj.   "the vine the genuine"    -> "the genuine vine"
+    possessive adjective    "the love the my"         -> "my love"
+    article and participle  "the me hating"           -> "the hating me"
+    object before its verb  "my father hates"         -> "hates my father"
     subject after its verb  "says him Yeshua"         -> "Yeshua says him"
     "be" after its predicate "my father the farmer is" -> "my father is the farmer"
 
@@ -55,6 +58,8 @@ class Word:
         self.cls = token["morph"].split("-")[0]
         m = build.FEATURES.search(token["morph"])
         self.case, self.number, self.gender = m.groups()[:3] if m else (None, None, None)
+        if self.cls == "S":             # "S-1SDSF": the owner's person and number come first
+            self.case, self.number, self.gender = token["morph"][-3:]
 
     def agrees(self, other):
         return (self.case and self.case == other.case and self.number == other.number
@@ -159,6 +164,72 @@ def attributives(seg):
             del seg[k + 1]
             seg.insert(k, adjective)
         i += 1
+
+
+def possessive_adjectives(seg):
+    """ "The love the my" -> "my love": the possessive adjective (ἐμός, σός, ἡμέτερος,
+    ὑμέτερος) after its noun with the article repeated. English "my" already says
+    "the", so both articles drop."""
+    i = 0
+    while i + 3 < len(seg):
+        art, noun, art2, mine = seg[i:i + 4]
+        if (art.cls == "T" and noun.cls == "N" and art.agrees(noun) and art2.cls == "T"
+                and art2.agrees(noun) and mine.cls == "S" and mine.agrees(noun)):
+            if art.gloss.startswith("of-") and not mine.gloss.startswith("of-"):
+                mine.gloss = "of-" + mine.gloss
+            seg[i:i + 4] = [mine, noun]
+        i += 1
+
+
+def participle(w):
+    return w.cls == "V" and w.case is not None
+
+
+def bracketed_participles(seg):
+    """Greek puts what belongs to a participle between it and its article: "the me
+    hating" -> "the hating me". The participle moves next to the article. Only where
+    the words between are pronouns, adverbs or a preposition with its pronoun, so that
+    none of them could be what the article belongs to."""
+    for i, art in enumerate(seg):
+        if art.cls != "T":
+            continue
+        k = i + 1
+        while k < len(seg) and k <= i + 4 and (
+                seg[k].cls in ("P", "ADV", "PREP", "PRT-N", "PRT") and not seg[k].agrees(art)):
+            k += 1
+        if i + 1 < k < len(seg) and participle(seg[k]) and seg[k].agrees(art):
+            seg.insert(i + 1, seg.pop(k))
+
+
+def objects(seg):
+    """An object before its verb moves after it: "my father hates" -> "hates my father".
+    Only in a clause whose one verb is finite (a participle or infinitive could own
+    the object), where an accusative phrase stands straight before the verb, and the
+    verb is not "be" or "become". Not for a neuter, whose form does not tell object
+    from subject."""
+    edges = [-1] + [i for i, w in enumerate(seg) if w.cls in ("CONJ", "COND", "R")] + [len(seg)]
+    for lo, hi in zip(edges, edges[1:]):
+        lo += 1
+        verbs = [i for i in range(lo, hi) if seg[i].cls == "V"]
+        if len(verbs) != 1 or not seg[verbs[0]].finite() or seg[verbs[0]].lemma in LINKING:
+            continue
+        v = verbs[0]
+        end = v - 1 if v > lo and seg[v - 1].token["morph"] == "PRT-N" else v
+        s = end
+        while s > lo and seg[s - 1].cls in ("T", "N", "A", "P", "D", "S") and (
+                seg[s - 1].case == "A"
+                or seg[s - 1].case == "G"):
+            s -= 1                                # "the commandments of-my father" whole
+        if s == end or seg[s].case != "A" or (s > lo and seg[s - 1].cls == "PREP"):
+            continue                              # nothing there, or a preposition's phrase
+        if any(w.gender == "N" and w.case == "A" and w.cls != "P" for w in seg[s:end]):
+            continue                              # a neuter looks the same as subject and object
+        if any(seg[i].case == "A" for i in range(v + 1, hi)):
+            continue                              # a second accusative after the verb
+        phrase = seg[s:end]
+        del seg[s:end]
+        at = v + 1 - len(phrase)
+        seg[at:at] = phrase
 
 
 def phrase_end(seg, s):
@@ -488,8 +559,11 @@ def reading_verses(path, lexicon, names):
             second_position(seg)
             name_articles(seg, names)
             possessives(seg)
+            possessive_adjectives(seg)
             attributives(seg)
+            bracketed_participles(seg)
             subjects(seg)
+            objects(seg)
             copulas(seg)
             text = " ".join(w.gloss for w in seg)
             if text or punct:

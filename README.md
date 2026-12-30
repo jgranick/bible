@@ -274,7 +274,10 @@ everywhere else. Greek:
 | The article before a name | the Yeshua | Yeshua |
 | A genitive personal pronoun after a noun that has the article | the father of-me | my father |
 | An adjective after its noun with the article repeated | the vine the genuine | the genuine vine |
+| A possessive adjective after its noun with the article repeated | the love the my | my love |
+| What belongs to a participle, between it and its article | the me hating | the hating me |
 | A stated subject after its verb | says him Yeshua | Yeshua says him |
+| An object straight before its verb | my father hates | hates my father |
 | "Be" after its predicate | my father the farmer is | my father is the farmer |
 
 Hebrew joins small words onto the next one, and the plain view shows each join with a
@@ -305,6 +308,9 @@ Known limits:
 - A subject moves only in a clause with one finite verb whose every nominative word
   is in the one phrase, and never around "be" or "become", where a nominative may be
   the predicate ("God was the account" stays as it stands).
+- An object moves only in a clause whose one verb is finite, since a participle or
+  infinitive could own it, and never a neuter, whose form does not tell object from
+  subject.
 - Hebrew: a subject moves only after the narrative verb form, in the third person,
   where a definite phrase with no preposition or object marker follows and agrees
   with the verb. In narrative a definite object has the object marker, so the phrase
