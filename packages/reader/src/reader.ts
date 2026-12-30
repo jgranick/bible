@@ -996,6 +996,22 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
     article.append(h('h3', null, 'Glosses that depend on the form'), h('ul', { class: 'forms' }, ...entry.forms.map(([form, gloss, note]) => h('li', null, h('span', { class: 'code' }, form), ' → ', h('strong', null, gloss), note ? h('span', { class: 'dim' }, ' — ' + note) : null))));
   }
   if (entry?.issues.length) article.append(h('h3', null, 'Notes on this word'), issueList(app, entry.issues));
+  if (entry?.lxx?.length) {
+    // The other testament's words, with our gloss of each once its lexicon is here.
+    const other: Language = lang === 'hbo' ? 'grc' : 'hbo';
+    const list = h('ul', { class: 'forms' });
+    const fill = (): void => {
+      clear(list);
+      for (const [otherKey, lemma, places] of entry.lxx ?? []) {
+        const gloss = otherKey ? app.lexicon[other]?.get(otherKey)?.gloss : '';
+        const word = original(other, lemma, 'orig-inline');
+        list.append(h('li', null, otherKey ? h('a', { href: wordHash(other, otherKey) }, word) : word, gloss ? ' ' : '', gloss ? h('strong', null, gloss) : '', h('span', { class: 'dim' }, ` · ${places} ${places === 1 ? 'place' : 'places'}`)));
+      }
+    };
+    fill();
+    if (!app.lexicon[other]) void needLexicon(app, other).then(() => generation === app.generation && fill());
+    article.append(h('h3', null, lang === 'hbo' ? 'What the Septuagint puts for it' : 'Hebrew words the Septuagint puts it for'), list);
+  }
   article.append(dictionarySection(app, lang, key));
 
   // Verses by book, so a reader can see where the word gathers and jump there.

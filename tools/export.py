@@ -84,6 +84,40 @@ DICTIONARIES = {
 }
 
 
+def septuagint_pairs(strongs):
+    """What the source says the Septuagint puts for each Hebrew word, counted both ways:
+    {"hbo": {Hebrew key: [[Greek key or "", Greek lemma, places]]}, "grc": the reverse}.
+    A Greek word the New Testament does not use has no page of ours, so no key; its
+    lemma then comes from Strong's dictionary."""
+    key_of = {}                                   # Greek Strong's number -> our Greek key
+    for key, numbers in strongs.get("grc", {}).items():
+        for number, n in numbers.items():
+            if n > key_of.get(number, ("", 0))[1]:
+                key_of[number] = (key, n)
+    named = {}
+    path = build.ROOT / "dictionaries" / "strong.grc.tsv"
+    if path.exists():
+        named = {r["strong"]: r["lemma"] for r in build.read_tsv(path)}
+    lemma_of = {}
+    there, back = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
+    for lang, path in build.chapter_files():
+        if lang != "hbo":
+            continue
+        for t in build.read_tsv(path):
+            number = t.get("lxx_strong", "")
+            if not re.fullmatch(r"G\d{4}", number):
+                continue
+            hkey = build.lex_key("hbo", t)
+            lemma_of[hkey] = t["lemma"]
+            gkey = key_of.get(number, ("", 0))[0]
+            there[hkey][(gkey, gkey or named.get(number, number))] += 1
+            if gkey:
+                back[gkey][hkey] += 1
+    top = lambda counter, label: [[*label(k), n] for k, n in counter.most_common(12)]
+    return {"hbo": {k: top(c, lambda pair: pair) for k, c in there.items()},
+            "grc": {k: top(c, lambda h: (h, lemma_of[h])) for k, c in back.items()}}
+
+
 def dictionary_entries(lang):
     """Strong's number -> the entries for it, each {source, id, lemma, parts: [[label, text]]}."""
     folder = build.ROOT / "dictionaries"
@@ -412,6 +446,7 @@ def main():
     (OUT / "issues.json").write_text(json.dumps(issues, ensure_ascii=False), encoding="utf-8")
     shutil.copy(build.ROOT / "sources.md", OUT / "sources.md")    # the app's credits page
 
+    septuagint = septuagint_pairs(strongs)
     for lang, lexicon in lexicons.items():
         byform = collections.defaultdict(list)
         for name in ("byform", "byvoice"):
@@ -438,7 +473,8 @@ def main():
             entries.append({"key": key, "lemma": lemma, "translit": row.get("translit", ""),
                             "gloss": row.get("gloss", ""), "render": row.get("render", ""),
                             "strong": strong, "count": n,
-                            "forms": byform.get(key, []), "issues": files})
+                            "forms": byform.get(key, []), "issues": files,
+                            **({"lxx": septuagint[lang][key]} if key in septuagint.get(lang, {}) else {})})
         entries.sort(key=lambda e: (-e["count"], e["key"]))
         (OUT / f"lexicon.{lang}.json").write_text(
             json.dumps(entries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

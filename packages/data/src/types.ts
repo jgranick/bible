@@ -68,6 +68,12 @@ export interface LexiconEntry {
   readonly forms: readonly (readonly [form: string, gloss: string, note: string])[];
   /** Issue files that name this word. */
   readonly issues: readonly string[];
+  /**
+   * Hebrew: the Greek words the Septuagint puts for it. Greek: the Hebrew words it is put
+   * for. Each is the other word's key (empty where we have no page for it), its lemma, and
+   * the number of places; the commonest first, twelve at most.
+   */
+  readonly lxx?: readonly (readonly [key: string, lemma: string, places: number])[];
 }
 
 /** What one public dictionary says of a word. It is its author's account, not this repository's gloss. */

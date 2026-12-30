@@ -514,6 +514,10 @@ What the reader does:
   King James source's, an editor's judgment, and the setting says so. Our own words take
   the marking of the King James words linked to them by Strong's number; a word with no
   link takes that of the linked word before it.
+- **The Septuagint on a word's page.** A Hebrew word lists the Greek words the source
+  says the Septuagint puts for it, and a Greek word the Hebrew words it is put for, each
+  with our gloss, the number of places, and a link. The pairing is the source's and does
+  not cover every place.
 - **Pages or scrolling.** With "Pages" chosen in the settings a chapter is set in pages
   that turn with the arrow keys, Page Up and Page Down, the space bar, the wheel, a swipe
   or the buttons under the page; past its last page comes the next chapter. The page
@@ -549,7 +553,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
 | `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them and then `[start, end]` for each run it marks as words of Jesus; and under `wj` the tokens of the verse that take that marking. |
-| `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
+| `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. and under `lxx` the other testament's words the Septuagint pairs it with as `[key, lemma, places]`. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |
 | `dictionaries.json` | The name and credit of each dictionary. |
