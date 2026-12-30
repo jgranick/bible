@@ -545,7 +545,7 @@ function renderChapter(app: App): void {
   const verses = app.settings.verses;
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
-      const row = h('div', { class: 'verse', id: 'v' + verse.n });
+      const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : ''), id: 'v' + verse.n });
       row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
       const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
       if (app.settings.parallel && view !== 'translation') {
@@ -557,8 +557,13 @@ function renderChapter(app: App): void {
   } else {
     // Running text, as the original is written: the verses follow one another in a paragraph,
     // with small numbers or with none.
-    const flow = h('p', { class: 'flow', dir: rtl ? 'rtl' : null });
+    // A paragraph of the source begins a new one here; a closed break is a smaller gap.
+    let flow = h('p', { class: 'flow', dir: rtl ? 'rtl' : null });
     for (const verse of chapter.verses) {
+      if (verse.par && flow.childNodes.length) {
+        article.append(flow);
+        flow = h('p', { class: 'flow par-' + verse.par, dir: rtl ? 'rtl' : null });
+      }
       const span = h('span', { class: 'verse', id: 'v' + verse.n });
       if (verses === 'inline') {
         span.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');

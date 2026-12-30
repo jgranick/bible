@@ -706,6 +706,29 @@
   font: 14px/1.5 var(--sans);
 }
 
+/* The Hebrew text's paragraphs: more room before an open break than a closed one. */
+.verse.par-open {
+  margin-top: 1.1em;
+}
+
+.verse.par-closed {
+  margin-top: 0.55em;
+}
+
+.flow.par-open {
+  margin-top: 1.1em;
+}
+
+.flow.par-closed {
+  margin-top: 0.4em;
+}
+
+/* A Hebrew word among English ones is set a little larger, as its letters are smaller. */
+.w.orig[lang='he'] {
+  font-size: 1.18em;
+  line-height: 1;
+}
+
 .supplied {
   opacity: 0.5;
   font-size: 0.82em;

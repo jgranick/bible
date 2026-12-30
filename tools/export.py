@@ -305,7 +305,7 @@ def main():
         for t in tokens:
             by_verse.setdefault(".".join(t["id"].split(".")[:3]), []).append(t)
         bdir = path.parent.name
-        verses = []
+        verses, ended = [], ""
         for verse, vtokens in by_verse.items():
             at = {t["id"]: i for i, t in enumerate(vtokens)}
             rows = []
@@ -385,7 +385,13 @@ def main():
                         red.append(i)
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
                            "plain": link(pitems), "reading": link(ritems), "tr": eng,
-                           **({"wj": red} if red else {})})
+                           **({"wj": red} if red else {}),
+                           # The Hebrew text's own paragraph marks: a verse that follows an
+                           # open break (פ, a new line) or a closed one (ס, a space in the line).
+                           **({"par": ended} if ended else {})})
+            ended = next(({"\u05e4": "open", "\u05e1": "closed"}[c]
+                          for c in (vtokens[-1]["after"] if lang == "hbo" else "")
+                          if c in "\u05e4\u05e1"), "")
         out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"book": bdir.split("-")[1], "chapter": int(path.stem),
