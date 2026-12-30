@@ -1,0 +1,36 @@
+{
+  "name": "@bible/app-reader",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:tauri": "tauri dev",
+    "build:tauri": "tauri build",
+    "build:capacitor": "cross-env VITE_READER_HOST=capacitor vite build && cap sync",
+    "dev:android": "npm run build:capacitor && cap run android",
+    "dev:ios": "npm run build:capacitor && cap run ios"
+  },
+  "dependencies": {
+    "@bible/data": "*",
+    "@bible/reader": "*",
+    "@capacitor/clipboard": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/share": "^8.0.0",
+    "@flighthq/host-capacitor": "^0.8.0",
+    "@flighthq/host-tauri": "^0.8.0",
+    "@flighthq/host-web": "^0.8.0",
+    "@tauri-apps/api": "^2.11.1",
+    "@tauri-apps/plugin-clipboard-manager": "^2.3.0",
+    "@tauri-apps/plugin-os": "^2.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/ios": "^8.0.0",
+    "@tauri-apps/cli": "^2.11.4",
+    "cross-env": "^7.0.3"
+  }
+}

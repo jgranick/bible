@@ -21,6 +21,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `translations/bsb/` | The Berean Standard Bible as published. Never edit. |
 | `translations/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
+| `packages/`, `apps/` | The reader app (TypeScript, npm workspaces). It shows what `tools/export.py` compiles into `build/app/` and decides nothing: a word, gloss or note it shows comes from the layers above. |
 
 ## Principles
 
@@ -88,9 +89,16 @@ tools/build.py show gen.1.3     # every layer for one verse (original numbering)
 tools/reading.py                # write build/reading: the plain view in English order
 tools/check.py                  # round-trip against raw/ and verse-map coverage
 tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
+tools/export.py                 # write build/app: the views as data for the reader app
+npm run data && npm run dev     # compile everything and open the reader
+npm test && npm run typecheck   # after any change under packages/ or apps/
 ```
 
 - Python 3, standard library only. Run with `python3 -I` when reading files under `raw/`.
+- The app uses npm (not pnpm or yarn), plain TypeScript with no UI framework, and
+  `@flighthq/*` packages for anything that differs between web, desktop and mobile.
+  Change the shape of `build/app/` in `tools/export.py` and `packages/data/src/types.ts`
+  together.
 - Rebuild and read the output for an affected verse after any change to `lexicon/`,
   `forms/`, `overrides/` or the tools.
 - The importer adds lexicon lines for new lemmas and never overwrites existing ones. Keep

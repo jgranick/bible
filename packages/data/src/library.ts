@@ -1,0 +1,94 @@
+import type { Book, Chapter, IssueRef, Language, LexiconEntry } from './types.ts';
+
+/** Where the compiled data is read from. The app supplies one; tests supply another. */
+export interface DataSource {
+  json(path: string): Promise<unknown>;
+  text(path: string): Promise<string>;
+}
+
+/** Reads build/app/ over HTTP from a base URL ("./data/"). */
+export function createFetchDataSource(baseUrl: string): DataSource {
+  const base = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
+  async function get(path: string): Promise<Response> {
+    const response = await fetch(base + path);
+    if (!response.ok) throw new Error(`${path}: ${response.status}`);
+    return response;
+  }
+  return {
+    json: async (path) => (await get(path)).json(),
+    text: async (path) => (await get(path)).text(),
+  };
+}
+
+export const CONCORDANCE_SHARDS = 64;
+
+/** The concordance file a word key is in; tools/export.py computes the same number. */
+export function concordanceShard(key: string): number {
+  let sum = 0;
+  for (const char of key) sum += char.codePointAt(0) ?? 0;
+  return sum % CONCORDANCE_SHARDS;
+}
+
+/** Loads each file once and keeps it. */
+export interface Library {
+  readonly source: DataSource;
+  readonly cache: Map<string, Promise<unknown>>;
+}
+
+export function createLibrary(source: DataSource): Library {
+  return { source, cache: new Map() };
+}
+
+function cached<Value>(library: Library, path: string, kind: 'json' | 'text' = 'json'): Promise<Value> {
+  let entry = library.cache.get(path);
+  if (!entry) {
+    entry = kind === 'json' ? library.source.json(path) : library.source.text(path);
+    // A failed load is not kept, so the next call tries again.
+    entry.catch(() => library.cache.delete(path));
+    library.cache.set(path, entry);
+  }
+  return entry as Promise<Value>;
+}
+
+export function loadBooks(library: Library): Promise<readonly Book[]> {
+  return cached(library, 'books.json');
+}
+
+export function loadChapter(library: Library, book: Readonly<Book>, chapter: number): Promise<Chapter> {
+  return cached(library, `ch/${book.dir}/${String(chapter).padStart(3, '0')}.json`);
+}
+
+export function loadLexicon(library: Library, lang: Language): Promise<readonly LexiconEntry[]> {
+  return cached(library, `lexicon.${lang}.json`);
+}
+
+/** The lexicon as a map from word key to entry. */
+export async function loadLexiconIndex(library: Library, lang: Language): Promise<ReadonlyMap<string, LexiconEntry>> {
+  const path = `index:${lang}`;
+  let entry = library.cache.get(path) as Promise<ReadonlyMap<string, LexiconEntry>> | undefined;
+  if (!entry) {
+    entry = loadLexicon(library, lang).then((entries) => new Map(entries.map((e) => [e.key, e])));
+    library.cache.set(path, entry);
+  }
+  return entry;
+}
+
+/** Every verse id a word stands in, in canonical order. */
+export async function loadConcordance(library: Library, lang: Language, key: string): Promise<readonly string[]> {
+  const shard = String(concordanceShard(key)).padStart(2, '0');
+  const file = await cached<Readonly<Record<string, readonly string[]>>>(library, `conc/${lang}/${shard}.json`);
+  return file[key] ?? [];
+}
+
+/** What each grammar code means, by language. */
+export function loadMorphology(library: Library): Promise<Readonly<Record<Language, Readonly<Record<string, string>>>>> {
+  return cached(library, 'morph.json');
+}
+
+export function loadIssues(library: Library): Promise<readonly IssueRef[]> {
+  return cached(library, 'issues.json');
+}
+
+export function loadIssueText(library: Library, file: string): Promise<string> {
+  return cached(library, `issues/${file}`, 'text');
+}

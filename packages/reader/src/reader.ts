@@ -1,0 +1,834 @@
+import {
+  createLibrary,
+  formatReference,
+  formatVerseId,
+  loadBooks,
+  loadChapter,
+  loadConcordance,
+  loadIssueText,
+  loadIssues,
+  loadLexicon,
+  loadLexiconIndex,
+  loadMorphology,
+  parseReference,
+  parseVerseId,
+  searchLexicon,
+  stepChapter,
+} from '@bible/data';
+import type {
+  Book,
+  Chapter,
+  DataSource,
+  IssueRef,
+  Language,
+  LexiconEntry,
+  Library,
+  Reference,
+  Verse,
+  ViewName,
+  ViewWord,
+} from '@bible/data';
+import { writeClipboardText } from '@flighthq/clipboard';
+import { getPlatformName } from '@flighthq/platform';
+import { canShareContent, shareContent } from '@flighthq/share';
+import { formatAcceleratorForDisplay } from '@flighthq/shortcut';
+
+import { clear, h } from './dom.ts';
+import type { ReaderHost } from './host.ts';
+import { renderMarkdown } from './markdown.ts';
+import { isOriginal, loadSettings, saveSettings, toggleOriginal } from './settings.ts';
+import type { Settings } from './settings.ts';
+
+type Route =
+  | { readonly kind: 'read'; readonly ref: Reference }
+  | { readonly kind: 'word'; readonly lang: Language; readonly key: string }
+  | { readonly kind: 'issue'; readonly file: string };
+
+type Panel =
+  | { readonly kind: 'word'; readonly verse: number; readonly token: number }
+  | { readonly kind: 'verse'; readonly verse: number }
+  | null;
+
+interface App {
+  readonly root: HTMLElement;
+  readonly host: Readonly<ReaderHost>;
+  readonly library: Library;
+  readonly settings: Settings;
+  books: readonly Book[];
+  issues: readonly IssueRef[];
+  route: Route;
+  chapter: Chapter | null;
+  panel: Panel;
+  readonly lexicon: Partial<Record<Language, ReadonlyMap<string, LexiconEntry>>>;
+  morphology: Readonly<Record<Language, Readonly<Record<string, string>>>> | null;
+  /** Bumped on every navigation, so a slow load that finishes late is dropped. */
+  generation: number;
+  readonly el: {
+    place: HTMLButtonElement;
+    views: HTMLElement;
+    search: HTMLInputElement;
+    results: HTMLElement;
+    page: HTMLElement;
+    panel: HTMLElement;
+    dialog: HTMLDialogElement;
+    toast: HTMLElement;
+  };
+}
+
+export interface Reader {
+  destroy(): void;
+}
+
+const VIEW_LABELS: Readonly<Record<ViewName, string>> = {
+  reading: 'Reading',
+  plain: 'Plain',
+  translation: 'Translation',
+};
+const VIEW_HINTS: Readonly<Record<ViewName, string>> = {
+  reading: 'The mechanical rendering in English word order',
+  plain: 'The mechanical rendering in the original word order',
+  translation: 'The Berean Standard Bible, a hand-written translation',
+};
+const LANGUAGE_NAMES: Readonly<Record<Language, string>> = { grc: 'Greek', hbo: 'Hebrew' };
+const SEARCH_ACCELERATOR = 'CommandOrControl+K';
+const PAGE_SIZE = 150;
+
+/** Builds the reader inside `root` and shows the last place read, or what the address names. */
+export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>, source: DataSource): Promise<Reader> {
+  const library = createLibrary(source);
+  const settings = loadSettings(host);
+  const app: App = {
+    root,
+    host,
+    library,
+    settings,
+    books: [],
+    issues: [],
+    route: { kind: 'read', ref: { book: 'jhn', chapter: 1, verse: 0 } },
+    chapter: null,
+    panel: null,
+    lexicon: {},
+    morphology: null,
+    generation: 0,
+    el: buildShell(root),
+  };
+  applyAppearance(app);
+  wireShell(app);
+  try {
+    [app.books, app.issues] = await Promise.all([loadBooks(library), loadIssues(library)]);
+  } catch (error) {
+    clear(app.el.page);
+    app.el.page.append(
+      h('div', { class: 'notice' }, h('h2', null, 'The text is not here yet'), h('p', null, 'Run “npm run data” to compile it, then reload.'), h('p', { class: 'dim' }, String(error))),
+    );
+    return { destroy: () => clear(root) };
+  }
+  const onHash = (): void => void showRoute(app, parseHash(app, location.hash));
+  window.addEventListener('hashchange', onHash);
+  const onKey = (event: KeyboardEvent): void => handleKey(app, event);
+  window.addEventListener('keydown', onKey);
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  const onScheme = (): void => applyAppearance(app);
+  media.addEventListener('change', onScheme);
+  await showRoute(app, parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/')));
+  return {
+    destroy() {
+      window.removeEventListener('hashchange', onHash);
+      window.removeEventListener('keydown', onKey);
+      media.removeEventListener('change', onScheme);
+      clear(root);
+    },
+  };
+}
+
+// ---------------------------------------------------------------- shell
+
+function buildShell(root: HTMLElement): App['el'] {
+  clear(root);
+  root.classList.add('reader');
+  const place = h('button', { class: 'place', type: 'button', title: 'Choose a book and chapter' }, '…');
+  const views = h('div', { class: 'views', role: 'tablist', 'aria-label': 'View' });
+  const search = h('input', { class: 'search-input', type: 'search', placeholder: 'Search', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Go to a reference or find a word' });
+  const results = h('ul', { class: 'results', hidden: true });
+  const page = h('main', { class: 'page', tabindex: '-1' });
+  const panel = h('aside', { class: 'panel', hidden: true, 'aria-label': 'Details' });
+  const dialog = h('dialog', { class: 'sheet' });
+  const toast = h('div', { class: 'toast', role: 'status', hidden: true });
+  root.append(
+    h(
+      'header',
+      { class: 'bar' },
+      h('div', { class: 'bar-place' }, h('button', { class: 'icon', type: 'button', dataset: { step: '-1' }, title: 'Previous chapter', 'aria-label': 'Previous chapter' }, '‹'), place, h('button', { class: 'icon', type: 'button', dataset: { step: '1' }, title: 'Next chapter', 'aria-label': 'Next chapter' }, '›')),
+      views,
+      h('div', { class: 'search' }, search, results),
+      h('button', { class: 'icon gear', type: 'button', title: 'Settings', 'aria-label': 'Settings', dataset: { action: 'settings' } }, 'Aa'),
+    ),
+    h('div', { class: 'body' }, page, panel),
+    dialog,
+    toast,
+  );
+  return { place, views, search, results, page, panel, dialog, toast };
+}
+
+function wireShell(app: App): void {
+  const { el } = app;
+  for (const view of ['reading', 'plain', 'translation'] as const) {
+    el.views.append(h('button', { type: 'button', role: 'tab', dataset: { view }, title: VIEW_HINTS[view] }, VIEW_LABELS[view]));
+  }
+  const platform = app.host.platform ? getPlatformName(app.host.platform) : 'web';
+  el.search.placeholder = `Reference or word  (${formatAcceleratorForDisplay(SEARCH_ACCELERATOR, platform)})`;
+
+  app.root.addEventListener('click', (event) => {
+    const target = event.target as HTMLElement;
+    const hit = <T extends HTMLElement>(selector: string): T | null => target.closest<T>(selector);
+    const step = hit('[data-step]');
+    if (step) return void stepBy(app, step.dataset['step'] === '1' ? 1 : -1);
+    if (hit('.place')) return openPicker(app);
+    const view = hit('[data-view]');
+    if (view) return setView(app, view.dataset['view'] as ViewName);
+    if (hit('[data-action="settings"]')) return openSettings(app);
+    if (hit('[data-action="close-panel"]')) return setPanel(app, null);
+    const issue = hit('[data-issue]');
+    if (issue) {
+      event.preventDefault();
+      const file = issue.dataset['issue'] ?? '';
+      if (app.issues.some((i) => i.file === file)) location.hash = '#/issue/' + file;
+      return;
+    }
+    const word = hit('.w[data-t]');
+    if (word && word.dataset['v']) {
+      const ref = word.dataset['ref'];
+      // A word in a list of references belongs to another chapter: go there first.
+      if (ref) return void (location.hash = '#/' + ref.replace(/\./g, '/'));
+      return setPanel(app, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
+    }
+    const number = hit('.vn[data-v]');
+    if (number) return setPanel(app, { kind: 'verse', verse: Number(number.dataset['v']) });
+  });
+
+  el.search.addEventListener('input', () => void showResults(app));
+  el.search.addEventListener('focus', () => void showResults(app));
+  el.search.addEventListener('keydown', (event) => {
+    const items = [...el.results.querySelectorAll<HTMLElement>('li[data-hash]')];
+    const at = items.findIndex((i) => i.classList.contains('on'));
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const next = items[(at + (event.key === 'ArrowDown' ? 1 : items.length - 1)) % Math.max(items.length, 1)];
+      items[at]?.classList.remove('on');
+      next?.classList.add('on');
+      next?.scrollIntoView({ block: 'nearest' });
+    } else if (event.key === 'Enter') {
+      const chosen = items[at] ?? items[0];
+      if (chosen) choose(app, chosen.dataset['hash'] ?? '');
+    } else if (event.key === 'Escape') {
+      el.search.blur();
+      el.results.hidden = true;
+    }
+  });
+  el.results.addEventListener('mousedown', (event) => {
+    const item = (event.target as HTMLElement).closest<HTMLElement>('li[data-hash]');
+    if (item) {
+      event.preventDefault();
+      choose(app, item.dataset['hash'] ?? '');
+    }
+  });
+  el.search.addEventListener('blur', () => window.setTimeout(() => (el.results.hidden = true), 120));
+  el.dialog.addEventListener('click', (event) => {
+    if (event.target === el.dialog) el.dialog.close();
+  });
+}
+
+function choose(app: App, hash: string): void {
+  app.el.search.value = '';
+  app.el.results.hidden = true;
+  app.el.search.blur();
+  if (hash) location.hash = hash;
+}
+
+function handleKey(app: App, event: KeyboardEvent): void {
+  const typing = event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement;
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+    event.preventDefault();
+    app.el.search.focus();
+    app.el.search.select();
+    return;
+  }
+  if (typing || event.ctrlKey || event.metaKey || event.altKey || app.el.dialog.open) return;
+  if (event.key === '/') {
+    event.preventDefault();
+    app.el.search.focus();
+  } else if (event.key === 'Escape') setPanel(app, null);
+  else if (event.key === 'ArrowLeft') void stepBy(app, -1);
+  else if (event.key === 'ArrowRight') void stepBy(app, 1);
+}
+
+function applyAppearance(app: App): void {
+  const dark = app.settings.theme === 'dark' || (app.settings.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  app.root.dataset['theme'] = dark ? 'dark' : 'light';
+  app.root.style.setProperty('--reading-size', app.settings.size + 'px');
+}
+
+function toast(app: App, message: string): void {
+  const { toast: el } = app.el;
+  el.textContent = message;
+  el.hidden = false;
+  window.clearTimeout(Number(el.dataset['timer'] ?? 0));
+  el.dataset['timer'] = String(window.setTimeout(() => (el.hidden = true), 2200));
+}
+
+// ---------------------------------------------------------------- routes
+
+function parseHash(app: App, hash: string): Route {
+  const parts = hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  if (parts[0] === 'word' && (parts[1] === 'grc' || parts[1] === 'hbo') && parts[2]) {
+    return { kind: 'word', lang: parts[1], key: parts.slice(2).join('/') };
+  }
+  if (parts[0] === 'issue' && parts[1]) return { kind: 'issue', file: parts[1] };
+  const ref = parseVerseId(parts.slice(0, 3).join('.'));
+  const book = ref && app.books.find((b) => b.code === ref.book);
+  if (ref && book && ref.chapter <= book.chapters.length) return { kind: 'read', ref };
+  return { kind: 'read', ref: parseVerseId(app.settings.last) ?? { book: 'jhn', chapter: 1, verse: 0 } };
+}
+
+function wordHash(lang: Language, key: string): string {
+  return `#/word/${lang}/${encodeURIComponent(key)}`;
+}
+
+async function showRoute(app: App, route: Route): Promise<void> {
+  const generation = ++app.generation;
+  app.route = route;
+  app.panel = null;
+  renderPanel(app);
+  app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === app.settings.view)));
+  if (route.kind === 'read') {
+    const book = app.books.find((b) => b.code === route.ref.book);
+    if (!book) return;
+    app.el.place.textContent = formatReference({ ...route.ref, verse: 0 }, app.books);
+    app.settings.last = formatVerseId({ ...route.ref, verse: 0 });
+    saveSettings(app.host, app.settings);
+    const sameChapter = app.chapter && app.chapter.book === book.code && app.chapter.chapter === route.ref.chapter;
+    if (!sameChapter) {
+      app.el.page.classList.add('loading');
+      const chapter = await loadChapter(app.library, book, route.ref.chapter).catch(() => null);
+      if (generation !== app.generation) return;
+      app.el.page.classList.remove('loading');
+      app.chapter = chapter;
+    }
+    renderChapter(app);
+    void needLexicon(app, book.lang);
+    const target = route.ref.verse > 0 ? app.el.page.querySelector<HTMLElement>(`#v${route.ref.verse}`) : null;
+    if (target) {
+      target.scrollIntoView({ block: 'center' });
+      target.classList.add('flash');
+    } else if (!sameChapter) app.el.page.scrollTop = 0;
+  } else if (route.kind === 'word') {
+    app.chapter = null;
+    await renderWordPage(app, route.lang, route.key, generation);
+  } else {
+    app.chapter = null;
+    const text = await loadIssueText(app.library, route.file).catch(() => null);
+    if (generation !== app.generation) return;
+    clear(app.el.page);
+    app.el.place.textContent = 'Notes';
+    const article = h('article', { class: 'issue' });
+    article.innerHTML = text === null ? '<p>This note could not be loaded.</p>' : renderMarkdown(text);
+    app.el.page.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), article);
+    app.el.page.scrollTop = 0;
+  }
+}
+
+async function stepBy(app: App, step: -1 | 1): Promise<void> {
+  const from = app.route.kind === 'read' ? app.route.ref : parseVerseId(app.settings.last);
+  const next = from && stepChapter(from, step, app.books);
+  if (next) location.hash = '#/' + formatVerseId(next).replace(/\./g, '/');
+}
+
+function setView(app: App, view: ViewName): void {
+  app.settings.view = view;
+  saveSettings(app.host, app.settings);
+  app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === view)));
+  if (app.route.kind === 'read') renderChapter(app);
+  else if (app.route.kind === 'word') void renderWordPage(app, app.route.lang, app.route.key, app.generation);
+}
+
+/** Loads a language's lexicon once; the chapter is drawn again if it was waiting on it. */
+async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string, LexiconEntry> | null> {
+  const have = app.lexicon[lang];
+  if (have) return have;
+  const index = await loadLexiconIndex(app.library, lang).catch(() => null);
+  if (!index) return null;
+  const first = !app.lexicon[lang];
+  app.lexicon[lang] = index;
+  if (first && app.settings.script === 'translit' && app.settings.originals[lang].length && app.chapter?.lang === lang) {
+    renderChapter(app);
+  }
+  return index;
+}
+
+// ---------------------------------------------------------------- the text
+
+/** Hebrew as written carries the chanting accents; a single word reads better without them. */
+function tidyOriginal(text: string): string {
+  return text.replace(/[\u0591-\u05af\u05bd]/g, '');
+}
+
+/** One view's words as nodes. A word shown in the original keeps its place and its link. */
+function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: readonly ViewWord[], ref: string | null, mark: string | null): (Node | string)[] {
+  const nodes: (Node | string)[] = [];
+  for (const [gloss, token, after] of words) {
+    const tok = token >= 0 ? verse.tokens[token] : undefined;
+    if (!tok) {
+      nodes.push(h('span', { class: 'mark' }, gloss), after);
+      continue;
+    }
+    const key = tok[1];
+    const original = isOriginal(app.settings, lang, key);
+    let text = gloss;
+    if (original) {
+      const entry = app.lexicon[lang]?.get(key);
+      text = app.settings.script === 'translit' ? entry?.translit || entry?.lemma || tidyOriginal(tok[0]) : tidyOriginal(tok[0]);
+    }
+    const span = h(
+      'span',
+      { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
+      original && lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text,
+    );
+    nodes.push(span, after);
+  }
+  return nodes;
+}
+
+function translationNodes(verse: Readonly<Verse>, id: string): (Node | string)[] {
+  if (!verse.bsb.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
+  const nodes: (Node | string)[] = [];
+  for (const [eng, text] of verse.bsb) {
+    // Where English numbering differs, say which English verse this is.
+    if (eng !== id) nodes.push(h('span', { class: 'eng-ref' }, eng.split('.').slice(1).join(':')), ' ');
+    nodes.push(text + ' ');
+  }
+  return nodes;
+}
+
+function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: ViewName, ref: string | null, mark: string | null): (Node | string)[] {
+  const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
+  if (view === 'translation') return translationNodes(verse, id);
+  return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
+}
+
+function renderChapter(app: App): void {
+  const { page } = app.el;
+  const chapter = app.chapter;
+  clear(page);
+  if (!chapter || app.route.kind !== 'read') {
+    page.append(h('div', { class: 'notice' }, h('p', null, 'This chapter could not be loaded.')));
+    return;
+  }
+  const view = app.settings.view;
+  const book = app.books.find((b) => b.code === chapter.book);
+  const article = h('article', { class: 'chapter view-' + view });
+  article.append(h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter))));
+  if (view !== 'translation') {
+    article.append(h('p', { class: 'legend' }, view === 'reading' ? 'A mechanical rendering: one English word for each original word, in English order. Select a word for its original.' : 'A mechanical rendering in the original word order. Hyphens join what the original writes as one word.'));
+  } else {
+    article.append(h('p', { class: 'legend' }, 'Berean Standard Bible.'));
+  }
+  for (const verse of chapter.verses) {
+    const row = h('div', { class: 'verse', id: 'v' + verse.n });
+    row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
+    const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
+    if (app.settings.parallel && view !== 'translation') {
+      text.append(h('p', { class: 'line parallel' }, ...translationNodes(verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
+    }
+    row.append(text);
+    article.append(row);
+  }
+  const prev = stepChapter(app.route.ref, -1, app.books);
+  const next = stepChapter(app.route.ref, 1, app.books);
+  article.append(
+    h(
+      'nav',
+      { class: 'turn' },
+      prev ? h('a', { href: '#/' + formatVerseId(prev).replace(/\./g, '/') }, '← ' + formatReference(prev, app.books)) : h('span', null),
+      next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null),
+    ),
+  );
+  page.append(article);
+  markSelection(app);
+}
+
+/** Marks the selected word, and every other place in the chapter the same word stands. */
+function markSelection(app: App): void {
+  const { page } = app.el;
+  page.querySelectorAll('.sel, .same, .vsel').forEach((el) => el.classList.remove('sel', 'same', 'vsel'));
+  const panel = app.panel;
+  if (!panel || !app.chapter) return;
+  if (panel.kind === 'verse') {
+    page.querySelector(`#v${panel.verse}`)?.classList.add('vsel');
+    return;
+  }
+  const verse = app.chapter.verses.find((v) => v.n === panel.verse);
+  const key = verse?.tokens[panel.token]?.[1];
+  if (!key) return;
+  page.querySelectorAll<HTMLElement>('.w').forEach((el) => {
+    if (el.dataset['k'] !== key) return;
+    el.classList.add(el.dataset['v'] === String(panel.verse) && el.dataset['t'] === String(panel.token) ? 'sel' : 'same');
+  });
+}
+
+// ---------------------------------------------------------------- the side panel
+
+function setPanel(app: App, panel: Panel): void {
+  app.panel = panel;
+  renderPanel(app);
+  markSelection(app);
+}
+
+function renderPanel(app: App): void {
+  const { panel: el } = app.el;
+  const panel = app.panel;
+  const chapter = app.chapter;
+  clear(el);
+  el.hidden = !panel || !chapter;
+  app.root.classList.toggle('with-panel', !el.hidden);
+  if (!panel || !chapter) return;
+  const verse = chapter.verses.find((v) => v.n === panel.verse);
+  if (!verse) return;
+  const ref: Reference = { book: chapter.book, chapter: chapter.chapter, verse: verse.n };
+  const close = h('button', { class: 'icon close', type: 'button', dataset: { action: 'close-panel' }, 'aria-label': 'Close' }, '×');
+  if (panel.kind === 'verse') {
+    el.append(h('div', { class: 'panel-head' }, h('h2', null, formatReference(ref, app.books)), close), versePanel(app, chapter, verse, ref));
+  } else {
+    el.append(h('div', { class: 'panel-head' }, h('p', { class: 'eyebrow' }, formatReference(ref, app.books)), close), wordPanel(app, chapter, verse, panel.token));
+  }
+}
+
+function original(lang: Language, text: string, cls: string): HTMLElement {
+  return h('span', { class: cls, lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null }, text);
+}
+
+function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, at: number): HTMLElement {
+  const box = h('div', { class: 'panel-body' });
+  const token = verse.tokens[at];
+  if (!token) return box;
+  const [text, key, morph, full] = token;
+  const lang = chapter.lang;
+  const here = [...verse.reading, ...verse.plain].find((w) => w[1] === at)?.[0] ?? full;
+  box.append(h('h2', { class: 'gloss' }, here), h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big')));
+  const detail = h('div', { class: 'entry' }, h('p', { class: 'dim' }, 'Loading the lexicon…'));
+  box.append(detail);
+  void Promise.all([needLexicon(app, lang), app.morphology ?? loadMorphology(app.library).catch(() => null)]).then(([lexicon, morphology]) => {
+    if (morphology) app.morphology = morphology;
+    if (!detail.isConnected) return;
+    clear(detail);
+    const entry = lexicon?.get(key);
+    const rows = h('dl', null);
+    const row = (label: string, ...value: (Node | string)[]): void => rows.append(h('dt', null, label), h('dd', null, ...value));
+    if (entry) {
+      row('Word', original(lang, entry.lemma, 'orig-inline'), entry.translit ? ` · ${entry.translit}` : '', ` · ${entry.strong}`);
+      row('Gloss', h('strong', null, entry.gloss || '—'), entry.render === 'keep' ? ' (kept in the original)' : '');
+    }
+    const meaning = morphology?.[lang]?.[morph];
+    row('Form', meaning || '—', h('span', { class: 'code' }, ' ' + morph));
+    row('With its form', h('span', { class: 'code' }, full));
+    detail.append(rows);
+    const on = isOriginal(app.settings, lang, key);
+    detail.append(
+      h(
+        'div',
+        { class: 'actions' },
+        h(
+          'button',
+          {
+            type: 'button',
+            class: 'primary',
+            onclick: () => {
+              const now = toggleOriginal(app.settings, lang, key);
+              saveSettings(app.host, app.settings);
+              renderChapter(app);
+              renderPanel(app);
+              toast(app, now ? `Showing ${entry?.lemma ?? text} in ${LANGUAGE_NAMES[lang]} everywhere` : `Showing “${entry?.gloss ?? here}” in English again`);
+            },
+          },
+          on ? 'Show in English' : `Show in ${LANGUAGE_NAMES[lang]} everywhere`,
+        ),
+        h('a', { class: 'button', href: wordHash(lang, key) }, entry ? `All ${entry.count.toLocaleString()} places →` : 'Every place it stands →'),
+      ),
+    );
+    if (entry?.forms.length) {
+      detail.append(h('h3', null, 'Glosses that depend on the form'), h('ul', { class: 'forms' }, ...entry.forms.map(([form, gloss, note]) => h('li', null, h('span', { class: 'code' }, form), ' → ', h('strong', null, gloss), note ? h('span', { class: 'dim' }, ' — ' + note) : null))));
+    }
+    if (entry?.issues.length) {
+      detail.append(h('h3', null, 'Notes on this word'), issueList(app, entry.issues));
+    }
+  });
+  return box;
+}
+
+function issueList(app: App, files: readonly string[]): HTMLElement {
+  return h('ul', { class: 'notes' }, ...files.map((file) => h('li', null, h('a', { href: '#/issue/' + file }, app.issues.find((i) => i.file === file)?.title ?? file))));
+}
+
+function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, ref: Readonly<Reference>): HTMLElement {
+  const box = h('div', { class: 'panel-body' });
+  const lang = chapter.lang;
+  for (const view of ['reading', 'plain', 'translation'] as const) {
+    box.append(h('h3', null, VIEW_LABELS[view]), h('p', { class: 'line small' }, ...verseBody(app, chapter, verse, view, null, null)));
+  }
+  box.append(h('h3', null, LANGUAGE_NAMES[lang]), h('p', { class: 'line source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null }, sourceText(lang, verse)));
+  const table = h('table', { class: 'interlinear' });
+  verse.tokens.forEach(([text, , , full], index) => {
+    table.append(h('tr', { class: 'w', dataset: { v: String(verse.n), t: String(index) } }, h('td', null, original(lang, tidyOriginal(text), 'orig-inline')), h('td', { class: 'code' }, full)));
+  });
+  box.append(h('h3', null, 'Word by word'), table);
+  const plainText = (words: readonly ViewWord[]): string => words.map(([g, , after]) => g + after).join('').trim();
+  const title = formatReference(ref, app.books);
+  const text = `${title}\n${app.settings.view === 'translation' ? verse.bsb.map((b) => b[1]).join(' ') : plainText(app.settings.view === 'plain' ? verse.plain : verse.reading)}`;
+  const actions = h('div', { class: 'actions' });
+  const clipboard = app.host.clipboardText;
+  if (clipboard) {
+    actions.append(h('button', { type: 'button', onclick: () => void writeClipboardText(clipboard, text).then((ok) => toast(app, ok ? 'Copied' : 'Could not copy')) }, 'Copy'));
+  }
+  const share = app.host.shareContent;
+  if (share && canShareContent(share, { title, text })) {
+    actions.append(h('button', { type: 'button', onclick: () => void shareContent(share, { title, text }) }, 'Share'));
+  }
+  if (actions.childElementCount) box.append(actions);
+  return box;
+}
+
+/** The verse as written, its joined parts put back together. */
+function sourceText(lang: Language, verse: Readonly<Verse>): string {
+  if (lang === 'grc') return verse.tokens.map((t) => t[0]).join(' ');
+  // Hebrew tokens are parts of words; a view word's "after" says where a word ends.
+  const ends = new Map(verse.plain.map((w) => [w[1], w[2]] as const));
+  let out = '';
+  verse.tokens.forEach(([text], index) => {
+    out += tidyOriginal(text);
+    const after = ends.get(index);
+    if (after === undefined || after.includes(' ')) out += ' ';
+  });
+  return out.replace(/\s+/g, ' ').trim();
+}
+
+// ---------------------------------------------------------------- every place a word stands
+
+async function renderWordPage(app: App, lang: Language, key: string, generation: number): Promise<void> {
+  const { page } = app.el;
+  app.el.place.textContent = 'Word';
+  page.classList.add('loading');
+  const [lexicon, verses] = await Promise.all([needLexicon(app, lang), loadConcordance(app.library, lang, key).catch(() => [] as readonly string[])]);
+  if (generation !== app.generation) return;
+  page.classList.remove('loading');
+  clear(page);
+  const entry = lexicon?.get(key);
+  const article = h('article', { class: 'wordpage' });
+  article.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')));
+  article.append(
+    h('h1', null, entry?.gloss || key),
+    h('p', { class: 'as-written' }, original(lang, entry?.lemma ?? key, 'orig-big'), h('span', { class: 'dim' }, entry ? `  ${entry.translit}  ·  ${entry.strong}  ·  ${LANGUAGE_NAMES[lang]}` : '')),
+  );
+  const on = isOriginal(app.settings, lang, key);
+  article.append(
+    h(
+      'div',
+      { class: 'actions' },
+      h(
+        'button',
+        {
+          type: 'button',
+          class: 'primary',
+          onclick: () => {
+            toggleOriginal(app.settings, lang, key);
+            saveSettings(app.host, app.settings);
+            void renderWordPage(app, lang, key, app.generation);
+          },
+        },
+        on ? 'Show in English' : `Show in ${LANGUAGE_NAMES[lang]} everywhere`,
+      ),
+    ),
+  );
+  if (entry?.forms.length) {
+    article.append(h('h3', null, 'Glosses that depend on the form'), h('ul', { class: 'forms' }, ...entry.forms.map(([form, gloss, note]) => h('li', null, h('span', { class: 'code' }, form), ' → ', h('strong', null, gloss), note ? h('span', { class: 'dim' }, ' — ' + note) : null))));
+  }
+  if (entry?.issues.length) article.append(h('h3', null, 'Notes on this word'), issueList(app, entry.issues));
+
+  // Verses by book, so a reader can see where the word gathers and jump there.
+  const byBook = new Map<string, string[]>();
+  for (const id of verses) {
+    const code = id.slice(0, id.indexOf('.'));
+    let list = byBook.get(code);
+    if (!list) byBook.set(code, (list = []));
+    list.push(id);
+  }
+  article.append(h('h2', null, `${verses.length.toLocaleString()} ${verses.length === 1 ? 'verse' : 'verses'}`));
+  const chips = h('div', { class: 'chips' });
+  const list = h('div', { class: 'refs' });
+  article.append(chips, list);
+  let shown = 0;
+  let filter: string | null = null;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const seen of entries) {
+        if (!seen.isIntersecting) continue;
+        observer.unobserve(seen.target);
+        void fillReference(app, seen.target as HTMLElement, key);
+      }
+    },
+    { root: page, rootMargin: '400px' },
+  );
+  const more = h('button', { type: 'button', class: 'more' }, 'Show more');
+  const draw = (): void => {
+    const ids = filter ? (byBook.get(filter) ?? []) : verses;
+    for (const id of ids.slice(shown, shown + PAGE_SIZE)) {
+      const ref = parseVerseId(id);
+      if (!ref) continue;
+      const row = h('div', { class: 'ref', dataset: { id } }, h('a', { class: 'ref-name', href: '#/' + id.replace(/\./g, '/') }, formatReference(ref, app.books)), h('p', { class: 'line small' }, h('span', { class: 'dim' }, '…')));
+      list.append(row);
+      observer.observe(row);
+    }
+    shown = Math.min(shown + PAGE_SIZE, ids.length);
+    more.hidden = shown >= ids.length;
+    more.textContent = `Show more (${(ids.length - shown).toLocaleString()} left)`;
+  };
+  const pick = (code: string | null): void => {
+    filter = code;
+    shown = 0;
+    clear(list);
+    chips.querySelectorAll<HTMLElement>('button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset['book'] ?? '') === (code ?? ''))));
+    draw();
+  };
+  chips.append(h('button', { type: 'button', dataset: { book: '' }, onclick: () => pick(null) }, `All ${verses.length.toLocaleString()}`));
+  for (const book of app.books) {
+    const ids = byBook.get(book.code);
+    if (ids) chips.append(h('button', { type: 'button', dataset: { book: book.code }, onclick: () => pick(book.code) }, `${book.name} ${ids.length}`));
+  }
+  more.addEventListener('click', draw);
+  article.append(more);
+  page.append(article);
+  page.scrollTop = 0;
+  pick(null);
+}
+
+async function fillReference(app: App, row: HTMLElement, key: string): Promise<void> {
+  const ref = parseVerseId(row.dataset['id'] ?? '');
+  const book = ref && app.books.find((b) => b.code === ref.book);
+  if (!ref || !book) return;
+  const chapter = await loadChapter(app.library, book, ref.chapter).catch(() => null);
+  const verse = chapter?.verses.find((v) => v.n === ref.verse);
+  const line = row.querySelector('.line');
+  if (!chapter || !verse || !line || !row.isConnected) return;
+  clear(line);
+  line.append(...verseBody(app, chapter, verse, app.settings.view, row.dataset['id'] ?? null, key));
+}
+
+// ---------------------------------------------------------------- search
+
+async function showResults(app: App): Promise<void> {
+  const { search, results } = app.el;
+  const query = search.value.trim();
+  clear(results);
+  if (!query) {
+    results.hidden = true;
+    return;
+  }
+  const add = (label: string, detail: string, hash: string, original?: Node): void => {
+    results.append(h('li', { dataset: { hash }, class: results.childElementCount ? '' : 'on' }, h('span', { class: 'r-main' }, label, original ? ' ' : '', original ?? ''), h('span', { class: 'r-sub' }, detail)));
+  };
+  const ref = parseReference(query, app.books);
+  if (ref) add(formatReference(ref, app.books), 'Go to', '#/' + formatVerseId(ref).replace(/\./g, '/'));
+  const lexicons = await Promise.all((['grc', 'hbo'] as const).map((lang) => loadLexicon(app.library, lang).catch(() => [] as readonly LexiconEntry[])));
+  if (search.value.trim() !== query) return;
+  const matches = (['grc', 'hbo'] as const).flatMap((lang, i) => searchLexicon(lexicons[i] ?? [], query, 12).map((m) => ({ ...m, lang })));
+  matches.sort((a, b) => a.rank - b.rank || b.entry.count - a.entry.count);
+  for (const { entry, lang } of matches.slice(0, 16)) {
+    add(entry.gloss || entry.lemma, `${entry.translit || entry.strong} · ${entry.count.toLocaleString()} · ${LANGUAGE_NAMES[lang]}`, wordHash(lang, entry.key), original(lang, entry.lemma, 'orig-inline'));
+  }
+  if (!results.childElementCount) results.append(h('li', { class: 'none' }, 'No reference or word matches'));
+  results.hidden = false;
+}
+
+// ---------------------------------------------------------------- dialogs
+
+function openPicker(app: App): void {
+  const { dialog } = app.el;
+  const current = app.route.kind === 'read' ? app.route.ref : parseVerseId(app.settings.last);
+  const show = (book: Readonly<Book> | null): void => {
+    clear(dialog);
+    const head = h('div', { class: 'sheet-head' }, h('h2', null, book ? book.name : 'Books'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×'));
+    dialog.append(head);
+    if (!book) {
+      for (const [title, lang] of [['Hebrew scriptures', 'hbo'], ['Greek scriptures', 'grc']] as const) {
+        dialog.append(h('h3', null, title), h('div', { class: 'grid books' }, ...app.books.filter((b) => b.lang === lang).map((b) => h('button', { type: 'button', class: b.code === current?.book ? 'on' : '', onclick: () => (b.chapters.length === 1 ? go(b, 1) : show(b)) }, b.name))));
+      }
+    } else {
+      head.prepend(h('button', { class: 'icon', type: 'button', 'aria-label': 'All books', onclick: () => show(null) }, '‹'));
+      dialog.append(h('div', { class: 'grid chapters' }, ...book.chapters.map((_, i) => h('button', { type: 'button', class: book.code === current?.book && i + 1 === current.chapter ? 'on' : '', onclick: () => go(book, i + 1) }, String(i + 1)))));
+    }
+  };
+  const go = (book: Readonly<Book>, chapter: number): void => {
+    dialog.close();
+    location.hash = `#/${book.code}/${chapter}`;
+  };
+  show(app.books.find((b) => b.code === current?.book && b.chapters.length > 1) ?? null);
+  dialog.showModal();
+}
+
+function openSettings(app: App): void {
+  const { dialog } = app.el;
+  const { settings } = app;
+  const changed = (): void => {
+    saveSettings(app.host, settings);
+    applyAppearance(app);
+    if (app.route.kind === 'read') renderChapter(app);
+  };
+  const choice = <Value extends string>(label: string, value: Value, options: readonly (readonly [Value, string])[], set: (value: Value) => void): HTMLElement =>
+    h(
+      'div',
+      { class: 'setting' },
+      h('span', null, label),
+      h(
+        'div',
+        { class: 'views' },
+        ...options.map(([option, text]) =>
+          h('button', { type: 'button', 'aria-selected': String(option === value), onclick: () => (set(option), changed(), draw()) }, text),
+        ),
+      ),
+    );
+  const draw = (): void => {
+    clear(dialog);
+    dialog.append(
+      h('div', { class: 'sheet-head' }, h('h2', null, 'Settings'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×')),
+      choice('Appearance', settings.theme, [['auto', 'System'], ['light', 'Light'], ['dark', 'Dark']], (v) => (settings.theme = v)),
+      h(
+        'div',
+        { class: 'setting' },
+        h('span', null, 'Text size'),
+        h('div', { class: 'views' }, h('button', { type: 'button', 'aria-label': 'Smaller', onclick: () => ((settings.size = Math.max(14, settings.size - 1)), changed(), draw()) }, 'A−'), h('span', { class: 'size' }, String(settings.size)), h('button', { type: 'button', 'aria-label': 'Larger', onclick: () => ((settings.size = Math.min(32, settings.size + 1)), changed(), draw()) }, 'A+')),
+      ),
+      choice('Words shown in the original', settings.script, [['original', 'As written'], ['translit', 'In Latin letters']], (v) => {
+        settings.script = v;
+        if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
+      }),
+      choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on')),
+    );
+    const kept = (['grc', 'hbo'] as const).flatMap((lang) => settings.originals[lang].map((key) => ({ lang, key })));
+    dialog.append(h('h3', null, 'Words kept in the original'));
+    if (!kept.length) {
+      dialog.append(h('p', { class: 'dim' }, 'None yet. Select a word while reading and choose “Show in Greek everywhere” or “Show in Hebrew everywhere”.'));
+    } else {
+      dialog.append(
+        h(
+          'ul',
+          { class: 'kept' },
+          ...kept.map(({ lang, key }) => {
+            const entry = app.lexicon[lang]?.get(key);
+            return h('li', null, h('a', { href: wordHash(lang, key), onclick: () => dialog.close() }, original(lang, entry?.lemma ?? key, 'orig-inline'), entry ? ` ${entry.gloss}` : ''), h('button', { type: 'button', class: 'icon', 'aria-label': 'Show in English', onclick: () => (toggleOriginal(settings, lang, key), changed(), draw()) }, '×'));
+          }),
+        ),
+      );
+    }
+  };
+  void Promise.all((['grc', 'hbo'] as const).filter((lang) => settings.originals[lang].length).map((lang) => needLexicon(app, lang))).then(() => dialog.open && draw());
+  draw();
+  dialog.showModal();
+}

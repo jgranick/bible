@@ -385,10 +385,71 @@ tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
                                 # confirm every translation verse maps onto the original
+tools/export.py                 # write build/app: the views as data for the reader app
 ```
 
 Python 3 standard library only. Raw sources and their licenses are in
 [sources.md](sources.md).
+
+## The reader app
+
+A reader for the web, the desktop and phones, in TypeScript. It reads `build/app/`, which
+`tools/export.py` compiles from the same layers as the other views: nothing the app shows
+is stored anywhere else, and the app makes no translation decision.
+
+```
+npm install
+npm run data        # tools/build.py, tools/reading.py, tools/export.py
+npm run dev         # the reader in a browser
+npm run build       # apps/reader/dist, with the data beside it
+npm test            # vitest; the data tests read build/app/
+npm run typecheck
+```
+
+| Path | What it is |
+|---|---|
+| `packages/data` | The shapes of `build/app/`, loading, reference parsing ("john 3:16"), word search. No DOM. |
+| `packages/reader` | The interface: HTML text, so selection, copying, screen readers and right-to-left Hebrew are the browser's own. |
+| `apps/reader` | The app: one web build, and the shells that wrap it (Tauri for the desktop, Capacitor for iOS and Android). |
+
+What the reader does:
+
+- **Reading, plain and translation views** of a chapter, switched from the bar, and the
+  translation under each verse if wanted (Settings).
+- **Any word in its original.** Select a word, then "Show in Greek everywhere" (or Hebrew):
+  every place that word stands shows it as written, or in Latin letters ("Logos"), in
+  both mechanical views. The choice is kept per word.
+- **A word's detail**: as written, its lemma and Strong's number, the uniform gloss, its
+  grammatical form in words, the glosses that depend on a form
+  (`lexicon/*.byform.tsv`, `grc.byvoice.tsv`), and the issue files that name it.
+- **Every place a word stands** (the concordance), by book, each verse shown in the
+  current view with the word marked.
+- **A verse's detail** (select its number): all three views, the original, and each
+  token with its form tags; copy and share.
+- **Search**: a reference ("ps 23", "1 cor 13:4") or a word by its gloss, lemma,
+  transliteration or Strong's number.
+
+The app uses [Flight](https://github.com/flighthq/flight) for what differs between
+hosts: saved settings (`@flighthq/preferences`), the clipboard, the share sheet, and the
+platform's name, each as a host capability from `@flighthq/host-web`, `host-tauri` or
+`host-capacitor`. `packages/reader/src/host.ts` names the four it needs; `apps/reader/src/hosts/`
+supplies them per shell. The text itself is HTML, not a Flight scene.
+
+```
+npm run dev:tauri -w @bible/app-reader        # desktop, needs Rust and the WebKitGTK headers on Linux
+npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or ios), npx cap run android
+```
+
+`build/app/` layout (a word in a view is `[gloss, token index, text after it]`):
+
+| File | Contents |
+|---|---|
+| `books.json` | The books, their language, and the verses in each chapter. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags]`, the plain and reading views as words that point at their token, and the translation's verses that cover it. |
+| `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
+| `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
+| `morph.json` | Each grammar code in words, from `forms/`. |
+| `issues.json`, `issues/*.md` | The issue files. |
 
 ## Known limits
 
