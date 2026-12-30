@@ -17,6 +17,7 @@ views, and is never stored:
                                under its dictionary's name, in 64 files by word key
     dictionaries.json          the name and credit of each dictionary
     translations.json          the name and credit of each translation
+    originals.json             by language, the words the lexicon has shown in the original
     morph.json                 what each grammar code means, from forms/
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
@@ -449,6 +450,11 @@ def main():
                 json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
                 encoding="utf-8")
 
+    # Words the lexicon marks `original`: the reader shows them as written until told not to.
+    kept = {lang: sorted(key for key, row in lexicons[lang].items() if row.get("render") == "original")
+            for lang in lexicons}
+    (OUT / "originals.json").write_text(
+        json.dumps(kept, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "translations.json").write_text(
         json.dumps(TRANSLATIONS, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "dictionaries.json").write_text(

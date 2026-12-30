@@ -13,6 +13,7 @@ import {
   loadLexiconIndex,
   loadMorphology,
   loadSourcesText,
+  loadOriginals,
   loadTranslations,
   parseReference,
   parseVerseId,
@@ -41,7 +42,7 @@ import { formatAcceleratorForDisplay } from '@flighthq/shortcut';
 import { clear, h } from './dom.ts';
 import type { ReaderHost } from './host.ts';
 import { renderMarkdown } from './markdown.ts';
-import { isOriginal, loadSettings, saveSettings, toggleOriginal } from './settings.ts';
+import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
 import type { Settings } from './settings.ts';
 
 type Route =
@@ -134,6 +135,8 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   wireShell(app);
   try {
     [app.books, app.issues, app.translations] = await Promise.all([loadBooks(library), loadIssues(library), loadTranslations(library)]);
+    // A build without the file has no such words; the reader's own list still works.
+    setStandingOriginals(await loadOriginals(library).catch(() => ({})));
   } catch (error) {
     clear(app.el.page);
     app.el.page.append(
@@ -415,7 +418,7 @@ async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string
   if (!index) return null;
   const first = !app.lexicon[lang];
   app.lexicon[lang] = index;
-  if (first && app.settings.script === 'translit' && app.settings.originals[lang].length && app.chapter?.lang === lang) {
+  if (first && app.settings.script === 'translit' && keptOriginals(app.settings, lang).length && app.chapter?.lang === lang) {
     renderChapter(app);
   }
   return index;
@@ -1022,7 +1025,7 @@ function openSettings(app: App): void {
       ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
-    const kept = (['grc', 'hbo'] as const).flatMap((lang) => settings.originals[lang].map((key) => ({ lang, key })));
+    const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));
     dialog.append(h('h3', null, 'Words kept in the original'));
     if (!kept.length) {
       dialog.append(h('p', { class: 'dim' }, 'None yet. Select a word while reading and choose “Show in Greek everywhere” or “Show in Hebrew everywhere”.'));
@@ -1039,7 +1042,7 @@ function openSettings(app: App): void {
       );
     }
   };
-  void Promise.all((['grc', 'hbo'] as const).filter((lang) => settings.originals[lang].length).map((lang) => needLexicon(app, lang))).then(() => dialog.open && draw());
+  void Promise.all((['grc', 'hbo'] as const).filter((lang) => keptOriginals(settings, lang).length).map((lang) => needLexicon(app, lang))).then(() => dialog.open && draw());
   draw();
   dialog.showModal();
 }

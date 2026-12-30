@@ -9,6 +9,8 @@ export interface Settings {
   translation: string;
   /** Word keys shown in the original language wherever they occur. */
   originals: Record<Language, string[]>;
+  /** Words the lexicon has shown in the original that this reader turned back to English. */
+  glossed: Record<Language, string[]>;
   /** How such a word is shown: as written, or in Latin letters. */
   script: 'original' | 'translit';
   /** Show the translation under each verse of the reading and plain views. */
@@ -39,6 +41,7 @@ export function defaultSettings(): Settings {
     view: 'reading',
     translation: '',
     originals: { grc: [], hbo: [] },
+    glossed: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
     redLetters: false,
@@ -73,6 +76,8 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   for (const lang of ['grc', 'hbo'] as const) {
     const keys = saved.originals?.[lang];
     if (Array.isArray(keys)) settings.originals[lang] = keys.filter((k) => typeof k === 'string');
+    const off = saved.glossed?.[lang];
+    if (Array.isArray(off)) settings.glossed[lang] = off.filter((k) => typeof k === 'string');
   }
   return settings;
 }
@@ -81,14 +86,35 @@ export function saveSettings(host: Readonly<ReaderHost>, settings: Readonly<Sett
   if (host.preferences) setStorageJSON(host.preferences, KEY, settings);
 }
 
+/** The words the lexicon has shown in the original; the data's choice, set once it is loaded. */
+let standing: Readonly<Partial<Record<Language, readonly string[]>>> = {};
+
+export function setStandingOriginals(words: Readonly<Partial<Record<Language, readonly string[]>>>): void {
+  standing = words;
+}
+
+/** Every word now shown in the original: the lexicon's, less those turned off, and the reader's own. */
+export function keptOriginals(settings: Readonly<Settings>, lang: Language): string[] {
+  const off = settings.glossed[lang];
+  const mine = settings.originals[lang];
+  return [...(standing[lang] ?? []).filter((key) => !off.includes(key) && !mine.includes(key)), ...mine];
+}
+
 export function isOriginal(settings: Readonly<Settings>, lang: Language, key: string): boolean {
-  return settings.originals[lang].includes(key);
+  if (settings.originals[lang].includes(key)) return true;
+  return (standing[lang]?.includes(key) ?? false) && !settings.glossed[lang].includes(key);
 }
 
 export function toggleOriginal(settings: Settings, lang: Language, key: string): boolean {
-  const keys = settings.originals[lang];
-  const at = keys.indexOf(key);
-  if (at >= 0) keys.splice(at, 1);
-  else keys.push(key);
-  return at < 0;
+  const on = isOriginal(settings, lang, key);
+  const flip = (keys: string[], want: boolean): void => {
+    const at = keys.indexOf(key);
+    if (want && at < 0) keys.push(key);
+    else if (!want && at >= 0) keys.splice(at, 1);
+  };
+  if (standing[lang]?.includes(key)) {
+    flip(settings.glossed[lang], on);
+    flip(settings.originals[lang], false);
+  } else flip(settings.originals[lang], !on);
+  return !on;
 }

@@ -92,6 +92,11 @@ export async function loadDictionary(library: Library, lang: Language, key: stri
   return file[key] ?? [];
 }
 
+/** By language, the words the lexicon has shown in the original unless the reader says otherwise. */
+export function loadOriginals(library: Library): Promise<Readonly<Partial<Record<Language, readonly string[]>>>> {
+  return cached(library, 'originals.json');
+}
+
 /** The translations, in the order they are offered; the first is the default. */
 export function loadTranslations(library: Library): Promise<Readonly<Record<string, TranslationSource>>> {
   return cached(library, 'translations.json');

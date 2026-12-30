@@ -100,8 +100,9 @@ lemma   translit  render  gloss
 γέεννα   Gehenna   keep   hell
 ```
 
-`render` is `gloss` (print the gloss) or `keep` (leave the word symbolic and print
-`translit`). Greek is keyed by lemma, Hebrew by extended Strong's number (which
+`render` is `gloss` (print the gloss), `keep` (leave the word symbolic and print
+`translit`) or `original` (the reader app shows the word as written, in its own letters,
+until a reader turns that off; the printed views print the gloss). Greek is keyed by lemma, Hebrew by extended Strong's number (which
 separates homographs). Glosses and transliterations are seeds, taken from the most
 common gloss in the source data; they are yours to change. Re-running the importer
 adds lines for new lemmas and never touches existing ones.
