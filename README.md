@@ -450,6 +450,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `morph.json` | Each grammar code in words, from `forms/`. |
 | `issues.json`, `issues/*.md` | The issue files. |
+| `sources.md` | A copy of [sources.md](sources.md), shown as the app's "Sources and licenses" page. |
 
 ## Known limits
 

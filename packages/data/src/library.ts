@@ -89,6 +89,11 @@ export function loadIssues(library: Library): Promise<readonly IssueRef[]> {
   return cached(library, 'issues.json');
 }
 
+/** sources.md: where the text comes from, and the attribution its licenses require. */
+export function loadSourcesText(library: Library): Promise<string> {
+  return cached(library, 'sources.md', 'text');
+}
+
 export function loadIssueText(library: Library, file: string): Promise<string> {
   return cached(library, `issues/${file}`, 'text');
 }

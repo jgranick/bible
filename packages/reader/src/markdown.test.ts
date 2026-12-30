@@ -18,5 +18,7 @@ describe('renderMarkdown', () => {
     expect(html).not.toContain('<script>');
     expect(html).toContain('data-issue="0005-punish-judge-age.md"');
     expect(html).toContain('href="https://example.org"');
+    expect(renderMarkdown('at https://a.example/x, and <https://b.example>')).toContain('<a href="https://a.example/x" target="_blank" rel="noopener">https://a.example/x</a>,');
+    expect(renderMarkdown('[label](https://c.example)')).toBe('<p><a href="https://c.example" target="_blank" rel="noopener">label</a></p>');
   });
 });

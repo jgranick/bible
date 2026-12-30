@@ -10,6 +10,7 @@ import {
   loadLexicon,
   loadLexiconIndex,
   loadMorphology,
+  loadSourcesText,
   parseReference,
   parseVerseId,
   searchLexicon,
@@ -42,7 +43,8 @@ import type { Settings } from './settings.ts';
 type Route =
   | { readonly kind: 'read'; readonly ref: Reference }
   | { readonly kind: 'word'; readonly lang: Language; readonly key: string }
-  | { readonly kind: 'issue'; readonly file: string };
+  | { readonly kind: 'issue'; readonly file: string }
+  | { readonly kind: 'sources' };
 
 type Panel =
   | { readonly kind: 'word'; readonly verse: number; readonly token: number }
@@ -284,6 +286,7 @@ function parseHash(app: App, hash: string): Route {
     return { kind: 'word', lang: parts[1], key: parts.slice(2).join('/') };
   }
   if (parts[0] === 'issue' && parts[1]) return { kind: 'issue', file: parts[1] };
+  if (parts[0] === 'sources') return { kind: 'sources' };
   const ref = parseVerseId(parts.slice(0, 3).join('.'));
   const book = ref && app.books.find((b) => b.code === ref.book);
   if (ref && book && ref.chapter <= book.chapters.length) return { kind: 'read', ref };
@@ -326,12 +329,12 @@ async function showRoute(app: App, route: Route): Promise<void> {
     await renderWordPage(app, route.lang, route.key, generation);
   } else {
     app.chapter = null;
-    const text = await loadIssueText(app.library, route.file).catch(() => null);
+    const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
     if (generation !== app.generation) return;
     clear(app.el.page);
-    app.el.place.textContent = 'Notes';
+    app.el.place.textContent = route.kind === 'sources' ? 'Sources' : 'Notes';
     const article = h('article', { class: 'issue' });
-    article.innerHTML = text === null ? '<p>This note could not be loaded.</p>' : renderMarkdown(text);
+    article.innerHTML = text === null ? '<p>This page could not be loaded.</p>' : renderMarkdown(text);
     app.el.page.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), article);
     app.el.page.scrollTop = 0;
   }
@@ -451,6 +454,7 @@ function renderChapter(app: App): void {
       prev ? h('a', { href: '#/' + formatVerseId(prev).replace(/\./g, '/') }, '← ' + formatReference(prev, app.books)) : h('span', null),
       next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null),
     ),
+    h('p', { class: 'credits' }, 'Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: Berean Standard Bible. ', h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
   page.append(article);
   markSelection(app);
@@ -811,6 +815,7 @@ function openSettings(app: App): void {
       }),
       choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on')),
     );
+    dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => settings.originals[lang].map((key) => ({ lang, key })));
     dialog.append(h('h3', null, 'Words kept in the original'));
     if (!kept.length) {

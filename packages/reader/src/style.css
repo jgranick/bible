@@ -400,6 +400,12 @@
   font: 14px var(--sans);
 }
 
+.credits {
+  margin: 18px 0 0;
+  font: 12px/1.5 var(--sans);
+  color: var(--dim);
+}
+
 /* ---------------------------------------------------------------- the side panel */
 
 .panel {

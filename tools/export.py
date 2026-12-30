@@ -14,6 +14,7 @@ views, and is never stored:
     conc/<lang>/<nn>.json      every verse a word stands in, in 64 files by word key
     morph.json                 what each grammar code means, from forms/
     issues.json, issues/*.md   the issue files and the words each one names
+    sources.md                 the sources and their licenses, shown as the app's credits
 
 A word in a view is [gloss, token, after]: the index of its token in the verse (-1 for a
 mark that has none, such as the pause "/"), and the text that follows it (a space,
@@ -254,6 +255,7 @@ def main():
         for w in words_in(text):
             named[w].append(path.name)
     (OUT / "issues.json").write_text(json.dumps(issues, ensure_ascii=False), encoding="utf-8")
+    shutil.copy(build.ROOT / "sources.md", OUT / "sources.md")    # the app's credits page
 
     for lang, lexicon in lexicons.items():
         byform = collections.defaultdict(list)

@@ -69,9 +69,12 @@ function inline(text: string): string {
     .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>')
+    .replace(/&lt;(https?:\/\/[^\s&]+)&gt;/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_all, label: string, url: string) =>
       /^https?:/.test(url)
         ? `<a href="${url}" target="_blank" rel="noopener">${label}</a>`
         : `<a href="#" data-issue="${url.split('/').pop() ?? ''}">${label}</a>`,
-    );
+    )
+    // A bare address, after the links above so that theirs are not wrapped twice.
+    .replace(/(^|\s)(https?:\/\/[^\s<)]+[^\s<).,])/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
 }
