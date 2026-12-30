@@ -301,7 +301,8 @@ def hebrew_stated(tokens, i):
     it, so the plain view need not repeat it: for a third person a noun or pronoun with
     no preposition or object marker on it, for a first or second person the matching
     pronoun. A heuristic over neighbouring words, not a parse: an unmarked object after
-    the verb is taken for a subject, and the prefix is then left off."""
+    the verb is taken for a subject, and the prefix is then left off. A noun before the
+    verb that ends a chain begun by a preposition is not a subject."""
     m = tokens[i]["morph"][1:]
     if m[:1] != "V" or not m[3:4].isdigit():
         return False
@@ -322,8 +323,38 @@ def hebrew_stated(tokens, i):
             j += step
         return out if step > 0 else out[::-1]
 
-    for morphs in (neighbour(-1), neighbour(1)):
+    def word_before(j):
+        """Morphs of the word that ends at token j, and the index before it."""
+        if j < 0 or tokens[j]["id"].split(".")[:3] != verse:
+            return [], -1
+        w = tokens[j]["id"].rsplit(".", 1)[0]
+        out = []
+        while j >= 0 and tokens[j]["id"].rsplit(".", 1)[0] == w:
+            out.append(tokens[j]["morph"][1:])
+            j -= 1
+        return out[::-1], j
+
+    def chained():
+        """True where the word before the verb ends a phrase that a preposition or the
+        object marker begins: "in-pastures-of tender-grass", "on waters-of rests"."""
+        j = i
+        while j >= 0 and tokens[j]["id"].rsplit(".", 1)[0] == word:
+            j -= 1
+        morphs, j = word_before(j)                # the word before the verb
+        while morphs:
+            morphs, j = word_before(j)            # and each word before that
+            if morphs and all(x[:1] == "R" or x[:2] == "To" for x in morphs):
+                return True                       # a preposition standing alone
+            if not (morphs and morphs[-1][:1] == "N" and morphs[-1][4:5] == "c"):
+                return False                      # not in the construct state: no chain
+            if any(x[:1] == "R" or x[:2] == "To" for x in morphs):
+                return True
+        return False
+
+    for step, morphs in ((-1, neighbour(-1)), (1, neighbour(1))):
         if any(x[:1] == "R" or x[:2] == "To" for x in morphs):
+            continue
+        if step < 0 and chained():
             continue
         head = [x for x in morphs if x[:1] not in ("C", "T", "S")]
         if not head:
