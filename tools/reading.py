@@ -608,6 +608,20 @@ def hebrew_phrases(seg):
 
 
 def hebrew_verses(path, lexicon, persons):
+    return {v: text_of(items) for v, items in hebrew_items(path, lexicon, persons).items()}
+
+
+def text_of(items):
+    """The line the reading view prints, from its (gloss, token, joined) items."""
+    out = ""
+    for gloss, _, joined in items:
+        out += gloss if joined or not out else " " + gloss
+    return out.strip()
+
+
+def hebrew_items(path, lexicon, persons):
+    """Each verse as a list of (gloss, token, joined): the token the word came from (None
+    for the pause mark) and whether it joins the word before with no space."""
     overrides = build.load_overrides(HEBREW, path)
     forms = build.load_forms(HEBREW)
     tokens = list(build.read_tsv(path))
@@ -627,7 +641,7 @@ def hebrew_verses(path, lexicon, persons):
             halves[-1].append(w)
             if w.hebrew and PAUSE & set(w.token["text"]):
                 pause = w.word
-        texts = []
+        items = []
         for seg in halves:
             hebrew_subjects(seg, tokens, index, forms, persons)
             hebrew_phrases(seg)
@@ -636,16 +650,24 @@ def hebrew_verses(path, lexicon, persons):
                 if w.hidden:
                     continue
                 if w.m[:2] == "Sd" and parts:     # "-ward" is an ending, not a word
-                    parts[-1] += "-" + w.gloss
+                    parts.append(("-" + w.gloss, w.token, True))
                 else:
-                    parts.append(w.gloss)
+                    parts.append((w.gloss, w.token, False))
             if parts:
-                texts.append(" ".join(parts))
-        out[verse] = " / ".join(texts)
+                if items:
+                    items.append(("/", None, False))
+                items += parts
+        out[verse] = items
     return out
 
 
 def reading_verses(path, lexicon, names):
+    return {v: text_of(items) for v, items in greek_items(path, lexicon, names).items()}
+
+
+def greek_items(path, lexicon, names):
+    """Each verse as a list of (gloss, token, joined): punctuation is an item of its own
+    with no token, joined to the word before it."""
     overrides = build.load_overrides(LANG, path)
     forms = build.load_forms(LANG)
     tokens = list(build.read_tsv(path))
@@ -663,7 +685,7 @@ def reading_verses(path, lexicon, names):
             segments.append([[], ""])
     out = collections.OrderedDict()
     for verse, segments in verses.items():
-        parts = []
+        items = []
         for seg, punct in segments:
             second_position(seg)
             name_articles(seg, names)
@@ -676,10 +698,10 @@ def reading_verses(path, lexicon, names):
             preposition_phrases(seg)
             objects(seg)
             copulas(seg)
-            text = " ".join(w.gloss for w in seg)
-            if text or punct:
-                parts.append(text + punct)
-        out[verse] = " ".join(parts).strip()
+            items += [(w.gloss, w.token, False) for w in seg]
+            if punct:
+                items.append((punct, None, bool(seg)))
+        out[verse] = items
     return out
 
 
@@ -695,6 +717,11 @@ class Reader:
                                  load_names() if lang == LANG else load_persons())
         lexicon, names = self.loaded[lang]
         return (reading_verses if lang == LANG else hebrew_verses)(path, lexicon, names)
+
+    def items(self, lang, path):
+        self.verses(lang, path) if lang not in self.loaded else None
+        lexicon, names = self.loaded[lang]
+        return (greek_items if lang == LANG else hebrew_items)(path, lexicon, names)
 
 
 def write():

@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+"""Write build/app/: the views as data for the reader app, every word linked to its token.
+
+    tools/export.py
+
+Nothing here is a new decision. Each file is compiled from the same layers as the other
+views, and is never stored:
+
+    books.json                 the books, their language, and the verses in each chapter
+    ch/<book>/<chapter>.json   per verse: the tokens, the plain and reading views as
+                               words that point at their token, and the translation
+    lexicon.<lang>.json        one entry per word: lemma, transliteration, gloss, count,
+                               the glosses that depend on a form, the issues that name it
+    conc/<lang>/<nn>.json      every verse a word stands in, in 64 files by word key
+    morph.json                 what each grammar code means, from forms/
+    issues.json, issues/*.md   the issue files and the words each one names
+
+A word in a view is [gloss, token, after]: the index of its token in the verse (-1 for a
+mark that has none, such as the pause "/"), and the text that follows it (a space,
+punctuation, a hyphen, or nothing).
+"""
+import collections
+import json
+import re
+import shutil
+import sys
+import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build  # noqa: E402
+import reading  # noqa: E402
+from books import BOOKS, book_dir, lang_of  # noqa: E402
+from versification import Map  # noqa: E402
+
+OUT = build.ROOT / "build" / "app"
+SHARDS = 64
+
+
+def shard(key):
+    """The concordance file a word key is in. The app computes the same number."""
+    return sum(ord(c) for c in key) % SHARDS
+
+
+def plain_items(lang, tokens, pairs):
+    """The plain view as words, by the same steps as build.literal_verses."""
+    verses = collections.OrderedDict()
+    for (t, gloss), nxt in zip(pairs, tokens[1:] + [None]):
+        out = verses.setdefault(".".join(t["id"].split(".")[:3]), [])
+        after = t["after"]
+        if gloss.startswith(build.HIDDEN):
+            punct = "".join(build.PUNCT.get(c, c) for c in after
+                            if c not in build.DROP and c not in build.JOINERS)
+            if (out and out[-1][2] == "-" and after not in build.JOINERS
+                    and lang == "hbo" and t["morph"][1:2] == "S"):
+                out[-1][2] = punct + " "
+            elif punct and out and out[-1][2].endswith(" "):
+                out[-1][2] = out[-1][2][:-1] + punct + " "
+            continue
+        new_word = nxt is not None and t["id"].split(".")[:4] != nxt["id"].split(".")[:4]
+        if after == "+" and lang == "hbo" and new_word:
+            trail = " "
+        elif after in build.JOINERS:
+            trail = "-"
+        else:
+            trail = "".join(build.PUNCT.get(c, c) for c in after if c not in build.DROP) + " "
+        out.append([gloss, t, trail])
+    return verses
+
+
+def reading_items(items):
+    """reading.py's (gloss, token, joined) as [gloss, token, after]."""
+    out = []
+    for gloss, token, joined in items:
+        if joined and out:
+            if token is None:                     # punctuation closes the word before it
+                out[-1][2] = gloss + " "
+                continue
+            out[-1][2] = ""                       # "-ward" joins on
+        if gloss:
+            out.append([gloss, token, " "])
+    return out
+
+
+def line(items):
+    return "".join(g + trail for g, _, trail in items).strip()
+
+
+# Names of grammar, for describing a code in words. These are the terms of the source's
+# coding schemes, not decisions; what a tense, stem or case conveys is in forms/<lang>.tsv.
+GREEK_CLASS = {
+    "N": "noun", "V": "verb", "T": "article", "A": "adjective", "P": "personal pronoun",
+    "R": "relative pronoun", "D": "demonstrative pronoun", "S": "possessive adjective",
+    "C": "reciprocal pronoun", "F": "reflexive pronoun", "I": "interrogative pronoun",
+    "X": "indefinite pronoun", "Q": "correlative or interrogative pronoun",
+    "K": "correlative pronoun", "CONJ": "conjunction", "PREP": "preposition",
+    "ADV": "adverb", "PRT": "particle", "COND": "conditional", "INJ": "interjection",
+    "ARAM": "Aramaic word", "HEB": "Hebrew word",
+}
+PERSON = {"1": "first person", "2": "second person", "3": "third person"}
+NUMBER = {"S": "singular", "P": "plural", "s": "singular", "p": "plural", "d": "dual"}
+GENDER = {"M": "masculine", "F": "feminine", "N": "neuter",
+          "m": "masculine", "f": "feminine", "b": "masculine or feminine", "c": "common"}
+STATE = {"a": "absolute", "c": "construct", "d": "determined"}
+HEBREW_CLASS = {
+    "Nc": "noun", "Np": "name", "Ng": "name of a people", "Aa": "adjective",
+    "Ac": "cardinal number", "Ao": "ordinal number", "Ag": "name of a people",
+    "Pd": "demonstrative pronoun", "Pp": "personal pronoun", "Pi": "interrogative pronoun",
+    "Pr": "relative pronoun", "Pf": "indefinite pronoun", "Sp": "attached pronoun",
+    "Sd": "directional ending", "Sh": "added ending", "Sn": "added ending",
+    "Td": "article", "To": "object marker", "Ta": "particle of affirmation",
+    "Te": "particle of exhortation", "Ti": "interrogative particle", "Tj": "interjection",
+    "Tm": "demonstrative particle", "Tn": "negative particle", "Tr": "relative particle",
+    "Tc": "conditional particle", "C": "conjunction", "R": "preposition", "D": "adverb",
+    "Rd": "preposition with the article",
+}
+
+
+def morph_meaning(lang, morph, meanings):
+    """A grammar code in words. `meanings` is forms/<lang>.tsv as (slot, code) -> meaning."""
+    out = []
+    if lang == "grc":
+        parts = morph.split("-")
+        out.append("negative particle" if morph == "PRT-N" else GREEK_CLASS.get(parts[0], parts[0]))
+        if parts[0] == "V" and len(parts) > 1:
+            tvm = parts[1].lstrip("2")
+            voice = "E" if tvm[0] in "PIRL" and tvm[1] != "A" else tvm[1]
+            out += [meanings.get(("tense", tvm[0]), ""), meanings.get(("voice", voice), ""),
+                    meanings.get(("mood", tvm[2]), "")]
+            if len(parts) > 2 and parts[2][:1].isdigit():
+                out += [PERSON.get(parts[2][0], ""), NUMBER.get(parts[2][1:2], "")]
+        m = build.FEATURES.search(morph)
+        if m:
+            person = re.search(r"-([123])[NGDAV][SP]", morph)
+            out += [PERSON.get(person.group(1), "") if person else "",
+                    meanings.get(("case", m.group(1)), ""), NUMBER.get(m.group(2), ""),
+                    GENDER.get(m.group(3) or "", "")]
+        d = build.degree_of(morph)
+        if d:
+            out.append(meanings.get(("degree", d), ""))
+        if morph.endswith(("-PRI", "-LI", "-OI", "-NUI")):
+            out.append("does not change its form")
+    else:
+        m = morph[1:]
+        if morph[:1] == "A":
+            out.append("Aramaic")
+        if m[:1] == "V":
+            out.append("verb")
+            stem = meanings.get(("stem.arc" if morph[:1] == "A" else "stem", m[1:2]), "")
+            out += [stem or meanings.get(("stem", m[1:2]), ""), meanings.get(("type", m[2:3]), "")]
+            if m[3:4].isdigit():
+                out += [PERSON.get(m[3], ""), GENDER.get(m[4:5], ""), NUMBER.get(m[5:6], "")]
+            else:
+                out += [GENDER.get(m[3:4], ""), NUMBER.get(m[4:5], ""), STATE.get(m[5:6], "")]
+        else:
+            out.append(HEBREW_CLASS.get(m[:2], HEBREW_CLASS.get(m[:1], m[:2])))
+            rest = m[2:]
+            if rest[:1].isdigit():
+                out.append(PERSON.get(rest[0], ""))
+                rest = rest[1:]
+            out += [GENDER.get(rest[:1], ""), NUMBER.get(rest[1:2], ""), STATE.get(rest[2:3], "")]
+    return "; ".join(x for x in out if x)
+
+
+def words_in(text):
+    """Greek and Hebrew words and Strong's numbers in an issue file."""
+    text = unicodedata.normalize("NFC", text)
+    found = set(re.findall(r"[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff]+", text))
+    return found | set(re.findall(r"\b[GH]\d{4}[a-z]?\b", text))
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    reader = reading.Reader()
+    versemap = Map()
+    lexicons, counts, strongs = {}, {}, {}
+    concordance = {}
+    morphs = collections.defaultdict(dict)
+    translation_cache = {}
+    chapters = collections.defaultdict(list)
+
+    def translation(bdir, ch):
+        if (bdir, ch) not in translation_cache:
+            path = build.ROOT / "translations" / "bsb" / bdir / f"{ch:03d}.tsv"
+            translation_cache[bdir, ch] = (
+                {r["id"]: r["text"] for r in build.read_tsv(path)} if path.exists() else {})
+        return translation_cache[bdir, ch]
+
+    for lang, path in build.chapter_files():
+        if lang not in lexicons:
+            lexicons[lang] = build.load_lexicon(lang)
+            counts[lang] = collections.Counter()
+            strongs[lang] = collections.defaultdict(collections.Counter)
+            concordance[lang] = collections.defaultdict(list)
+        lexicon = lexicons[lang]
+        overrides = build.load_overrides(lang, path)
+        forms = build.load_forms(lang)
+        meanings = {(r["slot"], r["code"]): r["meaning"]
+                    for r in build.read_tsv(build.ROOT / "forms" / f"{lang}.tsv")}
+        byform = build.load_form_glosses(lang)
+        tokens = list(build.read_tsv(path))
+        full = {t["id"]: g for t, g in build.glossed(tokens, lang, lexicon, overrides, forms,
+                                                     "full", byform)}
+        plain = plain_items(lang, tokens, list(build.glossed(
+            tokens, lang, lexicon, overrides, forms, "plain", byform)))
+        check = build.literal_verses(lang, path, lexicon, "plain")
+        read = reader.items(lang, path)
+        by_verse = collections.OrderedDict()
+        for t in tokens:
+            by_verse.setdefault(".".join(t["id"].split(".")[:3]), []).append(t)
+        bdir = path.parent.name
+        verses = []
+        for verse, vtokens in by_verse.items():
+            at = {t["id"]: i for i, t in enumerate(vtokens)}
+            rows = []
+            seen = set()
+            for t in vtokens:
+                key = build.lex_key(lang, t)
+                counts[lang][key] += 1
+                strongs[lang][key][t["strong"]] += 1
+                if key not in seen:
+                    seen.add(key)
+                    concordance[lang][key].append(verse)
+                if t["morph"] not in morphs[lang]:
+                    morphs[lang][t["morph"]] = morph_meaning(lang, t["morph"], meanings)
+                rows.append([t["text"], key, t["morph"], full[t["id"]]])
+            pitems = plain.get(verse, [])
+            assert line(pitems) == check.get(verse, ""), verse
+            ritems = reading_items(read.get(verse, []))
+            link = lambda items: [[g, at[t["id"]] if t else -1, trail] for g, t, trail in items]
+            eng = []
+            for e in versemap.to_eng(verse):
+                text = translation(bdir, int(e.split(".")[1])).get(e)
+                if text is not None:
+                    eng.append([e, text])
+            verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
+                           "plain": link(pitems), "reading": link(ritems), "bsb": eng})
+        out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps({"book": bdir.split("-")[1], "chapter": int(path.stem),
+                                   "lang": lang, "verses": verses},
+                                  ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        chapters[bdir].append(len(verses))
+
+    # Issues, and the words each one names.
+    issues, named = [], collections.defaultdict(list)
+    (OUT / "issues").mkdir(parents=True)
+    for path in sorted((build.ROOT / "issues").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        title = next((l[2:].strip() for l in text.splitlines() if l.startswith("# ")), path.stem)
+        issues.append({"file": path.name, "title": title})
+        shutil.copy(path, OUT / "issues" / path.name)
+        for w in words_in(text):
+            named[w].append(path.name)
+    (OUT / "issues.json").write_text(json.dumps(issues, ensure_ascii=False), encoding="utf-8")
+
+    for lang, lexicon in lexicons.items():
+        byform = collections.defaultdict(list)
+        for name in ("byform", "byvoice"):
+            fpath = build.ROOT / "lexicon" / f"{lang}.{name}.tsv"
+            if fpath.exists():
+                for r in build.read_tsv(fpath):
+                    cells = list(r.values())
+                    gloss = r.get("gloss", "")
+                    form = " ".join(c for k, c in r.items()
+                                    if k not in ("gloss", "note") and c and c != cells[0])
+                    byform[cells[0]].append([form, gloss, r.get("note", "") or ""])
+        entries = []
+        for key, n in counts[lang].items():
+            row = lexicon.get(key, {})
+            strong = strongs[lang][key].most_common(1)[0][0]
+            lemma = row.get("lemma", key)
+            files = sorted(set(named.get(unicodedata.normalize("NFC", lemma), [])
+                               + named.get(strong, []) + named.get(key, [])))
+            entries.append({"key": key, "lemma": lemma, "translit": row.get("translit", ""),
+                            "gloss": row.get("gloss", ""), "render": row.get("render", ""),
+                            "strong": strong, "count": n,
+                            "forms": byform.get(key, []), "issues": files})
+        entries.sort(key=lambda e: (-e["count"], e["key"]))
+        (OUT / f"lexicon.{lang}.json").write_text(
+            json.dumps(entries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        shards = collections.defaultdict(dict)
+        for key, verses in concordance[lang].items():
+            shards[shard(key)][key] = verses
+        (OUT / "conc" / lang).mkdir(parents=True)
+        for n in range(SHARDS):
+            (OUT / "conc" / lang / f"{n:02d}.json").write_text(
+                json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8")
+
+    (OUT / "morph.json").write_text(
+        json.dumps(morphs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    books = [{"code": code.lower(), "dir": book_dir(code), "name": name, "lang": lang_of(code),
+              "chapters": chapters[book_dir(code)]}
+             for code, name in BOOKS if book_dir(code) in chapters]
+    (OUT / "books.json").write_text(json.dumps(books, ensure_ascii=False), encoding="utf-8")
+    print(f"{OUT.relative_to(build.ROOT)}: {len(books)} books, "
+          f"{sum(len(b['chapters']) for b in books)} chapters")
+
+
+if __name__ == "__main__":
+    main()
