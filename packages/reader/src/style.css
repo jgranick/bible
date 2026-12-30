@@ -33,8 +33,8 @@
   --dim: #9a927f;
   --rule: #2f2b21;
   --raised: #211e16;
-  --accent: #e6a36f;
-  --accent-soft: #3a2a1b;
+  --accent: #d9693c;
+  --accent-soft: #43241a;
   --same: #2c2618;
   --shadow: 0 10px 40px rgb(0 0 0 / 55%);
   color-scheme: dark;
@@ -506,6 +506,15 @@
 
 .w:hover {
   background: var(--accent-soft);
+}
+
+.w.added {
+  opacity: 0.5;
+}
+
+.w.added.sel,
+.w.added:hover {
+  opacity: 0.8;
 }
 
 .far {

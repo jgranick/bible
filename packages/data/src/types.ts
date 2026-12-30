@@ -17,8 +17,11 @@ export interface Book {
   readonly chapters: readonly number[];
 }
 
-/** [text as written, word key, grammar code, gloss with its form tags, what follows it in the source] */
-export type Token = readonly [text: string, key: string, morph: string, full: string, after: string];
+/**
+ * [text as written, word key, grammar code, gloss with its form tags, what follows it in the
+ * source], and for a word our text lacks, the edition that adds it ("tr", the Textus Receptus).
+ */
+export type Token = readonly [text: string, key: string, morph: string, full: string, after: string, edition?: string];
 
 /** [gloss, index of its token in the verse or -1, the text that follows it] */
 export type ViewWord = readonly [gloss: string, token: number, after: string];

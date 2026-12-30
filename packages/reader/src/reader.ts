@@ -104,6 +104,8 @@ const LINE_LABELS: Readonly<Record<Exclude<LineKind, 'interlinear'>, string>> = 
   original: 'Original',
   translation: 'Translation',
 };
+/** Editions that add words to our text; such a word is drawn faded wherever it stands. */
+const EDITION_NAMES: Readonly<Record<string, string>> = { tr: 'Only in the Textus Receptus, the Greek the King James was made from. Not in the SBL text.' };
 const LANGUAGE_NAMES: Readonly<Record<Language, string>> = { grc: 'Greek', hbo: 'Hebrew' };
 const SEARCH_ACCELERATOR = 'CommandOrControl+K';
 const PAGE_SIZE = 150;
@@ -444,7 +446,7 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
     }
     const span = h(
       'span',
-      { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
+      { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : '') + (tok[5] ? ' added' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
       ...(original ? [lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
     );
     nodes.push(span, after);
@@ -458,7 +460,7 @@ function translationName(app: App): string {
 }
 
 function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = translationName(app)): (Node | string)[] {
-  const lines = verse.tr[name] ?? [];
+  const lines = (verse.tr[name] ?? []).filter((line) => line[1]);
   if (!lines.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
   const nodes: (Node | string)[] = [];
   for (const [eng, text, words] of lines) {
@@ -643,6 +645,7 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
     const meaning = morphology?.[lang]?.[morph];
     row('Form', meaning || '—', h('span', { class: 'code' }, ' ' + morph));
     row('With its form', h('span', { class: 'code' }, full));
+    if (token[5]) row('Edition', EDITION_NAMES[token[5]] ?? token[5]);
     detail.append(rows);
     const on = isOriginal(app.settings, lang, key);
     detail.append(
@@ -781,7 +784,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
       line.append(h('span', { class: 'unit' }, top, bottom));
     }
     const data = { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) };
-    const cls = 'w' + (mark === key ? ' hit' : '');
+    const cls = 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '');
     const gloss = glosses.get(index);
     if (!top.childNodes.length && lang === 'hbo') top.dir = 'rtl';
     top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), (after ?? ' ').trim());
@@ -798,7 +801,7 @@ function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null
   const line = h('span', { class: 'source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null });
   verse.tokens.forEach(([text, key, , , after], index) => {
     // `after` is absent from a chapter file exported before the field was added.
-    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
+    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
   });
   return line;
 }
