@@ -548,9 +548,9 @@ lemma	translit	render	gloss
 βραχύς	brachus	gloss	little
 βροντή	brontē	gloss	thunder
 βροχή	brochē	gloss	rain
-βρυγμός	brugmos	gloss	gnashing
+βρυγμός	brugmos	gloss	grinding
 βρόχος	brochos	gloss	restraint
-βρύχω	bruchō	gloss	gnash
+βρύχω	bruchō	gloss	grind
 βρύω	bruō	gloss	pour-forth
 βρώσιμος	brōsimos	gloss	eat
 βρῶμα	brōma	gloss	food
@@ -1305,7 +1305,7 @@ lemma	translit	render	gloss
 κατακρίνω	katakrinō	gloss	judge-against
 κατακρημνίζω	katakrēmnizō	gloss	throw ~ down
 κατακυριεύω	katakurieuō	gloss	lord ~ over
-κατακόπτω	katakoptō	gloss	cut
+κατακόπτω	katakoptō	gloss	cut-up
 καταλέγω	katalegō	gloss	put-on-the-list
 καταλαλέω	katalaleō	gloss	speak-against
 καταλαλιά	katalalia	gloss	speaking-against
@@ -1323,7 +1323,7 @@ lemma	translit	render	gloss
 κατανεύω	kataneuō	gloss	signal
 κατανοέω	katanoeō	gloss	take-note
 καταντάω	katantaō	gloss	attain
-κατανύσσομαι	katanussomai	gloss	cut
+κατανύσσομαι	katanussomai	gloss	pierce-through
 καταξιόω	kataxioō	gloss	consider-worthy
 καταπέτασμα	katapetasma	gloss	curtain
 καταπίνω	katapinō	gloss	swallow-up
@@ -1569,7 +1569,7 @@ lemma	translit	render	gloss
 κόμη	komē	gloss	hair
 κόπος	kopos	gloss	labor
 κόπριον	koprion	gloss	manure
-κόπτω	koptō	gloss	mourn
+κόπτω	koptō	gloss	cut
 κόραξ	korax	gloss	raven
 κόρος	koros	gloss	measure
 κόσμιος	kosmios	gloss	modest
@@ -1624,7 +1624,7 @@ lemma	translit	render	gloss
 λαμπρῶς	lamprōs	gloss	sumptuously
 λανθάνω	lanthanō	gloss	forget
 λαξευτός	laxeutos	gloss	cut-into-the-rock
-λατομέω	latomeō	gloss	cut
+λατομέω	latomeō	gloss	hew
 λατρεία	latreia	gloss	service
 λατρεύω	latreuō	gloss	do-service
 λαός	laos	gloss	people
@@ -1668,8 +1668,8 @@ lemma	translit	render	gloss
 λυμαίνομαι	lumainomai	gloss	ravage
 λυπέω	lupeō	gloss	grieve
 λυσιτελεῖ	lusitelei	gloss	it-would-be-better
-λυτρωτής	lutrōtēs	gloss	deliverer
-λυτρόομαι	lutroomai	gloss	redeem
+λυτρωτής	lutrōtēs	gloss	ransomer
+λυτρόομαι	lutroomai	gloss	ransom
 λυχνία	luchnia	gloss	lampstand
 λόγιον	logion	gloss	oracle
 λόγιος	logios	gloss	eloquent
@@ -1679,7 +1679,7 @@ lemma	translit	render	gloss
 λύπη	lupē	gloss	sorrow
 λύσις	lusis	gloss	to-be-released
 λύτρον	lutron	gloss	ransom
-λύτρωσις	lutrōsis	gloss	redemption
+λύτρωσις	lutrōsis	gloss	ransoming
 λύχνος	luchnos	gloss	lamp
 λύω	luō	gloss	untie
 λῃστής	lēstēs	gloss	robber
@@ -3923,7 +3923,7 @@ lemma	translit	render	gloss
 ἀπολογέομαι	apologeomai	gloss	defend
 ἀπολογία	apologia	gloss	defense
 ἀπολούομαι	apolouomai	gloss	wash-away
-ἀπολύτρωσις	apolutrōsis	gloss	redemption
+ἀπολύτρωσις	apolutrōsis	gloss	ransoming-away
 ἀπολύω	apoluō	gloss	release
 ἀπομάσσομαι	apomassomai	gloss	wipe-off
 ἀπονέμω	aponemō	gloss	show
@@ -5024,7 +5024,7 @@ lemma	translit	render	gloss
 ἱλαρός	hilaros	gloss	cheerful
 ἱλαρότης	hilarotēs	gloss	cheerfulness
 ἱλασμός	hilasmos	gloss	mercy-making
-ἱλαστήριον	hilastērion	gloss	mercy-seat
+ἱλαστήριον	hilastērion	gloss	mercy-lid
 ἱμάς	himas	gloss	strap
 ἱμάτιον	himation	gloss	garment
 ἱματίζω	himatizō	gloss	clothe

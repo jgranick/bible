@@ -249,16 +249,47 @@ a decision already made. ἀπαίδευτος is "untrained" (was the seed "ign
 
 Shared and left shared: "rain" for βρέχω/βροχή and ὑετός; "belly"; "silver"; "star".
 
-### Waiting for the owner from this survey
+### Decided by the owner from this survey (2026-12-29)
 
-- ἱλαστήριον "mercy seat": the Septuagint's word for כַּפֹּרֶת "coating-lid" every
-  time (100% / 77%), used in Romans 3:25 and Hebrews 9:5. The Greek word is built on
-  ἱλάσκομαι (now "be-merciful"), not on "coat", so the Hebrew gloss is not what the
-  Greek word says; "mercy seat" is Tyndale's phrase.
-- The λύτρον family is not one family in English: λύτρον and ἀντίλυτρον "ransom",
-  λυτρόομαι "redeem", λύτρωσις and ἀπολύτρωσις "redemption", λυτρωτής "deliverer".
-- κόπτω "mourn" is false of Matthew 21:8 (branches cut from trees); the word is
-  "cut", and in the middle voice to beat oneself in grief.
+- **ἱλαστήριον: "mercy-lid"** (was "mercy seat"). It is the lid of the chest (Hebrews
+  9:5), the Septuagint's word for כַּפֹּרֶת "coating-lid" every time, and the word of
+  Romans 3:25. "Seat" is not in the Greek (Tyndale, after Luther). "Mercy" stays
+  because the word is built on ἱλάσκομαι "be-merciful" (ἱλασμός "mercy-making"), not
+  on "coat"; "-lid" says what the thing is and matches the Hebrew gloss on the half
+  the two words share. Against: "lid" is the object in Hebrews 9:5; whether Romans
+  3:25 means the object or "a means of mercy" is disputed, and the gloss leans to the
+  object.
+- **The λύτρον family on one root:** λυτρόομαι "ransom" (was "redeem"), λύτρωσις
+  "ransoming", ἀπολύτρωσις "ransoming-away" (both were "redemption"), λυτρωτής
+  "ransomer" (was "deliverer"). λύτρον and ἀντίλυτρον were already "ransom". For: the
+  verb is built on the noun, which is a price for release; פָּדָה, which it often
+  translates, is "ransom" in the Hebrew lexicon; "redeem" means "buy back" and so
+  softened nothing while hiding the family. Against: "ransom" is a strong word, and
+  the family is used where no one is paid: Moses is the "ransomer" in Acts 7:35, and
+  Luke 24:21 hopes for one "about to ransom Israel". The Greek has the same stretch,
+  and one root lets the reader see it. The word does not say to whom anything is paid.
+- **κόπτω: "cut", and in the middle voice "cut-self"** (was "mourn"). The active is
+  cutting branches (Matthew 21:8, Mark 11:8); the middle is beating oneself in grief
+  (Matthew 11:17, 24:30, Luke 8:52, 23:27, Revelation 1:7, 18:9). "Mourn" was false of
+  the branches. The owner chose to keep the root showing in both. The voice is a form
+  in the text, so the gloss may depend on it: `lexicon/grc.byvoice.tsv`, the first
+  Greek verb glossed by voice. Rejected: "lament" for the middle (smoother, and the
+  gloss of סָפַד which it translates, but it hides the root); "cut" for both
+  (Revelation 1:7 would read as an attack on him). Against "cut-self": it can suggest
+  gashing, which is another practice and another word. κατακόπτω is now "cut-up",
+  λατομέω "hew", κατανύσσομαι "pierce-through", so that "cut" is this root's.
+- **βρύχω, βρυγμός: "grind", "grinding"** (were "gnash", "gnashing"), and Hebrew חָרַק
+  "grind". The owner found "gnash" gave no picture. The words mean grinding the teeth
+  together, and "of the teeth" is written out each time. Everywhere the family is
+  used of people it is rage at someone (Psalm 37:12, Lamentations 2:16, Acts 7:54),
+  which bears on "the weeping and the grinding of the teeth". Shares "grind" with
+  ἀλήθω and טָחַן (a mill) and τρίζω (Mark 9:18): the honest word for each.
+- A suggestion that the phrase is "weeping and mourning", by way of the mastic tree
+  whose gum is chewed, was checked and not taken: the phrase has βρυγμός with "of the
+  teeth", not κόπτω and not the word mastic comes from.
+
+### Still waiting from this survey
+
 - κοιμάομαι "fall-asleep" is false of people found sleeping (Luke 22:45, Acts 12:6);
   "sleep" is held by καθεύδω.
 - πλοῖον "boat" (the grain ship of Acts 27), παραβολή "parable" (a proverb in Luke
