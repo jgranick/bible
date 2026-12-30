@@ -7,7 +7,8 @@ Nothing here is a new decision. Each file is compiled from the same layers as th
 views, and is never stored:
 
     books.json                 the books, their language, and the verses in each chapter
-    ch/<book>/<chapter>.json   per verse: the tokens, the plain and reading views as
+    ch/<book>/<chapter>.json   per verse: the tokens (with what follows each in the
+                               source), the plain and reading views as
                                words that point at their token, and the translation
     lexicon.<lang>.json        one entry per word: lemma, transliteration, gloss, count,
                                the glosses that depend on a form, the issues that name it
@@ -216,7 +217,7 @@ def main():
             at = {t["id"]: i for i, t in enumerate(vtokens)}
             rows = []
             seen = set()
-            for t in vtokens:
+            for t, nxt in zip(vtokens, vtokens[1:] + [None]):
                 key = build.lex_key(lang, t)
                 counts[lang][key] += 1
                 strongs[lang][key][t["strong"]] += 1
@@ -225,7 +226,15 @@ def main():
                     concordance[lang][key].append(verse)
                 if t["morph"] not in morphs[lang]:
                     morphs[lang][t["morph"]] = morph_meaning(lang, t["morph"], meanings)
-                rows.append([t["text"], key, t["morph"], full[t["id"]]])
+                # What stands between this token and the next in the source: nothing inside
+                # a Hebrew word, the maqqef, or punctuation and a space.
+                after = t["after"]
+                new_word = nxt is not None and t["id"].split(".")[:4] != nxt["id"].split(".")[:4]
+                if after == "+":
+                    after = " " if lang == "hbo" and new_word else ""
+                elif after != "\u05be":
+                    after = "".join(c for c in after if c not in ("\u05e4", "\u05e1")).strip() + " "
+                rows.append([t["text"], key, t["morph"], full[t["id"]], after])
             pitems = plain.get(verse, [])
             assert line(pitems) == check.get(verse, ""), verse
             ritems = reading_items(read.get(verse, []))

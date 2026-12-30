@@ -3,7 +3,7 @@
 export type Language = 'grc' | 'hbo';
 
 /** The views a chapter can be read in. */
-export type ViewName = 'reading' | 'plain' | 'translation';
+export type ViewName = 'reading' | 'plain' | 'original' | 'translation';
 
 export interface Book {
   /** "jhn" */
@@ -17,8 +17,8 @@ export interface Book {
   readonly chapters: readonly number[];
 }
 
-/** [text as written, word key, grammar code, gloss with its form tags] */
-export type Token = readonly [text: string, key: string, morph: string, full: string];
+/** [text as written, word key, grammar code, gloss with its form tags, what follows it in the source] */
+export type Token = readonly [text: string, key: string, morph: string, full: string, after: string];
 
 /** [gloss, index of its token in the verse or -1, the text that follows it] */
 export type ViewWord = readonly [gloss: string, token: number, after: string];

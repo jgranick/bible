@@ -347,9 +347,30 @@
   font: 16px/1.55 var(--serif);
 }
 
-.line.source {
-  font-size: 20px;
-  line-height: 1.7;
+/* The original text: a little larger, since its letters carry marks, and Hebrew from the right. */
+.source {
+  display: block;
+  font-size: 1.16em;
+  line-height: 1.75;
+}
+
+.source[dir='rtl'] {
+  text-align: right;
+  font-size: 1.3em;
+}
+
+/* Hebrew begins at the right, so its verse numbers stand there too. */
+.view-original.lang-hbo .verse {
+  flex-direction: row-reverse;
+}
+
+.view-original.lang-hbo button.vn {
+  text-align: left;
+}
+
+.source .w {
+  margin: 0;
+  padding: 1px 0;
 }
 
 .w {

@@ -414,8 +414,9 @@ npm run typecheck
 
 What the reader does:
 
-- **Reading, plain and translation views** of a chapter, switched from the bar, and the
-  translation under each verse if wanted (Settings).
+- **Reading, plain, original and translation views** of a chapter, switched from the bar,
+  and the translation under each verse if wanted (Settings). The original view is the
+  Greek or Hebrew text itself, every word still selectable.
 - **Any word in its original.** Select a word, then "Show in Greek everywhere" (or Hebrew):
   every place that word stands shows it as written, or in Latin letters ("Logos"), in
   both mechanical views. The choice is kept per word.
@@ -445,7 +446,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | File | Contents |
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
-| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags]`, the plain and reading views as words that point at their token, and the translation's verses that cover it. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and the translation's verses that cover it. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `morph.json` | Each grammar code in words, from `forms/`. |

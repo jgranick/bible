@@ -38,7 +38,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (!host.preferences) return settings;
   const saved = getStorageJSONOr<Partial<Settings>>(host.preferences, KEY, {}).value;
   if (!saved || typeof saved !== 'object') return settings;
-  if (saved.view === 'reading' || saved.view === 'plain' || saved.view === 'translation') settings.view = saved.view;
+  if (saved.view === 'reading' || saved.view === 'plain' || saved.view === 'original' || saved.view === 'translation') settings.view = saved.view;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;

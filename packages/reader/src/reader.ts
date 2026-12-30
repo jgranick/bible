@@ -84,11 +84,13 @@ export interface Reader {
 const VIEW_LABELS: Readonly<Record<ViewName, string>> = {
   reading: 'Reading',
   plain: 'Plain',
+  original: 'Original',
   translation: 'Translation',
 };
 const VIEW_HINTS: Readonly<Record<ViewName, string>> = {
   reading: 'The mechanical rendering in English word order',
   plain: 'The mechanical rendering in the original word order',
+  original: 'The Greek or Hebrew text itself',
   translation: 'The Berean Standard Bible, a hand-written translation',
 };
 const LANGUAGE_NAMES: Readonly<Record<Language, string>> = { grc: 'Greek', hbo: 'Hebrew' };
@@ -174,7 +176,7 @@ function buildShell(root: HTMLElement): App['el'] {
 
 function wireShell(app: App): void {
   const { el } = app;
-  for (const view of ['reading', 'plain', 'translation'] as const) {
+  for (const view of ['reading', 'plain', 'original', 'translation'] as const) {
     el.views.append(h('button', { type: 'button', role: 'tab', dataset: { view }, title: VIEW_HINTS[view] }, VIEW_LABELS[view]));
   }
   const platform = app.host.platform ? getPlatformName(app.host.platform) : 'web';
@@ -415,6 +417,7 @@ function translationNodes(verse: Readonly<Verse>, id: string): (Node | string)[]
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: ViewName, ref: string | null, mark: string | null): (Node | string)[] {
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
   if (view === 'translation') return translationNodes(verse, id);
+  if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark)];
   return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
 }
 
@@ -428,9 +431,11 @@ function renderChapter(app: App): void {
   }
   const view = app.settings.view;
   const book = app.books.find((b) => b.code === chapter.book);
-  const article = h('article', { class: 'chapter view-' + view });
+  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` });
   article.append(h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter))));
-  if (view !== 'translation') {
+  if (view === 'original') {
+    article.append(h('p', { class: 'legend' }, chapter.lang === 'grc' ? 'SBL Greek New Testament. Select a word for its gloss and form.' : 'Westminster Leningrad Codex, without the chanting accents. Select a word, or a part of one, for its gloss and form.'));
+  } else if (view !== 'translation') {
     article.append(h('p', { class: 'legend' }, view === 'reading' ? 'A mechanical rendering: one English word for each original word, in English order. Select a word for its original.' : 'A mechanical rendering in the original word order. Hyphens join what the original writes as one word.'));
   } else {
     article.append(h('p', { class: 'legend' }, 'Berean Standard Bible.'));
@@ -439,7 +444,7 @@ function renderChapter(app: App): void {
     const row = h('div', { class: 'verse', id: 'v' + verse.n });
     row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
     const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
-    if (app.settings.parallel && view !== 'translation') {
+    if (app.settings.parallel && view !== 'translation' && view !== 'original') {
       text.append(h('p', { class: 'line parallel' }, ...translationNodes(verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
     }
     row.append(text);
@@ -575,10 +580,9 @@ function issueList(app: App, files: readonly string[]): HTMLElement {
 function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, ref: Readonly<Reference>): HTMLElement {
   const box = h('div', { class: 'panel-body' });
   const lang = chapter.lang;
-  for (const view of ['reading', 'plain', 'translation'] as const) {
+  for (const view of ['reading', 'plain', 'original', 'translation'] as const) {
     box.append(h('h3', null, VIEW_LABELS[view]), h('p', { class: 'line small' }, ...verseBody(app, chapter, verse, view, null, null)));
   }
-  box.append(h('h3', null, LANGUAGE_NAMES[lang]), h('p', { class: 'line source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null }, sourceText(lang, verse)));
   const table = h('table', { class: 'interlinear' });
   verse.tokens.forEach(([text, , , full], index) => {
     table.append(h('tr', { class: 'w', dataset: { v: String(verse.n), t: String(index) } }, h('td', null, original(lang, tidyOriginal(text), 'orig-inline')), h('td', { class: 'code' }, full)));
@@ -586,7 +590,7 @@ function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>
   box.append(h('h3', null, 'Word by word'), table);
   const plainText = (words: readonly ViewWord[]): string => words.map(([g, , after]) => g + after).join('').trim();
   const title = formatReference(ref, app.books);
-  const text = `${title}\n${app.settings.view === 'translation' ? verse.bsb.map((b) => b[1]).join(' ') : plainText(app.settings.view === 'plain' ? verse.plain : verse.reading)}`;
+  const text = `${title}\n${app.settings.view === 'translation' ? verse.bsb.map((b) => b[1]).join(' ') : app.settings.view === 'original' ? sourceText(verse) : plainText(app.settings.view === 'plain' ? verse.plain : verse.reading)}`;
   const actions = h('div', { class: 'actions' });
   const clipboard = app.host.clipboardText;
   if (clipboard) {
@@ -601,17 +605,17 @@ function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>
 }
 
 /** The verse as written, its joined parts put back together. */
-function sourceText(lang: Language, verse: Readonly<Verse>): string {
-  if (lang === 'grc') return verse.tokens.map((t) => t[0]).join(' ');
-  // Hebrew tokens are parts of words; a view word's "after" says where a word ends.
-  const ends = new Map(verse.plain.map((w) => [w[1], w[2]] as const));
-  let out = '';
-  verse.tokens.forEach(([text], index) => {
-    out += tidyOriginal(text);
-    const after = ends.get(index);
-    if (after === undefined || after.includes(' ')) out += ' ';
+function sourceText(verse: Readonly<Verse>): string {
+  return verse.tokens.map((t) => tidyOriginal(t[0]) + t[4]).join('').trim();
+}
+
+/** The verse in its own language, each token a word that can be selected. Hebrew runs right to left. */
+function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null): HTMLElement {
+  const line = h('span', { class: 'source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null });
+  verse.tokens.forEach(([text, key, , , after], index) => {
+    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after);
   });
-  return out.replace(/\s+/g, ' ').trim();
+  return line;
 }
 
 // ---------------------------------------------------------------- every place a word stands
