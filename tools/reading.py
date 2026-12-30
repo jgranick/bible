@@ -78,13 +78,16 @@ def load_names():
 
 def second_position(seg):
     """γάρ, δέ, μέν and οὖν never begin a clause in Greek; English puts them first.
-    Moves one before the word it follows, and before a preposition that governs that word."""
+    Moves one before the word it follows, before that word's article, and before a
+    preposition that governs it."""
     for i, w in enumerate(seg):
         if w.lemma not in SECOND_POSITION or i == 0:
             continue
         j = i - 1
         if seg[j].cls == "CONJ" or seg[j].lemma in SECOND_POSITION:
             continue
+        if j > 0 and seg[j - 1].cls == "T" and seg[j - 1].agrees(seg[j]):
+            j -= 1
         if j > 0 and seg[j - 1].cls == "PREP" and seg[j].cls != "PREP":
             j -= 1
         seg.insert(j, seg.pop(i))
