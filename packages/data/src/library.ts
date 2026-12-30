@@ -1,4 +1,4 @@
-import type { Book, Chapter, DictionaryEntry, DictionarySource, IssueRef, Language, LexiconEntry } from './types.ts';
+import type { Book, Chapter, DictionaryEntry, DictionarySource, IssueRef, Language, LexiconEntry, TranslationSource } from './types.ts';
 
 /** Where the compiled data is read from. The app supplies one; tests supply another. */
 export interface DataSource {
@@ -90,6 +90,11 @@ export async function loadDictionary(library: Library, lang: Language, key: stri
   const shard = String(concordanceShard(key)).padStart(2, '0');
   const file = await cached<Readonly<Record<string, readonly DictionaryEntry[]>>>(library, `dict/${lang}/${shard}.json`);
   return file[key] ?? [];
+}
+
+/** The translations, in the order they are offered; the first is the default. */
+export function loadTranslations(library: Library): Promise<Readonly<Record<string, TranslationSource>>> {
+  return cached(library, 'translations.json');
 }
 
 /** The name and credit of each dictionary. */

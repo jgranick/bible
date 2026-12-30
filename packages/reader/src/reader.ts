@@ -13,6 +13,7 @@ import {
   loadLexiconIndex,
   loadMorphology,
   loadSourcesText,
+  loadTranslations,
   parseReference,
   parseVerseId,
   searchLexicon,
@@ -27,6 +28,7 @@ import type {
   LexiconEntry,
   Library,
   Reference,
+  TranslationSource,
   Verse,
   ViewName,
   ViewWord,
@@ -60,6 +62,7 @@ interface App {
   readonly settings: Settings;
   books: readonly Book[];
   issues: readonly IssueRef[];
+  translations: Readonly<Record<string, TranslationSource>>;
   route: Route;
   chapter: Chapter | null;
   panel: Panel;
@@ -116,6 +119,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     settings,
     books: [],
     issues: [],
+    translations: {},
     route: { kind: 'read', ref: { book: 'jhn', chapter: 1, verse: 0 } },
     chapter: null,
     panel: null,
@@ -127,7 +131,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   applyAppearance(app);
   wireShell(app);
   try {
-    [app.books, app.issues] = await Promise.all([loadBooks(library), loadIssues(library)]);
+    [app.books, app.issues, app.translations] = await Promise.all([loadBooks(library), loadIssues(library), loadTranslations(library)]);
   } catch (error) {
     clear(app.el.page);
     app.el.page.append(
@@ -200,6 +204,13 @@ function wireShell(app: App): void {
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
     if (hit('[data-action="glosses"]')) return toggleGlosses(app);
+    const translation = hit('[data-translation]');
+    if (translation) {
+      app.settings.translation = translation.dataset['translation'] ?? '';
+      saveSettings(app.host, app.settings);
+      if (app.route.kind === 'read') renderChapter(app);
+      return renderPanel(app);
+    }
     if (hit('[data-action="close-panel"]')) return setPanel(app, null);
     const issue = hit('[data-issue]');
     if (issue) {
@@ -429,20 +440,36 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
   return nodes;
 }
 
-function translationNodes(verse: Readonly<Verse>, id: string): (Node | string)[] {
-  if (!verse.bsb.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
+/** The translation in use: the one chosen, or the first the data offers. */
+function translationName(app: App): string {
+  return app.settings.translation in app.translations ? app.settings.translation : (Object.keys(app.translations)[0] ?? '');
+}
+
+function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = translationName(app)): (Node | string)[] {
+  const lines = verse.tr[name] ?? [];
+  if (!lines.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
   const nodes: (Node | string)[] = [];
-  for (const [eng, text] of verse.bsb) {
+  for (const [eng, text] of lines) {
     // Where English numbering differs, say which English verse this is.
     if (eng !== id) nodes.push(h('span', { class: 'eng-ref' }, eng.split('.').slice(1).join(':')), ' ');
-    nodes.push(text + ' ');
+    // The King James italics: words its translators supplied, bracketed in its file.
+    if (app.translations[name]?.supplied) nodes.push(...text.split(/\[([^\]]*)\]/).map((piece, index) => (index % 2 ? h('i', null, piece) : piece)), ' ');
+    else nodes.push(text + ' ');
   }
   return nodes;
 }
 
+/** The translations to switch between, where there is more than one. */
+function translationSwitch(app: App): HTMLElement | null {
+  const names = Object.keys(app.translations);
+  if (names.length < 2) return null;
+  const now = translationName(app);
+  return h('div', { class: 'views switch', role: 'group', 'aria-label': 'Translation' }, ...names.map((name) => h('button', { type: 'button', dataset: { translation: name }, 'aria-selected': String(name === now), title: app.translations[name]?.name ?? name }, app.translations[name]?.short ?? name)));
+}
+
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
-  if (view === 'translation') return translationNodes(verse, id);
+  if (view === 'translation') return translationNodes(app, verse, id);
   if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark)];
   if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark, chapter.lang === 'hbo' && hebrewRunsRight(app))];
   return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
@@ -464,6 +491,8 @@ function renderChapter(app: App): void {
   if (view === 'interlinear') {
     const title = app.settings.glosses ? 'Hide the glosses and read the original alone' : 'Show the plain gloss under each word';
     article.append(h('div', { class: 'head' }, heading, h('button', { class: 'toggle', type: 'button', dataset: { action: 'glosses' }, 'aria-pressed': String(app.settings.glosses), title }, 'Glosses')));
+  } else if (view === 'translation' || app.settings.parallel) {
+    article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
   const verses = app.settings.verses;
   if (verses === 'lines') {
@@ -472,7 +501,7 @@ function renderChapter(app: App): void {
       row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
       const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
       if (app.settings.parallel && view !== 'translation') {
-        text.append(h('p', { class: 'line parallel' }, ...translationNodes(verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
+        text.append(h('p', { class: 'line parallel' }, ...translationNodes(app, verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
       }
       row.append(text);
       article.append(row);
@@ -500,7 +529,7 @@ function renderChapter(app: App): void {
       prev ? h('a', { href: '#/' + formatVerseId(prev).replace(/\./g, '/') }, '← ' + formatReference(prev, app.books)) : h('span', null),
       next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null),
     ),
-    h('p', { class: 'credits' }, 'Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: Berean Standard Bible. ', h('a', { href: '#/sources' }, 'Sources and licenses')),
+    h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `, h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
   page.append(article);
   markSelection(app);
@@ -618,14 +647,14 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
 
 /**
  * What the public dictionaries say of the word, each under its own name and closed until
- * asked for, except the first. They are other people's accounts: nothing above comes from them.
+ * asked for, except the first.
  */
 function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
   const box = h('div', { class: 'dictionaries' });
   void Promise.all([loadDictionary(app.library, lang, key), loadDictionarySources(app.library)])
     .then(([entries, sources]) => {
       if (!entries.length) return;
-      box.append(h('h3', null, 'Dictionaries'), h('p', { class: 'dim small' }, 'What others have written of this word. The gloss above is not taken from them.'));
+      box.append(h('h3', null, 'Dictionaries'));
       entries.forEach((entry, index) => {
         const source = sources[entry.source];
         const body = h('div', { class: 'dict-body' });
@@ -667,8 +696,13 @@ function issueList(app: App, files: readonly string[]): HTMLElement {
 function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, ref: Readonly<Reference>): HTMLElement {
   const box = h('div', { class: 'panel-body' });
   const lang = chapter.lang;
-  for (const view of ['reading', 'plain', 'original', 'translation'] as const) {
+  for (const view of ['reading', 'plain', 'original'] as const) {
     box.append(h('h3', null, LINE_LABELS[view]), h('p', { class: 'line small' }, ...verseBody(app, chapter, verse, view, null, null)));
+  }
+  // Every translation, the one in use first, so they can be read against each other.
+  const inUse = translationName(app);
+  for (const name of [inUse, ...Object.keys(app.translations).filter((n) => n !== inUse)]) {
+    box.append(h('h3', null, app.translations[name]?.name ?? LINE_LABELS.translation), h('p', { class: 'line small' }, ...translationNodes(app, verse, formatVerseId(ref), name)));
   }
   const table = h('table', { class: 'interlinear' });
   verse.tokens.forEach(([text, , , full], index) => {
@@ -677,7 +711,7 @@ function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>
   box.append(h('h3', null, 'Word by word'), table);
   const plainText = (words: readonly ViewWord[]): string => words.map(([g, , after]) => g + after).join('').trim();
   const title = formatReference(ref, app.books);
-  const text = `${title}\n${app.settings.view === 'translation' ? verse.bsb.map((b) => b[1]).join(' ') : app.settings.view === 'interlinear' ? sourceText(verse) + '\n' + plainText(verse.plain) : plainText(verse.reading)}`;
+  const text = `${title}\n${app.settings.view === 'translation' ? (verse.tr[translationName(app)] ?? []).map((b) => b[1]).join(' ') : app.settings.view === 'interlinear' ? sourceText(verse) + '\n' + plainText(verse.plain) : plainText(verse.reading)}`;
   const actions = h('div', { class: 'actions' });
   const clipboard = app.host.clipboardText;
   if (clipboard) {

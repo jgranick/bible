@@ -16,7 +16,7 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
 | Overrides | `overrides/<lang>/<book>/<chapter>.tsv` | one occurrence that departs from the lexicon | you |
-| Translations | `translations/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb`, kept pristine) |
+| Translations | `translations/<name>/<book>/<chapter>.tsv` | one verse of a readable translation | you (except `bsb` and `kjv`, kept pristine) |
 | Verse numbering | `versification/eng.tsv` | one English verse paired with one original verse | you |
 | Dictionaries | `dictionaries/<name>.<lang>.tsv` | one entry of a public dictionary, by Strong's number | `tools/dictionaries.py` only |
 | Literal | `build/<view>/...` | generated: text × lexicon × forms + overrides | nobody (git-ignored) |
@@ -234,7 +234,9 @@ issue reference. An override replaces the word, not the grammar: form tags still
 
 ### Translations
 
-`translations/bsb` is the Berean Standard Bible as published. To start your own
+`translations/bsb` is the Berean Standard Bible as published, and `translations/kjv` the
+King James Version (1769 text), where `[was]` marks a word its translators supplied (its
+italics) and `¶` the start of one of its paragraphs. Neither is edited. To start your own
 translation, copy it to a new directory (say `translations/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
@@ -440,6 +442,10 @@ What the reader does:
   read as English does (Settings can set them right to left); each word's letters, and
   the text with the glosses hidden, run right to left as written. Settings can also put
   the translation under each verse.
+- **A choice of translation.** On the Translation view a small switch beside the chapter
+  heading changes between the translations (`BSB`, `KJV`); the choice is kept. A verse's
+  panel shows every translation, the one in use first. The translations offered and their
+  order come from `TRANSLATIONS` in `tools/export.py`.
 - **Verses three ways** (Settings): one per line with its number, running text with small
   numbers, or running text with no numbers, as the original is written. A selected word's
   reference still opens its verse.
@@ -481,11 +487,12 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | File | Contents |
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
-| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and the translation's verses that cover it. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |
 | `dictionaries.json` | The name and credit of each dictionary. |
+| `translations.json` | The name, short name and credit of each translation, in the order offered. |
 | `morph.json` | Each grammar code in words, from `forms/`. |
 | `issues.json`, `issues/*.md` | The issue files. |
 | `sources.md` | A copy of [sources.md](sources.md), shown as the app's "Sources and licenses" page. |

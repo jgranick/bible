@@ -28,8 +28,8 @@ export interface Verse {
   readonly tokens: readonly Token[];
   readonly plain: readonly ViewWord[];
   readonly reading: readonly ViewWord[];
-  /** The translation's verses that cover this one: [English verse id, text]. */
-  readonly bsb: readonly (readonly [id: string, text: string])[];
+  /** By translation, its verses that cover this one: [English verse id, text]. */
+  readonly tr: Readonly<Record<string, readonly (readonly [id: string, text: string])[]>>;
 }
 
 export interface Chapter {
@@ -68,6 +68,15 @@ export interface DictionaryEntry {
 export interface DictionarySource {
   readonly name: string;
   readonly credit: string;
+}
+
+export interface TranslationSource {
+  readonly name: string;
+  /** A few letters to switch by ("KJV"). */
+  readonly short: string;
+  readonly credit: string;
+  /** The text brackets the words its translators supplied. */
+  readonly supplied?: boolean;
 }
 
 export interface IssueRef {

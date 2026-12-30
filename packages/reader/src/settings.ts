@@ -5,6 +5,8 @@ import type { ReaderHost } from './host.ts';
 
 export interface Settings {
   view: ViewName;
+  /** The translation shown; empty for the first the data offers. */
+  translation: string;
   /** Word keys shown in the original language wherever they occur. */
   originals: Record<Language, string[]>;
   /** How such a word is shown: as written, or in Latin letters. */
@@ -33,6 +35,7 @@ const KEY = 'bible.reader.settings';
 export function defaultSettings(): Settings {
   return {
     view: 'reading',
+    translation: '',
     originals: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
@@ -54,6 +57,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (saved.view === 'reading' || saved.view === 'interlinear' || saved.view === 'translation') settings.view = saved.view;
   // The plain and original views became the one interlinear view.
   else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
+  if (typeof saved.translation === 'string') settings.translation = saved.translation;
   if (typeof saved.glosses === 'boolean') settings.glosses = saved.glosses;
   if (saved.hebrewOrder === 'ltr' || saved.hebrewOrder === 'rtl') settings.hebrewOrder = saved.hebrewOrder;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;

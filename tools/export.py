@@ -9,13 +9,14 @@ views, and is never stored:
     books.json                 the books, their language, and the verses in each chapter
     ch/<book>/<chapter>.json   per verse: the tokens (with what follows each in the
                                source), the plain and reading views as
-                               words that point at their token, and the translation
+                               words that point at their token, and each translation
     lexicon.<lang>.json        one entry per word: lemma, transliteration, gloss, count,
                                the glosses that depend on a form, the issues that name it
     conc/<lang>/<nn>.json      every verse a word stands in, in 64 files by word key
     dict/<lang>/<nn>.json      what the public dictionaries say of a word, each entry
                                under its dictionary's name, in 64 files by word key
     dictionaries.json          the name and credit of each dictionary
+    translations.json          the name and credit of each translation
     morph.json                 what each grammar code means, from forms/
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
@@ -46,6 +47,16 @@ def shard(key):
     """The concordance file a word key is in. The app computes the same number."""
     return sum(ord(c) for c in key) % SHARDS
 
+
+# The translations, in the order the app offers them; the first is the one it opens with.
+# "supplied" says the text brackets the words its translators added, as the King James
+# italics do; the app slants them.
+TRANSLATIONS = {
+    "bsb": {"name": "Berean Standard Bible", "short": "BSB", "credit": "Berean Standard Bible, 2023. Public domain."},
+    "kjv": {"name": "King James Version", "short": "KJV",
+            "credit": "King James Version, 1769 text. Public domain outside the United Kingdom. "
+                      "Slanted words are those its translators supplied.", "supplied": True},
+}
 
 # The dictionaries, in the order the app shows them. They are other people's accounts of a
 # word, printed under their names; no gloss here is taken from them.
@@ -254,12 +265,12 @@ def main():
     translation_cache = {}
     chapters = collections.defaultdict(list)
 
-    def translation(bdir, ch):
-        if (bdir, ch) not in translation_cache:
-            path = build.ROOT / "translations" / "bsb" / bdir / f"{ch:03d}.tsv"
-            translation_cache[bdir, ch] = (
+    def translation(name, bdir, ch):
+        if (name, bdir, ch) not in translation_cache:
+            path = build.ROOT / "translations" / name / bdir / f"{ch:03d}.tsv"
+            translation_cache[name, bdir, ch] = (
                 {r["id"]: r["text"] for r in build.read_tsv(path)} if path.exists() else {})
-        return translation_cache[bdir, ch]
+        return translation_cache[name, bdir, ch]
 
     for lang, path in build.chapter_files():
         if lang not in lexicons:
@@ -311,13 +322,14 @@ def main():
             assert line(pitems) == check.get(verse, ""), verse
             ritems = reading_items(read.get(verse, []))
             link = lambda items: [[g, at[t["id"]] if t else -1, trail] for g, t, trail in items]
-            eng = []
+            eng = {name: [] for name in TRANSLATIONS}
             for e in versemap.to_eng(verse):
-                text = translation(bdir, int(e.split(".")[1])).get(e)
-                if text is not None:
-                    eng.append([e, text])
+                for name in TRANSLATIONS:
+                    text = translation(name, bdir, int(e.split(".")[1])).get(e)
+                    if text is not None:
+                        eng[name].append([e, text])
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
-                           "plain": link(pitems), "reading": link(ritems), "bsb": eng})
+                           "plain": link(pitems), "reading": link(ritems), "tr": eng})
         out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"book": bdir.split("-")[1], "chapter": int(path.stem),
@@ -382,6 +394,8 @@ def main():
                 json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
                 encoding="utf-8")
 
+    (OUT / "translations.json").write_text(
+        json.dumps(TRANSLATIONS, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "dictionaries.json").write_text(
         json.dumps(DICTIONARIES, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "morph.json").write_text(

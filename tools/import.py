@@ -8,6 +8,7 @@
 Writes:
     text/<lang>/<book>/<chapter>.tsv        base tokens (regenerated, never hand-edited)
     translations/bsb/<book>/<chapter>.tsv     Berean Standard Bible, one verse per line
+    translations/kjv/<book>/<chapter>.tsv     King James Version, one verse per line
     lexicon/<lang>.tsv                      adds seed lines for new lemmas only;
                                             existing lines are never touched
 """
@@ -193,6 +194,32 @@ def import_bsb(raw, selection):
     return len(chapters)
 
 
+# The book codes of the eBible.org verse-per-line file that differ from ours.
+KJV_BOOKS = {"1JO": "1JN", "2JO": "2JN", "3JO": "3JN", "EZE": "EZK", "JAM": "JAS", "JOE": "JOL",
+             "JOH": "JHN", "MAR": "MRK", "NAH": "NAM", "PHI": "PHP", "SOL": "SNG"}
+
+
+def import_kjv(raw, selection):
+    """The King James Version as its file gives it: "[was]" marks a word the translators
+    supplied (its italics) and a pilcrow the start of one of its paragraphs."""
+    path = raw / "kjv" / "vpl" / "eng-kjv2006_vpl.txt"
+    if not path.exists():
+        return 0
+    chapters = collections.defaultdict(list)
+    with open(path, encoding="utf-8-sig") as f:
+        for line in f:
+            m = re.match(r"(\w+) (\d+):(\d+) (.*)", line.rstrip("\n"))
+            if not m:
+                continue
+            book, ch, vs = KJV_BOOKS.get(m.group(1), m.group(1)), int(m.group(2)), int(m.group(3))
+            if book in NUM and wanted(selection, book, ch):
+                chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", m.group(4).strip()])
+    for (book, ch), lines in chapters.items():
+        write_tsv(ROOT / "translations" / "kjv" / book_dir(book) / f"{ch:03d}.tsv",
+                  ["id", "text"], lines)
+    return len(chapters)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("chapters", nargs="*", help="e.g. GEN.1 JHN.1 ROM")
@@ -220,6 +247,7 @@ def main():
     if has("hbo"):
         print("hebrew chapters: ", import_hebrew(args.raw, selection))
     print("bsb chapters:    ", import_bsb(args.raw, selection))
+    print("kjv chapters:    ", import_kjv(args.raw, selection))
 
 
 if __name__ == "__main__":
