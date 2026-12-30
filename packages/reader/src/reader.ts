@@ -418,7 +418,7 @@ async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string
   if (!index) return null;
   const first = !app.lexicon[lang];
   app.lexicon[lang] = index;
-  if (first && app.settings.script === 'translit' && keptOriginals(app.settings, lang).length && app.chapter?.lang === lang) {
+  if (first && keptOriginals(app.settings, lang).length && app.chapter?.lang === lang) {
     renderChapter(app);
   }
   return index;
@@ -443,14 +443,19 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
     const key = tok[1];
     const original = isOriginal(app.settings, lang, key);
     let text = gloss;
+    // What the build put before the word's own gloss ("of-", "they-") is grammar, not the
+    // word, and stays in English before the original.
+    let before = '';
     if (original) {
       const entry = app.lexicon[lang]?.get(key);
+      const at = entry?.gloss ? gloss.lastIndexOf(entry.gloss) : -1;
+      if (at > 0 && gloss[at - 1] === '-') before = gloss.slice(0, at);
       text = app.settings.script === 'translit' ? entry?.translit || entry?.lemma || tidyOriginal(tok[0]) : tidyOriginal(tok[0]);
     }
     const span = h(
       'span',
       { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : '') + (tok[5] ? ' added' : '') + (verse.wj?.includes(token) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
-      ...(original ? [lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
+      ...(original ? [...(before ? [h('span', { class: 'pre' }, ...glossNodes(before))] : []), lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
     );
     nodes.push(span, after);
   }

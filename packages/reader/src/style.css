@@ -558,6 +558,10 @@
   font-style: normal;
 }
 
+.w.orig .pre {
+  color: var(--ink);
+}
+
 .mark,
 .eng-ref {
   color: var(--dim);
