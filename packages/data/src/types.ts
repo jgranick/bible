@@ -3,7 +3,7 @@
 export type Language = 'grc' | 'hbo';
 
 /** The views a chapter can be read in. */
-export type ViewName = 'reading' | 'plain' | 'original' | 'translation';
+export type ViewName = 'reading' | 'interlinear' | 'translation';
 
 export interface Book {
   /** "jhn" */

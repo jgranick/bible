@@ -11,6 +11,8 @@ export interface Settings {
   script: 'original' | 'translit';
   /** Show the translation under each verse of the reading and plain views. */
   parallel: boolean;
+  /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
+  glosses: boolean;
   /** How verses are set: one per line with its number, running text with small numbers, or running text with none. */
   verses: 'lines' | 'inline' | 'none';
   theme: 'auto' | 'light' | 'dark';
@@ -28,6 +30,7 @@ export function defaultSettings(): Settings {
     originals: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
+    glosses: true,
     verses: 'lines',
     theme: 'auto',
     size: 19,
@@ -41,7 +44,10 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (!host.preferences) return settings;
   const saved = getStorageJSONOr<Partial<Settings>>(host.preferences, KEY, {}).value;
   if (!saved || typeof saved !== 'object') return settings;
-  if (saved.view === 'reading' || saved.view === 'plain' || saved.view === 'original' || saved.view === 'translation') settings.view = saved.view;
+  if (saved.view === 'reading' || saved.view === 'interlinear' || saved.view === 'translation') settings.view = saved.view;
+  // The plain and original views became the one interlinear view.
+  else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
+  if (typeof saved.glosses === 'boolean') settings.glosses = saved.glosses;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;

@@ -386,12 +386,82 @@
 }
 
 /* Hebrew begins at the right, so its verse numbers stand there too. */
-.view-original.lang-hbo .verse {
+.view-interlinear.lang-hbo div.verse {
   flex-direction: row-reverse;
 }
 
-.view-original.lang-hbo button.vn {
+.view-interlinear.lang-hbo div.verse button.vn {
   text-align: left;
+}
+
+/* Interlinear: each word of the original with its gloss beneath, wrapping like text. */
+.inter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 0.85em;
+  align-items: flex-start;
+}
+
+.unit {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.i-top {
+  font-size: 1.16em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.i-top[lang='he'] {
+  font-size: 1.32em;
+}
+
+.i-gloss {
+  font: 0.66em/1.3 var(--sans);
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.i-gloss .unsaid {
+  opacity: 0.55;
+  font-style: italic;
+}
+
+.unit .w {
+  margin: 0;
+  padding: 0 1px;
+}
+
+.no-glosses .i-gloss {
+  display: none;
+}
+
+.no-glosses .inter {
+  gap: 0.1em 0.5em;
+}
+
+.view-interlinear div.verse {
+  margin-bottom: 0.7em;
+}
+
+/* In running text the words of every verse wrap together as one paragraph. */
+.view-interlinear .flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 0.85em;
+  align-items: flex-start;
+}
+
+.view-interlinear .flow .verse,
+.view-interlinear .flow .inter {
+  display: contents;
+}
+
+.view-interlinear .flow button.vn {
+  align-self: flex-start;
 }
 
 .source .w {

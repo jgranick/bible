@@ -414,9 +414,10 @@ npm run typecheck
 
 What the reader does:
 
-- **Reading, plain, original and translation views** of a chapter, switched from the bar,
-  and the translation under each verse if wanted (Settings). The original view is the
-  Greek or Hebrew text itself, every word still selectable.
+- **Reading, interlinear and translation views** of a chapter, switched from the bar.
+  The interlinear view is the Greek or Hebrew text with the plain rendering under each
+  word; Settings can hide the glosses to leave the original alone, or put the
+  translation under each verse.
 - **Verses three ways** (Settings): one per line with its number, running text with small
   numbers, or running text with no numbers, as the original is written. A selected word's
   reference still opens its verse.
