@@ -439,7 +439,8 @@ npm run typecheck
 
 What the reader does:
 
-- **Reading, interlinear and translation views** of a chapter, switched from the bar.
+- **Interlinear, reading and translation views** of a chapter, switched from the bar, in
+  that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
   word. A Glosses switch beside the chapter heading (or the G key) hides them to leave the
   original alone. While the glosses show, Hebrew words run left to right so the glosses

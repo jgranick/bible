@@ -188,7 +188,8 @@ function buildShell(root: HTMLElement): App['el'] {
 
 function wireShell(app: App): void {
   const { el } = app;
-  for (const view of ['reading', 'interlinear', 'translation'] as const) {
+  // From the nearest to the original to the furthest: word for word, in English order, translated.
+  for (const view of ['interlinear', 'reading', 'translation'] as const) {
     el.views.append(h('button', { type: 'button', role: 'tab', dataset: { view }, title: VIEW_HINTS[view] }, VIEW_LABELS[view]));
   }
   const platform = app.host.platform ? getPlatformName(app.host.platform) : 'web';
