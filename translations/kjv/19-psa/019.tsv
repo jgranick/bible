@@ -1,15 +1,15 @@
-id	text
-psa.19.1	To the chief Musician, A Psalm of David. The heavens declare the glory of God; and the firmament sheweth his handywork.
-psa.19.2	Day unto day uttereth speech, and night unto night sheweth knowledge.
-psa.19.3	[There is] no speech nor language, [where] their voice is not heard.
-psa.19.4	Their line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,
-psa.19.5	Which [is] as a bridegroom coming out of his chamber, [and] rejoiceth as a strong man to run a race.
-psa.19.6	His going forth [is] from the end of the heaven, and his circuit unto the ends of it: and there is nothing hid from the heat thereof.
-psa.19.7	The law of the LORD [is] perfect, converting the soul: the testimony of the LORD [is] sure, making wise the simple.
-psa.19.8	The statutes of the LORD [are] right, rejoicing the heart: the commandment of the LORD [is] pure, enlightening the eyes.
-psa.19.9	The fear of the LORD [is] clean, enduring for ever: the judgments of the LORD [are] true [and] righteous altogether.
-psa.19.10	More to be desired [are they] than gold, yea, than much fine gold: sweeter also than honey and the honeycomb.
-psa.19.11	Moreover by them is thy servant warned: [and] in keeping of them [there is] great reward.
-psa.19.12	Who can understand [his] errors? cleanse thou me from secret [faults].
-psa.19.13	Keep back thy servant also from presumptuous [sins;] let them not have dominion over me: then shall I be upright, and I shall be innocent from the great transgression.
-psa.19.14	Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.
+id	text	strong
+psa.19.1	To the chief Musician, A Psalm of David. The heavens declare the glory of God; and the firmament sheweth his handywork.	13-21=H5329 25-30=H4210 34-39=H1732 45-52=H8064 53-60=H5608 65-70=H3519 74-77=H0410 87-96=H7549 105-108=H5046 109-118=H4639
+psa.19.2	Day unto day uttereth speech, and night unto night sheweth knowledge.	0-3=H3117 9-12=H3117 13-21=H5042 22-28=H0562 34-39=H3915 45-50=H3915 51-58=H2331 59-68=H1847
+psa.19.3	[There is] no speech nor language, [where] their voice is not heard.	14-20=H0562 25-33=H1697 49-54=H6963 62-67=H8085
+psa.19.4	Their line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,	6-10=H6957 19-22=H3318 39-44=H0776 56-61=H4405 69-72=H7097 80-85=H8398 103-106=H7760 109-119=H0168 128-131=H8121
+psa.19.5	Which [is] as a bridegroom coming out of his chamber, [and] rejoiceth as a strong man to run a race.	16-26=H2860 34-37=H3318 45-52=H2646 60-69=H7797 82-85=H1368 89-92=H7323 95-99=H0734
+psa.19.6	His going forth [is] from the end of the heaven, and his circuit unto the ends of it: and there is nothing hid from the heat thereof.	10-15=H4161 30-33=H7097 41-47=H8064 57-64=H8622 74-78=H7098 107-110=H5641 120-124=H2535
+psa.19.7	The law of the LORD [is] perfect, converting the soul: the testimony of the LORD [is] sure, making wise the simple.	4-7=H8451 15-19=H3068 25-32=H8549 34-44=H7725 49-53=H5315 59-68=H5715 76-80=H3068 86-90=H0539 99-103=H2449 108-114=H6612
+psa.19.8	The statutes of the LORD [are] right, rejoicing the heart: the commandment of the LORD [is] pure, enlightening the eyes.	4-12=H6490 20-24=H3068 31-36=H3477 38-47=H8055 52-57=H3820 63-74=H4687 82-86=H3068 92-96=H1249 98-110=H0215 115-119=H5869
+psa.19.9	The fear of the LORD [is] clean, enduring for ever: the judgments of the LORD [are] true [and] righteous altogether.	4-8=H3374 16-20=H3068 26-31=H2889 33-41=H5975 46-50=H5703 56-65=H4941 73-77=H3068 84-88=H0571 95-104=H6663 105-115=H3162
+psa.19.10	More to be desired [are they] than gold, yea, than much fine gold: sweeter also than honey and the honeycomb.	11-18=H2530 35-39=H2091 51-55=H7227 61-65=H6337 67-74=H4966 85-90=H1706 99-108=H5317
+psa.19.11	Moreover by them is thy servant warned: [and] in keeping of them [there is] great reward.	24-31=H5650 32-38=H2094 49-56=H8104 76-81=H7227 82-88=H6118
+psa.19.12	Who can understand [his] errors? cleanse thou me from secret [faults].	8-18=H0995 25-31=H7691 33-40=H5352 54-60=H5641
+psa.19.13	Keep back thy servant also from presumptuous [sins;] let them not have dominion over me: then shall I be upright, and I shall be innocent from the great transgression.	5-9=H2820 14-21=H5650 32-44=H2086 71-79=H4910 105-112=H8552 129-137=H5352 147-152=H7227 153-166=H6588
+psa.19.14	Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.	8-13=H0561 20-25=H6310 35-45=H1902 52-57=H3820 62-72=H7522 80-85=H6440 89-93=H3068 98-106=H6697 115-123=H1350

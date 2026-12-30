@@ -1,20 +1,20 @@
-id	text
-jer.1.1	The words of Jeremiah the son of Hilkiah, of the priests that [were] in Anathoth in the land of Benjamin:
-jer.1.2	To whom the word of the LORD came in the days of Josiah the son of Amon king of Judah, in the thirteenth year of his reign.
-jer.1.3	It came also in the days of Jehoiakim the son of Josiah king of Judah, unto the end of the eleventh year of Zedekiah the son of Josiah king of Judah, unto the carrying away of Jerusalem captive in the fifth month.
-jer.1.4	Then the word of the LORD came unto me, saying,
-jer.1.5	Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, [and] I ordained thee a prophet unto the nations.
-jer.1.6	Then said I, Ah, Lord GOD! behold, I cannot speak: for I [am] a child.
-jer.1.7	¶ But the LORD said unto me, Say not, I [am] a child: for thou shalt go to all that I shall send thee, and whatsoever I command thee thou shalt speak.
-jer.1.8	Be not afraid of their faces: for I [am] with thee to deliver thee, saith the LORD.
-jer.1.9	Then the LORD put forth his hand, and touched my mouth. And the LORD said unto me, Behold, I have put my words in thy mouth.
-jer.1.10	See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
-jer.1.11	¶ Moreover the word of the LORD came unto me, saying, Jeremiah, what seest thou? And I said, I see a rod of an almond tree.
-jer.1.12	Then said the LORD unto me, Thou hast well seen: for I will hasten my word to perform it.
-jer.1.13	And the word of the LORD came unto me the second time, saying, What seest thou? And I said, I see a seething pot; and the face thereof [is] toward the north.
-jer.1.14	Then the LORD said unto me, Out of the north an evil shall break forth upon all the inhabitants of the land.
-jer.1.15	For, lo, I will call all the families of the kingdoms of the north, saith the LORD; and they shall come, and they shall set every one his throne at the entering of the gates of Jerusalem, and against all the walls thereof round about, and against all the cities of Judah.
-jer.1.16	And I will utter my judgments against them touching all their wickedness, who have forsaken me, and have burned incense unto other gods, and worshipped the works of their own hands.
-jer.1.17	¶ Thou therefore gird up thy loins, and arise, and speak unto them all that I command thee: be not dismayed at their faces, lest I confound thee before them.
-jer.1.18	For, behold, I have made thee this day a defenced city, and an iron pillar, and brasen walls against the whole land, against the kings of Judah, against the princes thereof, against the priests thereof, and against the people of the land.
-jer.1.19	And they shall fight against thee; but they shall not prevail against thee; for I [am] with thee, saith the LORD, to deliver thee.
+id	text	strong
+jer.1.1	The words of Jeremiah the son of Hilkiah, of the priests that [were] in Anathoth in the land of Benjamin:	4-9=H1697 13-21=H3414 26-29=H1121 33-40=H2518 49-56=H3548 72-80=H6068 88-92=H0776 96-104=H1144
+jer.1.2	To whom the word of the LORD came in the days of Josiah the son of Amon king of Judah, in the thirteenth year of his reign.	12-16=H1697 24-28=H3068 41-45=H3117 49-55=H2977 60-63=H1121 67-71=H0526 72-76=H4428 80-85=H3063 94-104=H7969 105-109=H8141 117-122=H4427
+jer.1.3	It came also in the days of Jehoiakim the son of Josiah king of Judah, unto the end of the eleventh year of Zedekiah the son of Josiah king of Judah, unto the carrying away of Jerusalem captive in the fifth month.	20-24=H3117 28-37=H3079 42-45=H1121 49-55=H2977 56-60=H4428 64-69=H3063 80-83=H8552 91-99=H6249 100-104=H8141 108-116=H6667 121-124=H1121 128-134=H2977 135-139=H4428 143-148=H3063 168-172=H1540 176-185=H3389 186-193=H1540 201-206=H2549 207-212=H2320
+jer.1.4	Then the word of the LORD came unto me, saying,	9-13=H1697 21-25=H3068 40-46=H0559
+jer.1.5	Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, [and] I ordained thee a prophet unto the nations.	0-6=H2962 9-15=H3335 28-33=H0990 36-40=H3045 70-75=H3318 87-91=H7358 94-104=H6942 119-127=H5414 135-142=H5030 152-159=H1471
+jer.1.6	Then said I, Ah, Lord GOD! behold, I cannot speak: for I [am] a child.	5-9=H0559 13-15=H0162 17-21=H0136 22-25=H3069 37-43=H3045 44-49=H1696 64-69=H5288
+jer.1.7	¶ But the LORD said unto me, Say not, I [am] a child: for thou shalt go to all that I shall send thee, and whatsoever I command thee thou shalt speak.	10-14=H3068 15-19=H0559 29-32=H0559 47-52=H5288 69-71=H3212 92-96=H7971 120-127=H6680 144-149=H1696
+jer.1.8	Be not afraid of their faces: for I [am] with thee to deliver thee, saith the LORD.	7-13=H3372 23-28=H6440 54-61=H5337 68-73=H5002 78-82=H3068
+jer.1.9	Then the LORD put forth his hand, and touched my mouth. And the LORD said unto me, Behold, I have put my words in thy mouth.	9-13=H3068 18-23=H7971 28-32=H3027 38-45=H5060 49-54=H6310 64-68=H3068 69-73=H0559 98-101=H5414 105-110=H1697 118-123=H6310
+jer.1.10	See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.	0-3=H7200 17-20=H3117 21-24=H6485 39-46=H1471 60-68=H4467 78-81=H5428 95-99=H5422 108-115=H0006 130-134=H2040 139-144=H1129 153-158=H5193
+jer.1.11	¶ Moreover the word of the LORD came unto me, saying, Jeremiah, what seest thou? And I said, I see a rod of an almond tree.	15-19=H1697 27-31=H3068 46-52=H0559 54-62=H3414 69-74=H7200 87-91=H0559 95-98=H7200 101-104=H4731 118-122=H8247
+jer.1.12	Then said the LORD unto me, Thou hast well seen: for I will hasten my word to perform it.	5-9=H0559 14-18=H3068 38-42=H3190 43-47=H7200 60-66=H8245 70-74=H1697 78-85=H6213
+jer.1.13	And the word of the LORD came unto me the second time, saying, What seest thou? And I said, I see a seething pot; and the face thereof [is] toward the north.	8-12=H1697 20-24=H3068 49-53=H8145 55-61=H0559 68-73=H7200 86-90=H0559 94-97=H7200 100-108=H5301 109-112=H5518 122-126=H6440 140-146=H6440 151-156=H6828
+jer.1.14	Then the LORD said unto me, Out of the north an evil shall break forth upon all the inhabitants of the land.	9-13=H3068 14-18=H0559 39-44=H6828 48-52=H7451 65-70=H6605 84-95=H3427 103-107=H0776
+jer.1.15	For, lo, I will call all the families of the kingdoms of the north, saith the LORD; and they shall come, and they shall set every one his throne at the entering of the gates of Jerusalem, and against all the walls thereof round about, and against all the cities of Judah.	16-20=H7121 29-37=H4940 45-53=H4467 61-66=H6828 68-73=H5002 78-82=H3068 99-103=H0935 120-123=H5414 130-133=H0376 138-144=H3678 152-160=H6607 168-173=H8179 177-186=H3389 208-213=H2346 228-233=H5439 255-261=H5892 265-270=H3063
+jer.1.16	And I will utter my judgments against them touching all their wickedness, who have forsaken me, and have burned incense unto other gods, and worshipped the works of their own hands.	11-16=H1696 20-29=H4941 43-51=H5921 62-72=H7451 83-91=H5800 112-119=H6999 125-130=H0312 131-135=H0430 141-151=H7812 156-161=H4639 175-180=H3027
+jer.1.17	¶ Thou therefore gird up thy loins, and arise, and speak unto them all that I command thee: be not dismayed at their faces, lest I confound thee before them.	22-24=H0247 29-34=H4975 40-45=H6965 51-56=H1696 78-85=H6680 99-107=H2865 117-122=H6440 131-139=H2865 145-151=H6440
+jer.1.18	For, behold, I have made thee this day a defenced city, and an iron pillar, and brasen walls against the whole land, against the kings of Judah, against the princes thereof, against the priests thereof, and against the people of the land.	13-14=H0589 20-24=H5414 35-38=H3117 41-49=H4013 50-54=H5892 63-67=H1270 68-74=H5982 80-86=H5178 87-92=H2346 111-115=H0776 129-134=H4428 138-143=H3063 157-164=H8269 186-193=H3548 219-225=H5971 233-237=H0776
+jer.1.19	And they shall fight against thee; but they shall not prevail against thee; for I [am] with thee, saith the LORD, to deliver thee.	15-20=H3898 54-61=H3201 98-103=H5002 108-112=H3068 117-124=H5337

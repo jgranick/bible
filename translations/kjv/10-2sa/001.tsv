@@ -1,28 +1,28 @@
-id	text
-2sa.1.1	Now it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag;
-2sa.1.2	It came even to pass on the third day, that, behold, a man came out of the camp from Saul with his clothes rent, and earth upon his head: and [so] it was, when he came to David, that he fell to the earth, and did obeisance.
-2sa.1.3	And David said unto him, From whence comest thou? And he said unto him, Out of the camp of Israel am I escaped.
-2sa.1.4	And David said unto him, How went the matter? I pray thee, tell me. And he answered, That the people are fled from the battle, and many of the people also are fallen and dead; and Saul and Jonathan his son are dead also.
-2sa.1.5	And David said unto the young man that told him, How knowest thou that Saul and Jonathan his son be dead?
-2sa.1.6	And the young man that told him said, As I happened by chance upon mount Gilboa, behold, Saul leaned upon his spear; and, lo, the chariots and horsemen followed hard after him.
-2sa.1.7	And when he looked behind him, he saw me, and called unto me. And I answered, Here [am] I.
-2sa.1.8	And he said unto me, Who [art] thou? And I answered him, I [am] an Amalekite.
-2sa.1.9	He said unto me again, Stand, I pray thee, upon me, and slay me: for anguish is come upon me, because my life [is] yet whole in me.
-2sa.1.10	So I stood upon him, and slew him, because I was sure that he could not live after that he was fallen: and I took the crown that [was] upon his head, and the bracelet that [was] on his arm, and have brought them hither unto my lord.
-2sa.1.11	Then David took hold on his clothes, and rent them; and likewise all the men that [were] with him:
-2sa.1.12	And they mourned, and wept, and fasted until even, for Saul, and for Jonathan his son, and for the people of the LORD, and for the house of Israel; because they were fallen by the sword.
-2sa.1.13	¶ And David said unto the young man that told him, Whence [art] thou? And he answered, I [am] the son of a stranger, an Amalekite.
-2sa.1.14	And David said unto him, How wast thou not afraid to stretch forth thine hand to destroy the LORD’s anointed?
-2sa.1.15	And David called one of the young men, and said, Go near, [and] fall upon him. And he smote him that he died.
-2sa.1.16	And David said unto him, Thy blood [be] upon thy head; for thy mouth hath testified against thee, saying, I have slain the LORD’s anointed.
-2sa.1.17	¶ And David lamented with this lamentation over Saul and over Jonathan his son:
-2sa.1.18	(Also he bade them teach the children of Judah [the use of] the bow: behold, [it is] written in the book of Jasher.)
-2sa.1.19	The beauty of Israel is slain upon thy high places: how are the mighty fallen!
-2sa.1.20	Tell [it] not in Gath, publish [it] not in the streets of Askelon; lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph.
-2sa.1.21	Ye mountains of Gilboa, [let there be] no dew, neither [let there be] rain, upon you, nor fields of offerings: for there the shield of the mighty is vilely cast away, the shield of Saul, [as though he had] not [been] anointed with oil.
-2sa.1.22	From the blood of the slain, from the fat of the mighty, the bow of Jonathan turned not back, and the sword of Saul returned not empty.
-2sa.1.23	Saul and Jonathan [were] lovely and pleasant in their lives, and in their death they were not divided: they were swifter than eagles, they were stronger than lions.
-2sa.1.24	Ye daughters of Israel, weep over Saul, who clothed you in scarlet, with [other] delights, who put on ornaments of gold upon your apparel.
-2sa.1.25	How are the mighty fallen in the midst of the battle! O Jonathan, [thou wast] slain in thine high places.
-2sa.1.26	I am distressed for thee, my brother Jonathan: very pleasant hast thou been unto me: thy love to me was wonderful, passing the love of women.
-2sa.1.27	How are the mighty fallen, and the weapons of war perished!
+id	text	strong
+2sa.1.1	Now it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag;	20-25=H0310 30-35=H4194 39-43=H7586 50-55=H1732 60-68=H7725 78-87=H5221 95-105=H6002 111-116=H1732 121-126=H3427 127-130=H8147 131-135=H3117 139-145=H6860
+2sa.1.2	It came even to pass on the third day, that, behold, a man came out of the camp from Saul with his clothes rent, and earth upon his head: and [so] it was, when he came to David, that he fell to the earth, and did obeisance.	28-33=H7992 34-37=H3117 55-58=H0376 59-63=H0935 75-79=H4264 85-89=H7586 99-106=H0899 107-111=H7167 117-122=H0127 132-136=H7218 163-167=H0935 171-176=H1732 186-190=H5307 198-203=H0776 213-222=H7812
+2sa.1.3	And David said unto him, From whence comest thou? And he said unto him, Out of the camp of Israel am I escaped.	4-9=H1732 10-14=H0559 37-43=H0935 57-61=H0559 83-87=H4264 91-97=H3478 103-110=H4422
+2sa.1.4	And David said unto him, How went the matter? I pray thee, tell me. And he answered, That the people are fled from the battle, and many of the people also are fallen and dead; and Saul and Jonathan his son are dead also.	4-9=H1732 10-14=H0559 25-28=H4100 38-44=H1697 59-63=H5046 75-83=H0559 94-100=H5971 105-109=H5127 119-125=H4421 131-135=H7235 143-149=H5971 159-165=H5307 170-174=H4191 180-184=H7586 189-197=H3083 202-205=H1121 210-214=H4191
+2sa.1.5	And David said unto the young man that told him, How knowest thou that Saul and Jonathan his son be dead?	4-9=H1732 10-14=H0559 30-33=H5288 39-43=H5046 53-60=H3045 71-75=H7586 80-88=H3083 93-96=H1121 100-104=H4191
+2sa.1.6	And the young man that told him said, As I happened by chance upon mount Gilboa, behold, Saul leaned upon his spear; and, lo, the chariots and horsemen followed hard after him.	14-17=H5288 23-27=H5046 32-36=H0559 43-51=H7136 55-61=H7122 67-72=H2022 73-79=H1533 89-93=H7586 94-100=H8172 110-115=H2595 130-138=H7393 143-151=H1167 161-165=H1692
+2sa.1.7	And when he looked behind him, he saw me, and called unto me. And I answered, Here [am] I.	12-18=H6437 19-25=H0310 34-37=H7200 46-52=H7121 68-76=H0559
+2sa.1.8	And he said unto me, Who [art] thou? And I answered him, I [am] an Amalekite.	7-11=H0559 43-51=H0559 67-76=H6003
+2sa.1.9	He said unto me again, Stand, I pray thee, upon me, and slay me: for anguish is come upon me, because my life [is] yet whole in me.	3-7=H0559 23-28=H5975 56-60=H4191 69-76=H7661 80-84=H0270 105-109=H5315
+2sa.1.10	So I stood upon him, and slew him, because I was sure that he could not live after that he was fallen: and I took the crown that [was] upon his head, and the bracelet that [was] on his arm, and have brought them hither unto my lord.	5-10=H5975 25-29=H4191 49-53=H3045 72-76=H2421 77-82=H0310 95-101=H5307 109-113=H3947 118-123=H5145 144-148=H7218 158-166=H0685 185-188=H2220 199-206=H0935 227-231=H0113
+2sa.1.11	Then David took hold on his clothes, and rent them; and likewise all the men that [were] with him:	5-10=H1732 16-20=H2388 28-35=H0899 41-45=H7167 73-76=H0582
+2sa.1.12	And they mourned, and wept, and fasted until even, for Saul, and for Jonathan his son, and for the people of the LORD, and for the house of Israel; because they were fallen by the sword.	9-16=H5594 22-26=H1058 32-38=H6684 45-49=H6153 55-59=H7586 69-77=H3083 82-85=H1121 99-105=H5971 113-117=H3068 131-136=H1004 140-146=H3478 166-172=H5307 180-185=H2719
+2sa.1.13	¶ And David said unto the young man that told him, Whence [art] thou? And he answered, I [am] the son of a stranger, an Amalekite.	6-11=H1732 12-16=H0559 32-35=H5288 41-45=H5046 77-85=H0559 98-101=H1121 107-115=H0376 120-129=H6003
+2sa.1.14	And David said unto him, How wast thou not afraid to stretch forth thine hand to destroy the LORD’s anointed?	4-9=H1732 10-14=H0559 43-49=H3372 61-66=H7971 73-77=H3027 81-88=H7843 93-99=H3068 100-108=H4899
+2sa.1.15	And David called one of the young men, and said, Go near, [and] fall upon him. And he smote him that he died.	4-9=H1732 10-16=H7121 17-20=H0259 34-37=H5288 43-47=H0559 52-56=H5066 64-68=H6293 86-91=H5221 104-108=H4191
+2sa.1.16	And David said unto him, Thy blood [be] upon thy head; for thy mouth hath testified against thee, saying, I have slain the LORD’s anointed.	4-9=H1732 10-14=H0559 29-34=H1818 49-53=H7218 63-68=H6310 74-83=H6030 98-104=H0559 113-118=H4191 123-129=H3068 130-138=H4899
+2sa.1.17	¶ And David lamented with this lamentation over Saul and over Jonathan his son:	6-11=H1732 12-20=H6969 31-42=H7015 48-52=H7586 62-70=H3083 75-78=H1121
+2sa.1.18	(Also he bade them teach the children of Judah [the use of] the bow: behold, [it is] written in the book of Jasher.)	9-13=H0559 19-24=H3925 29-37=H1121 41-46=H3063 64-67=H7198 85-92=H3789 100-104=H5612 108-114=H3477
+2sa.1.19	The beauty of Israel is slain upon thy high places: how are the mighty fallen!	4-10=H6643 14-20=H3478 24-29=H2491 44-50=H1116 64-70=H1368 71-77=H5307
+2sa.1.20	Tell [it] not in Gath, publish [it] not in the streets of Askelon; lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph.	0-4=H5046 17-21=H1661 23-30=H1319 47-54=H2351 58-65=H0831 76-85=H1323 93-104=H6430 105-112=H8055 123-132=H1323 140-153=H6189 154-161=H5937
+2sa.1.21	Ye mountains of Gilboa, [let there be] no dew, neither [let there be] rain, upon you, nor fields of offerings: for there the shield of the mighty is vilely cast away, the shield of Saul, [as though he had] not [been] anointed with oil.	3-12=H2022 16-22=H1533 42-45=H2919 70-74=H4306 90-96=H7704 100-109=H8641 125-131=H4043 139-145=H1368 161-165=H1602 171-177=H4043 181-185=H7586 217-225=H4899 231-234=H8081
+2sa.1.22	From the blood of the slain, from the fat of the mighty, the bow of Jonathan turned not back, and the sword of Saul returned not empty.	9-14=H1818 22-27=H2491 38-41=H2459 49-55=H1368 61-64=H7198 68-76=H3083 77-83=H7734 88-92=H0268 102-107=H2719 111-115=H7586 116-124=H7725 129-134=H7387
+2sa.1.23	Saul and Jonathan [were] lovely and pleasant in their lives, and in their death they were not divided: they were swifter than eagles, they were stronger than lions.	0-4=H7586 9-17=H3083 25-31=H0157 36-44=H5273 54-59=H2416 74-79=H4194 94-101=H6504 113-120=H7043 126-132=H5404 144-152=H1396 158-163=H0738
+2sa.1.24	Ye daughters of Israel, weep over Saul, who clothed you in scarlet, with [other] delights, who put on ornaments of gold upon your apparel.	3-12=H1323 16-22=H3478 29-33=H1058 34-38=H7586 44-51=H3847 59-66=H8144 81-89=H5730 95-98=H5927 102-111=H5716 115-119=H2091 130-137=H3830
+2sa.1.25	How are the mighty fallen in the midst of the battle! O Jonathan, [thou wast] slain in thine high places.	12-18=H1368 19-25=H5307 33-38=H8432 46-52=H4421 56-64=H3083 78-83=H2491 98-104=H1116
+2sa.1.26	I am distressed for thee, my brother Jonathan: very pleasant hast thou been unto me: thy love to me was wonderful, passing the love of women.	5-15=H6887 29-36=H0251 37-45=H3083 47-51=H3966 52-60=H5276 89-93=H0160 104-113=H6381 127-131=H0160 135-140=H0802
+2sa.1.27	How are the mighty fallen, and the weapons of war perished!	12-18=H1368 19-25=H5307 35-42=H3627 46-49=H4421 50-58=H0006

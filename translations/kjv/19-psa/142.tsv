@@ -1,8 +1,8 @@
-id	text
-psa.142.1	Maschil of David; A Prayer when he was in the cave. I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication.
-psa.142.2	I poured out my complaint before him; I shewed before him my trouble.
-psa.142.3	When my spirit was overwhelmed within me, then thou knewest my path. In the way wherein I walked have they privily laid a snare for me.
-psa.142.4	I looked on [my] right hand, and beheld, but [there was] no man that would know me: refuge failed me; no man cared for my soul.
-psa.142.5	I cried unto thee, O LORD: I said, Thou [art] my refuge [and] my portion in the land of the living.
-psa.142.6	Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I.
-psa.142.7	Bring my soul out of prison, that I may praise thy name: the righteous shall compass me about; for thou shalt deal bountifully with me.
+id	text	strong
+psa.142.1	Maschil of David; A Prayer when he was in the cave. I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication.	0-7=H4905 11-16=H1732 20-26=H8605 46-50=H4631 54-59=H2199 69-73=H3068 82-87=H6963 97-102=H6963 112-116=H3068 131-143=H2603
+psa.142.2	I poured out my complaint before him; I shewed before him my trouble.	9-12=H8210 16-25=H7879 26-32=H6440 40-46=H5046 47-53=H6440 61-68=H6869
+psa.142.3	When my spirit was overwhelmed within me, then thou knewest my path. In the way wherein I walked have they privily laid a snare for me.	8-14=H7307 19-30=H5848 52-59=H3045 63-67=H5410 76-79=H0734 80-87=H2098 90-96=H1980 115-119=H2934 122-127=H6341
+psa.142.4	I looked on [my] right hand, and beheld, but [there was] no man that would know me: refuge failed me; no man cared for my soul.	2-8=H5027 23-27=H3225 33-39=H7200 75-79=H5234 84-90=H4498 91-97=H0006 109-114=H1875 122-126=H5315
+psa.142.5	I cried unto thee, O LORD: I said, Thou [art] my refuge [and] my portion in the land of the living.	2-7=H2199 21-25=H3068 29-33=H0559 49-55=H4268 65-72=H2506 80-84=H0776 92-98=H2416
+psa.142.6	Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I.	0-6=H7181 15-18=H7440 29-36=H1809 37-41=H3966 42-45=H1809 47-54=H5337 66-77=H7291 92-100=H0553
+psa.142.7	Bring my soul out of prison, that I may praise thy name: the righteous shall compass me about; for thou shalt deal bountifully with me.	0-5=H3318 9-13=H5315 21-27=H4525 40-46=H3034 51-55=H8034 61-70=H6662 88-93=H3803 115-126=H1580

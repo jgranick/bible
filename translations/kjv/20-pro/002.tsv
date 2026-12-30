@@ -1,23 +1,23 @@
-id	text
-pro.2.1	My son, if thou wilt receive my words, and hide my commandments with thee;
-pro.2.2	So that thou incline thine ear unto wisdom, [and] apply thine heart to understanding;
-pro.2.3	Yea, if thou criest after knowledge, [and] liftest up thy voice for understanding;
-pro.2.4	If thou seekest her as silver, and searchest for her as [for] hid treasures;
-pro.2.5	Then shalt thou understand the fear of the LORD, and find the knowledge of God.
-pro.2.6	For the LORD giveth wisdom: out of his mouth [cometh] knowledge and understanding.
-pro.2.7	He layeth up sound wisdom for the righteous: [he is] a buckler to them that walk uprightly.
-pro.2.8	He keepeth the paths of judgment, and preserveth the way of his saints.
-pro.2.9	Then shalt thou understand righteousness, and judgment, and equity; [yea], every good path.
-pro.2.10	¶ When wisdom entereth into thine heart, and knowledge is pleasant unto thy soul;
-pro.2.11	Discretion shall preserve thee, understanding shall keep thee:
-pro.2.12	To deliver thee from the way of the evil [man], from the man that speaketh froward things;
-pro.2.13	Who leave the paths of uprightness, to walk in the ways of darkness;
-pro.2.14	Who rejoice to do evil, [and] delight in the frowardness of the wicked;
-pro.2.15	Whose ways [are] crooked, and [they] froward in their paths:
-pro.2.16	To deliver thee from the strange woman, [even] from the stranger [which] flattereth with her words;
-pro.2.17	Which forsaketh the guide of her youth, and forgetteth the covenant of her God.
-pro.2.18	For her house inclineth unto death, and her paths unto the dead.
-pro.2.19	None that go unto her return again, neither take they hold of the paths of life.
-pro.2.20	That thou mayest walk in the way of good [men], and keep the paths of the righteous.
-pro.2.21	For the upright shall dwell in the land, and the perfect shall remain in it.
-pro.2.22	But the wicked shall be cut off from the earth, and the transgressors shall be rooted out of it.
+id	text	strong
+pro.2.1	My son, if thou wilt receive my words, and hide my commandments with thee;	3-6=H1121 21-28=H3947 32-37=H0561 43-47=H6845 51-63=H4687
+pro.2.2	So that thou incline thine ear unto wisdom, [and] apply thine heart to understanding;	13-20=H7181 27-30=H0241 36-42=H2451 50-55=H5186 62-67=H3820 71-84=H8394
+pro.2.3	Yea, if thou criest after knowledge, [and] liftest up thy voice for understanding;	13-19=H7121 26-35=H0998 51-53=H5414 58-63=H6963 68-81=H8394
+pro.2.4	If thou seekest her as silver, and searchest for her as [for] hid treasures;	8-15=H1245 23-29=H3701 35-44=H2664 66-75=H4301
+pro.2.5	Then shalt thou understand the fear of the LORD, and find the knowledge of God.	16-26=H0995 31-35=H3374 43-47=H3068 53-57=H4672 62-71=H1847 75-78=H0430
+pro.2.6	For the LORD giveth wisdom: out of his mouth [cometh] knowledge and understanding.	8-12=H3068 13-19=H5414 20-26=H2451 39-44=H6310 54-63=H1847 68-81=H8394
+pro.2.7	He layeth up sound wisdom for the righteous: [he is] a buckler to them that walk uprightly.	10-12=H6845 19-25=H8454 34-43=H3477 55-62=H4043 76-80=H1980 81-90=H8537
+pro.2.8	He keepeth the paths of judgment, and preserveth the way of his saints.	3-10=H5341 15-20=H0734 24-32=H4941 38-48=H8104 53-56=H1870 64-70=H2623
+pro.2.9	Then shalt thou understand righteousness, and judgment, and equity; [yea], every good path.	16-26=H0995 27-40=H6664 46-54=H4941 60-66=H4339 81-85=H2896 86-90=H4570
+pro.2.10	¶ When wisdom entereth into thine heart, and knowledge is pleasant unto thy soul;	7-13=H2451 14-22=H0935 34-39=H3820 45-54=H1847 58-66=H5276 76-80=H5315
+pro.2.11	Discretion shall preserve thee, understanding shall keep thee:	0-10=H4209 17-25=H8104 32-45=H8394 52-56=H5341
+pro.2.12	To deliver thee from the way of the evil [man], from the man that speaketh froward things;	3-10=H5337 25-28=H1870 36-40=H7451 57-60=H0376 66-74=H1696 83-89=H8419
+pro.2.13	Who leave the paths of uprightness, to walk in the ways of darkness;	4-9=H5800 14-19=H0734 23-34=H3476 39-43=H3212 51-55=H1870 59-67=H2822
+pro.2.14	Who rejoice to do evil, [and] delight in the frowardness of the wicked;	4-11=H8056 15-17=H6213 18-22=H7451 30-37=H1523 45-56=H8419 64-70=H7451
+pro.2.15	Whose ways [are] crooked, and [they] froward in their paths:	6-10=H0734 17-24=H6141 37-44=H3868 54-59=H4570
+pro.2.16	To deliver thee from the strange woman, [even] from the stranger [which] flattereth with her words;	3-10=H5337 25-32=H2114 33-38=H0802 56-64=H5237 73-83=H2505 93-98=H0561
+pro.2.17	Which forsaketh the guide of her youth, and forgetteth the covenant of her God.	6-15=H5800 20-25=H0441 33-38=H5271 44-54=H7911 59-67=H1285 75-78=H0430
+pro.2.18	For her house inclineth unto death, and her paths unto the dead.	8-13=H1004 14-23=H7743 29-34=H4194 44-49=H4570 59-63=H7496
+pro.2.19	None that go unto her return again, neither take they hold of the paths of life.	10-12=H0935 29-34=H7725 54-58=H5381 66-71=H0734 75-79=H2416
+pro.2.20	That thou mayest walk in the way of good [men], and keep the paths of the righteous.	17-21=H3212 29-32=H1870 36-40=H2896 52-56=H8104 61-66=H0734 74-83=H6662
+pro.2.21	For the upright shall dwell in the land, and the perfect shall remain in it.	8-15=H3477 22-27=H7931 35-39=H0776 49-56=H8549 63-69=H3498
+pro.2.22	But the wicked shall be cut off from the earth, and the transgressors shall be rooted out of it.	8-14=H7563 28-31=H3772 41-46=H0776 56-69=H0898 86-89=H5255

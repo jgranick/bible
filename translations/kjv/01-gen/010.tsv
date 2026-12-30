@@ -1,33 +1,33 @@
-id	text
-gen.10.1	Now these [are] the generations of the sons of Noah, Shem, Ham, and Japheth: and unto them were sons born after the flood.
-gen.10.2	The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.
-gen.10.3	And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah.
-gen.10.4	And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.
-gen.10.5	By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations.
-gen.10.6	¶ And the sons of Ham; Cush, and Mizraim, and Phut, and Canaan.
-gen.10.7	And the sons of Cush; Seba, and Havilah, and Sabtah, and Raamah, and Sabtecha: and the sons of Raamah; Sheba, and Dedan.
-gen.10.8	And Cush begat Nimrod: he began to be a mighty one in the earth.
-gen.10.9	He was a mighty hunter before the LORD: wherefore it is said, Even as Nimrod the mighty hunter before the LORD.
-gen.10.10	And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar.
-gen.10.11	Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,
-gen.10.12	And Resen between Nineveh and Calah: the same [is] a great city.
-gen.10.13	And Mizraim begat Ludim, and Anamim, and Lehabim, and Naphtuhim,
-gen.10.14	And Pathrusim, and Casluhim, (out of whom came Philistim,) and Caphtorim.
-gen.10.15	¶ And Canaan begat Sidon his firstborn, and Heth,
-gen.10.16	And the Jebusite, and the Amorite, and the Girgasite,
-gen.10.17	And the Hivite, and the Arkite, and the Sinite,
-gen.10.18	And the Arvadite, and the Zemarite, and the Hamathite: and afterward were the families of the Canaanites spread abroad.
-gen.10.19	And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza; as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.
-gen.10.20	These [are] the sons of Ham, after their families, after their tongues, in their countries, [and] in their nations.
-gen.10.21	¶ Unto Shem also, the father of all the children of Eber, the brother of Japheth the elder, even to him were [children] born.
-gen.10.22	The children of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram.
-gen.10.23	And the children of Aram; Uz, and Hul, and Gether, and Mash.
-gen.10.24	And Arphaxad begat Salah; and Salah begat Eber.
-gen.10.25	And unto Eber were born two sons: the name of one [was] Peleg; for in his days was the earth divided; and his brother’s name [was] Joktan.
-gen.10.26	And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,
-gen.10.27	And Hadoram, and Uzal, and Diklah,
-gen.10.28	And Obal, and Abimael, and Sheba,
-gen.10.29	And Ophir, and Havilah, and Jobab: all these [were] the sons of Joktan.
-gen.10.30	And their dwelling was from Mesha, as thou goest unto Sephar a mount of the east.
-gen.10.31	These [are] the sons of Shem, after their families, after their tongues, in their lands, after their nations.
-gen.10.32	These [are] the families of the sons of Noah, after their generations, in their nations: and by these were the nations divided in the earth after the flood.
+id	text	strong
+gen.10.1	Now these [are] the generations of the sons of Noah, Shem, Ham, and Japheth: and unto them were sons born after the flood.	20-31=H8435 39-43=H1121 47-51=H5146 53-57=H8035 59-62=H2526 68-75=H3315 96-100=H1121 101-105=H3205 106-111=H0310 116-121=H3999
+gen.10.2	The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.	4-8=H1121 12-19=H3315 21-26=H1586 32-37=H4031 43-48=H4074 54-59=H3120 65-70=H8422 76-83=H4902 89-94=H8494
+gen.10.3	And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah.	8-12=H1121 16-21=H1586 23-31=H0813 37-44=H7384 50-58=H8425
+gen.10.4	And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.	8-12=H1121 16-21=H3120 23-30=H0473 36-44=H8659 46-52=H3794 58-65=H1721
+gen.10.5	By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations.	18-23=H0339 31-39=H1471 48-50=H6504 57-62=H0776 70-73=H0376 84-90=H3956 104-112=H4940 123-130=H1471
+gen.10.6	¶ And the sons of Ham; Cush, and Mizraim, and Phut, and Canaan.	10-14=H1121 18-21=H2526 23-27=H3568 33-40=H4714 46-50=H6316 56-62=H3667
+gen.10.7	And the sons of Cush; Seba, and Havilah, and Sabtah, and Raamah, and Sabtecha: and the sons of Raamah; Sheba, and Dedan.	8-12=H1121 16-20=H3568 22-26=H5434 32-39=H2341 45-51=H5454 57-63=H7484 69-77=H5455 87-91=H1121 95-101=H7484 103-108=H7614 114-119=H1719
+gen.10.8	And Cush begat Nimrod: he began to be a mighty one in the earth.	4-8=H3568 9-14=H3205 15-21=H5248 26-31=H2490 35-37=H1961 47-50=H1368 58-63=H0776
+gen.10.9	He was a mighty hunter before the LORD: wherefore it is said, Even as Nimrod the mighty hunter before the LORD.	9-15=H1368 16-22=H6718 23-29=H6440 34-38=H3068 40-49=H3651 56-60=H0559 70-76=H5248 81-87=H1368 88-94=H6718 95-101=H6440 106-110=H3068
+gen.10.10	And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar.	8-17=H7225 25-32=H4467 37-42=H0894 48-53=H0751 59-64=H0390 70-76=H3641 85-89=H0776 93-99=H8152
+gen.10.11	Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,	12-16=H0776 22-27=H3318 28-34=H0804 40-47=H1129 48-55=H5210 65-69=H5892 70-78=H7344 84-89=H3625
+gen.10.12	And Resen between Nineveh and Calah: the same [is] a great city.	4-9=H7449 18-25=H5210 30-35=H3625 53-58=H1419 59-63=H5892
+gen.10.13	And Mizraim begat Ludim, and Anamim, and Lehabim, and Naphtuhim,	4-11=H4714 12-17=H3205 18-23=H3866 29-35=H6047 41-48=H3853 54-63=H5320
+gen.10.14	And Pathrusim, and Casluhim, (out of whom came Philistim,) and Caphtorim.	4-13=H6625 19-27=H3695 42-46=H3318 47-56=H6430 63-72=H3732
+gen.10.15	¶ And Canaan begat Sidon his firstborn, and Heth,	6-12=H3667 13-18=H3205 19-24=H6721 29-38=H1060 44-48=H2845
+gen.10.16	And the Jebusite, and the Amorite, and the Girgasite,	8-16=H2983 26-33=H0567 43-52=H1622
+gen.10.17	And the Hivite, and the Arkite, and the Sinite,	8-14=H2340 24-30=H6208 40-46=H5513
+gen.10.18	And the Arvadite, and the Zemarite, and the Hamathite: and afterward were the families of the Canaanites spread abroad.	8-16=H0721 26-34=H6786 44-53=H2577 59-68=H0310 78-86=H4940 94-104=H3669 112-118=H6327
+gen.10.19	And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza; as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.	8-14=H1366 22-32=H3669 42-47=H6721 57-63=H0935 67-72=H1642 79-83=H5804 93-98=H0935 105-110=H5467 116-124=H6017 130-135=H0126 141-147=H6636 159-164=H3962
+gen.10.20	These [are] the sons of Ham, after their families, after their tongues, in their countries, [and] in their nations.	16-20=H1121 24-27=H2526 41-49=H4940 63-70=H3956 81-90=H0776 107-114=H1471
+gen.10.21	¶ Unto Shem also, the father of all the children of Eber, the brother of Japheth the elder, even to him were [children] born.	7-11=H8035 22-28=H0001 40-48=H1121 52-56=H5677 62-69=H0251 73-80=H3315 85-90=H1419 120-124=H3205
+gen.10.22	The children of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram.	4-12=H1121 16-20=H8035 22-26=H5867 32-38=H0804 44-52=H0775 58-61=H3865 67-71=H0758
+gen.10.23	And the children of Aram; Uz, and Hul, and Gether, and Mash.	8-16=H1121 20-24=H0758 26-28=H5780 34-37=H2343 43-49=H1666 55-59=H4851
+gen.10.24	And Arphaxad begat Salah; and Salah begat Eber.	4-12=H0775 13-18=H3205 19-24=H7974 30-35=H7974 36-41=H3205 42-46=H5677
+gen.10.25	And unto Eber were born two sons: the name of one [was] Peleg; for in his days was the earth divided; and his brother’s name [was] Joktan.	9-13=H5677 19-23=H3205 24-27=H8147 28-32=H1121 38-42=H8034 46-49=H0259 56-61=H6389 74-78=H3117 87-92=H0776 93-100=H6385 110-119=H0251 120-124=H8034 131-137=H3355
+gen.10.26	And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,	4-10=H3355 11-16=H3205 17-24=H0486 30-37=H8026 43-54=H2700 60-65=H3392
+gen.10.27	And Hadoram, and Uzal, and Diklah,	4-11=H1913 17-21=H0187 27-33=H1853
+gen.10.28	And Obal, and Abimael, and Sheba,	4-8=H5745 14-21=H0039 27-32=H7614
+gen.10.29	And Ophir, and Havilah, and Jobab: all these [were] the sons of Joktan.	4-9=H0211 15-22=H2341 28-33=H3103 56-60=H1121 64-70=H3355
+gen.10.30	And their dwelling was from Mesha, as thou goest unto Sephar a mount of the east.	10-18=H4186 28-33=H4852 43-48=H0935 54-60=H5611 63-68=H2022 76-80=H6924
+gen.10.31	These [are] the sons of Shem, after their families, after their tongues, in their lands, after their nations.	16-20=H1121 24-28=H8035 42-50=H4940 64-71=H3956 82-87=H0776 101-108=H1471
+gen.10.32	These [are] the families of the sons of Noah, after their generations, in their nations: and by these were the nations divided in the earth after the flood.	16-24=H4940 32-36=H1121 40-44=H5146 58-69=H8435 80-87=H1471 111-118=H1471 119-126=H6504 134-139=H0776 140-145=H0310 150-155=H3999

@@ -1,25 +1,25 @@
-id	text
-1co.16.1	Now concerning the collection for the saints, as I have given order to the churches of Galatia, even so do ye.
-1co.16.2	Upon the first [day] of the week let every one of you lay by him in store, as [God] hath prospered him, that there be no gatherings when I come.
-1co.16.3	And when I come, whomsoever ye shall approve by [your] letters, them will I send to bring your liberality unto Jerusalem.
-1co.16.4	And if it be meet that I go also, they shall go with me.
-1co.16.5	Now I will come unto you, when I shall pass through Macedonia: for I do pass through Macedonia.
-1co.16.6	And it may be that I will abide, yea, and winter with you, that ye may bring me on my journey whithersoever I go.
-1co.16.7	For I will not see you now by the way; but I trust to tarry a while with you, if the Lord permit.
-1co.16.8	But I will tarry at Ephesus until Pentecost.
-1co.16.9	For a great door and effectual is opened unto me, and [there are] many adversaries.
-1co.16.10	Now if Timotheus come, see that he may be with you without fear: for he worketh the work of the Lord, as I also [do].
-1co.16.11	Let no man therefore despise him: but conduct him forth in peace, that he may come unto me: for I look for him with the brethren.
-1co.16.12	As touching [our] brother Apollos, I greatly desired him to come unto you with the brethren: but his will was not at all to come at this time; but he will come when he shall have convenient time.
-1co.16.13	Watch ye, stand fast in the faith, quit you like men, be strong.
-1co.16.14	Let all your things be done with charity.
-1co.16.15	I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and [that] they have addicted themselves to the ministry of the saints,)
-1co.16.16	That ye submit yourselves unto such, and to every one that helpeth with [us], and laboureth.
-1co.16.17	I am glad of the coming of Stephanas and Fortunatus and Achaicus: for that which was lacking on your part they have supplied.
-1co.16.18	For they have refreshed my spirit and yours: therefore acknowledge ye them that are such.
-1co.16.19	The churches of Asia salute you. Aquila and Priscilla salute you much in the Lord, with the church that is in their house.
-1co.16.20	All the brethren greet you. Greet ye one another with an holy kiss.
-1co.16.21	The salutation of [me] Paul with mine own hand.
-1co.16.22	If any man love not the Lord Jesus Christ, let him be Anathema Maranatha.
-1co.16.23	The grace of our Lord Jesus Christ [be] with you.
-1co.16.24	My love [be] with you all in Christ Jesus. Amen.
+id	text	strong
+1co.16.1	Now concerning the collection for the saints, as I have given order to the churches of Galatia, even so do ye.	0-3=G1161 4-14=G4012 19-29=G3048 30-33=G1519 38-44=G0040 46-48=G5618 62-67=G1299 75-83=G1577 87-94=G1053 96-100=G2532 101-103=G3779 104-106=G4160 107-109=G5210
+1co.16.2	Upon the first [day] of the week let every one of you lay by him in store, as [God] hath prospered him, that there be no gatherings when I come.	0-4=G2596 9-14=G1520 28-32=G4521 43-46=G1538 50-53=G5216 54-57=G5087 58-60=G3844 61-64=G1438 68-73=G2343 75-77=G3739 99-102=G2137 104-108=G2443 115-117=G1096 118-120=G3361 121-131=G3048 132-136=G5119 139-143=G2064
+1co.16.3	And when I come, whomsoever ye shall approve by [your] letters, them will I send to bring your liberality unto Jerusalem.	0-3=G1161 4-8=G3752 11-15=G3854 17-27=G3739 37-44=G1381 45-47=G1223 55-62=G1992 64-68=G5128 76-80=G3992 84-89=G0667 90-94=G5216 95-105=G5485 106-110=G1519 111-120=G2419
+1co.16.4	And if it be meet that I go also, they shall go with me.	0-3=G1161 4-6=G1437 10-12=G5600 13-17=G0514 25-27=G4198 28-32=G2504 45-47=G4198 48-52=G4862 53-55=G1698
+1co.16.5	Now I will come unto you, when I shall pass through Macedonia: for I do pass through Macedonia.	0-3=G1161 11-15=G2064 16-20=G4314 21-24=G5209 26-30=G3752 44-51=G1330 52-61=G3109 63-66=G1063 77-84=G1330 85-94=G3109
+1co.16.6	And it may be that I will abide, yea, and winter with you, that ye may bring me on my journey whithersoever I go.	0-3=G1161 14-18=G5177 26-31=G3887 33-36=G2228 38-41=G2532 42-48=G3914 49-53=G4314 54-57=G5209 59-63=G2443 64-66=G5210 71-76=G4311 77-79=G3165 86-93=G4311 94-107=G3757 110-112=G4198
+1co.16.7	For I will not see you now by the way; but I trust to tarry a while with you, if the Lord permit.	0-3=G1063 6-10=G2309 11-14=G3756 15-18=G1492 19-22=G5209 23-26=G0737 27-29=G1722 34-37=G3938 39-42=G1161 45-50=G1679 54-59=G1961 62-67=G5550 68-72=G4314 73-76=G5209 78-80=G1437 85-89=G2962 90-96=G2010
+1co.16.8	But I will tarry at Ephesus until Pentecost.	0-3=G1161 11-16=G1961 17-19=G1722 20-27=G2181 28-33=G2193 34-43=G4005
+1co.16.9	For a great door and effectual is opened unto me, and [there are] many adversaries.	0-3=G1063 6-11=G3173 12-16=G2374 17-20=G2532 21-30=G1756 41-45=G0455 46-48=G3427 50-53=G2532 66-70=G4183 71-82=G0480
+1co.16.10	Now if Timotheus come, see that he may be with you without fear: for he worketh the work of the Lord, as I also [do].	0-3=G1161 4-6=G1437 7-16=G5095 17-21=G2064 23-26=G0991 27-31=G2443 39-41=G1096 42-46=G4314 47-50=G5209 59-63=G0870 65-68=G1063 72-79=G2038 84-88=G2041 96-100=G2962 102-104=G5613 105-106=G1473 107-111=G2532
+1co.16.11	Let no man therefore despise him: but conduct him forth in peace, that he may come unto me: for I look for him with the brethren.	0-3=G1848 4-6=G3361 7-10=G5100 11-20=G3767 21-28=G1848 29-32=G0846 34-37=G1161 38-45=G4311 46-49=G0846 50-55=G4311 56-58=G1722 59-64=G1515 66-70=G2443 78-82=G2064 83-87=G4314 88-90=G3165 92-95=G1063 103-106=G1551 107-110=G0846 111-115=G3326 120-128=G0080
+1co.16.12	As touching [our] brother Apollos, I greatly desired him to come unto you with the brethren: but his will was not at all to come at this time; but he will come when he shall have convenient time.	0-2=G1161 3-11=G4012 18-25=G0080 26-33=G0625 35-36=G3870 37-44=G4183 45-52=G3870 53-56=G0846 57-59=G2443 60-64=G2064 65-69=G4314 70-73=G5209 74-78=G3326 83-91=G0080 93-96=G2532 101-105=G2307 106-109=G2258 110-113=G3756 117-120=G3843 121-123=G2443 124-128=G2064 137-141=G3568 143-146=G1161 155-159=G2064 160-164=G3752 190-194=G2119
+1co.16.13	Watch ye, stand fast in the faith, quit you like men, be strong.	6-8=G1127 16-20=G4739 21-23=G1722 28-33=G4102 49-52=G0407 57-63=G2901
+1co.16.14	Let all your things be done with charity.	0-3=G1096 4-7=G3956 8-12=G5216 13-19=G3956 23-27=G1096 28-32=G1722 33-40=G0026
+1co.16.15	I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and [that] they have addicted themselves to the ministry of the saints,)	2-9=G3870 10-13=G5209 15-23=G0080 29-33=G1492 38-43=G3614 47-56=G4734 58-62=G3754 66-68=G2076 73-84=G0536 88-94=G0882 96-99=G2532 117-125=G5021 126-136=G1438 137-139=G1519 144-152=G1248 160-166=G0040
+1co.16.16	That ye submit yourselves unto such, and to every one that helpeth with [us], and laboureth.	0-4=G2443 5-7=G5210 15-25=G5293 31-35=G5108 37-40=G2532 50-53=G3956 54-58=G3588 67-71=G4903 78-81=G2532 82-91=G2872
+1co.16.17	I am glad of the coming of Stephanas and Fortunatus and Achaicus: for that which was lacking on your part they have supplied.	10-12=G5463 17-23=G3952 27-36=G4734 37-40=G2532 41-51=G5415 52-55=G2532 56-64=G0883 70-74=G3754 75-80=G3588 85-92=G5303 93-95=G1909 101-105=G5216 106-110=G3778 116-124=G0378
+1co.16.18	For they have refreshed my spirit and yours: therefore acknowledge ye them that are such.	0-3=G1063 14-23=G0373 24-26=G1699 27-33=G4151 34-37=G2532 38-43=G5216 45-54=G3767 67-69=G1921 75-79=G3588 84-88=G5108
+1co.16.19	The churches of Asia salute you. Aquila and Priscilla salute you much in the Lord, with the church that is in their house.	4-12=G1577 16-20=G0773 21-27=G0782 28-31=G5209 33-39=G0207 40-43=G2532 44-53=G4252 54-60=G0782 61-64=G5209 65-69=G4183 70-72=G1722 77-81=G2962 83-87=G4862 92-98=G1577 107-109=G2596 110-115=G0846 116-121=G3624
+1co.16.20	All the brethren greet you. Greet ye one another with an holy kiss.	0-3=G3956 8-16=G0080 17-22=G0782 23-26=G5209 34-36=G0782 41-48=G0240 49-53=G1722 57-61=G0040 62-66=G5370
+1co.16.21	The salutation of [me] Paul with mine own hand.	4-14=G0783 15-17=G3972 23-27=G3972 38-41=G1699 42-46=G5495
+1co.16.22	If any man love not the Lord Jesus Christ, let him be Anathema Maranatha.	0-2=G1487 7-10=G5100 11-15=G5368 16-19=G3756 24-28=G2962 29-34=G2424 35-41=G5547 51-53=G2277 54-62=G0331 63-72=G3134
+1co.16.23	The grace of our Lord Jesus Christ [be] with you.	4-9=G5485 17-21=G2962 22-27=G2424 28-34=G5547 40-44=G3326 45-48=G5216
+1co.16.24	My love [be] with you all in Christ Jesus. Amen.	0-2=G3450 3-7=G0026 13-17=G3326 18-21=G5216 22-25=G3956 26-28=G1722 29-35=G5547 36-41=G2424 43-47=G0281

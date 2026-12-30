@@ -1,12 +1,12 @@
-id	text
-psa.32.1	[A Psalm] of David, Maschil. Blessed [is he whose] transgression [is] forgiven, [whose] sin [is] covered.
-psa.32.2	Blessed [is] the man unto whom the LORD imputeth not iniquity, and in whose spirit [there is] no guile.
-psa.32.3	When I kept silence, my bones waxed old through my roaring all the day long.
-psa.32.4	For day and night thy hand was heavy upon me: my moisture is turned into the drought of summer. Selah.
-psa.32.5	I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin. Selah.
-psa.32.6	For this shall every one that is godly pray unto thee in a time when thou mayest be found: surely in the floods of great waters they shall not come nigh unto him.
-psa.32.7	Thou [art] my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.
-psa.32.8	I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.
-psa.32.9	Be ye not as the horse, [or] as the mule, [which] have no understanding: whose mouth must be held in with bit and bridle, lest they come near unto thee.
-psa.32.10	Many sorrows [shall be] to the wicked: but he that trusteth in the LORD, mercy shall compass him about.
-psa.32.11	Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all [ye that are] upright in heart.
+id	text	strong
+psa.32.1	[A Psalm] of David, Maschil. Blessed [is he whose] transgression [is] forgiven, [whose] sin [is] covered.	13-18=H1732 20-27=H4905 29-36=H0835 51-64=H6588 70-78=H5375 88-91=H2401 97-104=H3680
+psa.32.2	Blessed [is] the man unto whom the LORD imputeth not iniquity, and in whose spirit [there is] no guile.	0-7=H0835 17-20=H0120 35-39=H3068 40-48=H2803 53-61=H5771 76-82=H7307 97-102=H7423
+psa.32.3	When I kept silence, my bones waxed old through my roaring all the day long.	12-19=H2790 24-29=H6106 36-39=H1086 51-58=H7581 67-70=H3117
+psa.32.4	For day and night thy hand was heavy upon me: my moisture is turned into the drought of summer. Selah.	4-7=H3119 12-17=H3915 22-26=H3027 31-36=H3513 49-57=H3955 61-67=H2015 77-84=H2725 88-94=H7019 96-101=H5542
+psa.32.5	I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin. Selah.	2-14=H3045 18-21=H2403 42-50=H5771 62-65=H3680 69-73=H0559 82-89=H3034 93-107=H6588 117-121=H3068 132-141=H5375 146-154=H5771 161-164=H2403 166-171=H5542
+psa.32.6	For this shall every one that is godly pray unto thee in a time when thou mayest be found: surely in the floods of great waters they shall not come nigh unto him.	33-38=H2623 39-43=H6419 59-63=H6256 84-89=H4672 105-111=H7858 115-120=H7227 121-127=H4325 148-152=H5060
+psa.32.7	Thou [art] my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.	21-26=H5643 39-47=H5341 56-63=H6862 76-83=H5437 98-103=H7438 107-118=H6405 120-125=H5542
+psa.32.8	I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.	7-15=H7919 25-30=H3384 43-46=H1870 47-52=H2098 64-66=H3212 75-80=H3289 96-99=H5869
+psa.32.9	Be ye not as the horse, [or] as the mule, [which] have no understanding: whose mouth must be held in with bit and bridle, lest they come near unto thee.	17-22=H5483 36-40=H6505 58-71=H0995 79-84=H5716 93-97=H1102 106-109=H4964 114-120=H7448 122-126=H1077 137-141=H7126
+psa.32.10	Many sorrows [shall be] to the wicked: but he that trusteth in the LORD, mercy shall compass him about.	0-4=H7227 5-12=H4341 31-37=H7563 51-59=H0982 67-71=H3068 73-78=H2617 85-92=H5437
+psa.32.11	Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all [ye that are] upright in heart.	3-7=H8055 15-19=H3068 25-32=H1523 37-46=H6662 52-57=H7442 85-92=H3477 96-101=H3820

@@ -1,25 +1,25 @@
-id	text
-job.37.1	At this also my heart trembleth, and is moved out of his place.
-job.37.2	Hear attentively the noise of his voice, and the sound [that] goeth out of his mouth.
-job.37.3	He directeth it under the whole heaven, and his lightning unto the ends of the earth.
-job.37.4	After it a voice roareth: he thundereth with the voice of his excellency; and he will not stay them when his voice is heard.
-job.37.5	God thundereth marvellously with his voice; great things doeth he, which we cannot comprehend.
-job.37.6	For he saith to the snow, Be thou [on] the earth; likewise to the small rain, and to the great rain of his strength.
-job.37.7	He sealeth up the hand of every man; that all men may know his work.
-job.37.8	Then the beasts go into dens, and remain in their places.
-job.37.9	Out of the south cometh the whirlwind: and cold out of the north.
-job.37.10	By the breath of God frost is given: and the breadth of the waters is straitened.
-job.37.11	Also by watering he wearieth the thick cloud: he scattereth his bright cloud:
-job.37.12	And it is turned round about by his counsels: that they may do whatsoever he commandeth them upon the face of the world in the earth.
-job.37.13	He causeth it to come, whether for correction, or for his land, or for mercy.
-job.37.14	Hearken unto this, O Job: stand still, and consider the wondrous works of God.
-job.37.15	Dost thou know when God disposed them, and caused the light of his cloud to shine?
-job.37.16	Dost thou know the balancings of the clouds, the wondrous works of him which is perfect in knowledge?
-job.37.17	How thy garments [are] warm, when he quieteth the earth by the south [wind]?
-job.37.18	Hast thou with him spread out the sky, [which is] strong, [and] as a molten looking glass?
-job.37.19	Teach us what we shall say unto him; [for] we cannot order [our speech] by reason of darkness.
-job.37.20	Shall it be told him that I speak? if a man speak, surely he shall be swallowed up.
-job.37.21	And now [men] see not the bright light which [is] in the clouds: but the wind passeth, and cleanseth them.
-job.37.22	Fair weather cometh out of the north: with God [is] terrible majesty.
-job.37.23	[Touching] the Almighty, we cannot find him out: [he is] excellent in power, and in judgment, and in plenty of justice: he will not afflict.
-job.37.24	Men do therefore fear him: he respecteth not any [that are] wise of heart.
+id	text	strong
+job.37.1	At this also my heart trembleth, and is moved out of his place.	3-7=H2063 16-21=H3820 22-31=H2729 46-49=H5425 57-62=H4725
+job.37.2	Hear attentively the noise of his voice, and the sound [that] goeth out of his mouth.	0-4=H8085 5-16=H8085 21-26=H7267 34-39=H6963 49-54=H1899 68-71=H3318 79-84=H6310
+job.37.3	He directeth it under the whole heaven, and his lightning unto the ends of the earth.	3-12=H3474 13-15=H8281 32-38=H8064 48-57=H0216 67-71=H3671 79-84=H0776
+job.37.4	After it a voice roareth: he thundereth with the voice of his excellency; and he will not stay them when his voice is heard.	0-5=H0310 11-16=H6963 17-24=H7580 29-39=H7481 49-54=H6963 62-72=H1347 90-94=H6117 109-114=H6963 118-123=H8085
+job.37.5	God thundereth marvellously with his voice; great things doeth he, which we cannot comprehend.	0-3=H0410 4-14=H7481 15-27=H6381 37-42=H6963 50-56=H1419 57-62=H6213 83-93=H3045
+job.37.6	For he saith to the snow, Be thou [on] the earth; likewise to the small rain, and to the great rain of his strength.	7-12=H0559 20-24=H7950 29-33=H1933 43-48=H0776 66-71=H4306 72-76=H1653 89-94=H4306 95-99=H1653 107-115=H5797
+job.37.7	He sealeth up the hand of every man; that all men may know his work.	11-13=H2856 18-22=H3027 32-35=H0120 46-49=H0582 54-58=H3045 63-67=H4639
+job.37.8	Then the beasts go into dens, and remain in their places.	9-15=H2416 16-18=H0935 19-23=H1119 24-28=H0695 34-40=H7931 50-56=H4585
+job.37.9	Out of the south cometh the whirlwind: and cold out of the north.	11-16=H2315 17-23=H0935 28-37=H5492 43-47=H7135 59-64=H4215
+job.37.10	By the breath of God frost is given: and the breadth of the waters is straitened.	7-13=H5397 17-20=H0410 21-26=H7140 30-35=H5414 45-52=H7341 60-66=H4325 70-80=H4164
+job.37.11	Also by watering he wearieth the thick cloud: he scattereth his bright cloud:	8-16=H7377 20-28=H2959 39-44=H5645 49-59=H6327 64-70=H0216 71-76=H6051
+job.37.12	And it is turned round about by his counsels: that they may do whatsoever he commandeth them upon the face of the world in the earth.	10-16=H2015 23-28=H4524 36-44=H8458 60-62=H6467 77-87=H6680 102-106=H6440 114-119=H8398 127-132=H0776
+job.37.13	He causeth it to come, whether for correction, or for his land, or for mercy.	17-21=H4672 35-45=H7626 58-62=H0776 71-76=H2617
+job.37.14	Hearken unto this, O Job: stand still, and consider the wondrous works of God.	0-7=H0238 21-24=H0347 32-37=H5975 43-51=H0995 56-64=H6381 74-77=H0410
+job.37.15	Dost thou know when God disposed them, and caused the light of his cloud to shine?	10-14=H3045 20-23=H0433 24-32=H7760 54-59=H0216 67-72=H6051 76-81=H3313
+job.37.16	Dost thou know the balancings of the clouds, the wondrous works of him which is perfect in knowledge?	10-14=H3045 19-29=H4657 37-43=H5645 58-63=H4652 80-87=H8549 91-100=H1843
+job.37.17	How thy garments [are] warm, when he quieteth the earth by the south [wind]?	8-16=H0899 23-27=H2525 37-45=H8252 50-55=H0776 63-68=H1864
+job.37.18	Hast thou with him spread out the sky, [which is] strong, [and] as a molten looking glass?	26-29=H7554 34-37=H7834 50-56=H2389 69-75=H3332 84-89=H7209
+job.37.19	Teach us what we shall say unto him; [for] we cannot order [our speech] by reason of darkness.	0-5=H3045 23-26=H0559 53-58=H6186 75-81=H6440 85-93=H2822
+job.37.20	Shall it be told him that I speak? if a man speak, surely he shall be swallowed up.	12-16=H5608 28-33=H1696 40-43=H0376 44-49=H0559 80-82=H1104
+job.37.21	And now [men] see not the bright light which [is] in the clouds: but the wind passeth, and cleanseth them.	14-17=H7200 26-32=H0925 33-38=H0216 57-63=H7834 73-77=H7307 78-85=H5674 91-100=H2891
+job.37.22	Fair weather cometh out of the north: with God [is] terrible majesty.	5-12=H2091 13-19=H0857 31-36=H6828 43-46=H0433 52-60=H3372 61-68=H1935
+job.37.23	[Touching] the Almighty, we cannot find him out: [he is] excellent in power, and in judgment, and in plenty of justice: he will not afflict.	15-23=H7706 44-47=H4672 57-66=H7689 70-75=H3581 84-92=H4941 101-107=H7230 111-118=H6666 132-139=H6031
+job.37.24	Men do therefore fear him: he respecteth not any [that are] wise of heart.	0-3=H0582 17-21=H3372 30-40=H7200 60-64=H2450 68-73=H3820

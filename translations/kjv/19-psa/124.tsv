@@ -1,9 +1,9 @@
-id	text
-psa.124.1	A Song of degrees of David. If [it had not been] the LORD who was on our side, now may Israel say;
-psa.124.2	If [it had not been] the LORD who was on our side, when men rose up against us:
-psa.124.3	Then they had swallowed us up quick, when their wrath was kindled against us:
-psa.124.4	Then the waters had overwhelmed us, the stream had gone over our soul:
-psa.124.5	Then the proud waters had gone over our soul.
-psa.124.6	Blessed [be] the LORD, who hath not given us [as] a prey to their teeth.
-psa.124.7	Our soul is escaped as a bird out of the snare of the fowlers: the snare is broken, and we are escaped.
-psa.124.8	Our help [is] in the name of the LORD, who made heaven and earth.
+id	text	strong
+psa.124.1	A Song of degrees of David. If [it had not been] the LORD who was on our side, now may Israel say;	2-6=H7892 10-17=H4609 21-26=H1732 28-30=H3884 53-57=H3068 87-93=H3478 94-97=H0559
+psa.124.2	If [it had not been] the LORD who was on our side, when men rose up against us:	0-2=H3884 25-29=H3068 56-59=H0120 65-67=H6965
+psa.124.3	Then they had swallowed us up quick, when their wrath was kindled against us:	0-4=H0233 27-29=H1104 30-35=H2416 48-53=H0639 58-65=H2734
+psa.124.4	Then the waters had overwhelmed us, the stream had gone over our soul:	0-4=H0233 9-15=H4325 20-31=H7857 40-46=H5158 56-60=H5674 65-69=H5315
+psa.124.5	Then the proud waters had gone over our soul.	0-4=H0233 9-14=H2121 15-21=H4325 31-35=H5674 40-44=H5315
+psa.124.6	Blessed [be] the LORD, who hath not given us [as] a prey to their teeth.	0-7=H1288 17-21=H3068 36-41=H5414 52-56=H2964 66-71=H8127
+psa.124.7	Our soul is escaped as a bird out of the snare of the fowlers: the snare is broken, and we are escaped.	4-8=H5315 12-19=H4422 25-29=H6833 41-46=H6341 54-61=H3369 67-72=H6341 76-82=H7665 95-102=H4422
+psa.124.8	Our help [is] in the name of the LORD, who made heaven and earth.	4-8=H5828 21-25=H8034 33-37=H3068 43-47=H6213 48-54=H8064 59-64=H0776

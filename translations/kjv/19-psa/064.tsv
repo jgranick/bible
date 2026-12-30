@@ -1,11 +1,11 @@
-id	text
-psa.64.1	To the chief Musician, A Psalm of David. Hear my voice, O God, in my prayer: preserve my life from fear of the enemy.
-psa.64.2	Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:
-psa.64.3	Who whet their tongue like a sword, [and] bend [their bows to shoot] their arrows, [even] bitter words:
-psa.64.4	That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.
-psa.64.5	They encourage themselves [in] an evil matter: they commune of laying snares privily; they say, Who shall see them?
-psa.64.6	They search out iniquities; they accomplish a diligent search: both the inward [thought] of every one [of them], and the heart, [is] deep.
-psa.64.7	But God shall shoot at them [with] an arrow; suddenly shall they be wounded.
-psa.64.8	So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
-psa.64.9	And all men shall fear, and shall declare the work of God; for they shall wisely consider of his doing.
-psa.64.10	The righteous shall be glad in the LORD, and shall trust in him; and all the upright in heart shall glory.
+id	text	strong
+psa.64.1	To the chief Musician, A Psalm of David. Hear my voice, O God, in my prayer: preserve my life from fear of the enemy.	13-21=H5329 25-30=H4210 34-39=H1732 41-45=H8085 49-54=H6963 58-61=H0430 69-75=H7879 77-85=H5341 89-93=H2416 99-103=H6343 111-116=H0341
+psa.64.2	Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:	0-4=H5641 24-31=H5475 39-45=H7489 56-68=H7285 76-83=H6466 87-95=H0205
+psa.64.3	Who whet their tongue like a sword, [and] bend [their bows to shoot] their arrows, [even] bitter words:	4-8=H8150 15-21=H3956 29-34=H2719 42-46=H1869 75-81=H2671 90-96=H4751 97-102=H1697
+psa.64.4	That they may shoot in secret at the perfect: suddenly do they shoot at him, and fear not.	14-19=H3384 23-29=H4565 37-44=H8535 46-54=H6597 63-68=H3384 81-85=H3372
+psa.64.5	They encourage themselves [in] an evil matter: they commune of laying snares privily; they say, Who shall see them?	5-14=H2388 34-38=H7451 39-45=H1697 52-59=H5608 63-69=H2934 70-76=H4170 77-84=H2934 91-94=H0559 106-109=H7200
+psa.64.6	They search out iniquities; they accomplish a diligent search: both the inward [thought] of every one [of them], and the heart, [is] deep.	12-15=H2664 16-26=H5766 33-43=H8552 46-54=H2664 55-61=H2665 72-78=H7130 98-101=H0376 121-126=H3820 133-137=H6013
+psa.64.7	But God shall shoot at them [with] an arrow; suddenly shall they be wounded.	4-7=H0430 14-19=H3384 38-43=H2671 45-53=H6597 68-75=H4347
+psa.64.8	So they shall make their own tongue to fall upon themselves: all that see them shall flee away.	29-35=H3956 39-43=H3782 70-73=H7200 90-94=H5074
+psa.64.9	And all men shall fear, and shall declare the work of God; for they shall wisely consider of his doing.	8-11=H0120 18-22=H3372 34-41=H5046 46-50=H6467 54-57=H0430 81-89=H7919 97-102=H4639
+psa.64.10	The righteous shall be glad in the LORD, and shall trust in him; and all the upright in heart shall glory.	4-13=H6662 23-27=H8055 35-39=H3068 51-56=H2620 77-84=H3477 88-93=H3820 100-105=H1984

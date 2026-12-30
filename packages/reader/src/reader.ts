@@ -226,6 +226,17 @@ function wireShell(app: App): void {
       if (ref) return void (location.hash = '#/' + ref.replace(/\./g, '/'));
       return setPanel(app, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
     }
+    const far = hit('.far[data-strong]');
+    if (far && app.chapter) {
+      // A tagged word with no counterpart in this verse: go to the word with that number, if our text has it anywhere.
+      const lang = app.chapter.lang;
+      const strong = far.dataset['strong'] ?? '';
+      return void needLexicon(app, lang).then((lexicon) => {
+        const entry = [...(lexicon?.values() ?? [])].find((e) => e.strong === strong || e.strong.replace(/[a-z]$/, '') === strong);
+        if (entry) location.hash = wordHash(lang, entry.key);
+        else toast(app, `${strong} is not a word of our text`);
+      });
+    }
     const number = hit('.vn[data-v]');
     if (number) return setPanel(app, { kind: 'verse', verse: Number(number.dataset['v']) });
   });
@@ -449,12 +460,33 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
   const lines = verse.tr[name] ?? [];
   if (!lines.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
   const nodes: (Node | string)[] = [];
-  for (const [eng, text] of lines) {
+  for (const [eng, text, words] of lines) {
     // Where English numbering differs, say which English verse this is.
     if (eng !== id) nodes.push(h('span', { class: 'eng-ref' }, eng.split('.').slice(1).join(':')), ' ');
-    // The King James italics: words its translators supplied, bracketed in its file.
-    if (app.translations[name]?.supplied) nodes.push(...text.split(/\[([^\]]*)\]/).map((piece, index) => (index % 2 ? h('i', null, piece) : piece)), ' ');
-    else nodes.push(text + ' ');
+    const supplied = app.translations[name]?.supplied === true;
+    // Text between brackets is slanted (the King James italics: words its translators
+    // supplied); a bracket may open before a tagged word and close after it.
+    let slanted = false;
+    const pieces = (part: string): (Node | string)[] => {
+      if (!supplied) return [part];
+      const out: (Node | string)[] = [];
+      for (const piece of part.split(/([[\]])/)) {
+        if (piece === '[') slanted = true;
+        else if (piece === ']') slanted = false;
+        else if (piece) out.push(slanted ? h('i', null, piece) : piece);
+      }
+      return out;
+    };
+    let at = 0;
+    for (const [start, end, strong, token] of words ?? []) {
+      nodes.push(...pieces(text.slice(at, start)));
+      const tok = token >= 0 ? verse.tokens[token] : undefined;
+      // A tagged word points at the word of this verse with its number, and opens it like any other.
+      if (tok) nodes.push(h('span', { class: 'w', dataset: { v: String(verse.n), t: String(token), k: tok[1] } }, ...pieces(text.slice(start, end))));
+      else nodes.push(h('span', { class: 'far', dataset: { strong }, title: `${strong}: not a word of this verse in our text` }, ...pieces(text.slice(start, end))));
+      at = end;
+    }
+    nodes.push(...pieces(text.slice(at)), ' ');
   }
   return nodes;
 }

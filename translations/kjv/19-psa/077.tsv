@@ -1,21 +1,21 @@
-id	text
-psa.77.1	To the chief Musician, to Jeduthun, A Psalm of Asaph. I cried unto God with my voice, [even] unto God with my voice; and he gave ear unto me.
-psa.77.2	In the day of my trouble I sought the Lord: my sore ran in the night, and ceased not: my soul refused to be comforted.
-psa.77.3	I remembered God, and was troubled: I complained, and my spirit was overwhelmed. Selah.
-psa.77.4	Thou holdest mine eyes waking: I am so troubled that I cannot speak.
-psa.77.5	I have considered the days of old, the years of ancient times.
-psa.77.6	I call to remembrance my song in the night: I commune with mine own heart: and my spirit made diligent search.
-psa.77.7	Will the Lord cast off for ever? and will he be favourable no more?
-psa.77.8	Is his mercy clean gone for ever? doth [his] promise fail for evermore?
-psa.77.9	Hath God forgotten to be gracious? hath he in anger shut up his tender mercies? Selah.
-psa.77.10	And I said, This [is] my infirmity: [but I will remember] the years of the right hand of the most High.
-psa.77.11	I will remember the works of the LORD: surely I will remember thy wonders of old.
-psa.77.12	I will meditate also of all thy work, and talk of thy doings.
-psa.77.13	Thy way, O God, [is] in the sanctuary: who [is so] great a God as [our] God?
-psa.77.14	Thou [art] the God that doest wonders: thou hast declared thy strength among the people.
-psa.77.15	Thou hast with [thine] arm redeemed thy people, the sons of Jacob and Joseph. Selah.
-psa.77.16	The waters saw thee, O God, the waters saw thee; they were afraid: the depths also were troubled.
-psa.77.17	The clouds poured out water: the skies sent out a sound: thine arrows also went abroad.
-psa.77.18	The voice of thy thunder [was] in the heaven: the lightnings lightened the world: the earth trembled and shook.
-psa.77.19	Thy way [is] in the sea, and thy path in the great waters, and thy footsteps are not known.
-psa.77.20	Thou leddest thy people like a flock by the hand of Moses and Aaron.
+id	text	strong
+psa.77.1	To the chief Musician, to Jeduthun, A Psalm of Asaph. I cried unto God with my voice, [even] unto God with my voice; and he gave ear unto me.	13-21=H5329 26-34=H3038 38-43=H4210 47-52=H0623 56-61=H6817 67-70=H0430 79-84=H6963 98-101=H0430 110-115=H6963 129-132=H0238
+psa.77.2	In the day of my trouble I sought the Lord: my sore ran in the night, and ceased not: my soul refused to be comforted.	7-10=H3117 17-24=H6869 27-33=H1875 38-42=H0136 47-51=H3027 52-55=H5064 63-68=H3915 74-80=H6313 89-93=H5315 94-101=H3985 108-117=H5162
+psa.77.3	I remembered God, and was troubled: I complained, and my spirit was overwhelmed. Selah.	2-12=H2142 13-16=H0430 26-34=H1993 38-48=H7878 57-63=H7307 68-79=H5848 81-86=H5542
+psa.77.4	Thou holdest mine eyes waking: I am so troubled that I cannot speak.	5-12=H0270 18-22=H5869 23-29=H8109 39-47=H6470 62-67=H1696
+psa.77.5	I have considered the days of old, the years of ancient times.	7-17=H2803 22-26=H3117 30-33=H6924 39-44=H8141 56-61=H5769
+psa.77.6	I call to remembrance my song in the night: I commune with mine own heart: and my spirit made diligent search.	10-21=H2142 25-29=H5058 37-42=H3915 46-53=H7878 68-73=H3824 82-88=H7307 103-109=H2664
+psa.77.7	Will the Lord cast off for ever? and will he be favourable no more?	9-13=H0136 19-22=H2186 27-31=H5769 37-41=H3254 48-58=H7521
+psa.77.8	Is his mercy clean gone for ever? doth [his] promise fail for evermore?	7-12=H2617 19-23=H0656 28-32=H5331 45-52=H0562 53-57=H1584 62-70=H1755
+psa.77.9	Hath God forgotten to be gracious? hath he in anger shut up his tender mercies? Selah.	5-8=H0410 9-18=H7911 25-33=H2589 46-51=H0639 57-59=H7092 71-78=H7356 80-85=H5542
+psa.77.10	And I said, This [is] my infirmity: [but I will remember] the years of the right hand of the most High.	6-10=H0559 25-34=H2470 62-67=H8141 81-85=H3225 98-102=H5945
+psa.77.11	I will remember the works of the LORD: surely I will remember thy wonders of old.	7-15=H2142 20-25=H4611 33-37=H3050 53-61=H2142 66-73=H6382 77-80=H6924
+psa.77.12	I will meditate also of all thy work, and talk of thy doings.	7-15=H1897 32-36=H6467 42-46=H7878 54-60=H5949
+psa.77.13	Thy way, O God, [is] in the sanctuary: who [is so] great a God as [our] God?	4-7=H1870 11-14=H0430 28-37=H6944 51-56=H1419 59-62=H0410 72-75=H0430
+psa.77.14	Thou [art] the God that doest wonders: thou hast declared thy strength among the people.	15-18=H0410 24-29=H6213 30-37=H6382 49-57=H3045 62-70=H5797 81-87=H5971
+psa.77.15	Thou hast with [thine] arm redeemed thy people, the sons of Jacob and Joseph. Selah.	23-26=H2220 27-35=H1350 40-46=H5971 52-56=H1121 60-65=H3290 70-76=H3130 78-83=H5542
+psa.77.16	The waters saw thee, O God, the waters saw thee; they were afraid: the depths also were troubled.	4-10=H4325 11-14=H7200 23-26=H0430 32-38=H4325 39-42=H7200 59-65=H2342 71-77=H8415 88-96=H7264
+psa.77.17	The clouds poured out water: the skies sent out a sound: thine arrows also went abroad.	4-10=H5645 18-21=H2229 22-27=H4325 33-38=H7834 44-47=H5414 50-55=H6963 63-69=H2687 80-86=H1980
+psa.77.18	The voice of thy thunder [was] in the heaven: the lightnings lightened the world: the earth trembled and shook.	4-9=H6963 17-24=H7482 38-44=H1534 50-60=H1300 61-70=H0215 75-80=H8398 86-91=H0776 92-100=H7264 105-110=H7493
+psa.77.19	Thy way [is] in the sea, and thy path in the great waters, and thy footsteps are not known.	4-7=H1870 20-23=H3220 33-37=H7635 45-50=H7227 51-57=H4325 67-76=H6119 85-90=H3045
+psa.77.20	Thou leddest thy people like a flock by the hand of Moses and Aaron.	5-12=H5148 17-23=H5971 31-36=H6629 44-48=H3027 52-57=H4872 62-67=H0175

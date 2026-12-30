@@ -1,10 +1,10 @@
-id	text
-psa.98.1	A Psalm. O sing unto the LORD a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory.
-psa.98.2	The LORD hath made known his salvation: his righteousness hath he openly shewed in the sight of the heathen.
-psa.98.3	He hath remembered his mercy and his truth toward the house of Israel: all the ends of the earth have seen the salvation of our God.
-psa.98.4	Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise.
-psa.98.5	Sing unto the LORD with the harp; with the harp, and the voice of a psalm.
-psa.98.6	With trumpets and sound of cornet make a joyful noise before the LORD, the King.
-psa.98.7	Let the sea roar, and the fulness thereof; the world, and they that dwell therein.
-psa.98.8	Let the floods clap [their] hands: let the hills be joyful together
-psa.98.9	Before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity.
+id	text	strong
+psa.98.1	A Psalm. O sing unto the LORD a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory.	2-7=H4210 11-15=H7891 25-29=H3068 32-35=H2319 36-40=H7892 54-58=H6213 70-76=H6381 88-92=H3225 102-106=H6944 107-110=H2220 132-139=H3467
+psa.98.2	The LORD hath made known his salvation: his righteousness hath he openly shewed in the sight of the heathen.	4-8=H3068 19-24=H3045 29-38=H3444 44-57=H6666 73-79=H1540 87-92=H5869 100-107=H1471
+psa.98.3	He hath remembered his mercy and his truth toward the house of Israel: all the ends of the earth have seen the salvation of our God.	8-18=H2142 23-28=H2617 37-42=H0530 54-59=H1004 63-69=H3478 79-83=H0657 91-96=H0776 102-106=H7200 111-120=H3444 128-131=H0430
+psa.98.4	Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise.	14-19=H7321 29-33=H3068 43-48=H0776 62-67=H6476 73-80=H7442 86-90=H2167
+psa.98.5	Sing unto the LORD with the harp; with the harp, and the voice of a psalm.	0-4=H2167 14-18=H3068 28-32=H3658 43-47=H3658 57-62=H6963 68-73=H2172
+psa.98.6	With trumpets and sound of cornet make a joyful noise before the LORD, the King.	5-13=H2689 18-23=H6963 27-33=H7782 48-53=H7321 54-60=H6440 65-69=H3068 75-79=H4428
+psa.98.7	Let the sea roar, and the fulness thereof; the world, and they that dwell therein.	8-11=H3220 12-16=H7481 26-33=H4393 47-52=H8398 68-73=H3427
+psa.98.8	Let the floods clap [their] hands: let the hills be joyful together	8-14=H5104 15-19=H4222 28-33=H3709 43-48=H2022 52-58=H7442 59-67=H3162
+psa.98.9	Before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity.	0-6=H6440 11-15=H3068 24-30=H0935 34-39=H8199 44-49=H0776 56-69=H6664 79-84=H8199 89-94=H8398 104-110=H5971 116-122=H4339

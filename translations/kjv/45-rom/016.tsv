@@ -1,28 +1,28 @@
-id	text
-rom.16.1	I commend unto you Phebe our sister, which is a servant of the church which is at Cenchrea:
-rom.16.2	That ye receive her in the Lord, as becometh saints, and that ye assist her in whatsoever business she hath need of you: for she hath been a succourer of many, and of myself also.
-rom.16.3	Greet Priscilla and Aquila my helpers in Christ Jesus:
-rom.16.4	Who have for my life laid down their own necks: unto whom not only I give thanks, but also all the churches of the Gentiles.
-rom.16.5	Likewise [greet] the church that is in their house. Salute my wellbeloved Epaenetus, who is the firstfruits of Achaia unto Christ.
-rom.16.6	Greet Mary, who bestowed much labour on us.
-rom.16.7	Salute Andronicus and Junia, my kinsmen, and my fellowprisoners, who are of note among the apostles, who also were in Christ before me.
-rom.16.8	Greet Amplias my beloved in the Lord.
-rom.16.9	Salute Urbane, our helper in Christ, and Stachys my beloved.
-rom.16.10	Salute Apelles approved in Christ. Salute them which are of Aristobulus’ [household].
-rom.16.11	Salute Herodion my kinsman. Greet them that be of the [household] of Narcissus, which are in the Lord.
-rom.16.12	Salute Tryphena and Tryphosa, who labour in the Lord. Salute the beloved Persis, which laboured much in the Lord.
-rom.16.13	Salute Rufus chosen in the Lord, and his mother and mine.
-rom.16.14	Salute Asyncritus, Phlegon, Hermas, Patrobas, Hermes, and the brethren which are with them.
-rom.16.15	Salute Philologus, and Julia, Nereus, and his sister, and Olympas, and all the saints which are with them.
-rom.16.16	Salute one another with an holy kiss. The churches of Christ salute you.
-rom.16.17	Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
-rom.16.18	For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.
-rom.16.19	For your obedience is come abroad unto all [men]. I am glad therefore on your behalf: but yet I would have you wise unto that which is good, and simple concerning evil.
-rom.16.20	And the God of peace shall bruise Satan under your feet shortly. The grace of our Lord Jesus Christ [be] with you. Amen.
-rom.16.21	Timotheus my workfellow, and Lucius, and Jason, and Sosipater, my kinsmen, salute you.
-rom.16.22	I Tertius, who wrote [this] epistle, salute you in the Lord.
-rom.16.23	Gaius mine host, and of the whole church, saluteth you. Erastus the chamberlain of the city saluteth you, and Quartus a brother.
-rom.16.24	The grace of our Lord Jesus Christ [be] with you all. Amen.
-rom.16.25	Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret since the world began,
-rom.16.26	But now is made manifest, and by the scriptures of the prophets, according to the commandment of the everlasting God, made known to all nations for the obedience of faith:
-rom.16.27	To God only wise, [be] glory through Jesus Christ for ever. Amen.
+id	text	strong
+rom.16.1	I commend unto you Phebe our sister, which is a servant of the church which is at Cenchrea:	2-9=G4921 15-18=G5213 19-24=G5402 25-28=G2257 29-35=G0079 43-45=G5607 48-55=G1249 63-69=G1577 76-78=G3588 79-81=G1722 82-90=G2747
+rom.16.2	That ye receive her in the Lord, as becometh saints, and that ye assist her in whatsoever business she hath need of you: for she hath been a succourer of many, and of myself also.	0-4=G2443 8-15=G4327 16-19=G0846 20-22=G1722 27-31=G2962 36-44=G0516 45-51=G0040 53-56=G2532 57-61=G2443 65-71=G3936 72-75=G0846 76-78=G1722 79-89=G0302 90-98=G4229 108-112=G5535 116-119=G5216 121-124=G1063 125-128=G0846 134-138=G1096 141-150=G4368 154-158=G4183 160-163=G2532 167-173=G1700 174-178=G2532
+rom.16.3	Greet Priscilla and Aquila my helpers in Christ Jesus:	0-5=G0782 6-15=G4252 16-19=G2532 20-26=G0207 27-29=G3450 30-37=G4904 38-40=G1722 41-47=G5547 48-53=G2424
+rom.16.4	Who have for my life laid down their own necks: unto whom not only I give thanks, but also all the churches of the Gentiles.	0-3=G3748 4-8=G5294 9-12=G5228 13-15=G3450 16-20=G5590 26-30=G5294 37-40=G1438 41-46=G5137 53-57=G3739 58-61=G3756 62-66=G3441 67-68=G1473 74-80=G2168 82-85=G0235 86-90=G2532 91-94=G3956 99-107=G1577 115-123=G1484
+rom.16.5	Likewise [greet] the church that is in their house. Salute my wellbeloved Epaenetus, who is the firstfruits of Achaia unto Christ.	0-8=G2532 21-27=G1577 36-38=G2596 39-44=G0846 45-50=G3624 52-58=G0782 59-61=G3450 62-73=G0027 74-83=G1866 85-88=G3739 89-91=G2076 96-107=G0536 111-117=G0882 118-122=G1519 123-129=G5547
+rom.16.6	Greet Mary, who bestowed much labour on us.	0-5=G0782 6-10=G3137 12-15=G3748 16-24=G2872 25-29=G4183 30-36=G2872 37-39=G1519 40-42=G2248
+rom.16.7	Salute Andronicus and Junia, my kinsmen, and my fellowprisoners, who are of note among the apostles, who also were in Christ before me.	0-6=G0782 7-17=G0408 18-21=G2532 22-27=G2458 29-31=G3450 32-39=G4773 41-44=G2532 45-47=G3450 48-63=G4869 65-68=G3748 69-72=G1526 76-80=G1978 81-86=G1722 91-99=G0652 101-104=G3739 105-109=G2532 110-114=G1096 115-117=G1722 118-124=G5547 125-131=G4253 132-134=G1700
+rom.16.8	Greet Amplias my beloved in the Lord.	0-5=G0782 6-13=G0291 14-16=G3450 17-24=G0027 25-27=G1722 32-36=G2962
+rom.16.9	Salute Urbane, our helper in Christ, and Stachys my beloved.	0-6=G0782 7-13=G3773 15-18=G2257 19-25=G4904 26-28=G1722 29-35=G5547 37-40=G2532 41-48=G4720 49-51=G3450 52-59=G0027
+rom.16.10	Salute Apelles approved in Christ. Salute them which are of Aristobulus’ [household].	0-6=G0782 7-14=G0559 15-23=G1384 24-26=G1722 27-33=G5547 35-41=G0782 53-56=G3588 57-59=G1537 60-72=G0711
+rom.16.11	Salute Herodion my kinsman. Greet them that be of the [household] of Narcissus, which are in the Lord.	0-6=G0782 7-15=G2267 16-18=G3450 19-26=G4773 28-33=G0782 44-46=G3588 47-49=G1537 50-53=G3488 69-78=G3488 86-89=G5607 90-92=G1722 97-101=G2962
+rom.16.12	Salute Tryphena and Tryphosa, who labour in the Lord. Salute the beloved Persis, which laboured much in the Lord.	0-6=G0782 7-15=G5170 16-19=G2532 20-28=G5173 34-40=G2872 41-43=G1722 48-52=G2962 54-60=G0782 65-72=G0027 73-79=G4069 81-86=G3748 87-95=G2872 96-100=G4183 101-103=G1722 108-112=G2962
+rom.16.13	Salute Rufus chosen in the Lord, and his mother and mine.	0-6=G0782 7-12=G4504 13-19=G1588 20-22=G1722 27-31=G2962 33-36=G2532 37-40=G0846 41-47=G3384 48-51=G2532 52-56=G1700
+rom.16.14	Salute Asyncritus, Phlegon, Hermas, Patrobas, Hermes, and the brethren which are with them.	0-6=G0782 7-17=G0799 19-26=G5393 28-34=G2057 36-44=G3969 46-52=G2060 54-57=G2532 62-70=G0080 81-85=G4862 86-90=G0846
+rom.16.15	Salute Philologus, and Julia, Nereus, and his sister, and Olympas, and all the saints which are with them.	0-6=G0782 7-17=G5378 19-22=G2532 23-28=G2456 30-36=G3517 38-41=G2532 42-45=G0846 46-52=G0079 54-57=G2532 58-65=G3652 67-70=G2532 71-74=G3956 79-85=G0040 96-100=G4862 101-105=G0846
+rom.16.16	Salute one another with an holy kiss. The churches of Christ salute you.	0-6=G0782 11-18=G0240 19-23=G1722 24-26=G5370 27-31=G0040 32-36=G5370 42-50=G1577 54-60=G5547 61-67=G0782 68-71=G5209
+rom.16.17	Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.	0-3=G1161 6-13=G3870 14-17=G5209 19-27=G0080 29-33=G4648 45-50=G4160 51-60=G1370 61-64=G2532 65-73=G4625 83-85=G3844 90-98=G1322 99-104=G3739 105-107=G5210 113-120=G3129 122-125=G2532 126-131=G1578 132-136=G0846
+rom.16.18	For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.	0-3=G1063 18-22=G5108 23-28=G1398 29-32=G3756 33-36=G2257 37-41=G2962 42-47=G2424 48-54=G5547 56-59=G0235 66-69=G1438 70-75=G2836 77-80=G2532 81-83=G1223 89-94=G5542 95-98=G2532 104-112=G2129 113-120=G1818 125-131=G2588 139-145=G0172
+rom.16.19	For your obedience is come abroad unto all [men]. I am glad therefore on your behalf: but yet I would have you wise unto that which is good, and simple concerning evil.	0-3=G1063 4-8=G5216 9-18=G5218 27-33=G0864 34-38=G1519 39-42=G3956 55-59=G5463 60-69=G3767 70-72=G1909 73-77=G5213 78-84=G1909 90-93=G1161 102-106=G2309 107-110=G5209 111-115=G4680 116-120=G1519 135-139=G0018 141-144=G1161 145-151=G0185 152-162=G1519 163-167=G2556
+rom.16.20	And the God of peace shall bruise Satan under your feet shortly. The grace of our Lord Jesus Christ [be] with you. Amen.	0-3=G1161 8-11=G2316 15-20=G1515 27-33=G4937 34-39=G4567 40-45=G5259 46-50=G5216 51-55=G4228 56-63=G5034 69-74=G5485 75-77=G2962 78-81=G2257 82-86=G2962 87-92=G2424 93-99=G5547 105-109=G3326 110-113=G5216 115-119=G0281
+rom.16.21	Timotheus my workfellow, and Lucius, and Jason, and Sosipater, my kinsmen, salute you.	0-9=G5095 10-12=G3450 13-23=G4904 25-28=G2532 29-35=G3066 37-40=G2532 41-46=G2394 48-51=G2532 52-61=G4989 63-65=G3450 66-73=G4773 75-81=G0782 82-85=G5209
+rom.16.22	I Tertius, who wrote [this] epistle, salute you in the Lord.	0-1=G1473 2-9=G5060 15-20=G1125 28-35=G1992 37-43=G0782 44-47=G5209 48-50=G1722 55-59=G2962
+rom.16.23	Gaius mine host, and of the whole church, saluteth you. Erastus the chamberlain of the city saluteth you, and Quartus a brother.	0-5=G1050 6-10=G3450 11-15=G3581 17-20=G2532 24-27=G1577 28-33=G3650 34-40=G1577 42-50=G0782 51-54=G5209 56-63=G2037 68-79=G3623 87-91=G4172 92-100=G0782 101-104=G5209 106-109=G2532 110-117=G2890 120-127=G0080
+rom.16.24	The grace of our Lord Jesus Christ [be] with you all. Amen.	4-9=G5485 10-12=G2962 13-16=G2257 17-21=G2962 22-27=G2424 28-34=G5547 40-44=G3326 45-48=G5216 49-52=G3956 54-58=G0281
+rom.16.25	Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret since the world began,	0-3=G1161 22-27=G1410 31-39=G4741 40-43=G5209 54-56=G2596 57-59=G3450 60-66=G2098 68-71=G2532 76-85=G2782 89-94=G2424 95-101=G5547 113-115=G2596 120-130=G0602 138-145=G3466 162-168=G4601 185-190=G0166
+rom.16.26	But now is made manifest, and by the scriptures of the prophets, according to the commandment of the everlasting God, made known to all nations for the obedience of faith:	0-3=G1161 4-7=G3568 16-24=G5319 26-29=G5037 30-32=G1223 37-47=G1124 55-63=G4397 75-77=G2596 82-93=G2003 97-100=G2316 101-112=G0166 113-116=G2316 123-128=G1107 129-131=G1519 132-135=G3956 136-143=G1484 144-147=G1519 152-161=G5218 165-170=G4102
+rom.16.27	To God only wise, [be] glory through Jesus Christ for ever. Amen.	3-6=G2316 7-11=G3441 12-16=G4680 23-28=G1391 29-36=G1223 37-42=G2424 43-49=G5547 50-53=G1519 54-58=G0165 60-64=G0281

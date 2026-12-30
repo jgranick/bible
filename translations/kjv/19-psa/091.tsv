@@ -1,17 +1,17 @@
-id	text
-psa.91.1	He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
-psa.91.2	I will say of the LORD, [He is] my refuge and my fortress: my God; in him will I trust.
-psa.91.3	Surely he shall deliver thee from the snare of the fowler, [and] from the noisome pestilence.
-psa.91.4	He shall cover thee with his feathers, and under his wings shalt thou trust: his truth [shall be thy] shield and buckler.
-psa.91.5	Thou shalt not be afraid for the terror by night; [nor] for the arrow [that] flieth by day;
-psa.91.6	[Nor] for the pestilence [that] walketh in darkness; [nor] for the destruction [that] wasteth at noonday.
-psa.91.7	A thousand shall fall at thy side, and ten thousand at thy right hand; [but] it shall not come nigh thee.
-psa.91.8	Only with thine eyes shalt thou behold and see the reward of the wicked.
-psa.91.9	Because thou hast made the LORD, [which is] my refuge, [even] the most High, thy habitation;
-psa.91.10	There shall no evil befall thee, neither shall any plague come nigh thy dwelling.
-psa.91.11	For he shall give his angels charge over thee, to keep thee in all thy ways.
-psa.91.12	They shall bear thee up in [their] hands, lest thou dash thy foot against a stone.
-psa.91.13	Thou shalt tread upon the lion and adder: the young lion and the dragon shalt thou trample under feet.
-psa.91.14	Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name.
-psa.91.15	He shall call upon me, and I will answer him: I [will be] with him in trouble; I will deliver him, and honour him.
-psa.91.16	With long life will I satisfy him, and shew him my salvation.
+id	text	strong
+psa.91.1	He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.	8-16=H3427 24-30=H5643 49-53=H5945 60-65=H3885 76-82=H6738 90-98=H7706
+psa.91.2	I will say of the LORD, [He is] my refuge and my fortress: my God; in him will I trust.	7-10=H0559 18-22=H3068 35-41=H4268 49-57=H4686 62-65=H0430 81-86=H0982
+psa.91.3	Surely he shall deliver thee from the snare of the fowler, [and] from the noisome pestilence.	16-23=H5337 38-43=H6341 51-57=H3353 74-81=H1942 82-92=H1698
+psa.91.4	He shall cover thee with his feathers, and under his wings shalt thou trust: his truth [shall be thy] shield and buckler.	9-14=H5526 29-37=H0084 53-58=H3671 70-75=H2620 81-86=H0571 102-108=H6793 113-120=H5507
+psa.91.5	Thou shalt not be afraid for the terror by night; [nor] for the arrow [that] flieth by day;	18-24=H3372 33-39=H6343 43-48=H3915 64-69=H2671 77-83=H5774 87-90=H3119
+psa.91.6	[Nor] for the pestilence [that] walketh in darkness; [nor] for the destruction [that] wasteth at noonday.	14-24=H1698 32-39=H1980 43-51=H0652 67-78=H6986 86-93=H7736 97-104=H6672
+psa.91.7	A thousand shall fall at thy side, and ten thousand at thy right hand; [but] it shall not come nigh thee.	2-10=H0505 17-21=H5307 29-33=H6654 43-51=H7233 65-69=H3225 95-99=H5066
+psa.91.8	Only with thine eyes shalt thou behold and see the reward of the wicked.	16-20=H5869 32-38=H5027 43-46=H7200 51-57=H8011 65-71=H7563
+psa.91.9	Because thou hast made the LORD, [which is] my refuge, [even] the most High, thy habitation;	18-22=H7760 27-31=H3068 47-53=H4268 71-75=H5945 81-91=H4583
+psa.91.10	There shall no evil befall thee, neither shall any plague come nigh thy dwelling.	15-19=H7451 20-26=H0579 51-57=H5061 63-67=H7126 72-80=H0168
+psa.91.11	For he shall give his angels charge over thee, to keep thee in all thy ways.	22-28=H4397 29-35=H6680 50-54=H8104 71-75=H1870
+psa.91.12	They shall bear thee up in [their] hands, lest thou dash thy foot against a stone.	21-23=H5375 35-40=H3709 52-56=H5062 61-65=H7272 76-81=H0068
+psa.91.13	Thou shalt tread upon the lion and adder: the young lion and the dragon shalt thou trample under feet.	11-16=H1869 26-30=H7826 35-40=H6620 52-56=H3715 65-71=H8577 97-101=H7429
+psa.91.14	Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name.	24-28=H2836 55-62=H6403 86-90=H7682 108-113=H3045 117-121=H8034
+psa.91.15	He shall call upon me, and I will answer him: I [will be] with him in trouble; I will deliver him, and honour him.	9-13=H7121 34-40=H6030 70-77=H6869 86-93=H2502 103-109=H3513
+psa.91.16	With long life will I satisfy him, and shew him my salvation.	5-9=H0753 10-14=H3117 22-29=H7646 39-43=H7200 51-60=H3444

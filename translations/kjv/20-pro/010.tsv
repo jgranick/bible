@@ -1,33 +1,33 @@
-id	text
-pro.10.1	The proverbs of Solomon. A wise son maketh a glad father: but a foolish son [is] the heaviness of his mother.
-pro.10.2	Treasures of wickedness profit nothing: but righteousness delivereth from death.
-pro.10.3	The LORD will not suffer the soul of the righteous to famish: but he casteth away the substance of the wicked.
-pro.10.4	He becometh poor that dealeth [with] a slack hand: but the hand of the diligent maketh rich.
-pro.10.5	He that gathereth in summer [is] a wise son: [but] he that sleepeth in harvest [is] a son that causeth shame.
-pro.10.6	Blessings [are] upon the head of the just: but violence covereth the mouth of the wicked.
-pro.10.7	The memory of the just [is] blessed: but the name of the wicked shall rot.
-pro.10.8	The wise in heart will receive commandments: but a prating fool shall fall.
-pro.10.9	He that walketh uprightly walketh surely: but he that perverteth his ways shall be known.
-pro.10.10	He that winketh with the eye causeth sorrow: but a prating fool shall fall.
-pro.10.11	The mouth of a righteous [man is] a well of life: but violence covereth the mouth of the wicked.
-pro.10.12	Hatred stirreth up strifes: but love covereth all sins.
-pro.10.13	In the lips of him that hath understanding wisdom is found: but a rod [is] for the back of him that is void of understanding.
-pro.10.14	Wise [men] lay up knowledge: but the mouth of the foolish [is] near destruction.
-pro.10.15	The rich man’s wealth [is] his strong city: the destruction of the poor [is] their poverty.
-pro.10.16	The labour of the righteous [tendeth] to life: the fruit of the wicked to sin.
-pro.10.17	He [is in] the way of life that keepeth instruction: but he that refuseth reproof erreth.
-pro.10.18	He that hideth hatred [with] lying lips, and he that uttereth a slander, [is] a fool.
-pro.10.19	In the multitude of words there wanteth not sin: but he that refraineth his lips [is] wise.
-pro.10.20	The tongue of the just [is as] choice silver: the heart of the wicked [is] little worth.
-pro.10.21	The lips of the righteous feed many: but fools die for want of wisdom.
-pro.10.22	The blessing of the LORD, it maketh rich, and he addeth no sorrow with it.
-pro.10.23	[It is] as sport to a fool to do mischief: but a man of understanding hath wisdom.
-pro.10.24	The fear of the wicked, it shall come upon him: but the desire of the righteous shall be granted.
-pro.10.25	As the whirlwind passeth, so [is] the wicked no [more:] but the righteous [is] an everlasting foundation.
-pro.10.26	As vinegar to the teeth, and as smoke to the eyes, so [is] the sluggard to them that send him.
-pro.10.27	The fear of the LORD prolongeth days: but the years of the wicked shall be shortened.
-pro.10.28	The hope of the righteous [shall be] gladness: but the expectation of the wicked shall perish.
-pro.10.29	The way of the LORD [is] strength to the upright: but destruction [shall be] to the workers of iniquity.
-pro.10.30	The righteous shall never be removed: but the wicked shall not inhabit the earth.
-pro.10.31	The mouth of the just bringeth forth wisdom: but the froward tongue shall be cut out.
-pro.10.32	The lips of the righteous know what is acceptable: but the mouth of the wicked [speaketh] frowardness.
+id	text	strong
+pro.10.1	The proverbs of Solomon. A wise son maketh a glad father: but a foolish son [is] the heaviness of his mother.	4-12=H4912 16-23=H8010 27-31=H2450 32-35=H1121 45-49=H8055 50-56=H0001 64-71=H3684 72-75=H1121 85-94=H8424 102-108=H0517
+pro.10.2	Treasures of wickedness profit nothing: but righteousness delivereth from death.	0-9=H0214 13-23=H7562 24-30=H3276 44-57=H6666 58-68=H5337 74-79=H4194
+pro.10.3	The LORD will not suffer the soul of the righteous to famish: but he casteth away the substance of the wicked.	4-8=H3068 18-24=H7456 29-33=H5315 41-50=H6662 54-60=H7456 77-81=H1920 86-95=H1942 103-109=H7563
+pro.10.4	He becometh poor that dealeth [with] a slack hand: but the hand of the diligent maketh rich.	12-16=H7326 22-29=H6213 39-44=H7423 45-49=H3709 59-63=H3027 71-79=H2742 87-91=H6238
+pro.10.5	He that gathereth in summer [is] a wise son: [but] he that sleepeth in harvest [is] a son that causeth shame.	8-17=H0103 21-27=H7019 35-39=H7919 40-43=H1121 59-67=H7290 71-78=H7105 86-89=H1121 103-108=H0954
+pro.10.6	Blessings [are] upon the head of the just: but violence covereth the mouth of the wicked.	0-9=H1293 25-29=H7218 37-41=H6662 47-55=H2555 56-64=H3680 69-74=H6310 82-88=H7563
+pro.10.7	The memory of the just [is] blessed: but the name of the wicked shall rot.	4-10=H2143 18-22=H6662 28-35=H1293 45-49=H8034 57-63=H7563 70-73=H7537
+pro.10.8	The wise in heart will receive commandments: but a prating fool shall fall.	4-8=H2450 12-17=H3820 23-30=H3947 31-43=H4687 51-58=H8193 59-63=H0191 70-74=H3832
+pro.10.9	He that walketh uprightly walketh surely: but he that perverteth his ways shall be known.	8-15=H3212 16-25=H8537 26-33=H1980 34-40=H0983 54-64=H6140 69-73=H1870 83-88=H3045
+pro.10.10	He that winketh with the eye causeth sorrow: but a prating fool shall fall.	8-15=H7169 25-28=H5869 29-36=H5414 37-43=H6094 51-58=H8193 59-63=H0191 70-74=H3832
+pro.10.11	The mouth of a righteous [man is] a well of life: but violence covereth the mouth of the wicked.	4-9=H6310 15-24=H6662 36-40=H4726 44-48=H2416 54-62=H2555 63-71=H3680 76-81=H6310 89-95=H7563
+pro.10.12	Hatred stirreth up strifes: but love covereth all sins.	0-6=H8135 16-18=H5782 19-26=H4090 32-36=H0160 37-45=H3680 50-54=H6588
+pro.10.13	In the lips of him that hath understanding wisdom is found: but a rod [is] for the back of him that is void of understanding.	7-11=H8193 29-42=H0995 43-49=H2451 53-58=H4672 66-69=H7626 83-87=H1460 103-107=H2638 111-124=H3820
+pro.10.14	Wise [men] lay up knowledge: but the mouth of the foolish [is] near destruction.	0-4=H2450 15-17=H6845 18-27=H1847 37-42=H6310 50-57=H0191 63-67=H7138 68-79=H4288
+pro.10.15	The rich man’s wealth [is] his strong city: the destruction of the poor [is] their poverty.	9-14=H6223 15-21=H1952 31-37=H5797 38-42=H7151 48-59=H4288 67-71=H1800 83-90=H7389
+pro.10.16	The labour of the righteous [tendeth] to life: the fruit of the wicked to sin.	4-10=H6468 18-27=H6662 41-45=H2416 51-56=H8393 64-70=H7563 74-77=H2403
+pro.10.17	He [is in] the way of life that keepeth instruction: but he that refuseth reproof erreth.	15-18=H0734 22-26=H2416 32-39=H8104 40-51=H4148 65-73=H5800 74-81=H8433 82-88=H8582
+pro.10.18	He that hideth hatred [with] lying lips, and he that uttereth a slander, [is] a fool.	8-14=H3680 15-21=H8135 29-34=H8267 35-39=H8193 53-61=H3318 64-71=H1681 80-84=H3684
+pro.10.19	In the multitude of words there wanteth not sin: but he that refraineth his lips [is] wise.	7-16=H7230 20-25=H1697 32-39=H2308 44-47=H6588 61-71=H2820 76-80=H8193 86-90=H7919
+pro.10.20	The tongue of the just [is as] choice silver: the heart of the wicked [is] little worth.	4-10=H3956 18-22=H6662 31-37=H0977 38-44=H3701 50-55=H3820 63-69=H7563 82-87=H4592
+pro.10.21	The lips of the righteous feed many: but fools die for want of wisdom.	4-8=H8193 16-25=H6662 26-30=H7462 31-35=H7227 41-46=H0191 47-50=H4191 55-59=H2638 63-69=H3820
+pro.10.22	The blessing of the LORD, it maketh rich, and he addeth no sorrow with it.	4-12=H1293 20-24=H3068 36-40=H6238 49-55=H3254 59-65=H6089
+pro.10.23	[It is] as sport to a fool to do mischief: but a man of understanding hath wisdom.	11-16=H7814 22-26=H3684 30-32=H6213 33-41=H2154 49-52=H0376 56-69=H8394 75-81=H2451
+pro.10.24	The fear of the wicked, it shall come upon him: but the desire of the righteous shall be granted.	4-8=H4034 16-22=H7563 33-37=H0935 56-62=H8378 70-79=H6662 89-96=H5414
+pro.10.25	As the whirlwind passeth, so [is] the wicked no [more:] but the righteous [is] an everlasting foundation.	7-16=H5492 17-24=H5674 38-44=H7563 64-73=H6662 82-93=H5769 94-104=H3247
+pro.10.26	As vinegar to the teeth, and as smoke to the eyes, so [is] the sluggard to them that send him.	3-10=H2558 18-23=H8127 32-37=H6227 45-49=H5869 63-71=H6102 85-89=H7971
+pro.10.27	The fear of the LORD prolongeth days: but the years of the wicked shall be shortened.	4-8=H3374 16-20=H3068 21-31=H3254 32-36=H3117 46-51=H8141 59-65=H7563 75-84=H7114
+pro.10.28	The hope of the righteous [shall be] gladness: but the expectation of the wicked shall perish.	4-8=H8431 16-25=H6662 37-45=H8057 55-66=H8615 74-80=H7563 87-93=H0006
+pro.10.29	The way of the LORD [is] strength to the upright: but destruction [shall be] to the workers of iniquity.	4-7=H1870 15-19=H3068 25-33=H4581 41-48=H8537 54-65=H4288 84-91=H6466 95-103=H0205
+pro.10.30	The righteous shall never be removed: but the wicked shall not inhabit the earth.	4-13=H6662 20-25=H5769 29-36=H4131 46-52=H7563 63-70=H7931 75-80=H0776
+pro.10.31	The mouth of the just bringeth forth wisdom: but the froward tongue shall be cut out.	4-9=H6310 17-21=H6662 31-36=H5107 37-43=H2451 53-60=H8419 61-67=H3956 81-84=H3772
+pro.10.32	The lips of the righteous know what is acceptable: but the mouth of the wicked [speaketh] frowardness.	4-8=H8193 16-25=H6662 26-30=H3045 39-49=H7522 59-64=H6310 72-78=H7563 90-101=H8419

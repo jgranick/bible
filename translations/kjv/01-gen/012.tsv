@@ -1,21 +1,21 @@
-id	text
-gen.12.1	Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:
-gen.12.2	And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:
-gen.12.3	And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.
-gen.12.4	So Abram departed, as the LORD had spoken unto him; and Lot went with him: and Abram [was] seventy and five years old when he departed out of Haran.
-gen.12.5	And Abram took Sarai his wife, and Lot his brother’s son, and all their substance that they had gathered, and the souls that they had gotten in Haran; and they went forth to go into the land of Canaan; and into the land of Canaan they came.
-gen.12.6	¶ And Abram passed through the land unto the place of Sichem, unto the plain of Moreh. And the Canaanite [was] then in the land.
-gen.12.7	And the LORD appeared unto Abram, and said, Unto thy seed will I give this land: and there builded he an altar unto the LORD, who appeared unto him.
-gen.12.8	And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, [having] Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.
-gen.12.9	And Abram journeyed, going on still toward the south.
-gen.12.10	¶ And there was a famine in the land: and Abram went down into Egypt to sojourn there; for the famine [was] grievous in the land.
-gen.12.11	And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife, Behold now, I know that thou [art] a fair woman to look upon:
-gen.12.12	Therefore it shall come to pass, when the Egyptians shall see thee, that they shall say, This [is] his wife: and they will kill me, but they will save thee alive.
-gen.12.13	Say, I pray thee, thou [art] my sister: that it may be well with me for thy sake; and my soul shall live because of thee.
-gen.12.14	¶ And it came to pass, that, when Abram was come into Egypt, the Egyptians beheld the woman that she [was] very fair.
-gen.12.15	The princes also of Pharaoh saw her, and commended her before Pharaoh: and the woman was taken into Pharaoh’s house.
-gen.12.16	And he entreated Abram well for her sake: and he had sheep, and oxen, and he asses, and menservants, and maidservants, and she asses, and camels.
-gen.12.17	And the LORD plagued Pharaoh and his house with great plagues because of Sarai Abram’s wife.
-gen.12.18	And Pharaoh called Abram, and said, What [is] this [that] thou hast done unto me? why didst thou not tell me that she [was] thy wife?
-gen.12.19	Why saidst thou, She [is] my sister? so I might have taken her to me to wife: now therefore behold thy wife, take [her], and go thy way.
-gen.12.20	And Pharaoh commanded [his] men concerning him: and they sent him away, and his wife, and all that he had.
+id	text	strong
+gen.12.1	Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:	8-12=H3068 17-21=H0559 27-32=H0087 43-46=H3212 54-61=H0776 76-83=H4138 98-106=H0001 107-112=H1004 121-125=H0776 138-142=H7200
+gen.12.2	And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:	19-23=H6213 26-31=H1419 32-38=H1471 51-56=H1288 67-71=H1431 76-80=H8034 81-86=H1431 108-116=H1293
+gen.12.3	And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.	11-16=H1288 27-32=H1288 43-48=H0779 58-65=H7043 94-102=H4940 110-115=H0127 119-126=H1288
+gen.12.4	So Abram departed, as the LORD had spoken unto him; and Lot went with him: and Abram [was] seventy and five years old when he departed out of Haran.	3-8=H0087 9-17=H3212 26-30=H3068 35-41=H1696 56-59=H3876 60-64=H3212 79-84=H0087 91-98=H7657 103-107=H2568 108-113=H8141 114-117=H1121 126-134=H3318 142-147=H2771
+gen.12.5	And Abram took Sarai his wife, and Lot his brother’s son, and all their substance that they had gathered, and the souls that they had gotten in Haran; and they went forth to go into the land of Canaan; and into the land of Canaan they came.	4-9=H0087 10-14=H3947 15-20=H8297 25-29=H0802 35-38=H3876 43-52=H0251 53-56=H1121 72-81=H7399 96-104=H7408 114-119=H5315 134-140=H6213 144-149=H2771 165-170=H3318 174-176=H3212 186-190=H0776 194-200=H3667 215-219=H0776 223-229=H3667 235-239=H0935
+gen.12.6	¶ And Abram passed through the land unto the place of Sichem, unto the plain of Moreh. And the Canaanite [was] then in the land.	6-11=H0087 19-26=H5674 31-35=H0776 45-50=H4725 54-60=H7927 71-76=H0436 80-85=H4176 95-104=H3669 111-115=H0227 123-127=H0776
+gen.12.7	And the LORD appeared unto Abram, and said, Unto thy seed will I give this land: and there builded he an altar unto the LORD, who appeared unto him.	8-12=H3068 13-21=H7200 27-32=H0087 38-42=H0559 53-57=H2233 65-69=H5414 70-74=H2063 75-79=H0776 91-98=H1129 105-110=H4196 120-124=H3068 130-138=H7200
+gen.12.8	And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, [having] Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.	7-14=H6275 34-42=H2022 50-54=H6924 58-65=H1008 71-78=H5186 83-87=H0168 98-105=H1008 113-117=H3220 123-126=H5857 134-138=H6924 153-160=H1129 164-169=H4196 179-183=H3068 189-195=H7121 205-209=H8034 217-221=H3068
+gen.12.9	And Abram journeyed, going on still toward the south.	4-9=H0087 10-19=H5265 27-29=H1980 30-35=H5265 47-52=H5045
+gen.12.10	¶ And there was a famine in the land: and Abram went down into Egypt to sojourn there; for the famine [was] grievous in the land.	18-24=H7458 32-36=H0776 42-47=H0087 53-57=H3381 63-68=H4714 72-79=H1481 95-101=H7458 108-116=H3515 124-128=H0776
+gen.12.11	And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife, Behold now, I know that thou [art] a fair woman to look upon:	21-25=H0834 38-42=H7126 46-51=H0935 57-62=H4714 72-76=H0559 82-87=H8297 92-96=H0802 98-104=H2009 105-108=H4994 112-116=H3045 135-139=H3303 140-145=H0802 154-158=H4758
+gen.12.12	Therefore it shall come to pass, when the Egyptians shall see thee, that they shall say, This [is] his wife: and they will kill me, but they will save thee alive.	42-51=H4713 58-61=H7200 84-87=H0559 103-107=H0802 123-127=H2026 156-161=H2421
+gen.12.13	Say, I pray thee, thou [art] my sister: that it may be well with me for thy sake; and my soul shall live because of thee.	0-3=H0559 12-16=H4994 32-38=H0269 40-44=H4616 55-59=H3190 89-93=H5315 100-104=H2421 116-120=H1558
+gen.12.14	¶ And it came to pass, that, when Abram was come into Egypt, the Egyptians beheld the woman that she [was] very fair.	34-39=H0087 44-48=H0935 54-59=H4714 65-74=H4713 75-81=H7200 86-91=H0802 107-111=H3966 112-116=H3303
+gen.12.15	The princes also of Pharaoh saw her, and commended her before Pharaoh: and the woman was taken into Pharaoh’s house.	4-11=H8269 20-27=H6547 28-31=H7200 41-50=H1984 55-61=H0413 62-69=H6547 79-84=H0802 89-94=H3947 100-109=H6547 110-115=H1004
+gen.12.16	And he entreated Abram well for her sake: and he had sheep, and oxen, and he asses, and menservants, and maidservants, and she asses, and camels.	7-16=H3190 17-22=H0087 23-27=H3190 53-58=H6629 64-68=H1241 77-82=H2543 88-99=H5650 105-117=H8198 127-132=H0860 138-144=H1581
+gen.12.17	And the LORD plagued Pharaoh and his house with great plagues because of Sarai Abram’s wife.	8-12=H3068 13-20=H5060 21-28=H6547 37-42=H1004 48-53=H1419 54-61=H5061 70-72=H1697 73-78=H8297 79-86=H0087 87-91=H0802
+gen.12.18	And Pharaoh called Abram, and said, What [is] this [that] thou hast done unto me? why didst thou not tell me that she [was] thy wife?	4-11=H6547 12-18=H7121 19-24=H0087 30-34=H0559 68-72=H6213 101-105=H5046 128-132=H0802
+gen.12.19	Why saidst thou, She [is] my sister? so I might have taken her to me to wife: now therefore behold thy wife, take [her], and go thy way.	11-15=H0559 29-35=H0269 53-58=H3947 72-76=H0802 103-107=H0802 109-113=H3947 132-135=H3212
+gen.12.20	And Pharaoh commanded [his] men concerning him: and they sent him away, and his wife, and all that he had.	4-11=H6547 12-21=H6680 28-31=H0582 66-70=H7971 80-84=H0802

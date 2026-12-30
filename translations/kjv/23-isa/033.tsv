@@ -1,25 +1,25 @@
-id	text
-isa.33.1	Woe to thee that spoilest, and thou [wast] not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; [and] when thou shalt make an end to deal treacherously, they shall deal treacherously with thee.
-isa.33.2	O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.
-isa.33.3	At the noise of the tumult the people fled; at the lifting up of thyself the nations were scattered.
-isa.33.4	And your spoil shall be gathered [like] the gathering of the caterpiller: as the running to and fro of locusts shall he run upon them.
-isa.33.5	The LORD is exalted; for he dwelleth on high: he hath filled Zion with judgment and righteousness.
-isa.33.6	And wisdom and knowledge shall be the stability of thy times, [and] strength of salvation: the fear of the LORD [is] his treasure.
-isa.33.7	Behold, their valiant ones shall cry without: the ambassadors of peace shall weep bitterly.
-isa.33.8	The highways lie waste, the wayfaring man ceaseth: he hath broken the covenant, he hath despised the cities, he regardeth no man.
-isa.33.9	The earth mourneth [and] languisheth: Lebanon is ashamed [and] hewn down: Sharon is like a wilderness; and Bashan and Carmel shake off [their fruits].
-isa.33.10	Now will I rise, saith the LORD; now will I be exalted; now will I lift up myself.
-isa.33.11	Ye shall conceive chaff, ye shall bring forth stubble: your breath, [as] fire, shall devour you.
-isa.33.12	And the people shall be [as] the burnings of lime: [as] thorns cut up shall they be burned in the fire.
-isa.33.13	¶ Hear, ye [that are] far off, what I have done; and, ye [that are] near, acknowledge my might.
-isa.33.14	The sinners in Zion are afraid; fearfulness hath surprised the hypocrites. Who among us shall dwell with the devouring fire? who among us shall dwell with everlasting burnings?
-isa.33.15	He that walketh righteously, and speaketh uprightly; he that despiseth the gain of oppressions, that shaketh his hands from holding of bribes, that stoppeth his ears from hearing of blood, and shutteth his eyes from seeing evil;
-isa.33.16	He shall dwell on high: his place of defence [shall be] the munitions of rocks: bread shall be given him; his waters [shall be] sure.
-isa.33.17	Thine eyes shall see the king in his beauty: they shall behold the land that is very far off.
-isa.33.18	Thine heart shall meditate terror. Where [is] the scribe? where [is] the receiver? where [is] he that counted the towers?
-isa.33.19	Thou shalt not see a fierce people, a people of a deeper speech than thou canst perceive; of a stammering tongue, [that thou canst] not understand.
-isa.33.20	Look upon Zion, the city of our solemnities: thine eyes shall see Jerusalem a quiet habitation, a tabernacle [that] shall not be taken down; not one of the stakes thereof shall ever be removed, neither shall any of the cords thereof be broken.
-isa.33.21	But there the glorious LORD [will be] unto us a place of broad rivers [and] streams; wherein shall go no galley with oars, neither shall gallant ship pass thereby.
-isa.33.22	For the LORD [is] our judge, the LORD [is] our lawgiver, the LORD [is] our king; he will save us.
-isa.33.23	Thy tacklings are loosed; they could not well strengthen their mast, they could not spread the sail: then is the prey of a great spoil divided; the lame take the prey.
-isa.33.24	And the inhabitant shall not say, I am sick: the people that dwell therein [shall be] forgiven [their] iniquity.
+id	text	strong
+isa.33.1	Woe to thee that spoilest, and thou [wast] not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; [and] when thou shalt make an end to deal treacherously, they shall deal treacherously with thee.	0-3=H1945 17-25=H7703 47-54=H7703 68-81=H0898 102-115=H0898 143-148=H8552 152-157=H7703 173-180=H7703 212-215=H5239 224-237=H0898 255-268=H0898
+isa.33.2	O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.	2-6=H3068 11-19=H2603 37-43=H6960 68-71=H2220 78-85=H1242 91-100=H3444 113-117=H6256 121-128=H6869
+isa.33.3	At the noise of the tumult the people fled; at the lifting up of thyself the nations were scattered.	7-12=H6963 20-26=H1995 31-37=H5971 38-42=H5074 59-61=H7427 77-84=H1471 90-99=H5310
+isa.33.4	And your spoil shall be gathered [like] the gathering of the caterpiller: as the running to and fro of locusts shall he run upon them.	9-14=H7998 24-32=H0622 44-53=H0625 61-72=H2625 96-99=H4944 103-110=H1357 120-123=H8264
+isa.33.5	The LORD is exalted; for he dwelleth on high: he hath filled Zion with judgment and righteousness.	4-8=H3068 12-19=H7682 28-36=H7931 40-44=H4791 54-60=H4390 61-65=H6726 71-79=H4941 84-97=H6666
+isa.33.6	And wisdom and knowledge shall be the stability of thy times, [and] strength of salvation: the fear of the LORD [is] his treasure.	4-10=H2451 15-24=H1847 38-47=H0530 55-60=H6256 68-76=H2633 80-89=H3444 95-99=H3374 107-111=H3068 121-129=H0214
+isa.33.7	Behold, their valiant ones shall cry without: the ambassadors of peace shall weep bitterly.	22-26=H0691 33-36=H6817 37-44=H2351 50-61=H4397 65-70=H7965 77-81=H1058 82-90=H4751
+isa.33.8	The highways lie waste, the wayfaring man ceaseth: he hath broken the covenant, he hath despised the cities, he regardeth no man.	4-12=H4546 17-22=H8074 38-41=H5674 42-49=H7673 59-65=H6565 70-78=H1285 88-96=H3988 101-107=H5892 112-121=H2803 125-128=H0582
+isa.33.9	The earth mourneth [and] languisheth: Lebanon is ashamed [and] hewn down: Sharon is like a wilderness; and Bashan and Carmel shake off [their fruits].	4-9=H0776 10-18=H0056 25-36=H0535 38-45=H3844 49-56=H2659 68-72=H7060 74-80=H8289 91-101=H6160 107-113=H1316 118-124=H3760 131-134=H5287
+isa.33.10	Now will I rise, saith the LORD; now will I be exalted; now will I lift up myself.	11-15=H6965 17-22=H0559 27-31=H3068 47-54=H7426 72-74=H5375
+isa.33.11	Ye shall conceive chaff, ye shall bring forth stubble: your breath, [as] fire, shall devour you.	9-17=H2029 18-23=H2842 40-45=H3205 46-53=H7179 60-66=H7307 73-77=H0784 85-91=H0398
+isa.33.12	And the people shall be [as] the burnings of lime: [as] thorns cut up shall they be burned in the fire.	8-14=H5971 33-41=H4955 45-49=H7875 56-62=H6975 67-69=H3683 84-90=H3341 98-102=H0784
+isa.33.13	¶ Hear, ye [that are] far off, what I have done; and, ye [that are] near, acknowledge my might.	2-6=H8085 26-29=H7350 43-47=H6213 68-72=H7138 74-85=H3045 89-94=H1369
+isa.33.14	The sinners in Zion are afraid; fearfulness hath surprised the hypocrites. Who among us shall dwell with the devouring fire? who among us shall dwell with everlasting burnings?	4-11=H2400 15-19=H6726 24-30=H6342 32-43=H7461 49-58=H0270 63-73=H2611 94-99=H1481 109-118=H0398 119-123=H0784 144-149=H1481 155-166=H5769 167-175=H4168
+isa.33.15	He that walketh righteously, and speaketh uprightly; he that despiseth the gain of oppressions, that shaketh his hands from holding of bribes, that stoppeth his ears from hearing of blood, and shutteth his eyes from seeing evil;	8-15=H1980 16-27=H6666 33-41=H1696 42-51=H4339 61-70=H3988 75-79=H1215 83-94=H4642 101-108=H5287 113-118=H3709 124-131=H8551 135-141=H7810 148-156=H0331 161-165=H0241 171-178=H8085 182-187=H1818 193-201=H6105 206-210=H5869 216-222=H7200 223-227=H7451
+isa.33.16	He shall dwell on high: his place of defence [shall be] the munitions of rocks: bread shall be given him; his waters [shall be] sure.	9-14=H7931 18-22=H4791 37-44=H4869 60-69=H4679 73-78=H5553 80-85=H3899 95-100=H5414 110-116=H4325 128-132=H0539
+isa.33.17	Thine eyes shall see the king in his beauty: they shall behold the land that is very far off.	6-10=H5869 17-20=H2372 25-29=H4428 37-43=H3308 56-62=H7200 67-71=H0776 89-92=H4801
+isa.33.18	Thine heart shall meditate terror. Where [is] the scribe? where [is] the receiver? where [is] he that counted the towers?	6-11=H3820 18-26=H1897 27-33=H0367 50-56=H5608 73-81=H8254 102-109=H5608 114-120=H4026
+isa.33.19	Thou shalt not see a fierce people, a people of a deeper speech than thou canst perceive; of a stammering tongue, [that thou canst] not understand.	15-18=H7200 21-27=H3267 28-34=H5971 38-44=H5971 50-56=H6012 57-63=H8193 80-88=H8085 95-105=H3932 106-112=H3956 136-146=H0998
+isa.33.20	Look upon Zion, the city of our solemnities: thine eyes shall see Jerusalem a quiet habitation, a tabernacle [that] shall not be taken down; not one of the stakes thereof shall ever be removed, neither shall any of the cords thereof be broken.	0-4=H2372 10-14=H6726 20-24=H7151 32-43=H4150 51-55=H5869 62-65=H7200 66-75=H3389 78-83=H7600 84-94=H5116 98-108=H0168 135-139=H6813 156-162=H3489 177-181=H5331 185-192=H5265 219-224=H2256 236-242=H5423
+isa.33.21	But there the glorious LORD [will be] unto us a place of broad rivers [and] streams; wherein shall go no galley with oars, neither shall gallant ship pass thereby.	14-22=H0117 23-27=H3068 48-53=H4725 57-62=H7342 63-69=H5104 76-83=H2975 99-101=H3212 102-104=H1077 105-111=H0590 117-121=H7885 137-144=H0117 145-149=H6716 150-154=H5674
+isa.33.22	For the LORD [is] our judge, the LORD [is] our lawgiver, the LORD [is] our king; he will save us.	8-12=H3068 22-27=H8199 33-37=H3068 47-55=H2710 61-65=H3068 75-79=H4428 89-93=H3467
+isa.33.23	Thy tacklings are loosed; they could not well strengthen their mast, they could not spread the sail: then is the prey of a great spoil divided; the lame take the prey.	4-13=H2256 18-24=H5203 41-45=H3653 46-56=H2388 63-67=H8650 84-90=H6566 95-99=H5251 113-117=H5706 123-128=H4766 129-134=H7998 135-142=H2505 148-152=H6455 153-157=H0962 162-166=H0957
+isa.33.24	And the inhabitant shall not say, I am sick: the people that dwell therein [shall be] forgiven [their] iniquity.	8-18=H7934 29-32=H0559 39-43=H2470 49-55=H5971 61-66=H3427 86-94=H5375 103-111=H5771

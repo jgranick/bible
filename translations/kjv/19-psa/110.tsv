@@ -1,8 +1,8 @@
-id	text
-psa.110.1	A Psalm of David. The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.
-psa.110.2	The LORD shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies.
-psa.110.3	Thy people [shall be] willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.
-psa.110.4	The LORD hath sworn, and will not repent, Thou [art] a priest for ever after the order of Melchizedek.
-psa.110.5	The Lord at thy right hand shall strike through kings in the day of his wrath.
-psa.110.6	He shall judge among the heathen, he shall fill [the places] with the dead bodies; he shall wound the heads over many countries.
-psa.110.7	He shall drink of the brook in the way: therefore shall he lift up the head.
+id	text	strong
+psa.110.1	A Psalm of David. The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.	2-7=H4210 11-16=H1732 22-26=H3068 27-31=H5002 40-44=H0113 46-49=H3427 67-71=H3225 81-85=H7896 92-99=H0341 104-113=H1916
+psa.110.2	The LORD shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies.	4-8=H3068 15-19=H7971 24-27=H4294 35-43=H5797 51-55=H6726 57-61=H7287 74-79=H7130 89-96=H0341
+psa.110.3	Thy people [shall be] willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth.	4-10=H5971 22-29=H5071 37-40=H3117 48-53=H2428 62-70=H1926 74-82=H6944 92-96=H7358 104-111=H4891 127-130=H2919 138-143=H3208
+psa.110.4	The LORD hath sworn, and will not repent, Thou [art] a priest for ever after the order of Melchizedek.	4-8=H3068 14-19=H7650 34-40=H5162 55-61=H3548 66-70=H5769 81-86=H1700 90-101=H4442
+psa.110.5	The Lord at thy right hand shall strike through kings in the day of his wrath.	4-8=H0136 22-26=H3225 33-39=H4272 48-53=H4428 61-64=H3117 72-77=H0639
+psa.110.6	He shall judge among the heathen, he shall fill [the places] with the dead bodies; he shall wound the heads over many countries.	9-14=H1777 25-32=H1471 43-47=H4390 75-81=H1472 92-97=H4272 102-107=H7218 113-117=H7227 118-127=H0776
+psa.110.7	He shall drink of the brook in the way: therefore shall he lift up the head.	9-14=H8354 22-27=H5158 35-38=H1870 64-66=H7311 71-75=H7218

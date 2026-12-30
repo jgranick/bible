@@ -1,14 +1,14 @@
-id	text
-psa.85.1	To the chief Musician, A Psalm for the sons of Korah. LORD, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob.
-psa.85.2	Thou hast forgiven the iniquity of thy people, thou hast covered all their sin. Selah.
-psa.85.3	Thou hast taken away all thy wrath: thou hast turned [thyself] from the fierceness of thine anger.
-psa.85.4	Turn us, O God of our salvation, and cause thine anger toward us to cease.
-psa.85.5	Wilt thou be angry with us for ever? wilt thou draw out thine anger to all generations?
-psa.85.6	Wilt thou not revive us again: that thy people may rejoice in thee?
-psa.85.7	Shew us thy mercy, O LORD, and grant us thy salvation.
-psa.85.8	I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly.
-psa.85.9	Surely his salvation [is] nigh them that fear him; that glory may dwell in our land.
-psa.85.10	Mercy and truth are met together; righteousness and peace have kissed [each other].
-psa.85.11	Truth shall spring out of the earth; and righteousness shall look down from heaven.
-psa.85.12	Yea, the LORD shall give [that which is] good; and our land shall yield her increase.
-psa.85.13	Righteousness shall go before him; and shall set [us] in the way of his steps.
+id	text	strong
+psa.85.1	To the chief Musician, A Psalm for the sons of Korah. LORD, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob.	13-21=H5329 25-30=H4210 39-43=H1121 47-52=H7141 54-58=H3068 75-85=H7521 95-99=H0776 119-123=H7725 128-137=H7622 141-146=H3290
+psa.85.2	Thou hast forgiven the iniquity of thy people, thou hast covered all their sin. Selah.	10-18=H5375 23-31=H5771 39-45=H5971 57-64=H3680 75-78=H2403 80-85=H5542
+psa.85.3	Thou hast taken away all thy wrath: thou hast turned [thyself] from the fierceness of thine anger.	16-20=H0622 29-34=H5678 46-52=H7725 72-82=H2740 92-97=H0639
+psa.85.4	Turn us, O God of our salvation, and cause thine anger toward us to cease.	0-4=H7725 11-14=H0430 22-31=H3468 49-54=H3708 68-73=H6565
+psa.85.5	Wilt thou be angry with us for ever? wilt thou draw out thine anger to all generations?	13-18=H0599 31-35=H5769 52-55=H4900 62-67=H0639 71-74=H1755 75-86=H1755
+psa.85.6	Wilt thou not revive us again: that thy people may rejoice in thee?	14-20=H2421 24-29=H7725 40-46=H5971 51-58=H8055
+psa.85.7	Shew us thy mercy, O LORD, and grant us thy salvation.	0-4=H7200 12-17=H2617 21-25=H3068 31-36=H5414 44-53=H3468
+psa.85.8	I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly.	7-11=H8085 17-20=H0410 25-29=H3068 35-40=H1696 54-59=H1696 60-65=H7965 75-81=H5971 94-100=H2623 124-129=H7725 133-138=H3690
+psa.85.9	Surely his salvation [is] nigh them that fear him; that glory may dwell in our land.	11-20=H3468 26-30=H7138 41-45=H3373 56-61=H3519 66-71=H7931 79-83=H0776
+psa.85.10	Mercy and truth are met together; righteousness and peace have kissed [each other].	0-5=H2617 10-15=H0571 24-32=H6298 34-47=H6664 52-57=H7965 63-69=H5401
+psa.85.11	Truth shall spring out of the earth; and righteousness shall look down from heaven.	0-5=H0571 19-22=H6779 30-35=H0776 41-54=H6664 66-70=H8259 76-82=H8064
+psa.85.12	Yea, the LORD shall give [that which is] good; and our land shall yield her increase.	9-13=H3068 20-24=H5414 41-45=H2896 55-59=H0776 66-71=H5414 76-84=H2981
+psa.85.13	Righteousness shall go before him; and shall set [us] in the way of his steps.	0-13=H6664 20-22=H1980 23-29=H6440 45-48=H7760 61-64=H1870 72-77=H6471

@@ -23,13 +23,22 @@ export type Token = readonly [text: string, key: string, morph: string, full: st
 /** [gloss, index of its token in the verse or -1, the text that follows it] */
 export type ViewWord = readonly [gloss: string, token: number, after: string];
 
+/**
+ * A word a translation tags with a Strong's number: its characters in the verse's text, the
+ * number, and the token of this verse with that number, or -1 where the verse holds none.
+ */
+export type TaggedWord = readonly [start: number, end: number, strong: string, token: number];
+
+/** [English verse id, text], and the tagged words where the translation has them. */
+export type TranslationVerse = readonly [id: string, text: string, words?: readonly TaggedWord[]];
+
 export interface Verse {
   readonly n: number;
   readonly tokens: readonly Token[];
   readonly plain: readonly ViewWord[];
   readonly reading: readonly ViewWord[];
-  /** By translation, its verses that cover this one: [English verse id, text]. */
-  readonly tr: Readonly<Record<string, readonly (readonly [id: string, text: string])[]>>;
+  /** By translation, its verses that cover this one. */
+  readonly tr: Readonly<Record<string, readonly TranslationVerse[]>>;
 }
 
 export interface Chapter {

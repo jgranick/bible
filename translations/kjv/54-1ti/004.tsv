@@ -1,17 +1,17 @@
-id	text
-1ti.4.1	Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
-1ti.4.2	Speaking lies in hypocrisy; having their conscience seared with a hot iron;
-1ti.4.3	Forbidding to marry, [and commanding] to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.
-1ti.4.4	For every creature of God [is] good, and nothing to be refused, if it be received with thanksgiving:
-1ti.4.5	For it is sanctified by the word of God and prayer.
-1ti.4.6	If thou put the brethren in remembrance of these things, thou shalt be a good minister of Jesus Christ, nourished up in the words of faith and of good doctrine, whereunto thou hast attained.
-1ti.4.7	But refuse profane and old wives’ fables, and exercise thyself [rather] unto godliness.
-1ti.4.8	For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.
-1ti.4.9	This [is] a faithful saying and worthy of all acceptation.
-1ti.4.10	For therefore we both labour and suffer reproach, because we trust in the living God, who is the Saviour of all men, specially of those that believe.
-1ti.4.11	These things command and teach.
-1ti.4.12	Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.
-1ti.4.13	Till I come, give attendance to reading, to exhortation, to doctrine.
-1ti.4.14	Neglect not the gift that is in thee, which was given thee by prophecy, with the laying on of the hands of the presbytery.
-1ti.4.15	Meditate upon these things; give thyself wholly to them; that thy profiting may appear to all.
-1ti.4.16	Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee.
+id	text	strong
+1ti.4.1	Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;	0-3=G1161 8-14=G4151 15-23=G3004 24-33=G4490 35-39=G3754 40-42=G1722 47-53=G5306 54-59=G2540 60-64=G5100 78-82=G0868 87-92=G4102 106-108=G4337 109-117=G4108 118-125=G4151 127-130=G2532 131-140=G1319 144-150=G1140
+1ti.4.2	Speaking lies in hypocrisy; having their conscience seared with a hot iron;	9-13=G5573 14-16=G1722 17-26=G5272 28-34=G2743 35-40=G2398 41-51=G4893 70-74=G2743
+1ti.4.3	Forbidding to marry, [and commanding] to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.	0-10=G2967 14-19=G1060 49-53=G0567 54-59=G1033 61-66=G3739 67-70=G2316 76-83=G2936 84-86=G1519 90-98=G3336 99-103=G3326 104-116=G2169 131-138=G4103 139-142=G2532 143-147=G1921 152-157=G0225
+1ti.4.4	For every creature of God [is] good, and nothing to be refused, if it be received with thanksgiving:	0-3=G3754 4-9=G3956 10-18=G2938 22-25=G2316 31-35=G2570 37-40=G2532 41-48=G3762 55-62=G0579 73-81=G2983 82-86=G3326 87-99=G2169
+1ti.4.5	For it is sanctified by the word of God and prayer.	0-3=G1063 10-20=G0037 21-23=G1223 28-32=G3056 36-39=G2316 40-43=G2532 44-50=G1783
+1ti.4.6	If thou put the brethren in remembrance of these things, thou shalt be a good minister of Jesus Christ, nourished up in the words of faith and of good doctrine, whereunto thou hast attained.	8-11=G5294 16-24=G0080 40-42=G5294 49-55=G5023 68-70=G2071 73-77=G2570 78-86=G1249 90-95=G2424 96-102=G5547 117-119=G1789 124-129=G3056 133-138=G4102 139-142=G2532 146-150=G2570 151-159=G1319 161-170=G3739 181-189=G3877
+1ti.4.7	But refuse profane and old wives’ fables, and exercise thyself [rather] unto godliness.	0-3=G1161 4-10=G3868 11-18=G0952 19-22=G2532 27-33=G1126 34-40=G3454 42-45=G1161 46-54=G1128 55-62=G4572 72-76=G4314 77-86=G2150
+1ti.4.8	For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.	0-3=G1063 4-10=G4984 11-19=G1129 20-29=G5624 30-36=G3641 38-41=G1161 42-51=G2150 52-54=G2076 55-65=G5624 66-70=G4314 75-81=G3956 83-89=G2192 90-97=G1860 105-109=G2222 119-121=G3568 123-126=G2532 147-151=G3195
+1ti.4.9	This [is] a faithful saying and worthy of all acceptation.	0-4=G3588 12-20=G4103 21-27=G3056 28-31=G2532 32-38=G0514 42-45=G3956 46-57=G0594
+1ti.4.10	For therefore we both labour and suffer reproach, because we trust in the living God, who is the Saviour of all men, specially of those that believe.	0-3=G1063 4-13=G5124 14-16=G2872 17-21=G2532 22-28=G2872 29-32=G2532 40-48=G3679 50-57=G3754 61-66=G1679 67-69=G1909 74-80=G2198 81-84=G2316 86-89=G3739 90-92=G2076 97-104=G4990 108-111=G3956 112-115=G0444 117-126=G3122 141-148=G4103
+1ti.4.11	These things command and teach.	6-12=G5023 13-20=G3853 21-24=G2532 25-30=G1321
+1ti.4.12	Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.	0-3=G2706 7-10=G3367 11-18=G2706 19-22=G4675 23-28=G3503 30-33=G0235 37-41=G1096 45-52=G5179 60-69=G4103 71-73=G1722 74-78=G3056 80-82=G1722 83-95=G0391 97-99=G1722 100-107=G0026 109-111=G1722 112-118=G4151 120-122=G1722 123-128=G4102 130-132=G1722 133-139=G0047
+1ti.4.13	Till I come, give attendance to reading, to exhortation, to doctrine.	0-4=G2193 7-11=G2064 18-28=G4337 32-39=G0320 44-55=G3874 60-68=G1319
+1ti.4.14	Neglect not the gift that is in thee, which was given thee by prophecy, with the laying on of the hands of the presbytery.	0-7=G0272 8-11=G3361 16-20=G5486 29-31=G1722 32-36=G4671 38-43=G3739 48-53=G1325 54-58=G4671 59-61=G1223 62-70=G4394 72-76=G3326 88-90=G1936 98-103=G5495 111-121=G4244
+1ti.4.15	Meditate upon these things; give thyself wholly to them; that thy profiting may appear to all.	9-13=G3191 20-26=G5023 41-47=G2468 48-50=G1722 51-55=G5125 57-61=G2443 62-65=G4675 66-75=G4297 76-79=G5600 80-86=G5318 87-89=G1722 90-93=G3956
+1ti.4.16	Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee.	10-14=G1907 15-22=G4572 24-27=G2532 37-45=G1319 56-58=G1961 59-63=G0846 65-68=G1063 72-77=G4160 78-82=G5124 88-93=G4982 94-98=G2532 99-103=G4982 104-111=G4572 113-116=G2532 127-131=G0191 132-136=G4675

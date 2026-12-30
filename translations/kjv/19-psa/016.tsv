@@ -1,12 +1,12 @@
-id	text
-psa.16.1	Michtam of David. Preserve me, O God: for in thee do I put my trust.
-psa.16.2	[O my soul], thou hast said unto the LORD, Thou [art] my Lord: my goodness [extendeth] not to thee;
-psa.16.3	[But] to the saints that [are] in the earth, and [to] the excellent, in whom [is] all my delight.
-psa.16.4	Their sorrows shall be multiplied [that] hasten [after] another [god:] their drink offerings of blood will I not offer, nor take up their names into my lips.
-psa.16.5	The LORD [is] the portion of mine inheritance and of my cup: thou maintainest my lot.
-psa.16.6	The lines are fallen unto me in pleasant [places;] yea, I have a goodly heritage.
-psa.16.7	I will bless the LORD, who hath given me counsel: my reins also instruct me in the night seasons.
-psa.16.8	I have set the LORD always before me: because [he is] at my right hand, I shall not be moved.
-psa.16.9	Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.
-psa.16.10	For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.
-psa.16.11	Thou wilt shew me the path of life: in thy presence [is] fulness of joy; at thy right hand [there are] pleasures for evermore.
+id	text	strong
+psa.16.1	Michtam of David. Preserve me, O God: for in thee do I put my trust.	0-7=H4387 11-16=H1732 18-26=H8104 33-36=H0410 62-67=H2620
+psa.16.2	[O my soul], thou hast said unto the LORD, Thou [art] my Lord: my goodness [extendeth] not to thee;	23-27=H0559 37-41=H3068 57-61=H0136 66-74=H2896
+psa.16.3	[But] to the saints that [are] in the earth, and [to] the excellent, in whom [is] all my delight.	13-19=H6918 20-24=H1992 38-43=H0776 58-67=H0117 89-96=H2656
+psa.16.4	Their sorrows shall be multiplied [that] hasten [after] another [god:] their drink offerings of blood will I not offer, nor take up their names into my lips.	6-13=H6094 23-33=H7235 41-47=H4116 56-63=H0312 83-92=H5262 96-101=H1818 113-118=H5258 120-123=H1077 129-131=H5375 138-143=H8034 152-156=H8193
+psa.16.5	The LORD [is] the portion of mine inheritance and of my cup: thou maintainest my lot.	4-8=H3068 18-25=H4490 34-45=H2506 56-59=H3563 66-77=H8551 81-84=H1486
+psa.16.6	The lines are fallen unto me in pleasant [places;] yea, I have a goodly heritage.	4-9=H2256 14-20=H5307 32-40=H5273 65-71=H8231 72-80=H5159
+psa.16.7	I will bless the LORD, who hath given me counsel: my reins also instruct me in the night seasons.	7-12=H1288 17-21=H3068 41-48=H3289 53-58=H3629 64-72=H3256 89-96=H3915
+psa.16.8	I have set the LORD always before me: because [he is] at my right hand, I shall not be moved.	7-10=H7737 15-19=H3068 20-26=H8548 66-70=H3225 87-92=H4131
+psa.16.9	Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.	13-18=H3820 22-26=H8055 35-40=H3519 41-50=H1523 55-60=H1320 72-76=H7931 80-84=H0983
+psa.16.10	For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.	18-23=H5800 27-31=H5315 35-39=H7585 59-65=H5414 77-80=H2623 84-87=H7200 88-98=H7845
+psa.16.11	Thou wilt shew me the path of life: in thy presence [is] fulness of joy; at thy right hand [there are] pleasures for evermore.	10-14=H3045 22-26=H0734 30-34=H2416 43-51=H6440 57-64=H7648 68-71=H8057 86-90=H3225 103-112=H5273 117-125=H5331

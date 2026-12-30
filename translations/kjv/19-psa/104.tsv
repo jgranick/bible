@@ -1,36 +1,36 @@
-id	text
-psa.104.1	Bless the LORD, O my soul. O LORD my God, thou art very great; thou art clothed with honour and majesty.
-psa.104.2	Who coverest [thyself] with light as [with] a garment: who stretchest out the heavens like a curtain:
-psa.104.3	Who layeth the beams of his chambers in the waters: who maketh the clouds his chariot: who walketh upon the wings of the wind:
-psa.104.4	Who maketh his angels spirits; his ministers a flaming fire:
-psa.104.5	[Who] laid the foundations of the earth, [that] it should not be removed for ever.
-psa.104.6	Thou coveredst it with the deep as [with] a garment: the waters stood above the mountains.
-psa.104.7	At thy rebuke they fled; at the voice of thy thunder they hasted away.
-psa.104.8	They go up by the mountains; they go down by the valleys unto the place which thou hast founded for them.
-psa.104.9	Thou hast set a bound that they may not pass over; that they turn not again to cover the earth.
-psa.104.10	He sendeth the springs into the valleys, [which] run among the hills.
-psa.104.11	They give drink to every beast of the field: the wild asses quench their thirst.
-psa.104.12	By them shall the fowls of the heaven have their habitation, [which] sing among the branches.
-psa.104.13	He watereth the hills from his chambers: the earth is satisfied with the fruit of thy works.
-psa.104.14	He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth;
-psa.104.15	And wine [that] maketh glad the heart of man, [and] oil to make [his] face to shine, and bread [which] strengtheneth man’s heart.
-psa.104.16	The trees of the LORD are full [of sap;] the cedars of Lebanon, which he hath planted;
-psa.104.17	Where the birds make their nests: [as for] the stork, the fir trees [are] her house.
-psa.104.18	The high hills [are] a refuge for the wild goats; [and] the rocks for the conies.
-psa.104.19	He appointed the moon for seasons: the sun knoweth his going down.
-psa.104.20	Thou makest darkness, and it is night: wherein all the beasts of the forest do creep [forth].
-psa.104.21	The young lions roar after their prey, and seek their meat from God.
-psa.104.22	The sun ariseth, they gather themselves together, and lay them down in their dens.
-psa.104.23	Man goeth forth unto his work and to his labour until the evening.
-psa.104.24	O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches.
-psa.104.25	[So is] this great and wide sea, wherein [are] things creeping innumerable, both small and great beasts.
-psa.104.26	There go the ships: [there is] that leviathan, [whom] thou hast made to play therein.
-psa.104.27	These wait all upon thee; that thou mayest give [them] their meat in due season.
-psa.104.28	[That] thou givest them they gather: thou openest thine hand, they are filled with good.
-psa.104.29	Thou hidest thy face, they are troubled: thou takest away their breath, they die, and return to their dust.
-psa.104.30	Thou sendest forth thy spirit, they are created: and thou renewest the face of the earth.
-psa.104.31	The glory of the LORD shall endure for ever: the LORD shall rejoice in his works.
-psa.104.32	He looketh on the earth, and it trembleth: he toucheth the hills, and they smoke.
-psa.104.33	I will sing unto the LORD as long as I live: I will sing praise to my God while I have my being.
-psa.104.34	My meditation of him shall be sweet: I will be glad in the LORD.
-psa.104.35	Let the sinners be consumed out of the earth, and let the wicked be no more. Bless thou the LORD, O my soul. Praise ye the LORD.
+id	text	strong
+psa.104.1	Bless the LORD, O my soul. O LORD my God, thou art very great; thou art clothed with honour and majesty.	0-5=H1288 10-14=H3068 21-25=H5315 29-33=H3068 37-40=H0430 51-55=H3966 56-61=H1431 72-79=H3847 85-91=H1935 96-103=H1926
+psa.104.2	Who coverest [thyself] with light as [with] a garment: who stretchest out the heavens like a curtain:	4-12=H5844 28-33=H0216 46-53=H8008 70-73=H5186 78-85=H8064 93-100=H3407
+psa.104.3	Who layeth the beams of his chambers in the waters: who maketh the clouds his chariot: who walketh upon the wings of the wind:	15-20=H7136 28-36=H5944 44-50=H4325 56-62=H7760 67-73=H5645 78-85=H7398 91-98=H1980 108-113=H3671 121-125=H7307
+psa.104.4	Who maketh his angels spirits; his ministers a flaming fire:	4-10=H6213 15-21=H4397 22-29=H7307 35-44=H8334 47-54=H3857 55-59=H0784
+psa.104.5	[Who] laid the foundations of the earth, [that] it should not be removed for ever.	6-10=H3245 15-26=H4349 34-39=H0776 65-72=H4131 77-81=H5769
+psa.104.6	Thou coveredst it with the deep as [with] a garment: the waters stood above the mountains.	5-14=H3680 27-31=H8415 44-51=H3830 57-63=H4325 64-69=H5975 80-89=H2022
+psa.104.7	At thy rebuke they fled; at the voice of thy thunder they hasted away.	0-2=H4480 7-13=H1606 19-23=H5127 32-37=H6963 45-52=H7482 58-64=H2648
+psa.104.8	They go up by the mountains; they go down by the valleys unto the place which thou hast founded for them.	8-10=H5927 18-27=H2022 37-41=H3381 49-56=H1237 66-71=H4725 72-77=H2088 88-95=H3245
+psa.104.9	Thou hast set a bound that they may not pass over; that they turn not again to cover the earth.	10-13=H7760 16-21=H1366 45-49=H5674 70-75=H7725 79-84=H3680 89-94=H0776
+psa.104.10	He sendeth the springs into the valleys, [which] run among the hills.	3-10=H7971 15-22=H4599 32-39=H5158 49-52=H1980 63-68=H2022
+psa.104.11	They give drink to every beast of the field: the wild asses quench their thirst.	10-15=H8248 25-30=H2416 38-43=H7704 54-59=H6501 60-66=H7665 73-79=H6772
+psa.104.12	By them shall the fowls of the heaven have their habitation, [which] sing among the branches.	18-23=H5775 31-37=H8064 49-59=H7931 69-73=H5414 74-79=H0996 84-92=H6073
+psa.104.13	He watereth the hills from his chambers: the earth is satisfied with the fruit of thy works.	3-11=H8248 16-21=H2022 31-39=H5944 45-50=H0776 54-63=H7646 73-78=H6529 86-91=H4639
+psa.104.14	He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth;	15-20=H2682 24-28=H6779 37-43=H0929 49-53=H6212 62-69=H5656 73-76=H0120 96-101=H3318 102-106=H3899 118-123=H0776
+psa.104.15	And wine [that] maketh glad the heart of man, [and] oil to make [his] face to shine, and bread [which] strengtheneth man’s heart.	4-8=H3196 23-27=H8055 32-37=H3824 41-44=H0582 52-55=H8081 70-74=H6440 78-83=H6670 89-94=H3899 103-116=H5582 117-122=H0582 123-128=H3824
+psa.104.16	The trees of the LORD are full [of sap;] the cedars of Lebanon, which he hath planted;	4-9=H6086 17-21=H3068 26-30=H7646 45-51=H0730 55-62=H3844 78-85=H5193
+psa.104.17	Where the birds make their nests: [as for] the stork, the fir trees [are] her house.	10-15=H6833 27-32=H7077 47-52=H2624 62-67=H1265 78-83=H1004
+psa.104.18	The high hills [are] a refuge for the wild goats; [and] the rocks for the conies.	4-8=H1364 9-14=H2022 23-29=H4268 43-48=H3277 60-65=H5553 74-80=H8227
+psa.104.19	He appointed the moon for seasons: the sun knoweth his going down.	3-12=H6213 17-21=H3394 26-33=H4150 39-42=H8121 43-50=H3045 61-65=H3996
+psa.104.20	Thou makest darkness, and it is night: wherein all the beasts of the forest do creep [forth].	5-11=H7896 12-20=H2822 32-37=H3915 55-61=H2416 69-75=H3293 79-84=H7430
+psa.104.21	The young lions roar after their prey, and seek their meat from God.	10-15=H3715 16-20=H7580 33-37=H2964 43-47=H1245 54-58=H0400 64-67=H0410
+psa.104.22	The sun ariseth, they gather themselves together, and lay them down in their dens.	4-7=H8121 8-15=H2224 40-48=H0622 63-67=H7257 77-81=H4585
+psa.104.23	Man goeth forth unto his work and to his labour until the evening.	0-3=H0120 10-15=H3318 25-29=H6467 41-47=H5656 58-65=H6153
+psa.104.24	O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches.	2-6=H3068 12-20=H7231 29-34=H4639 39-45=H2451 56-60=H6213 75-80=H0776 84-88=H4390 96-102=H7075
+psa.104.25	[So is] this great and wide sea, wherein [are] things creeping innumerable, both small and great beasts.	13-18=H1419 23-27=H7342 28-31=H3220 54-62=H7431 63-74=H4557 81-86=H6996 91-96=H1419 97-103=H2416
+psa.104.26	There go the ships: [there is] that leviathan, [whom] thou hast made to play therein.	6-8=H1980 13-18=H0591 36-45=H3882 64-68=H3335 72-76=H7832
+psa.104.27	These wait all upon thee; that thou mayest give [them] their meat in due season.	6-10=H7663 43-47=H5414 61-65=H0400 73-79=H6256
+psa.104.28	[That] thou givest them they gather: thou openest thine hand, they are filled with good.	12-18=H5414 29-35=H3950 42-49=H6605 56-60=H3027 71-77=H7646 83-87=H2896
+psa.104.29	Thou hidest thy face, they are troubled: thou takest away their breath, they die, and return to their dust.	5-11=H5641 16-20=H6440 31-39=H0926 53-57=H0622 64-70=H7307 77-80=H1478 86-92=H7725 102-106=H6083
+psa.104.30	Thou sendest forth thy spirit, they are created: and thou renewest the face of the earth.	5-12=H7971 23-29=H7307 40-47=H1254 58-66=H2318 71-75=H6440 83-88=H0127
+psa.104.31	The glory of the LORD shall endure for ever: the LORD shall rejoice in his works.	4-9=H3519 17-21=H3068 39-43=H5769 49-53=H3068 60-67=H8055 75-80=H4639
+psa.104.32	He looketh on the earth, and it trembleth: he toucheth the hills, and they smoke.	3-10=H5027 18-23=H0776 32-41=H7460 46-54=H5060 59-64=H2022 75-80=H6225
+psa.104.33	I will sing unto the LORD as long as I live: I will sing praise to my God while I have my being.	7-11=H7891 21-25=H3068 39-43=H2416 52-56=H2167 70-73=H0430 90-95=H5750
+psa.104.34	My meditation of him shall be sweet: I will be glad in the LORD.	3-13=H7879 30-35=H6149 47-51=H8055 59-63=H3068
+psa.104.35	Let the sinners be consumed out of the earth, and let the wicked be no more. Bless thou the LORD, O my soul. Praise ye the LORD.	8-15=H2400 19-27=H8552 39-44=H0776 58-64=H7563 77-82=H1288 92-96=H3068 103-107=H5315 109-115=H1984 123-127=H3050

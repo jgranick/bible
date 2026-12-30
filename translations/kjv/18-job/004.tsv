@@ -1,22 +1,22 @@
-id	text
-job.4.1	Then Eliphaz the Temanite answered and said,
-job.4.2	[If] we assay to commune with thee, wilt thou be grieved? but who can withhold himself from speaking?
-job.4.3	Behold, thou hast instructed many, and thou hast strengthened the weak hands.
-job.4.4	Thy words have upholden him that was falling, and thou hast strengthened the feeble knees.
-job.4.5	But now it is come upon thee, and thou faintest; it toucheth thee, and thou art troubled.
-job.4.6	[Is] not [this] thy fear, thy confidence, thy hope, and the uprightness of thy ways?
-job.4.7	Remember, I pray thee, who [ever] perished, being innocent? or where were the righteous cut off?
-job.4.8	Even as I have seen, they that plow iniquity, and sow wickedness, reap the same.
-job.4.9	By the blast of God they perish, and by the breath of his nostrils are they consumed.
-job.4.10	The roaring of the lion, and the voice of the fierce lion, and the teeth of the young lions, are broken.
-job.4.11	The old lion perisheth for lack of prey, and the stout lion’s whelps are scattered abroad.
-job.4.12	Now a thing was secretly brought to me, and mine ear received a little thereof.
-job.4.13	In thoughts from the visions of the night, when deep sleep falleth on men,
-job.4.14	Fear came upon me, and trembling, which made all my bones to shake.
-job.4.15	Then a spirit passed before my face; the hair of my flesh stood up:
-job.4.16	It stood still, but I could not discern the form thereof: an image [was] before mine eyes, [there was] silence, and I heard a voice, [saying],
-job.4.17	Shall mortal man be more just than God? shall a man be more pure than his maker?
-job.4.18	Behold, he put no trust in his servants; and his angels he charged with folly:
-job.4.19	How much less [in] them that dwell in houses of clay, whose foundation [is] in the dust, [which] are crushed before the moth?
-job.4.20	They are destroyed from morning to evening: they perish for ever without any regarding [it].
-job.4.21	Doth not their excellency [which is] in them go away? they die, even without wisdom.
+id	text	strong
+job.4.1	Then Eliphaz the Temanite answered and said,	5-12=H0464 17-25=H8489 26-34=H6030 39-43=H0559
+job.4.2	[If] we assay to commune with thee, wilt thou be grieved? but who can withhold himself from speaking?	8-13=H5254 17-24=H1697 49-56=H3811 66-69=H3201 70-78=H6113 92-100=H4405
+job.4.3	Behold, thou hast instructed many, and thou hast strengthened the weak hands.	18-28=H3256 29-33=H7227 49-61=H2388 66-70=H7504 71-76=H3027
+job.4.4	Thy words have upholden him that was falling, and thou hast strengthened the feeble knees.	4-9=H4405 15-23=H6965 37-44=H3782 60-72=H0553 77-83=H3766 84-89=H1290
+job.4.5	But now it is come upon thee, and thou faintest; it toucheth thee, and thou art troubled.	14-18=H0935 39-47=H3811 52-60=H5060 80-88=H0926
+job.4.6	[Is] not [this] thy fear, thy confidence, thy hope, and the uprightness of thy ways?	20-24=H3374 30-40=H3690 46-50=H8615 60-71=H8537 79-83=H1870
+job.4.7	Remember, I pray thee, who [ever] perished, being innocent? or where were the righteous cut off?	0-8=H2142 34-42=H0006 50-58=H5355 63-68=H0375 78-87=H3477 92-95=H3582
+job.4.8	Even as I have seen, they that plow iniquity, and sow wickedness, reap the same.	15-19=H7200 31-35=H2790 36-44=H0205 50-53=H2232 54-64=H5999 66-70=H7114
+job.4.9	By the blast of God they perish, and by the breath of his nostrils are they consumed.	7-12=H5397 16-19=H0433 25-31=H0006 44-50=H7307 58-66=H0639 76-84=H3615
+job.4.10	The roaring of the lion, and the voice of the fierce lion, and the teeth of the young lions, are broken.	4-11=H7581 19-23=H0738 33-38=H6963 53-57=H7826 67-72=H8127 86-91=H3715 97-103=H5421
+job.4.11	The old lion perisheth for lack of prey, and the stout lion’s whelps are scattered abroad.	8-12=H3918 13-22=H0006 27-31=H1097 35-39=H2964 55-61=H3833 62-68=H1121 83-89=H6504
+job.4.12	Now a thing was secretly brought to me, and mine ear received a little thereof.	6-11=H1697 25-32=H1589 49-52=H0241 53-61=H3947 64-70=H8102
+job.4.13	In thoughts from the visions of the night, when deep sleep falleth on men,	3-11=H5587 21-28=H2384 36-41=H3915 53-58=H8639 59-66=H5307 70-73=H0582
+job.4.14	Fear came upon me, and trembling, which made all my bones to shake.	0-4=H6343 5-9=H7122 23-32=H7461 45-48=H7230 52-57=H6106 61-66=H6342
+job.4.15	Then a spirit passed before my face; the hair of my flesh stood up:	7-13=H7307 14-20=H2498 31-35=H6440 41-45=H8185 52-57=H1320 64-66=H5568
+job.4.16	It stood still, but I could not discern the form thereof: an image [was] before mine eyes, [there was] silence, and I heard a voice, [saying],	9-14=H5975 32-39=H5234 44-48=H4758 61-66=H8544 85-89=H5869 103-110=H1827 118-123=H8085 126-131=H6963
+job.4.17	Shall mortal man be more just than God? shall a man be more pure than his maker?	13-16=H0582 25-29=H6663 35-38=H0433 48-51=H1397 60-64=H2891 74-79=H6213
+job.4.18	Behold, he put no trust in his servants; and his angels he charged with folly:	18-23=H0539 31-39=H5650 49-55=H4397 59-66=H7760 72-77=H8417
+job.4.19	How much less [in] them that dwell in houses of clay, whose foundation [is] in the dust, [which] are crushed before the moth?	9-13=H0637 29-34=H7931 38-44=H1004 48-52=H2563 60-70=H3247 83-87=H6083 101-108=H1792 109-115=H6440 120-124=H6211
+job.4.20	They are destroyed from morning to evening: they perish for ever without any regarding [it].	9-18=H3807 24-31=H1242 35-42=H6153 49-55=H0006 60-64=H5331 77-86=H7760
+job.4.21	Doth not their excellency [which is] in them go away? they die, even without wisdom.	15-25=H3499 48-52=H5265 59-62=H4191 77-83=H2451

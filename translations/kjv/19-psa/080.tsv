@@ -1,20 +1,20 @@
-id	text
-psa.80.1	To the chief Musician upon Shoshannim-eduth, A Psalm of Asaph. Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock; thou that dwellest [between] the cherubims, shine forth.
-psa.80.2	Before Ephraim and Benjamin and Manasseh stir up thy strength, and come [and] save us.
-psa.80.3	Turn us again, O God, and cause thy face to shine; and we shall be saved.
-psa.80.4	O LORD God of hosts, how long wilt thou be angry against the prayer of thy people?
-psa.80.5	Thou feedest them with the bread of tears; and givest them tears to drink in great measure.
-psa.80.6	Thou makest us a strife unto our neighbours: and our enemies laugh among themselves.
-psa.80.7	Turn us again, O God of hosts, and cause thy face to shine; and we shall be saved.
-psa.80.8	Thou hast brought a vine out of Egypt: thou hast cast out the heathen, and planted it.
-psa.80.9	Thou preparedst [room] before it, and didst cause it to take deep root, and it filled the land.
-psa.80.10	The hills were covered with the shadow of it, and the boughs thereof [were like] the goodly cedars.
-psa.80.11	She sent out her boughs unto the sea, and her branches unto the river.
-psa.80.12	Why hast thou [then] broken down her hedges, so that all they which pass by the way do pluck her?
-psa.80.13	The boar out of the wood doth waste it, and the wild beast of the field doth devour it.
-psa.80.14	Return, we beseech thee, O God of hosts: look down from heaven, and behold, and visit this vine;
-psa.80.15	And the vineyard which thy right hand hath planted, and the branch [that] thou madest strong for thyself.
-psa.80.16	[It is] burned with fire, [it is] cut down: they perish at the rebuke of thy countenance.
-psa.80.17	Let thy hand be upon the man of thy right hand, upon the son of man [whom] thou madest strong for thyself.
-psa.80.18	So will not we go back from thee: quicken us, and we will call upon thy name.
-psa.80.19	Turn us again, O LORD God of hosts, cause thy face to shine; and we shall be saved.
+id	text	strong
+psa.80.1	To the chief Musician upon Shoshannim-eduth, A Psalm of Asaph. Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock; thou that dwellest [between] the cherubims, shine forth.	13-21=H5329 27-43=H7802 47-52=H4210 56-61=H0623 68-71=H0238 75-83=H7462 87-93=H3478 105-112=H5090 113-119=H3130 127-132=H6629 144-152=H3427 167-176=H3742 184-189=H3313
+psa.80.2	Before Ephraim and Benjamin and Manasseh stir up thy strength, and come [and] save us.	0-6=H6440 7-14=H0669 19-27=H1144 32-40=H4519 46-48=H5782 53-61=H1369 67-71=H3212 78-82=H3444
+psa.80.3	Turn us again, O God, and cause thy face to shine; and we shall be saved.	8-13=H7725 17-20=H0430 36-40=H6440 44-49=H0215 67-72=H3467
+psa.80.4	O LORD God of hosts, how long wilt thou be angry against the prayer of thy people?	2-6=H3068 7-10=H0430 14-19=H6635 43-48=H6225 61-67=H8605 75-81=H5971
+psa.80.5	Thou feedest them with the bread of tears; and givest them tears to drink in great measure.	5-12=H0398 27-32=H3899 36-41=H1832 59-64=H1832 68-73=H8248 83-90=H7991
+psa.80.6	Thou makest us a strife unto our neighbours: and our enemies laugh among themselves.	5-11=H7760 17-23=H4066 33-43=H7934 53-60=H0341 61-66=H3932
+psa.80.7	Turn us again, O God of hosts, and cause thy face to shine; and we shall be saved.	8-13=H7725 17-20=H0430 24-29=H6635 45-49=H6440 53-58=H0215 76-81=H3467
+psa.80.8	Thou hast brought a vine out of Egypt: thou hast cast out the heathen, and planted it.	10-17=H5265 20-24=H1612 32-37=H4714 54-57=H1644 62-69=H1471 75-82=H5193
+psa.80.9	Thou preparedst [room] before it, and didst cause it to take deep root, and it filled the land.	5-15=H6437 23-29=H6440 61-65=H8328 66-70=H8327 79-85=H4390 90-94=H0776
+psa.80.10	The hills were covered with the shadow of it, and the boughs thereof [were like] the goodly cedars.	4-9=H2022 15-22=H3680 32-38=H6738 54-60=H6057 85-91=H0410 92-98=H0730
+psa.80.11	She sent out her boughs unto the sea, and her branches unto the river.	9-12=H7971 17-23=H7105 33-36=H3220 46-54=H3127 64-69=H5104
+psa.80.12	Why hast thou [then] broken down her hedges, so that all they which pass by the way do pluck her?	28-32=H6555 37-43=H1447 68-72=H5674 80-83=H1870 87-92=H0717
+psa.80.13	The boar out of the wood doth waste it, and the wild beast of the field doth devour it.	4-8=H2386 20-24=H3293 30-35=H3765 53-58=H2123 66-71=H7704 77-83=H7462
+psa.80.14	Return, we beseech thee, O God of hosts: look down from heaven, and behold, and visit this vine;	0-6=H7725 27-30=H0430 34-39=H6635 46-50=H5027 56-62=H8064 68-74=H7200 80-85=H6485 91-95=H1612
+psa.80.15	And the vineyard which thy right hand hath planted, and the branch [that] thou madest strong for thyself.	8-16=H3657 33-37=H3225 43-50=H5193 60-66=H1121 86-92=H0553
+psa.80.16	[It is] burned with fire, [it is] cut down: they perish at the rebuke of thy countenance.	8-14=H8313 20-24=H0784 38-42=H3683 49-55=H0006 63-69=H1606 77-88=H6440
+psa.80.17	Let thy hand be upon the man of thy right hand, upon the son of man [whom] thou madest strong for thyself.	8-12=H3027 25-28=H0376 42-46=H3225 57-60=H1121 64-67=H0120 87-93=H0553
+psa.80.18	So will not we go back from thee: quicken us, and we will call upon thy name.	18-22=H5472 34-41=H2421 58-62=H7121 72-76=H8034
+psa.80.19	Turn us again, O LORD God of hosts, cause thy face to shine; and we shall be saved.	8-13=H7725 17-21=H3068 22-25=H0430 29-34=H6635 46-50=H6440 54-59=H0215 77-82=H3467

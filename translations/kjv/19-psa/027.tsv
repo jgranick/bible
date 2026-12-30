@@ -1,15 +1,15 @@
-id	text
-psa.27.1	[A Psalm] of David. The LORD [is] my light and my salvation; whom shall I fear? the LORD [is] the strength of my life; of whom shall I be afraid?
-psa.27.2	When the wicked, [even] mine enemies and my foes, came upon me to eat up my flesh, they stumbled and fell.
-psa.27.3	Though an host should encamp against me, my heart shall not fear: though war should rise against me, in this [will] I [be] confident.
-psa.27.4	One [thing] have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.
-psa.27.5	For in the time of trouble he shall hide me in his pavilion: in the secret of his tabernacle shall he hide me; he shall set me up upon a rock.
-psa.27.6	And now shall mine head be lifted up above mine enemies round about me: therefore will I offer in his tabernacle sacrifices of joy; I will sing, yea, I will sing praises unto the LORD.
-psa.27.7	Hear, O LORD, [when] I cry with my voice: have mercy also upon me, and answer me.
-psa.27.8	[When thou saidst], Seek ye my face; my heart said unto thee, Thy face, LORD, will I seek.
-psa.27.9	Hide not thy face [far] from me; put not thy servant away in anger: thou hast been my help; leave me not, neither forsake me, O God of my salvation.
-psa.27.10	When my father and my mother forsake me, then the LORD will take me up.
-psa.27.11	Teach me thy way, O LORD, and lead me in a plain path, because of mine enemies.
-psa.27.12	Deliver me not over unto the will of mine enemies: for false witnesses are risen up against me, and such as breathe out cruelty.
-psa.27.13	[I had fainted], unless I had believed to see the goodness of the LORD in the land of the living.
-psa.27.14	Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.
+id	text	strong
+psa.27.1	[A Psalm] of David. The LORD [is] my light and my salvation; whom shall I fear? the LORD [is] the strength of my life; of whom shall I be afraid?	13-18=H1732 24-28=H3068 37-42=H0216 50-59=H3468 74-78=H3372 84-88=H3068 98-106=H4581 113-117=H2416 138-144=H6342
+psa.27.2	When the wicked, [even] mine enemies and my foes, came upon me to eat up my flesh, they stumbled and fell.	9-15=H7489 29-36=H6862 44-48=H0341 50-54=H7126 70-72=H0398 76-81=H1320 88-96=H3782 101-105=H5307
+psa.27.3	Though an host should encamp against me, my heart shall not fear: though war should rise against me, in this [will] I [be] confident.	10-14=H4264 22-28=H2583 44-49=H3820 60-64=H3372 73-76=H4421 84-88=H6965 123-132=H0982
+psa.27.4	One [thing] have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.	0-3=H0259 19-26=H7592 34-38=H3068 52-56=H1245 75-80=H3427 88-93=H1004 101-105=H3068 114-118=H3117 125-129=H2416 134-140=H2372 145-151=H5278 159-163=H3068 172-179=H1239 187-193=H1964
+psa.27.5	For in the time of trouble he shall hide me in his pavilion: in the secret of his tabernacle shall he hide me; he shall set me up upon a rock.	11-15=H3117 19-26=H7451 36-40=H6845 51-59=H5520 68-74=H5643 82-92=H0168 102-106=H5641 127-129=H7311 137-141=H6697
+psa.27.6	And now shall mine head be lifted up above mine enemies round about me: therefore will I offer in his tabernacle sacrifices of joy; I will sing, yea, I will sing praises unto the LORD.	19-23=H7218 34-36=H7311 48-55=H0341 62-67=H5439 89-94=H2076 102-112=H0168 113-123=H2077 127-130=H8643 139-143=H7891 162-169=H2167 179-183=H3068
+psa.27.7	Hear, O LORD, [when] I cry with my voice: have mercy also upon me, and answer me.	0-4=H8085 8-12=H3068 23-26=H7121 35-40=H6963 47-52=H2603 71-77=H6030
+psa.27.8	[When thou saidst], Seek ye my face; my heart said unto thee, Thy face, LORD, will I seek.	20-24=H1245 31-35=H6440 40-45=H3820 46-50=H0559 66-70=H6440 72-76=H3068 85-89=H1245
+psa.27.9	Hide not thy face [far] from me; put not thy servant away in anger: thou hast been my help; leave me not, neither forsake me, O God of my salvation.	0-4=H5641 13-17=H6440 33-36=H5186 45-52=H5650 53-57=H5186 61-66=H0639 86-90=H5833 92-97=H5203 114-121=H5800 128-131=H0430 138-147=H3468
+psa.27.10	When my father and my mother forsake me, then the LORD will take me up.	8-14=H0001 22-28=H0517 29-36=H5800 50-54=H3068 68-70=H0622
+psa.27.11	Teach me thy way, O LORD, and lead me in a plain path, because of mine enemies.	0-5=H3384 13-16=H1870 20-24=H3068 30-34=H5148 43-48=H4334 49-53=H0734 71-78=H8324
+psa.27.12	Deliver me not over unto the will of mine enemies: for false witnesses are risen up against me, and such as breathe out cruelty.	0-7=H5414 29-33=H5315 42-49=H6862 55-60=H8267 61-70=H5707 81-83=H6965 116-119=H3307 120-127=H2555
+psa.27.13	[I had fainted], unless I had believed to see the goodness of the LORD in the land of the living.	17-23=H3884 30-38=H0539 42-45=H7200 50-58=H2898 66-70=H3068 78-82=H0776 90-96=H2416
+psa.27.14	Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.	0-4=H6960 12-16=H3068 29-36=H2388 51-61=H0553 68-73=H3820 75-79=H6960 95-99=H3068

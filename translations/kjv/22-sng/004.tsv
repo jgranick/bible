@@ -1,17 +1,17 @@
-id	text
-sng.4.1	Behold, thou [art] fair, my love; behold, thou [art] fair; thou [hast] doves’ eyes within thy locks: thy hair [is] as a flock of goats, that appear from mount Gilead.
-sng.4.2	Thy teeth [are] like a flock [of sheep that are even] shorn, which came up from the washing; whereof every one bear twins, and none [is] barren among them.
-sng.4.3	Thy lips [are] like a thread of scarlet, and thy speech [is] comely: thy temples [are] like a piece of a pomegranate within thy locks.
-sng.4.4	Thy neck [is] like the tower of David builded for an armoury, whereon there hang a thousand bucklers, all shields of mighty men.
-sng.4.5	Thy two breasts [are] like two young roes that are twins, which feed among the lilies.
-sng.4.6	Until the day break, and the shadows flee away, I will get me to the mountain of myrrh, and to the hill of frankincense.
-sng.4.7	Thou [art] all fair, my love; [there is] no spot in thee.
-sng.4.8	¶ Come with me from Lebanon, [my] spouse, with me from Lebanon: look from the top of Amana, from the top of Shenir and Hermon, from the lions’ dens, from the mountains of the leopards.
-sng.4.9	Thou hast ravished my heart, my sister, [my] spouse; thou hast ravished my heart with one of thine eyes, with one chain of thy neck.
-sng.4.10	How fair is thy love, my sister, [my] spouse! how much better is thy love than wine! and the smell of thine ointments than all spices!
-sng.4.11	Thy lips, O [my] spouse, drop [as] the honeycomb: honey and milk [are] under thy tongue; and the smell of thy garments [is] like the smell of Lebanon.
-sng.4.12	A garden inclosed [is] my sister, [my] spouse; a spring shut up, a fountain sealed.
-sng.4.13	Thy plants [are] an orchard of pomegranates, with pleasant fruits; camphire, with spikenard,
-sng.4.14	Spikenard and saffron; calamus and cinnamon, with all trees of frankincense; myrrh and aloes, with all the chief spices:
-sng.4.15	A fountain of gardens, a well of living waters, and streams from Lebanon.
-sng.4.16	¶ Awake, O north wind; and come, thou south; blow upon my garden, [that] the spices thereof may flow out. Let my beloved come into his garden, and eat his pleasant fruits.
+id	text	strong
+sng.4.1	Behold, thou [art] fair, my love; behold, thou [art] fair; thou [hast] doves’ eyes within thy locks: thy hair [is] as a flock of goats, that appear from mount Gilead.	19-23=H3303 28-32=H7474 53-57=H3303 71-77=H3123 78-82=H5869 83-89=H1157 94-99=H6777 105-109=H8181 120-125=H5739 129-134=H5795 141-147=H1570 153-158=H2022 159-165=H1568
+sng.4.2	Thy teeth [are] like a flock [of sheep that are even] shorn, which came up from the washing; whereof every one bear twins, and none [is] barren among them.	4-9=H8127 23-28=H5739 54-59=H7094 72-74=H5927 84-91=H7367 116-121=H8382 137-143=H7909
+sng.4.3	Thy lips [are] like a thread of scarlet, and thy speech [is] comely: thy temples [are] like a piece of a pomegranate within thy locks.	4-8=H8193 22-28=H2339 32-39=H8144 49-55=H4057 61-67=H5000 73-80=H7541 94-99=H6400 105-116=H7416 117-123=H1157 128-133=H6777
+sng.4.4	Thy neck [is] like the tower of David builded for an armoury, whereon there hang a thousand bucklers, all shields of mighty men.	4-8=H6677 23-28=H4026 32-37=H1732 38-45=H1129 53-60=H8530 76-80=H8518 83-91=H0505 92-100=H4043 106-113=H7982 124-127=H1368
+sng.4.5	Thy two breasts [are] like two young roes that are twins, which feed among the lilies.	4-7=H8147 8-15=H7699 27-30=H8147 31-36=H6082 37-41=H6646 51-56=H8380 64-68=H7462 79-85=H7799
+sng.4.6	Until the day break, and the shadows flee away, I will get me to the mountain of myrrh, and to the hill of frankincense.	10-13=H3117 14-19=H6315 29-36=H6752 42-46=H5127 55-58=H3212 69-77=H2022 81-86=H4753 99-103=H1389 107-119=H3828
+sng.4.7	Thou [art] all fair, my love; [there is] no spot in thee.	15-19=H3303 24-28=H7474 44-48=H3971
+sng.4.8	¶ Come with me from Lebanon, [my] spouse, with me from Lebanon: look from the top of Amana, from the top of Shenir and Hermon, from the lions’ dens, from the mountains of the leopards.	2-6=H0935 20-27=H3844 34-40=H3618 55-62=H3844 64-68=H7789 78-81=H7218 85-90=H0549 101-104=H7218 108-114=H8149 119-125=H2768 136-142=H0738 143-147=H4585 158-167=H2042 175-183=H5246
+sng.4.9	Thou hast ravished my heart, my sister, [my] spouse; thou hast ravished my heart with one of thine eyes, with one chain of thy neck.	22-27=H3823 32-38=H0269 45-51=H3618 75-80=H3823 86-89=H0259 99-103=H5869 110-113=H0259 114-119=H6060 127-131=H6677
+sng.4.10	How fair is thy love, my sister, [my] spouse! how much better is thy love than wine! and the smell of thine ointments than all spices!	4-8=H3302 16-20=H1730 25-31=H0269 38-44=H3618 55-61=H2895 69-73=H1730 79-83=H3196 93-98=H7381 108-117=H8081 127-133=H1314
+sng.4.11	Thy lips, O [my] spouse, drop [as] the honeycomb: honey and milk [are] under thy tongue; and the smell of thy garments [is] like the smell of Lebanon.	4-8=H8193 17-23=H3618 25-29=H5197 39-48=H5317 50-55=H1706 60-64=H2461 81-87=H3956 97-102=H7381 110-118=H8008 133-138=H7381 142-149=H3844
+sng.4.12	A garden inclosed [is] my sister, [my] spouse; a spring shut up, a fountain sealed.	2-8=H1588 9-17=H5274 26-32=H0269 39-45=H3618 49-55=H1530 61-63=H5274 67-75=H4599 76-82=H2856
+sng.4.13	Thy plants [are] an orchard of pomegranates, with pleasant fruits; camphire, with spikenard,	4-10=H7973 20-27=H6508 31-43=H7416 50-58=H4022 59-65=H6529 67-75=H3724 82-91=H5373
+sng.4.14	Spikenard and saffron; calamus and cinnamon, with all trees of frankincense; myrrh and aloes, with all the chief spices:	0-9=H5373 14-21=H3750 23-30=H7070 35-43=H7076 54-59=H6086 63-75=H3828 77-82=H4753 87-92=H0174 107-112=H7218 113-119=H1314
+sng.4.15	A fountain of gardens, a well of living waters, and streams from Lebanon.	2-10=H4599 14-21=H1588 25-29=H0875 33-39=H2416 40-46=H4325 52-59=H5140 65-72=H3844
+sng.4.16	¶ Awake, O north wind; and come, thou south; blow upon my garden, [that] the spices thereof may flow out. Let my beloved come into his garden, and eat his pleasant fruits.	2-7=H5782 17-21=H6828 27-31=H0935 38-43=H8486 45-49=H6315 58-64=H1588 77-83=H1314 101-104=H5140 113-120=H1730 121-125=H0935 135-141=H1588 147-150=H0398 155-163=H4022 164-170=H6529

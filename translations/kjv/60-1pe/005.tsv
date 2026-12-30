@@ -1,15 +1,15 @@
-id	text
-1pe.5.1	The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed:
-1pe.5.2	Feed the flock of God which is among you, taking the oversight [thereof], not by constraint, but willingly; not for filthy lucre, but of a ready mind;
-1pe.5.3	Neither as being lords over [God’s] heritage, but being ensamples to the flock.
-1pe.5.4	And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away.
-1pe.5.5	Likewise, ye younger, submit yourselves unto the elder. Yea, all [of you] be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.
-1pe.5.6	Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:
-1pe.5.7	Casting all your care upon him; for he careth for you.
-1pe.5.8	Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
-1pe.5.9	Whom resist stedfast in the faith, knowing that the same afflictions are accomplished in your brethren that are in the world.
-1pe.5.10	But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle [you].
-1pe.5.11	To him [be] glory and dominion for ever and ever. Amen.
-1pe.5.12	By Silvanus, a faithful brother unto you, as I suppose, I have written briefly, exhorting, and testifying that this is the true grace of God wherein ye stand.
-1pe.5.13	The [church that is] at Babylon, elected together with [you], saluteth you; and [so doth] Marcus my son.
-1pe.5.14	Greet ye one another with a kiss of charity. Peace [be] with you all that are in Christ Jesus. Amen.
+id	text	strong
+1pe.5.1	The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed:	4-10=G4245 11-16=G3588 21-26=G1722 27-30=G5213 33-39=G3870 41-44=G3588 56-61=G4850 63-66=G2532 69-76=G3144 84-94=G3804 98-104=G5547 110-114=G2532 117-125=G2844 133-138=G1391 144-149=G3195 153-161=G0601
+1pe.5.2	Feed the flock of God which is among you, taking the oversight [thereof], not by constraint, but willingly; not for filthy lucre, but of a ready mind;	0-4=G4165 9-14=G4168 18-21=G2316 31-36=G1722 37-40=G5213 53-62=G1983 74-77=G3361 81-91=G0317 93-96=G0235 97-106=G1596 108-111=G3366 123-128=G0147 130-133=G0235 145-149=G4290
+1pe.5.3	Neither as being lords over [God’s] heritage, but being ensamples to the flock.	0-7=G3366 8-10=G5613 23-27=G2634 36-44=G2819 46-49=G0235 50-55=G1096 56-65=G5179 73-78=G4168
+1pe.5.4	And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away.	4-8=G2532 19-27=G0750 34-40=G5319 51-58=G2865 61-66=G4735 70-75=G1391 92-96=G0262
+1pe.5.5	Likewise, ye younger, submit yourselves unto the elder. Yea, all [of you] be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.	0-8=G3668 13-20=G3501 22-28=G5293 29-39=G0240 49-54=G4245 56-59=G1161 61-64=G3956 92-99=G5293 116-120=G1463 121-129=G5012 131-134=G3754 135-138=G2316 139-148=G0498 153-158=G5244 160-163=G1161 164-170=G1325 171-176=G5485 184-190=G5011
+1pe.5.6	Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:	7-17=G5013 18-27=G3767 28-33=G5259 38-44=G2900 45-49=G5495 53-56=G2316 58-62=G2443 70-75=G5312 76-79=G5209 80-82=G1722 87-91=G2540
+1pe.5.7	Casting all your care upon him; for he careth for you.	0-7=G1977 8-11=G3956 12-16=G5216 17-21=G3308 22-26=G1909 27-30=G0846 32-35=G3754 36-38=G0846 39-45=G3199 46-49=G4012 50-53=G5216
+1pe.5.8	Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:	3-8=G3525 13-21=G1127 23-30=G3754 31-35=G5216 36-45=G0476 50-55=G1228 57-59=G5613 62-69=G5612 70-74=G3023 84-89=G4043 91-98=G2212 99-103=G5101 111-117=G2666
+1pe.5.9	Whom resist stedfast in the faith, knowing that the same afflictions are accomplished in your brethren that are in the world.	0-4=G3739 5-11=G0436 12-20=G4731 28-33=G4102 43-47=G1492 52-56=G0846 57-68=G3804 73-85=G2005 89-93=G5216 94-102=G0081 112-114=G1722 119-124=G2889
+1pe.5.10	But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle [you].	0-3=G1161 8-11=G2316 15-18=G3956 19-24=G5485 26-29=G3588 35-41=G2564 42-44=G2248 45-49=G1519 50-53=G0846 54-61=G0166 62-67=G1391 68-70=G1722 71-77=G5547 78-83=G2424 104-112=G3958 115-120=G3641 122-126=G2675 127-130=G5209 131-138=G2675 140-148=G4741 150-160=G4599 162-168=G2311
+1pe.5.11	To him [be] glory and dominion for ever and ever. Amen.	3-6=G0846 12-17=G1391 18-21=G2532 22-30=G2904 31-34=G1519 35-39=G0165 44-48=G0165 50-54=G0281
+1pe.5.12	By Silvanus, a faithful brother unto you, as I suppose, I have written briefly, exhorting, and testifying that this is the true grace of God wherein ye stand.	0-2=G1223 3-11=G4610 15-23=G4103 24-31=G0080 37-40=G5213 42-44=G5613 47-54=G3049 63-70=G1125 71-78=G3641 80-89=G3870 91-94=G2532 95-105=G1957 111-115=G3778 116-118=G1511 123-127=G0227 128-133=G5485 137-140=G2316 141-148=G1519 152-157=G2476
+1pe.5.13	The [church that is] at Babylon, elected together with [you], saluteth you; and [so doth] Marcus my son.	0-3=G3588 21-23=G1722 24-31=G0897 50-54=G4899 62-70=G0782 71-74=G5209 76-79=G2532 90-96=G3138 97-99=G3450 100-103=G5207
+1pe.5.14	Greet ye one another with a kiss of charity. Peace [be] with you all that are in Christ Jesus. Amen.	6-8=G0782 13-20=G0240 21-25=G1722 28-32=G5370 36-43=G0026 45-50=G1515 61-64=G5213 65-68=G3956 69-73=G3588 78-80=G1722 81-87=G5547 88-93=G2424 95-99=G0281

@@ -1,28 +1,28 @@
-id	text
-jas.1.1	James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
-jas.1.2	My brethren, count it all joy when ye fall into divers temptations;
-jas.1.3	Knowing [this], that the trying of your faith worketh patience.
-jas.1.4	But let patience have [her] perfect work, that ye may be perfect and entire, wanting nothing.
-jas.1.5	If any of you lack wisdom, let him ask of God, that giveth to all [men] liberally, and upbraideth not; and it shall be given him.
-jas.1.6	But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed.
-jas.1.7	For let not that man think that he shall receive any thing of the Lord.
-jas.1.8	A double minded man [is] unstable in all his ways.
-jas.1.9	Let the brother of low degree rejoice in that he is exalted:
-jas.1.10	But the rich, in that he is made low: because as the flower of the grass he shall pass away.
-jas.1.11	For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways.
-jas.1.12	Blessed [is] the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
-jas.1.13	Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
-jas.1.14	But every man is tempted, when he is drawn away of his own lust, and enticed.
-jas.1.15	Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.
-jas.1.16	Do not err, my beloved brethren.
-jas.1.17	Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.
-jas.1.18	Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.
-jas.1.19	Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
-jas.1.20	For the wrath of man worketh not the righteousness of God.
-jas.1.21	Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.
-jas.1.22	But be ye doers of the word, and not hearers only, deceiving your own selves.
-jas.1.23	For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
-jas.1.24	For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was.
-jas.1.25	But whoso looketh into the perfect law of liberty, and continueth [therein], he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.
-jas.1.26	If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion [is] vain.
-jas.1.27	Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, [and] to keep himself unspotted from the world.
+id	text	strong
+jas.1.1	James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.	0-5=G2385 9-16=G1401 20-23=G2316 24-27=G2532 35-39=G2962 40-45=G2424 46-52=G5547 57-60=G5443 61-67=G1427 68-74=G5443 81-84=G3588 95-101=G1290 103-111=G5463
+jas.1.2	My brethren, count it all joy when ye fall into divers temptations;	0-2=G3450 3-11=G0080 19-21=G2233 22-25=G3956 26-29=G5479 30-34=G3752 43-47=G4045 48-54=G4164 55-66=G3986
+jas.1.3	Knowing [this], that the trying of your faith worketh patience.	0-7=G1097 16-20=G3754 25-31=G1383 35-39=G5216 40-45=G4102 46-53=G2716 54-62=G5281
+jas.1.4	But let patience have [her] perfect work, that ye may be perfect and entire, wanting nothing.	0-3=G1161 8-16=G5281 17-21=G2192 28-35=G5046 36-40=G2041 42-46=G2443 54-56=G5600 57-64=G5046 65-68=G2532 69-75=G3648 77-84=G3007 85-92=G3367
+jas.1.5	If any of you lack wisdom, let him ask of God, that giveth to all [men] liberally, and upbraideth not; and it shall be given him.	0-2=G1487 3-6=G5100 10-13=G5216 14-18=G3007 19-25=G4678 35-38=G0154 39-41=G3844 42-45=G2316 52-58=G1325 62-65=G3956 72-81=G0574 83-86=G2532 87-97=G3679 98-101=G3361 103-106=G2532 119-124=G1325 125-128=G0846
+jas.1.6	But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed.	0-3=G1161 12-15=G0154 16-18=G1722 19-24=G4102 26-33=G3367 34-42=G1252 44-47=G1063 56-64=G1252 68-72=G1503 75-79=G2830 87-90=G2281 107-111=G0416 112-115=G2532 116-122=G4494
+jas.1.7	For let not that man think that he shall receive any thing of the Lord.	0-3=G1063 8-11=G3361 12-16=G1565 17-20=G0444 21-26=G3633 27-31=G3754 41-48=G2983 53-58=G5100 59-61=G3844 66-70=G2962
+jas.1.8	A double minded man [is] unstable in all his ways.	9-15=G1374 16-19=G0435 25-33=G0182 34-36=G1722 37-40=G3956 41-44=G0846 45-49=G3598
+jas.1.9	Let the brother of low degree rejoice in that he is exalted:	0-3=G1161 8-15=G0080 23-29=G5011 30-37=G2744 38-40=G1722 46-48=G0846 52-59=G5311
+jas.1.10	But the rich, in that he is made low: because as the flower of the grass he shall pass away.	0-3=G1161 8-12=G4145 14-16=G1722 22-24=G0846 33-36=G5014 38-45=G3754 46-48=G5613 53-59=G0438 67-72=G5528 87-91=G3928
+jas.1.11	For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways.	0-3=G1063 8-11=G2246 25-30=G0393 31-35=G4862 46-50=G2742 52-55=G2532 59-68=G3583 73-78=G5528 80-83=G2532 88-94=G0438 95-102=G0846 103-110=G1601 112-115=G2532 120-125=G2143 133-140=G4383 144-146=G0846 147-156=G0622 158-160=G3779 161-165=G2532 166-171=G3133 181-184=G4145 190-194=G3133 195-197=G1722 198-201=G0846 202-206=G4197
+jas.1.12	Blessed [is] the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.	0-7=G3107 17-20=G0435 21-25=G3739 26-34=G5278 35-45=G3986 47-50=G3754 59-61=G1096 62-67=G1384 78-85=G2983 90-95=G4735 99-103=G2222 105-110=G3739 115-119=G2962 125-133=G1861 137-141=G3588 147-151=G0025 152-155=G0846
+jas.1.13	Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:	7-10=G3367 11-14=G3004 15-19=G3754 26-33=G3985 40-47=G3985 48-50=G0575 51-54=G2316 56-59=G1063 60-63=G2316 74-81=G0551 87-91=G2556 93-100=G1161 101-109=G3985 110-112=G0846 117-120=G3762
+jas.1.14	But every man is tempted, when he is drawn away of his own lust, and enticed.	0-3=G1161 10-13=G1538 17-24=G3985 43-47=G1828 48-50=G5259 55-58=G2398 59-63=G1939 65-68=G2532 69-76=G1185
+jas.1.15	Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.	5-9=G1534 10-14=G1939 20-29=G4815 43-48=G5088 49-52=G0266 54-57=G1161 58-61=G0266 74-82=G0658 93-98=G0616 99-104=G2288
+jas.1.16	Do not err, my beloved brethren.	0-2=G4105 3-6=G3361 7-10=G4105 12-14=G3450 15-22=G0027 23-31=G0080
+jas.1.17	Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.	0-5=G3956 6-10=G0018 11-15=G1394 16-19=G2532 20-25=G3956 26-33=G5046 34-38=G1434 39-41=G2076 47-52=G0509 65-69=G2597 70-74=G0575 79-85=G3962 89-95=G5457 97-101=G3844 102-106=G3739 107-109=G1762 110-112=G3756 113-125=G3883 127-134=G2228 135-141=G0644 145-152=G5157
+jas.1.18	Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.	11-15=G1014 22-24=G0616 25-27=G2248 37-41=G3056 45-50=G0225 57-59=G2248 67-69=G1511 72-76=G5100 80-91=G0536 95-98=G0846 99-108=G2938
+jas.1.19	Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:	0-9=G5620 11-13=G3450 14-21=G0027 22-30=G0080 36-41=G3956 42-45=G0444 46-48=G2077 49-54=G5036 55-57=G1519 58-62=G0191 64-68=G1021 69-71=G1519 72-77=G2980 79-83=G1021 84-86=G1519 87-92=G3709
+jas.1.20	For the wrath of man worketh not the righteousness of God.	0-3=G1063 8-13=G3709 17-20=G0435 21-28=G2716 29-32=G3756 37-50=G1343 54-57=G2316
+jas.1.21	Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.	0-9=G1352 14-19=G0659 20-23=G3956 24-34=G4507 35-38=G2532 39-50=G4050 54-65=G2549 71-78=G1209 79-83=G1722 84-92=G4240 97-106=G1721 107-111=G3056 113-118=G3588 122-126=G1410 130-134=G4982 135-139=G5216 140-145=G5590
+jas.1.22	But be ye doers of the word, and not hearers only, deceiving your own selves.	0-3=G1161 4-6=G1096 10-15=G4163 23-27=G3056 29-32=G2532 33-36=G3361 37-44=G0202 45-49=G3440 51-60=G3884 70-76=G1438
+jas.1.23	For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:	0-3=G3754 4-6=G1487 7-10=G5100 16-22=G0202 30-34=G3056 36-39=G2532 40-43=G3756 46-50=G4163 52-54=G3778 55-57=G2076 63-67=G1503 70-73=G0435 74-83=G2657 84-87=G0846 88-95=G1078 96-100=G4383 101-103=G1722 106-111=G2072
+jas.1.24	For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was.	0-3=G1063 7-16=G2657 17-24=G1438 26-29=G2532 40-43=G0565 45-48=G2532 49-60=G2112 61-71=G1950 87-90=G3697 94-97=G2258
+jas.1.25	But whoso looketh into the perfect law of liberty, and continueth [therein], he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.	0-3=G1161 10-17=G3879 18-22=G1519 27-34=G5046 35-38=G3551 42-49=G1657 51-54=G2532 55-65=G3887 77-79=G3778 80-85=G1096 86-89=G3756 92-101=G1953 102-108=G0202 110-113=G0235 116-120=G4163 128-132=G2041 139-142=G3778 149-151=G2071 152-159=G3107 160-162=G1722 163-166=G0846 167-171=G4162
+jas.1.26	If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion [is] vain.	0-2=G1487 7-10=G5100 11-16=G1722 17-20=G5213 21-25=G1380 29-31=G1511 32-41=G2357 47-55=G5468 56-59=G3361 60-63=G0846 64-70=G1100 72-75=G0235 76-85=G0538 90-93=G0846 94-99=G2588 106-111=G5127 112-120=G2356 126-130=G3152
+jas.1.27	Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, [and] to keep himself unspotted from the world.	0-4=G2513 5-13=G2356 14-17=G2532 18-27=G0283 28-34=G3844 35-38=G2316 39-42=G2532 47-53=G3962 54-56=G2076 57-61=G3778 66-71=G1980 76-86=G3737 87-90=G2532 91-97=G5503 98-100=G1722 101-106=G0846 107-117=G2347 128-132=G5083 133-140=G1438 141-150=G0784 151-155=G0575 160-165=G2889

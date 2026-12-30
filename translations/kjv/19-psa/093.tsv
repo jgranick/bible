@@ -1,6 +1,6 @@
-id	text
-psa.93.1	The LORD reigneth, he is clothed with majesty; the LORD is clothed with strength, [wherewith] he hath girded himself: the world also is stablished, that it cannot be moved.
-psa.93.2	Thy throne [is] established of old: thou [art] from everlasting.
-psa.93.3	The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves.
-psa.93.4	The LORD on high [is] mightier than the noise of many waters, [yea, than] the mighty waves of the sea.
-psa.93.5	Thy testimonies are very sure: holiness becometh thine house, O LORD, for ever.
+id	text	strong
+psa.93.1	The LORD reigneth, he is clothed with majesty; the LORD is clothed with strength, [wherewith] he hath girded himself: the world also is stablished, that it cannot be moved.	4-8=H3068 9-17=H4427 25-32=H3847 38-45=H1348 51-55=H3068 59-66=H3847 72-80=H5797 102-108=H0247 122-127=H8398 136-146=H3559 166-171=H4131
+psa.93.2	Thy throne [is] established of old: thou [art] from everlasting.	4-10=H3678 16-27=H3559 31-34=H0227 52-63=H5769
+psa.93.3	The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves.	4-10=H5104 23-25=H5375 29-33=H3068 39-45=H5104 58-60=H5375 67-72=H6963 78-84=H5104 90-92=H5375 99-104=H1796
+psa.93.4	The LORD on high [is] mightier than the noise of many waters, [yea, than] the mighty waves of the sea.	4-8=H3068 12-16=H4791 22-30=H0117 40-45=H6963 49-53=H7227 54-60=H4325 78-84=H0117 85-90=H4867 98-101=H3220
+psa.93.5	Thy testimonies are very sure: holiness becometh thine house, O LORD, for ever.	4-15=H5713 20-24=H3966 25-29=H0539 31-39=H6944 40-48=H4998 55-60=H1004 64-68=H3068 74-78=H0753

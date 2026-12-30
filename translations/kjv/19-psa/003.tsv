@@ -1,9 +1,9 @@
-id	text
-psa.3.1	A Psalm of David, when he fled from Absalom his son. LORD, how are they increased that trouble me! many [are] they that rise up against me.
-psa.3.2	Many [there be] which say of my soul, [There is] no help for him in God. Selah.
-psa.3.3	But thou, O LORD, [art] a shield for me; my glory, and the lifter up of mine head.
-psa.3.4	I cried unto the LORD with my voice, and he heard me out of his holy hill. Selah.
-psa.3.5	I laid me down and slept; I awaked; for the LORD sustained me.
-psa.3.6	I will not be afraid of ten thousands of people, that have set [themselves] against me round about.
-psa.3.7	Arise, O LORD; save me, O my God: for thou hast smitten all mine enemies [upon] the cheek bone; thou hast broken the teeth of the ungodly.
-psa.3.8	Salvation [belongeth] unto the LORD: thy blessing [is] upon thy people. Selah.
+id	text	strong
+psa.3.1	A Psalm of David, when he fled from Absalom his son. LORD, how are they increased that trouble me! many [are] they that rise up against me.	2-7=H4210 11-16=H1732 26-30=H1272 31-35=H6440 36-43=H0053 48-51=H1121 53-57=H3068 72-81=H7231 87-94=H6862 99-103=H7227 125-127=H6965
+psa.3.2	Many [there be] which say of my soul, [There is] no help for him in God. Selah.	0-4=H7227 22-25=H0559 32-36=H5315 52-56=H3444 68-71=H0430 73-78=H5542
+psa.3.3	But thou, O LORD, [art] a shield for me; my glory, and the lifter up of mine head.	12-16=H3068 26-32=H4043 44-49=H3519 66-68=H7311 77-81=H7218
+psa.3.4	I cried unto the LORD with my voice, and he heard me out of his holy hill. Selah.	2-7=H7121 17-21=H3068 30-35=H6963 44-49=H6030 64-68=H6944 69-73=H2022 75-80=H5542
+psa.3.5	I laid me down and slept; I awaked; for the LORD sustained me.	10-14=H7901 19-24=H3462 28-34=H6974 44-48=H3068 49-58=H5564
+psa.3.6	I will not be afraid of ten thousands of people, that have set [themselves] against me round about.	14-20=H3372 28-37=H7233 41-47=H5971 59-62=H7896 93-98=H5439
+psa.3.7	Arise, O LORD; save me, O my God: for thou hast smitten all mine enemies [upon] the cheek bone; thou hast broken the teeth of the ungodly.	0-5=H6965 9-13=H3068 15-19=H3467 29-32=H0430 48-55=H5221 65-72=H0341 90-94=H3895 106-112=H7665 117-122=H8127 130-137=H7563
+psa.3.8	Salvation [belongeth] unto the LORD: thy blessing [is] upon thy people. Selah.	0-9=H3444 31-35=H3068 41-49=H1293 64-70=H5971 72-77=H5542

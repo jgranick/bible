@@ -1,6 +1,6 @@
-id	text
-psa.43.1	Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man.
-psa.43.2	For thou [art] the God of my strength: why dost thou cast me off? why go I mourning because of the oppression of the enemy?
-psa.43.3	O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles.
-psa.43.4	Then will I go unto the altar of God, unto God my exceeding joy: yea, upon the harp will I praise thee, O God my God.
-psa.43.5	Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, [who is] the health of my countenance, and my God.
+id	text	strong
+psa.43.1	Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man.	0-5=H8199 12-15=H0430 21-26=H7378 30-35=H7379 47-54=H3808 55-61=H1471 65-72=H6403 85-94=H4820 99-105=H5766 106-109=H0376
+psa.43.2	For thou [art] the God of my strength: why dost thou cast me off? why go I mourning because of the oppression of the enemy?	19-22=H0430 29-37=H4581 61-64=H2186 70-72=H1980 75-83=H6937 99-109=H3906 117-122=H0341
+psa.43.3	O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles.	7-10=H7971 15-20=H0216 29-34=H0571 45-49=H5148 63-68=H0935 81-85=H6944 86-90=H2022 103-114=H4908
+psa.43.4	Then will I go unto the altar of God, unto God my exceeding joy: yea, upon the harp will I praise thee, O God my God.	12-14=H0935 24-29=H4196 33-36=H0430 43-46=H0410 50-59=H8057 60-63=H1524 79-83=H3658 91-97=H3034 106-109=H0430 113-116=H0430
+psa.43.5	Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, [who is] the health of my countenance, and my God.	18-22=H7817 29-33=H5315 52-62=H1993 74-78=H3176 82-85=H0430 103-109=H3034 128-134=H3444 141-152=H6440 161-164=H0430

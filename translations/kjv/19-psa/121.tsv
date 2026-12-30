@@ -1,9 +1,9 @@
-id	text
-psa.121.1	A Song of degrees. I will lift up mine eyes unto the hills, from whence cometh my help.
-psa.121.2	My help [cometh] from the LORD, which made heaven and earth.
-psa.121.3	He will not suffer thy foot to be moved: he that keepeth thee will not slumber.
-psa.121.4	Behold, he that keepeth Israel shall neither slumber nor sleep.
-psa.121.5	The LORD [is] thy keeper: the LORD [is] thy shade upon thy right hand.
-psa.121.6	The sun shall not smite thee by day, nor the moon by night.
-psa.121.7	The LORD shall preserve thee from all evil: he shall preserve thy soul.
-psa.121.8	The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.
+id	text	strong
+psa.121.1	A Song of degrees. I will lift up mine eyes unto the hills, from whence cometh my help.	2-6=H7892 10-17=H4609 31-33=H5375 39-43=H5869 53-58=H2022 65-71=H0370 72-78=H0935 82-86=H5828
+psa.121.2	My help [cometh] from the LORD, which made heaven and earth.	3-7=H5828 26-30=H3068 38-42=H6213 43-49=H8064 54-59=H0776
+psa.121.3	He will not suffer thy foot to be moved: he that keepeth thee will not slumber.	12-18=H5414 23-27=H7272 34-39=H4132 49-56=H8104 71-78=H5123
+psa.121.4	Behold, he that keepeth Israel shall neither slumber nor sleep.	16-23=H8104 24-30=H3478 45-52=H5123 57-62=H3462
+psa.121.5	The LORD [is] thy keeper: the LORD [is] thy shade upon thy right hand.	4-8=H3068 18-24=H8104 30-34=H3068 44-49=H6738 59-64=H3225 65-69=H3027
+psa.121.6	The sun shall not smite thee by day, nor the moon by night.	4-7=H8121 18-23=H5221 32-35=H3119 45-49=H3394 53-58=H3915
+psa.121.7	The LORD shall preserve thee from all evil: he shall preserve thy soul.	4-8=H3068 15-23=H8104 38-42=H7451 53-61=H8104 66-70=H5315
+psa.121.8	The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.	4-8=H3068 15-23=H8104 34-37=H3318 53-55=H0935 87-90=H5704 91-99=H5769

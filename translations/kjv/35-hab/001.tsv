@@ -1,18 +1,18 @@
-id	text
-hab.1.1	The burden which Habakkuk the prophet did see.
-hab.1.2	O LORD, how long shall I cry, and thou wilt not hear! [even] cry out unto thee [of] violence, and thou wilt not save!
-hab.1.3	Why dost thou shew me iniquity, and cause [me] to behold grievance? for spoiling and violence [are] before me: and there are [that] raise up strife and contention.
-hab.1.4	Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.
-hab.1.5	¶ Behold ye among the heathen, and regard, and wonder marvellously: for [I] will work a work in your days, [which] ye will not believe, though it be told [you].
-hab.1.6	For, lo, I raise up the Chaldeans, [that] bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces [that are] not theirs.
-hab.1.7	They [are] terrible and dreadful: their judgment and their dignity shall proceed of themselves.
-hab.1.8	Their horses also are swifter than the leopards, and are more fierce than the evening wolves: and their horsemen shall spread themselves, and their horsemen shall come from far; they shall fly as the eagle [that] hasteth to eat.
-hab.1.9	They shall come all for violence: their faces shall sup up [as] the east wind, and they shall gather the captivity as the sand.
-hab.1.10	And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.
-hab.1.11	Then shall [his] mind change, and he shall pass over, and offend, [imputing] this his power unto his god.
-hab.1.12	¶ [Art] thou not from everlasting, O LORD my God, mine Holy One? we shall not die. O LORD, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.
-hab.1.13	[Thou art] of purer eyes than to behold evil, and canst not look on iniquity: wherefore lookest thou upon them that deal treacherously, [and] holdest thy tongue when the wicked devoureth [the man that is] more righteous than he?
-hab.1.14	And makest men as the fishes of the sea, as the creeping things, [that have] no ruler over them?
-hab.1.15	They take up all of them with the angle, they catch them in their net, and gather them in their drag: therefore they rejoice and are glad.
-hab.1.16	Therefore they sacrifice unto their net, and burn incense unto their drag; because by them their portion [is] fat, and their meat plenteous.
-hab.1.17	Shall they therefore empty their net, and not spare continually to slay the nations?
+id	text	strong
+hab.1.1	The burden which Habakkuk the prophet did see.	4-10=H4853 17-25=H2265 30-37=H5030 42-45=H2372
+hab.1.2	O LORD, how long shall I cry, and thou wilt not hear! [even] cry out unto thee [of] violence, and thou wilt not save!	2-6=H3068 25-28=H7768 48-52=H8085 65-68=H2199 84-92=H2555 112-116=H3467
+hab.1.3	Why dost thou shew me iniquity, and cause [me] to behold grievance? for spoiling and violence [are] before me: and there are [that] raise up strife and contention.	14-18=H7200 22-30=H0205 50-56=H5027 57-66=H5999 72-80=H7701 85-93=H2555 138-140=H5375 141-147=H7379 152-162=H4066
+hab.1.4	Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.	14-17=H8451 21-28=H6313 34-42=H4941 48-53=H5331 57-62=H3318 72-78=H7563 84-91=H3803 102-111=H6662 123-128=H6127 129-137=H4941 138-148=H3318
+hab.1.5	¶ Behold ye among the heathen, and regard, and wonder marvellously: for [I] will work a work in your days, [which] ye will not believe, though it be told [you].	2-8=H7200 22-29=H1471 35-41=H5027 47-53=H8539 54-66=H8539 81-85=H6466 88-92=H6467 101-105=H3117 127-134=H0539 149-153=H5608
+hab.1.6	For, lo, I raise up the Chaldeans, [that] bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces [that are] not theirs.	17-19=H6965 24-33=H3778 42-48=H4751 53-58=H4116 59-65=H1471 79-84=H1980 97-104=H4800 112-116=H0776 121-128=H3423 133-147=H4908
+hab.1.7	They [are] terrible and dreadful: their judgment and their dignity shall proceed of themselves.	11-19=H0366 24-32=H3372 40-48=H4941 59-66=H7613 73-80=H3318
+hab.1.8	Their horses also are swifter than the leopards, and are more fierce than the evening wolves: and their horsemen shall spread themselves, and their horsemen shall come from far; they shall fly as the eagle [that] hasteth to eat.	6-12=H5483 22-29=H7043 39-47=H5246 62-68=H2300 78-85=H6153 86-92=H2061 104-112=H6571 119-125=H6335 148-156=H6571 163-167=H0935 173-176=H7350 189-192=H5774 200-205=H5404 213-220=H2363 224-227=H0398
+hab.1.9	They shall come all for violence: their faces shall sup up [as] the east wind, and they shall gather the captivity as the sand.	11-15=H0935 24-32=H2555 40-45=H6440 56-58=H4041 73-77=H6921 94-100=H0622 105-114=H7628 122-126=H2344
+hab.1.10	And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.	15-20=H7046 28-33=H4428 43-50=H7336 62-67=H4890 90-96=H7832 110-114=H4013 131-135=H6651 136-140=H6083 146-150=H3920
+hab.1.11	Then shall [his] mind change, and he shall pass over, and offend, [imputing] this his power unto his god.	17-21=H7307 22-28=H2498 48-52=H5674 58-64=H0816 77-81=H2098 86-91=H3581 101-104=H0433
+hab.1.12	¶ [Art] thou not from everlasting, O LORD my God, mine Holy One? we shall not die. O LORD, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.	22-33=H6924 37-41=H3068 45-48=H0430 60-63=H6918 78-81=H4191 85-89=H3068 101-109=H7760 119-127=H4941 143-146=H6697 158-169=H3245 179-189=H3198
+hab.1.13	[Thou art] of purer eyes than to behold evil, and canst not look on iniquity: wherefore lookest thou upon them that deal treacherously, [and] holdest thy tongue when the wicked devoureth [the man that is] more righteous than he?	14-19=H2889 20-24=H5869 33-39=H7200 40-44=H7451 50-55=H3201 60-64=H5027 68-76=H5999 88-95=H5027 121-134=H0898 154-160=H2790 170-176=H7563 177-186=H1104 210-219=H6662
+hab.1.14	And makest men as the fishes of the sea, as the creeping things, [that have] no ruler over them?	4-10=H6213 11-14=H0120 22-28=H1709 36-39=H3220 57-63=H7431 80-85=H4910
+hab.1.15	They take up all of them with the angle, they catch them in their net, and gather them in their drag: therefore they rejoice and are glad.	10-12=H5927 34-39=H2443 46-51=H1641 66-69=H2764 75-81=H0622 96-100=H4365 117-124=H8055 133-137=H1523
+hab.1.16	Therefore they sacrifice unto their net, and burn incense unto their drag; because by them their portion [is] fat, and their meat plenteous.	15-24=H2076 36-39=H2764 50-57=H6999 69-73=H4365 86-90=H1992 97-104=H2506 110-113=H8082 125-129=H3978 130-139=H1277
+hab.1.17	Shall they therefore empty their net, and not spare continually to slay the nations?	21-26=H7324 33-36=H2764 46-51=H2550 52-63=H8548 67-71=H2026 76-83=H1471

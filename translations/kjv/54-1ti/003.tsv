@@ -1,17 +1,17 @@
-id	text
-1ti.3.1	This [is] a true saying, If a man desire the office of a bishop, he desireth a good work.
-1ti.3.2	A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
-1ti.3.3	Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous;
-1ti.3.4	One that ruleth well his own house, having his children in subjection with all gravity;
-1ti.3.5	(For if a man know not how to rule his own house, how shall he take care of the church of God?)
-1ti.3.6	Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
-1ti.3.7	Moreover he must have a good report of them which are without; lest he fall into reproach and the snare of the devil.
-1ti.3.8	Likewise [must] the deacons [be] grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
-1ti.3.9	Holding the mystery of the faith in a pure conscience.
-1ti.3.10	And let these also first be proved; then let them use the office of a deacon, being [found] blameless.
-1ti.3.11	Even so [must their] wives [be] grave, not slanderers, sober, faithful in all things.
-1ti.3.12	Let the deacons be the husbands of one wife, ruling their children and their own houses well.
-1ti.3.13	For they that have used the office of a deacon well purchase to themselves a good degree, and great boldness in the faith which is in Christ Jesus.
-1ti.3.14	These things write I unto thee, hoping to come unto thee shortly:
-1ti.3.15	But if I tarry long, that thou mayest know how thou oughtest to behave thyself in the house of God, which is the church of the living God, the pillar and ground of the truth.
-1ti.3.16	And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.
+id	text	strong
+1ti.3.1	This [is] a true saying, If a man desire the office of a bishop, he desireth a good work.	0-4=G3588 12-16=G4103 17-23=G3056 25-27=G1487 30-33=G5100 34-40=G3713 57-63=G1984 68-76=G1937 79-83=G2570 84-88=G2041
+1ti.3.2	A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;	2-8=G1985 9-13=G3767 14-18=G1163 19-21=G1511 22-31=G0423 37-44=G0435 48-51=G1520 52-56=G1135 58-66=G3524 68-73=G4998 83-92=G2887 103-114=G5382 123-128=G1317
+1ti.3.3	Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous;	0-3=G3361 13-17=G3943 19-21=G3361 22-29=G4131 31-34=G3361 52-57=G0146 59-62=G0235 63-70=G1933 78-85=G0269 91-99=G0866
+1ti.3.4	One that ruleth well his own house, having his children in subjection with all gravity;	9-15=G4291 16-20=G2573 25-28=G2398 29-34=G3624 36-42=G2192 47-55=G5043 56-58=G1722 59-69=G5292 70-74=G3326 75-78=G3956 79-86=G4587
+1ti.3.5	(For if a man know not how to rule his own house, how shall he take care of the church of God?)	1-4=G1161 5-7=G1487 10-13=G5100 14-18=G1492 19-22=G3756 23-26=G1492 30-34=G4291 39-42=G2398 43-48=G3624 50-53=G4459 68-72=G1959 80-86=G1577 90-93=G2316
+1ti.3.6	Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.	0-3=G3361 6-12=G3504 14-18=G3361 40-45=G5187 49-53=G1706 54-58=G1519 63-75=G2917 83-88=G1228
+1ti.3.7	Moreover he must have a good report of them which are without; lest he fall into reproach and the snare of the devil.	0-8=G1161 9-11=G0846 12-16=G1163 17-21=G2192 24-28=G2570 29-35=G3141 36-38=G0575 54-61=G1855 63-67=G3361 71-75=G1706 76-80=G1519 81-89=G3680 90-93=G2532 98-103=G3803 111-116=G1228
+1ti.3.8	Likewise [must] the deacons [be] grave, not doubletongued, not given to much wine, not greedy of filthy lucre;	0-8=G5615 20-27=G1249 33-38=G4586 40-43=G3361 44-57=G1351 59-62=G3361 69-71=G4337 72-76=G4183 77-81=G3631 83-86=G3361 104-109=G0146
+1ti.3.9	Holding the mystery of the faith in a pure conscience.	0-7=G2192 12-19=G3466 27-32=G4102 33-35=G1722 38-42=G2513 43-53=G4893
+1ti.3.10	And let these also first be proved; then let them use the office of a deacon, being [found] blameless.	0-3=G1161 4-7=G1381 8-13=G3778 14-18=G2532 19-24=G4412 28-34=G1381 36-40=G1534 70-76=G1247 78-83=G5607 92-101=G0410
+1ti.3.11	Even so [must their] wives [be] grave, not slanderers, sober, faithful in all things.	5-7=G5615 21-26=G1135 32-37=G4586 39-42=G3361 43-53=G1228 55-60=G3524 62-70=G4103 71-73=G1722 78-84=G3956
+1ti.3.12	Let the deacons be the husbands of one wife, ruling their children and their own houses well.	0-3=G2077 8-15=G1249 16-18=G2077 23-31=G0435 35-38=G1520 39-43=G1135 45-51=G4291 58-66=G5043 67-70=G2532 77-80=G2398 81-87=G3624 88-92=G2573
+1ti.3.13	For they that have used the office of a deacon well purchase to themselves a good degree, and great boldness in the faith which is in Christ Jesus.	0-3=G1063 40-46=G1247 47-51=G2573 52-60=G4046 64-74=G1438 77-81=G2570 82-88=G0898 90-93=G2532 94-99=G4183 100-108=G3954 109-111=G1722 116-121=G4102 128-130=G3588 131-133=G1722 134-140=G5547 141-146=G2424
+1ti.3.14	These things write I unto thee, hoping to come unto thee shortly:	6-12=G5023 19-20=G1125 26-30=G4671 32-38=G1679 42-46=G2064 47-51=G4314 52-56=G4571 57-64=G5032
+1ti.3.15	But if I tarry long, that thou mayest know how thou oughtest to behave thyself in the house of God, which is the church of the living God, the pillar and ground of the truth.	0-3=G1161 4-6=G1437 15-19=G1019 21-25=G2443 38-42=G1492 43-46=G4459 52-60=G1163 71-78=G0390 79-81=G1722 86-91=G3624 95-98=G2316 100-105=G3748 106-108=G2076 113-119=G1577 127-133=G2198 134-137=G2316 143-149=G4769 150-153=G2532 154-160=G1477 168-173=G0225
+1ti.3.16	And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.	0-3=G2532 12-23=G3672 24-29=G3173 30-32=G2076 37-44=G3466 48-57=G2150 59-62=G2316 67-75=G5319 76-78=G1722 83-88=G4561 90-99=G1344 100-102=G1722 107-113=G4151 115-119=G3700 123-129=G0032 131-139=G2784 140-144=G1722 149-157=G1484 168-170=G4100 171-173=G1722 178-183=G2889 194-196=G0353 197-201=G1722 202-207=G1391

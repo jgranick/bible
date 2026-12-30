@@ -1,14 +1,14 @@
-id	text
-psa.21.1	To the chief Musician, A Psalm of David. The king shall joy in thy strength, O LORD; and in thy salvation how greatly shall he rejoice!
-psa.21.2	Thou hast given him his heart’s desire, and hast not withholden the request of his lips. Selah.
-psa.21.3	For thou preventest him with the blessings of goodness: thou settest a crown of pure gold on his head.
-psa.21.4	He asked life of thee, [and] thou gavest [it] him, [even] length of days for ever and ever.
-psa.21.5	His glory [is] great in thy salvation: honour and majesty hast thou laid upon him.
-psa.21.6	For thou hast made him most blessed for ever: thou hast made him exceeding glad with thy countenance.
-psa.21.7	For the king trusteth in the LORD, and through the mercy of the most High he shall not be moved.
-psa.21.8	Thine hand shall find out all thine enemies: thy right hand shall find out those that hate thee.
-psa.21.9	Thou shalt make them as a fiery oven in the time of thine anger: the LORD shall swallow them up in his wrath, and the fire shall devour them.
-psa.21.10	Their fruit shalt thou destroy from the earth, and their seed from among the children of men.
-psa.21.11	For they intended evil against thee: they imagined a mischievous device, [which] they are not able [to perform].
-psa.21.12	Therefore shalt thou make them turn their back, [when] thou shalt make ready [thine arrows] upon thy strings against the face of them.
-psa.21.13	Be thou exalted, LORD, in thine own strength: [so] will we sing and praise thy power.
+id	text	strong
+psa.21.1	To the chief Musician, A Psalm of David. The king shall joy in thy strength, O LORD; and in thy salvation how greatly shall he rejoice!	13-21=H5329 25-30=H4210 34-39=H1732 45-49=H4428 56-59=H8055 67-75=H5797 79-83=H3068 96-105=H3444 110-117=H3966 127-134=H1523
+psa.21.2	Thou hast given him his heart’s desire, and hast not withholden the request of his lips. Selah.	10-15=H5414 24-31=H3820 32-38=H8378 53-63=H4513 68-75=H0782 83-87=H8193 89-94=H5542
+psa.21.3	For thou preventest him with the blessings of goodness: thou settest a crown of pure gold on his head.	9-19=H6923 33-42=H1293 46-54=H2896 61-68=H7896 71-76=H5850 85-89=H6337 97-101=H7218
+psa.21.4	He asked life of thee, [and] thou gavest [it] him, [even] length of days for ever and ever.	3-8=H7592 9-13=H2416 34-40=H5414 58-64=H0753 68-72=H3117 77-81=H5769 86-90=H5703
+psa.21.5	His glory [is] great in thy salvation: honour and majesty hast thou laid upon him.	4-9=H3519 15-20=H1419 28-37=H3444 39-45=H1935 50-57=H1926 68-72=H7737
+psa.21.6	For thou hast made him most blessed for ever: thou hast made him exceeding glad with thy countenance.	14-18=H7896 28-35=H1293 40-44=H5703 56-60=H2302 75-79=H8057 89-100=H6440
+psa.21.7	For the king trusteth in the LORD, and through the mercy of the most High he shall not be moved.	8-12=H4428 13-21=H0982 29-33=H3068 51-56=H2617 69-73=H5945 90-95=H4131
+psa.21.8	Thine hand shall find out all thine enemies: thy right hand shall find out those that hate thee.	6-10=H3027 22-25=H4672 36-43=H0341 55-59=H3225 71-74=H4672 86-90=H8130
+psa.21.9	Thou shalt make them as a fiery oven in the time of thine anger: the LORD shall swallow them up in his wrath, and the fire shall devour them.	11-15=H7896 26-31=H0784 32-36=H8574 44-48=H6256 58-63=H6440 69-73=H3068 93-95=H1104 103-108=H0639 118-122=H0784 129-135=H0398
+psa.21.10	Their fruit shalt thou destroy from the earth, and their seed from among the children of men.	6-11=H6529 23-30=H0006 40-45=H0776 57-61=H2233 77-85=H1121 89-92=H0120
+psa.21.11	For they intended evil against thee: they imagined a mischievous device, [which] they are not able [to perform].	9-17=H5186 18-22=H7451 42-50=H2803 65-71=H4209 94-98=H3201
+psa.21.12	Therefore shalt thou make them turn their back, [when] thou shalt make ready [thine arrows] upon thy strings against the face of them.	21-25=H7896 42-46=H7926 71-76=H3559 101-108=H4340 121-125=H6440
+psa.21.13	Be thou exalted, LORD, in thine own strength: [so] will we sing and praise thy power.	8-15=H7311 17-21=H3068 36-44=H5797 59-63=H7891 68-74=H2167 79-84=H1369

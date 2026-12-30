@@ -1,26 +1,26 @@
-id	text
-job.24.1	Why, seeing times are not hidden from the Almighty, do they that know him not see his days?
-job.24.2	[Some] remove the landmarks; they violently take away flocks, and feed [thereof].
-job.24.3	They drive away the ass of the fatherless, they take the widow’s ox for a pledge.
-job.24.4	They turn the needy out of the way: the poor of the earth hide themselves together.
-job.24.5	Behold, [as] wild asses in the desert, go they forth to their work; rising betimes for a prey: the wilderness [yieldeth] food for them [and] for [their] children.
-job.24.6	They reap [every one] his corn in the field: and they gather the vintage of the wicked.
-job.24.7	They cause the naked to lodge without clothing, that [they have] no covering in the cold.
-job.24.8	They are wet with the showers of the mountains, and embrace the rock for want of a shelter.
-job.24.9	They pluck the fatherless from the breast, and take a pledge of the poor.
-job.24.10	They cause [him] to go naked without clothing, and they take away the sheaf [from] the hungry;
-job.24.11	[Which] make oil within their walls, [and] tread [their] winepresses, and suffer thirst.
-job.24.12	Men groan from out of the city, and the soul of the wounded crieth out: yet God layeth not folly [to them].
-job.24.13	They are of those that rebel against the light; they know not the ways thereof, nor abide in the paths thereof.
-job.24.14	The murderer rising with the light killeth the poor and needy, and in the night is as a thief.
-job.24.15	The eye also of the adulterer waiteth for the twilight, saying, No eye shall see me: and disguiseth [his] face.
-job.24.16	In the dark they dig through houses, [which] they had marked for themselves in the daytime: they know not the light.
-job.24.17	For the morning [is] to them even as the shadow of death: if [one] know [them, they are in] the terrors of the shadow of death.
-job.24.18	He [is] swift as the waters; their portion is cursed in the earth: he beholdeth not the way of the vineyards.
-job.24.19	Drought and heat consume the snow waters: [so doth] the grave [those which] have sinned.
-job.24.20	The womb shall forget him; the worm shall feed sweetly on him; he shall be no more remembered; and wickedness shall be broken as a tree.
-job.24.21	He evil entreateth the barren [that] beareth not: and doeth not good to the widow.
-job.24.22	He draweth also the mighty with his power: he riseth up, and no [man] is sure of life.
-job.24.23	[Though] it be given him [to be] in safety, whereon he resteth; yet his eyes [are] upon their ways.
-job.24.24	They are exalted for a little while, but are gone and brought low; they are taken out of the way as all [other], and cut off as the tops of the ears of corn.
-job.24.25	And if [it be] not [so] now, who will make me a liar, and make my speech nothing worth?
+id	text	strong
+job.24.1	Why, seeing times are not hidden from the Almighty, do they that know him not see his days?	12-17=H6256 26-32=H6845 42-50=H7706 65-69=H3045 78-81=H2372 86-90=H3117
+job.24.2	[Some] remove the landmarks; they violently take away flocks, and feed [thereof].	7-13=H5381 18-27=H1367 49-53=H1497 54-60=H5739 66-70=H7462
+job.24.3	They drive away the ass of the fatherless, they take the widow’s ox for a pledge.	11-15=H5090 20-23=H2543 31-41=H3490 48-52=H2254 57-64=H0490 65-67=H7794 74-80=H2254
+job.24.4	They turn the needy out of the way: the poor of the earth hide themselves together.	5-9=H5186 14-19=H0034 31-34=H1870 40-44=H6041 52-57=H0776 58-62=H2244 74-82=H3162
+job.24.5	Behold, [as] wild asses in the desert, go they forth to their work; rising betimes for a prey: the wilderness [yieldeth] food for them [and] for [their] children.	18-23=H6501 31-37=H4057 47-52=H3318 62-66=H6467 75-82=H7836 89-93=H2964 99-109=H6160 121-125=H3899 153-161=H5288
+job.24.6	They reap [every one] his corn in the field: and they gather the vintage of the wicked.	5-9=H7114 26-30=H1098 38-43=H7704 54-60=H3953 65-72=H3754 80-86=H7563
+job.24.7	They cause the naked to lodge without clothing, that [they have] no covering in the cold.	15-20=H6174 24-29=H3885 38-46=H3830 68-76=H3682 84-88=H7135
+job.24.8	They are wet with the showers of the mountains, and embrace the rock for want of a shelter.	9-12=H7372 22-29=H2230 37-46=H2022 52-59=H2263 64-68=H6697 83-90=H4268
+job.24.9	They pluck the fatherless from the breast, and take a pledge of the poor.	5-10=H1497 15-25=H3490 35-41=H7699 54-60=H2254 68-72=H6041
+job.24.10	They cause [him] to go naked without clothing, and they take away the sheaf [from] the hungry;	20-22=H1980 23-28=H6174 37-45=H3830 61-65=H5375 70-75=H6016 87-93=H7457
+job.24.11	[Which] make oil within their walls, [and] tread [their] winepresses, and suffer thirst.	13-16=H6671 17-23=H0996 30-35=H7791 43-48=H1869 57-68=H3342 81-87=H6770
+job.24.12	Men groan from out of the city, and the soul of the wounded crieth out: yet God layeth not folly [to them].	0-3=H4962 4-9=H5008 26-30=H5892 40-44=H5315 52-59=H2491 67-70=H7768 76-79=H0433 80-86=H7760 91-96=H8604
+job.24.13	They are of those that rebel against the light; they know not the ways thereof, nor abide in the paths thereof.	23-28=H4775 41-46=H0216 53-57=H5234 66-70=H1870 84-89=H3427 97-102=H5410
+job.24.14	The murderer rising with the light killeth the poor and needy, and in the night is as a thief.	4-12=H7523 13-19=H6965 29-34=H0216 35-42=H6991 47-51=H6041 56-61=H0034 74-79=H3915 88-93=H1590
+job.24.15	The eye also of the adulterer waiteth for the twilight, saying, No eye shall see me: and disguiseth [his] face.	4-7=H5869 20-29=H5003 30-37=H8104 46-54=H5399 56-62=H0559 67-70=H5869 77-80=H7789 89-99=H5643 106-110=H6440
+job.24.16	In the dark they dig through houses, [which] they had marked for themselves in the daytime: they know not the light.	7-11=H2822 21-28=H2864 29-35=H1004 54-60=H2856 83-90=H3119 97-101=H3045 110-115=H0216
+job.24.17	For the morning [is] to them even as the shadow of death: if [one] know [them, they are in] the terrors of the shadow of death.	8-15=H1242 34-36=H3162 51-56=H6757 67-71=H5234 96-103=H1091 121-126=H6757
+job.24.18	He [is] swift as the waters; their portion is cursed in the earth: he beholdeth not the way of the vineyards.	8-13=H7031 21-27=H6440 35-42=H2513 46-52=H7043 60-65=H0776 70-79=H6437 88-91=H1870 99-108=H3754
+job.24.19	Drought and heat consume the snow waters: [so doth] the grave [those which] have sinned.	0-7=H6723 12-16=H2527 17-24=H1497 29-33=H7950 34-40=H4325 56-61=H7585 81-87=H2398
+job.24.20	The womb shall forget him; the worm shall feed sweetly on him; he shall be no more remembered; and wickedness shall be broken as a tree.	4-8=H7358 15-21=H7911 31-35=H7415 47-54=H4988 83-93=H2142 99-109=H5766 119-125=H7665 131-135=H6086
+job.24.21	He evil entreateth the barren [that] beareth not: and doeth not good to the widow.	8-18=H7462 23-29=H6135 37-44=H3205 64-68=H3190 76-81=H0490
+job.24.22	He draweth also the mighty with his power: he riseth up, and no [man] is sure of life.	3-10=H4900 20-26=H0047 36-41=H3581 53-55=H6965 73-77=H0539 81-85=H2416
+job.24.23	[Though] it be given him [to be] in safety, whereon he resteth; yet his eyes [are] upon their ways.	15-20=H5414 36-42=H0983 55-62=H8172 72-76=H5869 94-98=H1870
+job.24.24	They are exalted for a little while, but are gone and brought low; they are taken out of the way as all [other], and cut off as the tops of the ears of corn.	9-16=H7426 30-35=H4592 62-65=H4355 82-85=H7092 93-96=H1870 121-124=H5243 132-136=H7218 152-156=H7641
+job.24.25	And if [it be] not [so] now, who will make me a liar, and make my speech nothing worth?	24-27=H0645 38-42=H7760 48-52=H3576 58-62=H7760 66-72=H4405 81-86=H0408

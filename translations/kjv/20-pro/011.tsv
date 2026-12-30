@@ -1,32 +1,32 @@
-id	text
-pro.11.1	A false balance [is] abomination to the LORD: but a just weight [is] his delight.
-pro.11.2	[When] pride cometh, then cometh shame: but with the lowly [is] wisdom.
-pro.11.3	The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them.
-pro.11.4	Riches profit not in the day of wrath: but righteousness delivereth from death.
-pro.11.5	The righteousness of the perfect shall direct his way: but the wicked shall fall by his own wickedness.
-pro.11.6	The righteousness of the upright shall deliver them: but transgressors shall be taken in [their own] naughtiness.
-pro.11.7	When a wicked man dieth, [his] expectation shall perish: and the hope of unjust [men] perisheth.
-pro.11.8	The righteous is delivered out of trouble, and the wicked cometh in his stead.
-pro.11.9	An hypocrite with [his] mouth destroyeth his neighbour: but through knowledge shall the just be delivered.
-pro.11.10	When it goeth well with the righteous, the city rejoiceth: and when the wicked perish, [there is] shouting.
-pro.11.11	By the blessing of the upright the city is exalted: but it is overthrown by the mouth of the wicked.
-pro.11.12	He that is void of wisdom despiseth his neighbour: but a man of understanding holdeth his peace.
-pro.11.13	A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter.
-pro.11.14	Where no counsel [is], the people fall: but in the multitude of counsellors [there is] safety.
-pro.11.15	He that is surety for a stranger shall smart [for it:] and he that hateth suretiship is sure.
-pro.11.16	A gracious woman retaineth honour: and strong [men] retain riches.
-pro.11.17	The merciful man doeth good to his own soul: but [he that is] cruel troubleth his own flesh.
-pro.11.18	The wicked worketh a deceitful work: but to him that soweth righteousness [shall be] a sure reward.
-pro.11.19	As righteousness [tendeth] to life: so he that pursueth evil [pursueth it] to his own death.
-pro.11.20	They that are of a froward heart [are] abomination to the LORD: but [such as are] upright in [their] way [are] his delight.
-pro.11.21	[Though] hand [join] in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.
-pro.11.22	[As] a jewel of gold in a swine’s snout, [so is] a fair woman which is without discretion.
-pro.11.23	The desire of the righteous [is] only good: [but] the expectation of the wicked [is] wrath.
-pro.11.24	There is that scattereth, and yet increaseth; and [there is] that withholdeth more than is meet, but [it tendeth] to poverty.
-pro.11.25	The liberal soul shall be made fat: and he that watereth shall be watered also himself.
-pro.11.26	He that withholdeth corn, the people shall curse him: but blessing [shall be] upon the head of him that selleth [it].
-pro.11.27	He that diligently seeketh good procureth favour: but he that seeketh mischief, it shall come unto him.
-pro.11.28	He that trusteth in his riches shall fall: but the righteous shall flourish as a branch.
-pro.11.29	He that troubleth his own house shall inherit the wind: and the fool [shall be] servant to the wise of heart.
-pro.11.30	The fruit of the righteous [is] a tree of life; and he that winneth souls [is] wise.
-pro.11.31	Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner.
+id	text	strong
+pro.11.1	A false balance [is] abomination to the LORD: but a just weight [is] his delight.	2-7=H4820 8-15=H3976 21-32=H8441 40-44=H3068 52-56=H8003 57-63=H0068 73-80=H7522
+pro.11.2	[When] pride cometh, then cometh shame: but with the lowly [is] wisdom.	7-12=H2087 13-19=H0935 26-32=H0935 33-38=H7036 53-58=H6800 64-70=H2451
+pro.11.3	The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them.	4-13=H8538 21-28=H3477 35-40=H5148 55-67=H5558 71-84=H0898 91-98=H7703
+pro.11.4	Riches profit not in the day of wrath: but righteousness delivereth from death.	0-6=H1952 7-13=H3276 25-28=H3117 32-37=H5678 43-56=H6666 57-67=H5337 73-78=H4194
+pro.11.5	The righteousness of the perfect shall direct his way: but the wicked shall fall by his own wickedness.	4-17=H6666 25-32=H8549 39-45=H3474 50-53=H1870 63-69=H7563 76-80=H5307 92-102=H7564
+pro.11.6	The righteousness of the upright shall deliver them: but transgressors shall be taken in [their own] naughtiness.	4-17=H6666 25-32=H3477 39-46=H5337 57-70=H0898 80-85=H3920 101-112=H1942
+pro.11.7	When a wicked man dieth, [his] expectation shall perish: and the hope of unjust [men] perisheth.	7-13=H7563 14-17=H0120 18-23=H4194 31-42=H8615 49-55=H0006 65-69=H8431 73-79=H0205 86-95=H0006
+pro.11.8	The righteous is delivered out of trouble, and the wicked cometh in his stead.	4-13=H6662 27-30=H2502 34-41=H6869 51-57=H7563 58-64=H0935
+pro.11.9	An hypocrite with [his] mouth destroyeth his neighbour: but through knowledge shall the just be delivered.	3-12=H2611 24-29=H6310 30-40=H7843 45-54=H7453 68-77=H1847 88-92=H6662 96-105=H2502
+pro.11.10	When it goeth well with the righteous, the city rejoiceth: and when the wicked perish, [there is] shouting.	14-18=H2898 28-37=H6662 43-47=H7151 48-57=H5970 72-78=H7563 79-85=H0006 98-106=H7440
+pro.11.11	By the blessing of the upright the city is exalted: but it is overthrown by the mouth of the wicked.	7-15=H1293 23-30=H3477 35-39=H7176 43-50=H7311 62-72=H2040 80-85=H6310 93-99=H7563
+pro.11.12	He that is void of wisdom despiseth his neighbour: but a man of understanding holdeth his peace.	11-15=H2638 19-25=H3820 26-35=H0936 40-49=H7453 57-60=H0376 64-77=H8394 90-95=H2790
+pro.11.13	A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter.	2-12=H1980 13-22=H1540 23-30=H5475 52-60=H0539 61-67=H7307 68-78=H3680 83-89=H1697
+pro.11.14	Where no counsel [is], the people fall: but in the multitude of counsellors [there is] safety.	9-16=H8458 27-33=H5971 34-38=H5307 51-60=H7230 64-75=H3289 87-93=H8668
+pro.11.15	He that is surety for a stranger shall smart [for it:] and he that hateth suretiship is sure.	11-17=H6148 24-32=H2114 39-44=H7321 67-73=H8130 74-84=H8628 88-92=H0982
+pro.11.16	A gracious woman retaineth honour: and strong [men] retain riches.	2-10=H2580 11-16=H0802 17-26=H8551 27-33=H3519 39-45=H6184 52-58=H8551 59-65=H6239
+pro.11.17	The merciful man doeth good to his own soul: but [he that is] cruel troubleth his own flesh.	4-12=H2617 13-16=H0376 23-27=H1580 39-43=H5315 62-67=H0394 68-77=H5916 86-91=H7607
+pro.11.18	The wicked worketh a deceitful work: but to him that soweth righteousness [shall be] a sure reward.	4-10=H7563 11-18=H6213 21-30=H8267 31-35=H6468 53-59=H2232 60-73=H6666 87-91=H0571 92-98=H7938
+pro.11.19	As righteousness [tendeth] to life: so he that pursueth evil [pursueth it] to his own death.	3-16=H6666 30-34=H2416 47-55=H7291 56-60=H7451 86-91=H4194
+pro.11.20	They that are of a froward heart [are] abomination to the LORD: but [such as are] upright in [their] way [are] his delight.	19-26=H6141 27-32=H3820 39-50=H8441 58-62=H3068 82-89=H8549 101-104=H1870 115-122=H7522
+pro.11.21	[Though] hand [join] in hand, the wicked shall not be unpunished: but the seed of the righteous shall be delivered.	9-13=H3027 24-28=H3027 34-40=H7451 54-64=H5352 74-78=H2233 86-95=H6662 105-114=H4422
+pro.11.22	[As] a jewel of gold in a swine’s snout, [so is] a fair woman which is without discretion.	7-12=H5141 16-20=H2091 26-33=H2386 34-39=H0639 51-55=H3303 56-61=H0802 71-78=H5493 79-89=H2940
+pro.11.23	The desire of the righteous [is] only good: [but] the expectation of the wicked [is] wrath.	4-10=H8378 18-27=H6662 38-42=H2896 54-65=H8615 73-79=H7563 85-90=H5678
+pro.11.24	There is that scattereth, and yet increaseth; and [there is] that withholdeth more than is meet, but [it tendeth] to poverty.	6-8=H3426 14-24=H6340 34-44=H3254 66-77=H2820 91-95=H3476 117-124=H4270
+pro.11.25	The liberal soul shall be made fat: and he that watereth shall be watered also himself.	4-11=H1293 12-16=H5315 31-34=H1878 48-56=H7301 66-73=H3384
+pro.11.26	He that withholdeth corn, the people shall curse him: but blessing [shall be] upon the head of him that selleth [it].	8-19=H4513 20-24=H1250 30-36=H3816 43-48=H5344 58-66=H1293 87-91=H7218 104-111=H7666
+pro.11.27	He that diligently seeketh good procureth favour: but he that seeketh mischief, it shall come unto him.	19-26=H7836 27-31=H2896 32-41=H1245 42-48=H7522 62-69=H1875 70-78=H7451 89-93=H0935
+pro.11.28	He that trusteth in his riches shall fall: but the righteous shall flourish as a branch.	8-16=H0982 24-30=H6239 37-41=H5307 51-60=H6662 67-75=H6524 81-87=H5929
+pro.11.29	He that troubleth his own house shall inherit the wind: and the fool [shall be] servant to the wise of heart.	8-17=H5916 26-31=H1004 38-45=H5157 50-54=H7307 64-68=H0191 80-87=H5650 95-99=H2450 103-108=H3820
+pro.11.30	The fruit of the righteous [is] a tree of life; and he that winneth souls [is] wise.	4-9=H6529 17-26=H6662 34-38=H6086 42-46=H2416 60-67=H3947 68-73=H5315 79-83=H2450
+pro.11.31	Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner.	12-21=H6662 31-42=H7999 50-55=H0776 71-77=H7563 86-92=H2398

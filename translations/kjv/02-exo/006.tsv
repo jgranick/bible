@@ -1,31 +1,31 @@
-id	text
-exo.6.1	Then the LORD said unto Moses, Now shalt thou see what I will do to Pharaoh: for with a strong hand shall he let them go, and with a strong hand shall he drive them out of his land.
-exo.6.2	And God spake unto Moses, and said unto him, I [am] the LORD:
-exo.6.3	And I appeared unto Abraham, unto Isaac, and unto Jacob, by [the name of] God Almighty, but by my name JEHOVAH was I not known to them.
-exo.6.4	And I have also established my covenant with them, to give them the land of Canaan, the land of their pilgrimage, wherein they were strangers.
-exo.6.5	And I have also heard the groaning of the children of Israel, whom the Egyptians keep in bondage; and I have remembered my covenant.
-exo.6.6	Wherefore say unto the children of Israel, I [am] the LORD, and I will bring you out from under the burdens of the Egyptians, and I will rid you out of their bondage, and I will redeem you with a stretched out arm, and with great judgments:
-exo.6.7	And I will take you to me for a people, and I will be to you a God: and ye shall know that I [am] the LORD your God, which bringeth you out from under the burdens of the Egyptians.
-exo.6.8	And I will bring you in unto the land, concerning the which I did swear to give it to Abraham, to Isaac, and to Jacob; and I will give it you for an heritage: I [am] the LORD.
-exo.6.9	¶ And Moses spake so unto the children of Israel: but they hearkened not unto Moses for anguish of spirit, and for cruel bondage.
-exo.6.10	And the LORD spake unto Moses, saying,
-exo.6.11	Go in, speak unto Pharaoh king of Egypt, that he let the children of Israel go out of his land.
-exo.6.12	And Moses spake before the LORD, saying, Behold, the children of Israel have not hearkened unto me; how then shall Pharaoh hear me, who [am] of uncircumcised lips?
-exo.6.13	And the LORD spake unto Moses and unto Aaron, and gave them a charge unto the children of Israel, and unto Pharaoh king of Egypt, to bring the children of Israel out of the land of Egypt.
-exo.6.14	¶ These [be] the heads of their fathers’ houses: The sons of Reuben the firstborn of Israel; Hanoch, and Pallu, Hezron, and Carmi: these [be] the families of Reuben.
-exo.6.15	And the sons of Simeon; Jemuel, and Jamin, and Ohad, and Jachin, and Zohar, and Shaul the son of a Canaanitish woman: these [are] the families of Simeon.
-exo.6.16	¶ And these [are] the names of the sons of Levi according to their generations; Gershon, and Kohath, and Merari: and the years of the life of Levi [were] an hundred thirty and seven years.
-exo.6.17	The sons of Gershon; Libni, and Shimi, according to their families.
-exo.6.18	And the sons of Kohath; Amram, and Izhar, and Hebron, and Uzziel: and the years of the life of Kohath [were] an hundred thirty and three years.
-exo.6.19	And the sons of Merari; Mahali and Mushi: these [are] the families of Levi according to their generations.
-exo.6.20	And Amram took him Jochebed his father’s sister to wife; and she bare him Aaron and Moses: and the years of the life of Amram [were] an hundred and thirty and seven years.
-exo.6.21	¶ And the sons of Izhar; Korah, and Nepheg, and Zichri.
-exo.6.22	And the sons of Uzziel; Mishael, and Elzaphan, and Zithri.
-exo.6.23	And Aaron took him Elisheba, daughter of Amminadab, sister of Naashon, to wife; and she bare him Nadab, and Abihu, Eleazar, and Ithamar.
-exo.6.24	And the sons of Korah; Assir, and Elkanah, and Abiasaph: these [are] the families of the Korhites.
-exo.6.25	And Eleazar Aaron’s son took him [one] of the daughters of Putiel to wife; and she bare him Phinehas: these [are] the heads of the fathers of the Levites according to their families.
-exo.6.26	These [are] that Aaron and Moses, to whom the LORD said, Bring out the children of Israel from the land of Egypt according to their armies.
-exo.6.27	These [are] they which spake to Pharaoh king of Egypt, to bring out the children of Israel from Egypt: these [are] that Moses and Aaron.
-exo.6.28	¶ And it came to pass on the day [when] the LORD spake unto Moses in the land of Egypt,
-exo.6.29	That the LORD spake unto Moses, saying, I [am] the LORD: speak thou unto Pharaoh king of Egypt all that I say unto thee.
-exo.6.30	And Moses said before the LORD, Behold, I [am] of uncircumcised lips, and how shall Pharaoh hearken unto me?
+id	text	strong
+exo.6.1	Then the LORD said unto Moses, Now shalt thou see what I will do to Pharaoh: for with a strong hand shall he let them go, and with a strong hand shall he drive them out of his land.	9-13=H3068 14-18=H0559 24-29=H4872 46-49=H7200 62-64=H6213 68-75=H6547 88-94=H2389 95-99=H3027 118-120=H7971 133-139=H2389 140-144=H3027 165-168=H1644 176-180=H0776
+exo.6.2	And God spake unto Moses, and said unto him, I [am] the LORD:	4-7=H0430 8-13=H1696 19-24=H4872 30-34=H0559 56-60=H3068
+exo.6.3	And I appeared unto Abraham, unto Isaac, and unto Jacob, by [the name of] God Almighty, but by my name JEHOVAH was I not known to them.	6-14=H7200 20-27=H0085 34-39=H3327 50-55=H3290 74-77=H0410 78-86=H7706 98-102=H8034 103-110=H3068 121-126=H3045
+exo.6.4	And I have also established my covenant with them, to give them the land of Canaan, the land of their pilgrimage, wherein they were strangers.	16-27=H6965 31-39=H1285 54-58=H5414 68-72=H0776 76-82=H3667 88-92=H0776 102-112=H4033 132-141=H1481
+exo.6.5	And I have also heard the groaning of the children of Israel, whom the Egyptians keep in bondage; and I have remembered my covenant.	16-21=H8085 26-34=H5009 42-50=H1121 54-60=H3478 62-66=H0834 71-80=H4714 89-96=H5647 109-119=H2142 123-131=H1285
+exo.6.6	Wherefore say unto the children of Israel, I [am] the LORD, and I will bring you out from under the burdens of the Egyptians, and I will rid you out of their bondage, and I will redeem you with a stretched out arm, and with great judgments:	0-9=H3651 10-13=H0559 23-31=H1121 35-41=H3478 54-58=H3068 71-76=H3318 100-107=H5450 115-124=H4714 137-140=H5337 158-165=H5656 178-184=H1350 196-205=H5186 210-213=H2220 224-229=H1419 230-239=H8201
+exo.6.7	And I will take you to me for a people, and I will be to you a God: and ye shall know that I [am] the LORD your God, which bringeth you out from under the burdens of the Egyptians.	11-15=H3947 32-38=H5971 63-66=H0430 81-85=H3045 102-106=H3068 112-115=H0430 123-131=H3318 155-162=H5450 170-179=H4714
+exo.6.8	And I will bring you in unto the land, concerning the which I did swear to give it to Abraham, to Isaac, and to Jacob; and I will give it you for an heritage: I [am] the LORD.	11-16=H0935 33-37=H0776 66-71=H5375 75-79=H5414 86-93=H0085 98-103=H3327 112-117=H3290 130-134=H5414 149-157=H4181 170-174=H3068
+exo.6.9	¶ And Moses spake so unto the children of Israel: but they hearkened not unto Moses for anguish of spirit, and for cruel bondage.	6-11=H4872 12-17=H1696 30-38=H1121 42-48=H3478 59-68=H8085 78-83=H4872 88-95=H7115 99-105=H7307 115-120=H7186 121-128=H5656
+exo.6.10	And the LORD spake unto Moses, saying,	8-12=H3068 13-18=H1696 24-29=H4872 31-37=H0559
+exo.6.11	Go in, speak unto Pharaoh king of Egypt, that he let the children of Israel go out of his land.	0-2=H0935 7-12=H1696 18-25=H6547 26-30=H4428 34-39=H4714 57-65=H1121 69-75=H3478 79-82=H7971 90-94=H0776
+exo.6.12	And Moses spake before the LORD, saying, Behold, the children of Israel have not hearkened unto me; how then shall Pharaoh hear me, who [am] of uncircumcised lips?	4-9=H4872 10-15=H1696 16-22=H6440 27-31=H3068 33-39=H0559 53-61=H1121 65-71=H3478 81-90=H8085 115-122=H6547 123-127=H8085 128-130=H0589 144-157=H6189 158-162=H8193
+exo.6.13	And the LORD spake unto Moses and unto Aaron, and gave them a charge unto the children of Israel, and unto Pharaoh king of Egypt, to bring the children of Israel out of the land of Egypt.	8-12=H3068 13-18=H1696 24-29=H4872 39-44=H0175 62-68=H6680 78-86=H1121 90-96=H3478 107-114=H6547 115-119=H4428 123-128=H4714 133-138=H3318 143-151=H1121 155-161=H3478 173-177=H0776 181-186=H4714
+exo.6.14	¶ These [be] the heads of their fathers’ houses: The sons of Reuben the firstborn of Israel; Hanoch, and Pallu, Hezron, and Carmi: these [be] the families of Reuben.	17-22=H7218 32-40=H0001 41-47=H1004 53-57=H1121 61-67=H7205 72-81=H1060 85-91=H3478 93-99=H2585 105-110=H6396 112-118=H2696 124-129=H3756 146-154=H4940 158-164=H7205
+exo.6.15	And the sons of Simeon; Jemuel, and Jamin, and Ohad, and Jachin, and Zohar, and Shaul the son of a Canaanitish woman: these [are] the families of Simeon.	8-12=H1121 16-22=H8095 24-30=H3223 36-41=H3226 47-51=H0161 57-63=H3199 69-74=H6714 80-85=H7586 90-93=H1121 111-116=H3669 134-142=H4940 146-152=H8095
+exo.6.16	¶ And these [are] the names of the sons of Levi according to their generations; Gershon, and Kohath, and Merari: and the years of the life of Levi [were] an hundred thirty and seven years.	22-27=H8034 35-39=H1121 43-47=H3878 67-78=H8435 80-87=H1648 93-99=H6955 105-111=H4847 121-126=H8141 134-138=H2416 142-146=H3878 157-164=H3967 165-171=H7970 176-181=H7651 182-187=H8141
+exo.6.17	The sons of Gershon; Libni, and Shimi, according to their families.	4-8=H1121 12-19=H1648 21-26=H3845 32-37=H8096 58-66=H4940
+exo.6.18	And the sons of Kohath; Amram, and Izhar, and Hebron, and Uzziel: and the years of the life of Kohath [were] an hundred thirty and three years.	8-12=H1121 16-22=H6955 24-29=H6019 35-40=H3324 46-52=H2275 58-64=H5816 74-79=H8141 87-91=H2416 95-101=H6955 112-119=H3967 120-126=H7970 131-136=H7969 137-142=H8141
+exo.6.19	And the sons of Merari; Mahali and Mushi: these [are] the families of Levi according to their generations.	8-12=H1121 16-22=H4847 24-30=H4249 35-40=H4187 58-66=H4940 70-74=H3878 94-105=H8435
+exo.6.20	And Amram took him Jochebed his father’s sister to wife; and she bare him Aaron and Moses: and the years of the life of Amram [were] an hundred and thirty and seven years.	4-9=H6019 10-14=H3947 19-27=H3115 32-47=H1733 51-55=H0802 65-69=H3205 74-79=H0175 84-89=H4872 99-104=H8141 112-116=H2416 120-125=H6019 136-143=H3967 148-154=H7970 159-164=H7651 165-170=H8141
+exo.6.21	¶ And the sons of Izhar; Korah, and Nepheg, and Zichri.	10-14=H1121 18-23=H3324 25-30=H7141 36-42=H5298 48-54=H2147
+exo.6.22	And the sons of Uzziel; Mishael, and Elzaphan, and Zithri.	8-12=H1121 16-22=H5816 24-31=H4332 37-45=H0469 51-57=H5644
+exo.6.23	And Aaron took him Elisheba, daughter of Amminadab, sister of Naashon, to wife; and she bare him Nadab, and Abihu, Eleazar, and Ithamar.	4-9=H0175 10-14=H3947 19-27=H0472 29-37=H1323 41-50=H5992 52-58=H0269 62-69=H5177 74-78=H0802 88-92=H3205 97-102=H5070 108-113=H0030 115-122=H0499 128-135=H0385
+exo.6.24	And the sons of Korah; Assir, and Elkanah, and Abiasaph: these [are] the families of the Korhites.	8-12=H1121 16-21=H7141 23-28=H0617 34-41=H0511 47-55=H0023 73-81=H4940 89-97=H7145
+exo.6.25	And Eleazar Aaron’s son took him [one] of the daughters of Putiel to wife; and she bare him Phinehas: these [are] the heads of the fathers of the Levites according to their families.	4-11=H0499 12-19=H0175 20-23=H1121 24-28=H3947 46-55=H1323 59-65=H6317 69-73=H0802 83-87=H3205 92-100=H6372 118-123=H7218 131-138=H0001 146-153=H3881 173-181=H4940
+exo.6.26	These [are] that Aaron and Moses, to whom the LORD said, Bring out the children of Israel from the land of Egypt according to their armies.	0-5=H1931 17-22=H0175 27-32=H4872 37-41=H0834 46-50=H3068 51-55=H0559 63-66=H3318 71-79=H1121 83-89=H3478 99-103=H0776 107-112=H4714 132-138=H6635
+exo.6.27	These [are] they which spake to Pharaoh king of Egypt, to bring out the children of Israel from Egypt: these [are] that Moses and Aaron.	0-5=H1992 23-28=H1696 32-39=H6547 40-44=H4428 48-53=H4714 64-67=H3318 72-80=H1121 84-90=H3478 96-101=H4714 120-125=H4872 130-135=H0175
+exo.6.28	¶ And it came to pass on the day [when] the LORD spake unto Moses in the land of Egypt,	29-32=H3117 44-48=H3068 49-54=H1696 60-65=H4872 73-77=H0776 81-86=H4714
+exo.6.29	That the LORD spake unto Moses, saying, I [am] the LORD: speak thou unto Pharaoh king of Egypt all that I say unto thee.	9-13=H3068 14-19=H1696 25-30=H4872 32-38=H0559 51-55=H3068 57-62=H1696 73-80=H6547 81-85=H4428 89-94=H4714 106-109=H1696
+exo.6.30	And Moses said before the LORD, Behold, I [am] of uncircumcised lips, and how shall Pharaoh hearken unto me?	4-9=H4872 10-14=H0559 15-21=H6440 26-30=H3068 50-63=H6189 64-68=H8193 84-91=H6547 92-99=H8085

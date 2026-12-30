@@ -1,27 +1,27 @@
-id	text
-gal.5.1	Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
-gal.5.2	Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing.
-gal.5.3	For I testify again to every man that is circumcised, that he is a debtor to do the whole law.
-gal.5.4	Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace.
-gal.5.5	For we through the Spirit wait for the hope of righteousness by faith.
-gal.5.6	For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.
-gal.5.7	Ye did run well; who did hinder you that ye should not obey the truth?
-gal.5.8	This persuasion [cometh] not of him that calleth you.
-gal.5.9	A little leaven leaveneth the whole lump.
-gal.5.10	I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.
-gal.5.11	And I, brethren, if I yet preach circumcision, why do I yet suffer persecution? then is the offence of the cross ceased.
-gal.5.12	I would they were even cut off which trouble you.
-gal.5.13	For, brethren, ye have been called unto liberty; only [use] not liberty for an occasion to the flesh, but by love serve one another.
-gal.5.14	For all the law is fulfilled in one word, [even] in this; Thou shalt love thy neighbour as thyself.
-gal.5.15	But if ye bite and devour one another, take heed that ye be not consumed one of another.
-gal.5.16	[This] I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
-gal.5.17	For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.
-gal.5.18	But if ye be led of the Spirit, ye are not under the law.
-gal.5.19	Now the works of the flesh are manifest, which are [these]; Adultery, fornication, uncleanness, lasciviousness,
-gal.5.20	Idolatry, witchcraft, hatred, variance, emulations, wrath, strife, seditions, heresies,
-gal.5.21	Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told [you] in time past, that they which do such things shall not inherit the kingdom of God.
-gal.5.22	But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
-gal.5.23	Meekness, temperance: against such there is no law.
-gal.5.24	And they that are Christ’s have crucified the flesh with the affections and lusts.
-gal.5.25	If we live in the Spirit, let us also walk in the Spirit.
-gal.5.26	Let us not be desirous of vain glory, provoking one another, envying one another.
+id	text	strong
+gal.5.1	Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.	6-10=G4739 11-20=G3767 28-35=G1657 36-45=G3739 46-52=G5547 58-62=G1659 63-65=G2248 66-70=G1659 72-75=G2532 76-78=G1758 79-82=G3361 83-92=G1758 93-98=G3825 108-112=G2218 116-123=G1397
+gal.5.2	Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing.	0-6=G1492 8-9=G1473 10-14=G3972 15-18=G3004 24-27=G5213 29-33=G3754 34-36=G1437 43-54=G4059 56-62=G5547 69-75=G5623 76-79=G5209 80-87=G3762
+gal.5.3	For I testify again to every man that is circumcised, that he is a debtor to do the whole law.	0-3=G1161 6-13=G3143 14-19=G3825 23-28=G3956 29-32=G0444 41-52=G4059 54-58=G3754 62-64=G2076 67-73=G3781 77-79=G4160 80-83=G3551 84-89=G3650 90-93=G3551
+gal.5.4	Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace.	0-6=G5547 10-16=G2673 17-19=G0575 35-38=G2673 40-49=G3748 61-70=G1344 71-73=G1722 78-81=G3551 97-101=G1601 102-107=G5485
+gal.5.5	For we through the Spirit wait for the hope of righteousness by faith.	0-3=G1063 4-6=G2249 19-25=G4151 31-34=G0553 39-43=G1680 47-60=G1343 61-63=G1537 64-69=G4102
+gal.5.6	For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.	0-3=G1063 4-6=G1722 7-12=G2424 13-19=G5547 20-27=G3777 28-40=G4061 41-49=G2480 50-53=G5100 61-64=G3777 65-79=G0203 81-84=G0235 85-90=G4102 97-104=G1754 105-107=G1223 108-112=G0026
+gal.5.7	Ye did run well; who did hinder you that ye should not obey the truth?	7-10=G5143 11-15=G2573 17-20=G5101 25-31=G0348 32-35=G5209 44-50=G3982 51-54=G3361 55-59=G3982 64-69=G0225
+gal.5.8	This persuasion [cometh] not of him that calleth you.	0-4=G3588 5-15=G3988 25-28=G3756 29-31=G1537 36-40=G3588 41-48=G2564 49-52=G5209
+gal.5.9	A little leaven leaveneth the whole lump.	2-8=G3398 9-15=G2219 16-25=G2220 26-29=G5445 30-35=G3650 36-40=G5445
+gal.5.10	I have confidence in you through the Lord, that ye will be none otherwise minded: but he that troubleth you shall bear his judgment, whosoever he be.	0-1=G1473 7-17=G3982 18-20=G1519 21-24=G5209 25-32=G1722 37-41=G2962 43-47=G3754 56-58=G5426 59-63=G3762 64-73=G0243 74-80=G5426 82-85=G1161 89-93=G3588 94-103=G5015 104-107=G5209 114-118=G0941 119-122=G3588 123-131=G2917 133-142=G0302 146-148=G5600
+gal.5.11	And I, brethren, if I yet preach circumcision, why do I yet suffer persecution? then is the offence of the cross ceased.	0-3=G1161 4-5=G1473 7-15=G0080 17-19=G1487 20-21=G2784 22-25=G2089 26-32=G2784 33-45=G4061 47-50=G5101 54-55=G1377 56-59=G2089 67-78=G1377 80-84=G0686 85-87=G2673 92-99=G4625 107-112=G4716 113-119=G2673
+gal.5.12	I would they were even cut off which trouble you.	2-7=G3785 13-17=G0609 18-22=G2532 27-30=G0609 31-36=G3588 37-44=G0387 45-48=G5209
+gal.5.13	For, brethren, ye have been called unto liberty; only [use] not liberty for an occasion to the flesh, but by love serve one another.	0-3=G1063 5-13=G0080 15-17=G5210 28-34=G2564 35-39=G1909 40-47=G1657 49-53=G3440 60-63=G3361 64-71=G1657 72-75=G1519 79-87=G0874 95-100=G4561 102-105=G0235 106-108=G1223 109-113=G0026 114-119=G1398 124-131=G0240
+gal.5.14	For all the law is fulfilled in one word, [even] in this; Thou shalt love thy neighbour as thyself.	0-3=G1063 4-7=G3956 12-15=G3551 19-28=G4137 29-31=G1722 32-35=G1520 36-40=G3056 49-51=G1722 52-56=G3588 69-73=G0025 74-77=G4675 78-87=G4139 88-90=G5613 91-98=G1438
+gal.5.15	But if ye bite and devour one another, take heed that ye be not consumed one of another.	0-3=G1161 4-6=G1487 10-14=G1143 15-18=G2532 19-25=G2719 30-37=G0240 44-48=G0991 57-59=G0355 60-63=G3361 64-72=G0355 73-76=G0240 77-79=G5259 80-87=G0240
+gal.5.16	[This] I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.	9-12=G3004 13-17=G1161 19-23=G4043 31-37=G4151 39-42=G2532 46-51=G5055 52-55=G3756 56-62=G5055 67-71=G1939 79-84=G4561
+gal.5.17	For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.	0-3=G1063 8-13=G4561 14-21=G1937 22-29=G2596 34-40=G4151 42-45=G1161 50-56=G4151 57-64=G2596 69-74=G4561 76-79=G1161 80-85=G5023 90-98=G0480 114-119=G0240 124-128=G2443 129-131=G4160 132-138=G3361 139-141=G4160 146-152=G5023 153-157=G3739 161-166=G2309
+gal.5.18	But if ye be led of the Spirit, ye are not under the law.	0-3=G1161 4-6=G1487 13-16=G0071 24-30=G4151 35-38=G2075 39-42=G3756 43-48=G5259 53-56=G3551
+gal.5.19	Now the works of the flesh are manifest, which are [these]; Adultery, fornication, uncleanness, lasciviousness,	0-3=G1161 8-13=G2041 21-26=G4561 27-30=G2076 31-39=G5318 41-46=G3748 47-50=G2076 60-68=G3430 70-81=G4202 83-94=G0167 96-110=G0766
+gal.5.20	Idolatry, witchcraft, hatred, variance, emulations, wrath, strife, seditions, heresies,	0-8=G1495 10-20=G5331 22-28=G2189 30-38=G2054 40-50=G2205 52-57=G2372 59-65=G2052 67-76=G1370 78-86=G0139
+gal.5.21	Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told [you] in time past, that they which do such things shall not inherit the kingdom of God.	0-8=G5355 10-17=G5408 19-30=G3178 32-42=G2970 44-47=G2532 48-52=G5125 53-57=G3664 66-71=G3739 74-78=G4302 79-82=G5213 83-89=G4302 91-93=G2531 96-100=G4277 101-105=G2532 106-110=G4277 131-135=G3754 141-146=G3588 147-149=G4238 155-161=G5108 162-167=G2816 168-171=G3756 172-179=G2816 184-191=G0932 195-198=G2316
+gal.5.22	But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,	0-3=G1161 8-13=G2590 21-27=G4151 28-30=G2076 31-35=G0026 37-40=G5479 42-47=G1515 49-62=G3115 64-74=G5544 76-84=G0019 86-91=G4102
+gal.5.23	Meekness, temperance: against such there is no law.	0-8=G4236 10-20=G1466 22-29=G2596 30-34=G5108 41-43=G2076 44-46=G3756 47-50=G3551
+gal.5.24	And they that are Christ’s have crucified the flesh with the affections and lusts.	0-3=G1161 14-17=G3588 18-26=G5547 32-41=G4717 46-51=G4561 52-56=G4862 61-71=G3804 72-75=G2532 76-81=G1939
+gal.5.25	If we live in the Spirit, let us also walk in the Spirit.	0-2=G1487 6-10=G2198 18-24=G4151 30-32=G4748 33-37=G2532 38-42=G4748 50-56=G4151
+gal.5.26	Let us not be desirous of vain glory, provoking one another, envying one another.	4-6=G1096 7-10=G3361 11-13=G1096 31-36=G2755 38-47=G4292 52-59=G0240 61-68=G5354 73-80=G0240

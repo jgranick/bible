@@ -1,34 +1,34 @@
-id	text
-num.13.1	And the LORD spake unto Moses, saying,
-num.13.2	Send thou men, that they may search the land of Canaan, which I give unto the children of Israel: of every tribe of their fathers shall ye send a man, every one a ruler among them.
-num.13.3	And Moses by the commandment of the LORD sent them from the wilderness of Paran: all those men [ were] heads of the children of Israel.
-num.13.4	And these [were] their names: of the tribe of Reuben, Shammua the son of Zaccur.
-num.13.5	Of the tribe of Simeon, Shaphat the son of Hori.
-num.13.6	Of the tribe of Judah, Caleb the son of Jephunneh.
-num.13.7	Of the tribe of Issachar, Igal the son of Joseph.
-num.13.8	Of the tribe of Ephraim, Oshea the son of Nun.
-num.13.9	Of the tribe of Benjamin, Palti the son of Raphu.
-num.13.10	Of the tribe of Zebulun, Gaddiel the son of Sodi.
-num.13.11	Of the tribe of Joseph, [namely], of the tribe of Manasseh, Gaddi the son of Susi.
-num.13.12	Of the tribe of Dan, Ammiel the son of Gemalli.
-num.13.13	Of the tribe of Asher, Sethur the son of Michael.
-num.13.14	Of the tribe of Naphtali, Nahbi the son of Vophsi.
-num.13.15	Of the tribe of Gad, Geuel the son of Machi.
-num.13.16	These [are] the names of the men which Moses sent to spy out the land. And Moses called Oshea the son of Nun Jehoshua.
-num.13.17	¶ And Moses sent them to spy out the land of Canaan, and said unto them, Get you up this [way] southward, and go up into the mountain:
-num.13.18	And see the land, what it [is;] and the people that dwelleth therein, whether they [be] strong or weak, few or many;
-num.13.19	And what the land [is] that they dwell in, whether it [be] good or bad; and what cities [they be] that they dwell in, whether in tents, or in strong holds;
-num.13.20	And what the land [is], whether it [be] fat or lean, whether there be wood therein, or not. And be ye of good courage, and bring of the fruit of the land. Now the time [was] the time of the firstripe grapes.
-num.13.21	¶ So they went up, and searched the land from the wilderness of Zin unto Rehob, as men come to Hamath.
-num.13.22	And they ascended by the south, and came unto Hebron; where Ahiman, Sheshai, and Talmai, the children of Anak, [were]. (Now Hebron was built seven years before Zoan in Egypt.)
-num.13.23	And they came unto the brook of Eshcol, and cut down from thence a branch with one cluster of grapes, and they bare it between two upon a staff; and [they brought] of the pomegranates, and of the figs.
-num.13.24	The place was called the brook Eshcol, because of the cluster of grapes which the children of Israel cut down from thence.
-num.13.25	And they returned from searching of the land after forty days.
-num.13.26	¶ And they went and came to Moses, and to Aaron, and to all the congregation of the children of Israel, unto the wilderness of Paran, to Kadesh; and brought back word unto them, and unto all the congregation, and shewed them the fruit of the land.
-num.13.27	And they told him, and said, We came unto the land whither thou sentest us, and surely it floweth with milk and honey; and this [is] the fruit of it.
-num.13.28	Nevertheless the people [be] strong that dwell in the land, and the cities [are] walled, [and] very great: and moreover we saw the children of Anak there.
-num.13.29	The Amalekites dwell in the land of the south: and the Hittites, and the Jebusites, and the Amorites, dwell in the mountains: and the Canaanites dwell by the sea, and by the coast of Jordan.
-num.13.30	And Caleb stilled the people before Moses, and said, Let us go up at once, and possess it; for we are well able to overcome it.
-num.13.31	But the men that went up with him said, We be not able to go up against the people; for they [are] stronger than we.
-num.13.32	And they brought up an evil report of the land which they had searched unto the children of Israel, saying, The land, through which we have gone to search it, [is] a land that eateth up the inhabitants thereof; and all the people that we saw in it [are] men of a great stature.
-num.13.33	And there we saw the giants, the sons of Anak, [which come] of the giants: and we were in our own sight as grasshoppers, and so we were in their sight.
+id	text	strong
+num.13.1	And the LORD spake unto Moses, saying,	8-12=H3068 13-18=H1696 24-29=H4872 31-37=H0559
+num.13.2	Send thou men, that they may search the land of Canaan, which I give unto the children of Israel: of every tribe of their fathers shall ye send a man, every one a ruler among them.	0-4=H7971 10-13=H0582 29-35=H8446 40-44=H0776 48-54=H3667 64-68=H5414 78-86=H1121 90-96=H3478 101-106=H0376 107-112=H4294 122-129=H0001 139-143=H7971 146-149=H0259 163-168=H5387
+num.13.3	And Moses by the commandment of the LORD sent them from the wilderness of Paran: all those men [were] heads of the children of Israel.	4-9=H4872 17-28=H6310 36-40=H3068 41-45=H7971 60-70=H4057 74-79=H6290 91-94=H0582 96-100=H1992 102-107=H7218 115-123=H1121 127-133=H3478
+num.13.4	And these [were] their names: of the tribe of Reuben, Shammua the son of Zaccur.	23-28=H8034 37-42=H4294 46-52=H7205 54-61=H8051 66-69=H1121 73-79=H2139
+num.13.5	Of the tribe of Simeon, Shaphat the son of Hori.	7-12=H4294 16-22=H8095 24-31=H8202 36-39=H1121 43-47=H2753
+num.13.6	Of the tribe of Judah, Caleb the son of Jephunneh.	7-12=H4294 16-21=H3063 23-28=H3612 33-36=H1121 40-49=H3312
+num.13.7	Of the tribe of Issachar, Igal the son of Joseph.	7-12=H4294 16-24=H3485 26-30=H3008 35-38=H1121 42-48=H3130
+num.13.8	Of the tribe of Ephraim, Oshea the son of Nun.	7-12=H4294 16-23=H0669 25-30=H1954 35-38=H1121 42-45=H5126
+num.13.9	Of the tribe of Benjamin, Palti the son of Raphu.	7-12=H4294 16-24=H1144 26-31=H6406 36-39=H1121 43-48=H7505
+num.13.10	Of the tribe of Zebulun, Gaddiel the son of Sodi.	7-12=H4294 16-23=H2074 25-32=H1427 37-40=H1121 44-48=H5476
+num.13.11	Of the tribe of Joseph, [namely], of the tribe of Manasseh, Gaddi the son of Susi.	7-12=H4294 16-22=H3130 41-46=H4294 50-58=H4519 60-65=H1426 70-73=H1121 77-81=H5485
+num.13.12	Of the tribe of Dan, Ammiel the son of Gemalli.	7-12=H4294 16-19=H1835 21-27=H5988 32-35=H1121 39-46=H1582
+num.13.13	Of the tribe of Asher, Sethur the son of Michael.	7-12=H4294 16-21=H0836 23-29=H5639 34-37=H1121 41-48=H4317
+num.13.14	Of the tribe of Naphtali, Nahbi the son of Vophsi.	7-12=H4294 16-24=H5321 26-31=H5147 36-39=H1121 43-49=H2058
+num.13.15	Of the tribe of Gad, Geuel the son of Machi.	7-12=H4294 16-19=H1410 21-26=H1345 31-34=H1121 38-43=H4352
+num.13.16	These [are] the names of the men which Moses sent to spy out the land. And Moses called Oshea the son of Nun Jehoshua.	16-21=H8034 29-32=H0582 39-44=H4872 45-49=H7971 57-60=H8446 65-69=H0776 75-80=H4872 81-87=H7121 88-93=H1954 98-101=H1121 105-108=H5126 109-117=H3091
+num.13.17	¶ And Moses sent them to spy out the land of Canaan, and said unto them, Get you up this [way] southward, and go up into the mountain:	6-11=H4872 12-16=H7971 29-32=H8446 37-41=H0776 45-51=H3667 57-61=H0559 81-83=H5927 95-104=H5045 113-115=H5927 125-133=H2022
+num.13.18	And see the land, what it [is;] and the people that dwelleth therein, whether they [be] strong or weak, few or many;	4-7=H7200 12-16=H0776 40-46=H5971 52-60=H3427 88-94=H2389 98-102=H7504 104-107=H4592 111-115=H7227
+num.13.19	And what the land [is] that they dwell in, whether it [be] good or bad; and what cities [they be] that they dwell in, whether in tents, or in strong holds;	13-17=H0776 39-41=H3427 59-63=H2896 67-70=H7451 81-87=H5892 108-113=H3427 114-116=H2007 129-134=H4264 149-154=H4013
+num.13.20	And what the land [is], whether it [be] fat or lean, whether there be wood therein, or not. And be ye of good courage, and bring of the fruit of the land. Now the time [was] the time of the firstripe grapes.	13-17=H0776 40-43=H8082 47-51=H7330 67-69=H3426 70-74=H6086 110-117=H2388 123-128=H3947 136-141=H6529 149-153=H0776 163-167=H3117 178-182=H3117 190-199=H1061 200-206=H6025
+num.13.21	¶ So they went up, and searched the land from the wilderness of Zin unto Rehob, as men come to Hamath.	15-17=H5927 23-31=H8446 36-40=H0776 50-60=H4057 64-67=H6790 73-78=H7340 87-91=H0935 95-101=H2574
+num.13.22	And they ascended by the south, and came unto Hebron; where Ahiman, Sheshai, and Talmai, the children of Anak, [were]. (Now Hebron was built seven years before Zoan in Egypt.)	9-17=H5927 25-30=H5045 36-40=H0935 46-52=H2275 60-66=H0289 68-75=H8344 81-87=H8526 93-101=H3211 105-109=H6061 124-130=H2275 135-140=H1129 141-146=H7651 147-152=H8141 153-159=H6440 160-164=H6814 168-173=H4714
+num.13.23	And they came unto the brook of Eshcol, and cut down from thence a branch with one cluster of grapes, and they bare it between two upon a staff; and [they brought] of the pomegranates, and of the figs.	9-13=H0935 23-28=H5158 32-38=H0812 48-52=H3772 67-73=H2156 79-82=H0259 83-90=H0811 94-100=H6025 111-115=H5375 127-130=H8147 138-143=H4132 171-183=H7416 196-200=H8384
+num.13.24	The place was called the brook Eshcol, because of the cluster of grapes which the children of Israel cut down from thence.	4-9=H4725 14-20=H7121 25-30=H5158 31-37=H0812 47-49=H0182 65-71=H0811 82-90=H1121 94-100=H3478 105-109=H3772
+num.13.25	And they returned from searching of the land after forty days.	9-17=H7725 23-32=H8446 40-44=H0776 45-50=H7093 51-56=H0705 57-61=H3117
+num.13.26	¶ And they went and came to Moses, and to Aaron, and to all the congregation of the children of Israel, unto the wilderness of Paran, to Kadesh; and brought back word unto them, and unto all the congregation, and shewed them the fruit of the land.	11-15=H3212 20-24=H0935 28-33=H4872 42-47=H0175 64-76=H5712 84-92=H1121 96-102=H3478 113-123=H4057 127-132=H6290 137-143=H6946 157-161=H7725 162-166=H1697 195-207=H5712 213-219=H7200 229-234=H6529 242-246=H0776
+num.13.27	And they told him, and said, We came unto the land whither thou sentest us, and surely it floweth with milk and honey; and this [is] the fruit of it.	9-13=H5608 23-27=H0559 32-36=H0935 46-50=H0776 64-71=H7971 90-97=H2100 103-107=H2461 112-117=H1706 137-142=H6529
+num.13.28	Nevertheless the people [be] strong that dwell in the land, and the cities [are] walled, [and] very great: and moreover we saw the children of Anak there.	0-12=H0657 17-23=H5971 29-35=H5794 41-46=H3427 54-58=H0776 68-74=H5892 81-87=H1219 95-99=H3966 100-105=H1419 123-126=H7200 131-139=H3211 143-147=H6061
+num.13.29	The Amalekites dwell in the land of the south: and the Hittites, and the Jebusites, and the Amorites, dwell in the mountains: and the Canaanites dwell by the sea, and by the coast of Jordan.	4-14=H6002 15-20=H3427 28-32=H0776 40-45=H5045 55-63=H2850 73-82=H2983 92-100=H0567 102-107=H3427 115-124=H2022 134-144=H3669 145-150=H3427 158-161=H3220 174-179=H3027 183-189=H3383
+num.13.30	And Caleb stilled the people before Moses, and said, Let us go up at once, and possess it; for we are well able to overcome it.	4-9=H3612 10-17=H2013 22-28=H5971 36-41=H4872 47-51=H0559 63-65=H5927 69-73=H5927 79-86=H3423 107-111=H3201 115-123=H3201
+num.13.31	But the men that went up with him said, We be not able to go up against the people; for they [are] stronger than we.	8-11=H0582 22-24=H5927 34-38=H0559 50-54=H3201 61-63=H5927 76-82=H5971 99-107=H2389
+num.13.32	And they brought up an evil report of the land which they had searched unto the children of Israel, saying, The land, through which we have gone to search it, [is] a land that eateth up the inhabitants thereof; and all the people that we saw in it [are] men of a great stature.	17-19=H3318 28-34=H1681 42-46=H0776 62-70=H8446 80-88=H1121 92-98=H3478 100-106=H0559 112-116=H0776 140-144=H5674 148-154=H8446 166-170=H0776 183-185=H0398 190-201=H3427 223-229=H5971 238-241=H7200 245-247=H8432 254-257=H0582 269-276=H4060
+num.13.33	And there we saw the giants, the sons of Anak, [which come] of the giants: and we were in our own sight as grasshoppers, and so we were in their sight.	13-16=H7200 21-27=H5303 33-37=H1121 41-45=H6061 67-73=H5303 98-103=H5869 107-119=H2284 145-150=H5869

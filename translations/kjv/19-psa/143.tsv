@@ -1,13 +1,13 @@
-id	text
-psa.143.1	A Psalm of David. Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, [and] in thy righteousness.
-psa.143.2	And enter not into judgment with thy servant: for in thy sight shall no man living be justified.
-psa.143.3	For the enemy hath persecuted my soul; he hath smitten my life down to the ground; he hath made me to dwell in darkness, as those that have been long dead.
-psa.143.4	Therefore is my spirit overwhelmed within me; my heart within me is desolate.
-psa.143.5	I remember the days of old; I meditate on all thy works; I muse on the work of thy hands.
-psa.143.6	I stretch forth my hands unto thee: my soul [thirsteth] after thee, as a thirsty land. Selah.
-psa.143.7	Hear me speedily, O LORD: my spirit faileth: hide not thy face from me, lest I be like unto them that go down into the pit.
-psa.143.8	Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.
-psa.143.9	Deliver me, O LORD, from mine enemies: I flee unto thee to hide me.
-psa.143.10	Teach me to do thy will; for thou [art] my God: thy spirit [is] good; lead me into the land of uprightness.
-psa.143.11	Quicken me, O LORD, for thy name’s sake: for thy righteousness’ sake bring my soul out of trouble.
-psa.143.12	And of thy mercy cut off mine enemies, and destroy all them that afflict my soul: for I [am] thy servant.
+id	text	strong
+psa.143.1	A Psalm of David. Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, [and] in thy righteousness.	2-7=H4210 11-16=H1732 18-22=H8085 26-32=H8605 36-40=H3068 47-50=H0238 57-70=H8469 79-91=H0530 92-98=H6030 116-129=H6666
+psa.143.2	And enter not into judgment with thy servant: for in thy sight shall no man living be justified.	4-9=H0935 19-27=H4941 37-44=H5650 57-62=H6440 76-82=H2416 86-95=H6663
+psa.143.3	For the enemy hath persecuted my soul; he hath smitten my life down to the ground; he hath made me to dwell in darkness, as those that have been long dead.	8-13=H0341 19-29=H7291 33-37=H5315 47-54=H1792 58-62=H2416 63-67=H1792 75-81=H0776 102-107=H3427 111-119=H4285 145-149=H5769 150-154=H4191
+psa.143.4	Therefore is my spirit overwhelmed within me; my heart within me is desolate.	16-22=H7307 23-34=H5848 49-54=H3820 55-61=H8432 68-76=H8074
+psa.143.5	I remember the days of old; I meditate on all thy works; I muse on the work of thy hands.	2-10=H2142 15-19=H3117 23-26=H6924 30-38=H1897 50-55=H6467 59-63=H7878 71-75=H4639 83-88=H3027
+psa.143.6	I stretch forth my hands unto thee: my soul [thirsteth] after thee, as a thirsty land. Selah.	10-15=H6566 19-24=H3027 39-43=H5315 73-80=H5889 81-85=H0776 87-92=H5542
+psa.143.7	Hear me speedily, O LORD: my spirit faileth: hide not thy face from me, lest I be like unto them that go down into the pit.	0-4=H6030 8-16=H4118 20-24=H3068 29-35=H7307 36-43=H3615 45-49=H5641 58-62=H6440 82-86=H4911 105-109=H3381 119-122=H0953
+psa.143.8	Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.	12-16=H8085 21-35=H2617 43-50=H1242 69-74=H0982 88-92=H3045 97-100=H1870 101-108=H2098 118-122=H3212 135-137=H5375 141-145=H5315
+psa.143.9	Deliver me, O LORD, from mine enemies: I flee unto thee to hide me.	0-7=H5337 14-18=H3068 30-37=H0341 59-63=H3680
+psa.143.10	Teach me to do thy will; for thou [art] my God: thy spirit [is] good; lead me into the land of uprightness.	0-5=H3925 12-14=H6213 19-23=H7522 43-46=H0430 52-58=H7307 64-68=H2896 70-74=H5148 87-91=H0776 95-106=H4334
+psa.143.11	Quicken me, O LORD, for thy name’s sake: for thy righteousness’ sake bring my soul out of trouble.	0-7=H2421 14-18=H3068 28-34=H8034 49-63=H6666 69-74=H3318 78-82=H5315 90-97=H6869
+psa.143.12	And of thy mercy cut off mine enemies, and destroy all them that afflict my soul: for I [am] thy servant.	11-16=H2617 21-24=H6789 30-37=H0341 43-50=H0006 65-72=H6887 76-80=H5315 97-104=H5650

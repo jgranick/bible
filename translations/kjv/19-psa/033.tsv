@@ -1,23 +1,23 @@
-id	text
-psa.33.1	Rejoice in the LORD, O ye righteous: [for] praise is comely for the upright.
-psa.33.2	Praise the LORD with harp: sing unto him with the psaltery [and] an instrument of ten strings.
-psa.33.3	Sing unto him a new song; play skilfully with a loud noise.
-psa.33.4	For the word of the LORD [is] right; and all his works [are done] in truth.
-psa.33.5	He loveth righteousness and judgment: the earth is full of the goodness of the LORD.
-psa.33.6	By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth.
-psa.33.7	He gathereth the waters of the sea together as an heap: he layeth up the depth in storehouses.
-psa.33.8	Let all the earth fear the LORD: let all the inhabitants of the world stand in awe of him.
-psa.33.9	For he spake, and it was [done;] he commanded, and it stood fast.
-psa.33.10	The LORD bringeth the counsel of the heathen to nought: he maketh the devices of the people of none effect.
-psa.33.11	The counsel of the LORD standeth for ever, the thoughts of his heart to all generations.
-psa.33.12	Blessed [is] the nation whose God [is] the LORD; [and] the people [whom] he hath chosen for his own inheritance.
-psa.33.13	The LORD looketh from heaven; he beholdeth all the sons of men.
-psa.33.14	From the place of his habitation he looketh upon all the inhabitants of the earth.
-psa.33.15	He fashioneth their hearts alike; he considereth all their works.
-psa.33.16	There is no king saved by the multitude of an host: a mighty man is not delivered by much strength.
-psa.33.17	An horse [is] a vain thing for safety: neither shall he deliver [any] by his great strength.
-psa.33.18	Behold, the eye of the LORD [is] upon them that fear him, upon them that hope in his mercy;
-psa.33.19	To deliver their soul from death, and to keep them alive in famine.
-psa.33.20	Our soul waiteth for the LORD: he [is] our help and our shield.
-psa.33.21	For our heart shall rejoice in him, because we have trusted in his holy name.
-psa.33.22	Let thy mercy, O LORD, be upon us, according as we hope in thee.
+id	text	strong
+psa.33.1	Rejoice in the LORD, O ye righteous: [for] praise is comely for the upright.	0-7=H7442 15-19=H3068 26-35=H6662 43-49=H8416 53-59=H5000 68-75=H3477
+psa.33.2	Praise the LORD with harp: sing unto him with the psaltery [and] an instrument of ten strings.	0-6=H3034 11-15=H3068 21-25=H3658 27-31=H2167 50-58=H5035 86-93=H6218
+psa.33.3	Sing unto him a new song; play skilfully with a loud noise.	0-4=H7891 16-19=H2319 20-24=H7892 26-30=H5059 31-40=H3190 53-58=H8643
+psa.33.4	For the word of the LORD [is] right; and all his works [are done] in truth.	8-12=H1697 20-24=H3068 30-35=H3477 49-54=H4639 69-74=H0530
+psa.33.5	He loveth righteousness and judgment: the earth is full of the goodness of the LORD.	3-9=H0157 10-23=H6666 28-36=H4941 42-47=H0776 51-55=H4390 63-71=H2617 79-83=H3068
+psa.33.6	By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth.	7-11=H1697 19-23=H3068 33-40=H8064 41-45=H6213 59-63=H6635 79-85=H7307 93-98=H6310
+psa.33.7	He gathereth the waters of the sea together as an heap: he layeth up the depth in storehouses.	3-12=H3664 17-23=H4325 31-34=H3220 50-54=H5067 66-68=H5414 73-78=H8415 82-93=H0214
+psa.33.8	Let all the earth fear the LORD: let all the inhabitants of the world stand in awe of him.	12-17=H0776 18-22=H3372 27-31=H3068 45-56=H3427 64-69=H8398 79-82=H1481
+psa.33.9	For he spake, and it was [done;] he commanded, and it stood fast.	7-12=H0559 36-45=H6680 60-64=H5975
+psa.33.10	The LORD bringeth the counsel of the heathen to nought: he maketh the devices of the people of none effect.	4-8=H3068 9-17=H6331 22-29=H6098 37-44=H1471 48-54=H6331 59-65=H5106 70-77=H4284 85-91=H5971 100-106=H5106
+psa.33.11	The counsel of the LORD standeth for ever, the thoughts of his heart to all generations.	4-11=H6098 19-23=H3068 24-32=H5975 37-41=H5769 47-55=H4284 63-68=H3820 72-75=H1755 76-87=H1755
+psa.33.12	Blessed [is] the nation whose God [is] the LORD; [and] the people [whom] he hath chosen for his own inheritance.	0-7=H0835 17-23=H1471 30-33=H0430 43-47=H3068 59-65=H5971 81-87=H0977 100-111=H5159
+psa.33.13	The LORD looketh from heaven; he beholdeth all the sons of men.	4-8=H3068 9-16=H5027 22-28=H8064 33-42=H7200 51-55=H1121 59-62=H0120
+psa.33.14	From the place of his habitation he looketh upon all the inhabitants of the earth.	9-14=H4349 22-32=H3427 36-43=H7688 57-68=H3427 76-81=H0776
+psa.33.15	He fashioneth their hearts alike; he considereth all their works.	3-13=H3335 20-26=H3820 27-32=H3162 37-48=H0995 59-64=H4639
+psa.33.16	There is no king saved by the multitude of an host: a mighty man is not delivered by much strength.	12-16=H4428 17-22=H3467 30-39=H7230 46-50=H2428 61-64=H1368 72-81=H5337 85-89=H7230 90-98=H3581
+psa.33.17	An horse [is] a vain thing for safety: neither shall he deliver [any] by his great strength.	3-8=H5483 21-26=H8267 31-37=H8668 56-63=H4422 77-82=H7230 83-91=H2428
+psa.33.18	Behold, the eye of the LORD [is] upon them that fear him, upon them that hope in his mercy;	12-15=H5869 23-27=H3068 48-52=H3373 73-77=H3176 85-90=H2617
+psa.33.19	To deliver their soul from death, and to keep them alive in famine.	3-10=H5337 17-21=H5315 27-32=H4194 51-56=H2421 60-66=H7458
+psa.33.20	Our soul waiteth for the LORD: he [is] our help and our shield.	4-8=H5315 9-16=H2442 25-29=H3068 43-47=H5828 56-62=H4043
+psa.33.21	For our heart shall rejoice in him, because we have trusted in his holy name.	8-13=H3820 20-27=H8055 52-59=H0982 67-71=H6944 72-76=H8034
+psa.33.22	Let thy mercy, O LORD, be upon us, according as we hope in thee.	8-13=H2617 17-21=H3068 51-55=H3176

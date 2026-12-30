@@ -1,19 +1,19 @@
-id	text
-gal.6.1	Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
-gal.6.2	Bear ye one another’s burdens, and so fulfil the law of Christ.
-gal.6.3	For if a man think himself to be something, when he is nothing, he deceiveth himself.
-gal.6.4	But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another.
-gal.6.5	For every man shall bear his own burden.
-gal.6.6	Let him that is taught in the word communicate unto him that teacheth in all good things.
-gal.6.7	Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.
-gal.6.8	For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting.
-gal.6.9	And let us not be weary in well doing: for in due season we shall reap, if we faint not.
-gal.6.10	As we have therefore opportunity, let us do good unto all [men], especially unto them who are of the household of faith.
-gal.6.11	Ye see how large a letter I have written unto you with mine own hand.
-gal.6.12	As many as desire to make a fair shew in the flesh, they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ.
-gal.6.13	For neither they themselves who are circumcised keep the law; but desire to have you circumcised, that they may glory in your flesh.
-gal.6.14	But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.
-gal.6.15	For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.
-gal.6.16	And as many as walk according to this rule, peace [be] on them, and mercy, and upon the Israel of God.
-gal.6.17	From henceforth let no man trouble me: for I bear in my body the marks of the Lord Jesus.
-gal.6.18	Brethren, the grace of our Lord Jesus Christ [be] with your spirit. Amen.
+id	text	strong
+gal.6.1	Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.	0-8=G0080 10-12=G1437 15-18=G0444 22-31=G4301 32-34=G1722 37-42=G3900 44-46=G5210 53-56=G3588 57-66=G4152 68-75=G2675 84-87=G5108 88-90=G1722 95-101=G4151 105-113=G4236 115-126=G4648 127-134=G4572 136-140=G3361 141-145=G4771 146-150=G2532 154-161=G3985
+gal.6.2	Bear ye one another’s burdens, and so fulfil the law of Christ.	5-7=G0941 12-21=G0240 22-29=G0922 31-34=G2532 35-37=G3779 38-44=G0378 49-52=G3551 56-62=G5547
+gal.6.3	For if a man think himself to be something, when he is nothing, he deceiveth himself.	0-3=G1063 4-6=G1487 9-12=G5100 13-18=G1380 30-32=G1511 33-42=G5100 52-54=G5607 55-62=G3367 67-76=G5422 77-84=G1438
+gal.6.4	But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another.	0-3=G1161 4-7=G1381 14-17=G1538 18-23=G1381 28-31=G1438 32-36=G2041 38-41=G2532 42-46=G5119 56-60=G2192 61-70=G2745 71-73=G1519 74-81=G1438 82-87=G3441 89-92=G2532 93-96=G3756 97-99=G1519 100-107=G2087
+gal.6.5	For every man shall bear his own burden.	0-3=G1063 10-13=G1538 20-24=G0941 29-32=G2398 33-39=G5413
+gal.6.6	Let him that is taught in the word communicate unto him that teacheth in all good things.	0-3=G2727 8-12=G3588 16-22=G2727 30-34=G3056 35-46=G2841 56-60=G3588 61-69=G2727 70-72=G1722 73-76=G3956 82-88=G0018
+gal.6.7	Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.	0-2=G4105 3-6=G3361 7-15=G4105 17-20=G2316 21-23=G3456 24-27=G3756 28-34=G3456 36-39=G1063 40-50=G1437 53-56=G0444 57-63=G4687 65-69=G5124 76-78=G2325 79-83=G2532 84-88=G2325
+gal.6.8	For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting.	0-3=G3754 7-11=G3588 12-18=G4687 19-21=G1519 22-25=G1438 26-31=G4561 32-37=G2325 38-40=G1537 45-50=G4561 51-55=G2325 56-66=G5356 68-71=G1161 75-78=G3588 80-86=G4687 87-89=G1519 94-100=G4151 101-106=G2325 107-109=G1537 114-120=G4151 121-125=G2325 126-130=G2222 131-142=G0166
+gal.6.9	And let us not be weary in well doing: for in due season we shall reap, if we faint not.	0-3=G1161 8-10=G1573 11-14=G3361 18-23=G1573 27-31=G2570 32-37=G4160 39-42=G1063 46-49=G2398 50-56=G2540 66-70=G2325 78-83=G1590 84-87=G3361
+gal.6.10	As we have therefore opportunity, let us do good unto all [men], especially unto them who are of the household of faith.	0-2=G5613 6-10=G2192 11-20=G3767 21-32=G2540 41-43=G2038 44-48=G0018 49-53=G4314 54-57=G3956 65-75=G3122 76-80=G4314 90-93=G3588 101-110=G3609 114-119=G4102
+gal.6.11	Ye see how large a letter I have written unto you with mine own hand.	3-6=G1492 11-16=G4080 19-25=G1121 33-40=G1125 46-49=G5213 60-63=G1699 64-68=G5495
+gal.6.12	As many as desire to make a fair shew in the flesh, they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ.	8-10=G3745 11-17=G2309 33-37=G2146 38-40=G1722 45-50=G4561 52-56=G3778 57-66=G0315 67-70=G5209 77-88=G4059 90-94=G3440 95-99=G3361 119-130=G1377 139-144=G4716 148-154=G5547
+gal.6.13	For neither they themselves who are circumcised keep the law; but desire to have you circumcised, that they may glory in your flesh.	0-3=G1063 4-11=G3761 12-16=G3588 17-27=G0846 28-31=G3588 36-47=G4059 48-52=G5442 57-60=G3551 62-65=G0235 66-72=G2309 76-80=G4059 81-84=G5209 85-96=G4059 98-102=G2443 112-117=G2744 118-120=G1722 121-125=G5212 126-131=G4561
+gal.6.14	But God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world.	0-3=G1161 15-19=G1096 20-21=G1698 29-34=G2744 36-40=G3361 41-43=G1722 48-53=G4716 57-60=G2257 61-65=G2962 66-71=G2424 72-78=G5547 80-82=G1223 83-87=G3739 92-97=G2889 101-110=G4717 116-118=G1698 124-125=G2504 135-140=G2889
+gal.6.15	For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.	0-3=G1063 4-6=G1722 7-13=G5547 14-19=G2424 20-27=G3777 28-40=G4061 41-49=G2480 54-59=G5100 61-64=G3777 65-79=G0203 81-84=G0235 87-90=G2537 91-99=G2937
+gal.6.16	And as many as walk according to this rule, peace [be] on them, and mercy, and upon the Israel of God.	0-3=G2532 12-14=G3745 15-19=G4748 33-37=G5129 38-42=G2583 44-49=G1515 55-57=G1909 58-62=G0846 64-67=G2532 68-73=G1656 75-78=G2532 79-83=G1909 88-94=G2474 98-101=G2316
+gal.6.17	From henceforth let no man trouble me: for I bear in my body the marks of the Lord Jesus.	5-15=G3064 16-19=G3930 23-26=G3367 27-34=G2873 35-37=G3427 39-42=G1063 43-44=G1473 45-49=G0941 50-52=G1722 53-55=G3450 56-60=G4983 65-70=G4742 78-82=G2962 83-88=G2424
+gal.6.18	Brethren, the grace of our Lord Jesus Christ [be] with your spirit. Amen.	0-8=G0080 14-19=G5485 23-26=G2257 27-31=G2962 32-37=G2424 38-44=G5547 50-54=G3326 55-59=G5216 60-66=G4151 68-72=G0281

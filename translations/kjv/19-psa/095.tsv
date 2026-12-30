@@ -1,12 +1,12 @@
-id	text
-psa.95.1	O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation.
-psa.95.2	Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.
-psa.95.3	For the LORD [is] a great God, and a great King above all gods.
-psa.95.4	In his hand [are] the deep places of the earth: the strength of the hills [is] his also.
-psa.95.5	The sea [is] his, and he made it: and his hands formed the dry [land].
-psa.95.6	O come, let us worship and bow down: let us kneel before the LORD our maker.
-psa.95.7	For he [is] our God; and we [are] the people of his pasture, and the sheep of his hand. To day if ye will hear his voice,
-psa.95.8	Harden not your heart, as in the provocation, [and] as [in] the day of temptation in the wilderness:
-psa.95.9	When your fathers tempted me, proved me, and saw my work.
-psa.95.10	Forty years long was I grieved with [this] generation, and said, It [is] a people that do err in their heart, and they have not known my ways:
-psa.95.11	Unto whom I sware in my wrath that they should not enter into my rest.
+id	text	strong
+psa.95.1	O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation.	2-6=H3212 15-19=H7442 29-33=H3068 56-61=H7321 69-73=H6697 81-90=H3468
+psa.95.2	Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.	7-11=H6923 23-31=H6440 37-49=H8426 69-74=H7321 89-95=H2158
+psa.95.3	For the LORD [is] a great God, and a great King above all gods.	8-12=H3068 20-25=H1419 26-29=H0410 37-42=H1419 43-47=H4428 58-62=H0430
+psa.95.4	In his hand [are] the deep places of the earth: the strength of the hills [is] his also.	7-11=H3027 27-33=H4278 41-46=H0776 52-60=H8443 68-73=H2022
+psa.95.5	The sea [is] his, and he made it: and his hands formed the dry [land].	4-7=H3220 25-29=H6213 42-47=H3027 48-54=H3335 59-62=H3006
+psa.95.6	O come, let us worship and bow down: let us kneel before the LORD our maker.	2-6=H0935 15-22=H7812 31-35=H3766 44-49=H1288 50-56=H6440 61-65=H3068 70-75=H6213
+psa.95.7	For he [is] our God; and we [are] the people of his pasture, and the sheep of his hand. To day if ye will hear his voice,	16-19=H0430 38-44=H5971 52-59=H4830 69-74=H6629 82-86=H3027 91-94=H3117 106-110=H8085 115-120=H6963
+psa.95.8	Harden not your heart, as in the provocation, [and] as [in] the day of temptation in the wilderness:	0-6=H7185 16-21=H3824 33-44=H4808 64-67=H3117 71-81=H4531 89-99=H4057
+psa.95.9	When your fathers tempted me, proved me, and saw my work.	10-17=H0001 18-25=H5254 30-36=H0974 45-48=H7200 52-56=H6467
+psa.95.10	Forty years long was I grieved with [this] generation, and said, It [is] a people that do err in their heart, and they have not known my ways:	0-5=H0705 6-11=H8141 23-30=H6962 43-53=H1755 59-63=H0559 75-81=H5971 90-93=H8582 103-108=H3824 128-133=H3045 137-141=H1870
+psa.95.11	Unto whom I sware in my wrath that they should not enter into my rest.	12-17=H7650 24-29=H0639 51-56=H0935 65-69=H4496

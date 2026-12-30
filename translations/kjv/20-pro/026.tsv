@@ -1,29 +1,29 @@
-id	text
-pro.26.1	As snow in summer, and as rain in harvest, so honour is not seemly for a fool.
-pro.26.2	As the bird by wandering, as the swallow by flying, so the curse causeless shall not come.
-pro.26.3	A whip for the horse, a bridle for the ass, and a rod for the fool’s back.
-pro.26.4	Answer not a fool according to his folly, lest thou also be like unto him.
-pro.26.5	Answer a fool according to his folly, lest he be wise in his own conceit.
-pro.26.6	He that sendeth a message by the hand of a fool cutteth off the feet, [and] drinketh damage.
-pro.26.7	The legs of the lame are not equal: so [is] a parable in the mouth of fools.
-pro.26.8	As he that bindeth a stone in a sling, so [is] he that giveth honour to a fool.
-pro.26.9	[As] a thorn goeth up into the hand of a drunkard, so [is] a parable in the mouth of fools.
-pro.26.10	The great [God] that formed all [things] both rewardeth the fool, and rewardeth transgressors.
-pro.26.11	As a dog returneth to his vomit, [so] a fool returneth to his folly.
-pro.26.12	Seest thou a man wise in his own conceit? [there is] more hope of a fool than of him.
-pro.26.13	The slothful [man] saith, [There is] a lion in the way; a lion [is] in the streets.
-pro.26.14	[As] the door turneth upon his hinges, so [doth] the slothful upon his bed.
-pro.26.15	The slothful hideth his hand in [his] bosom; it grieveth him to bring it again to his mouth.
-pro.26.16	The sluggard [is] wiser in his own conceit than seven men that can render a reason.
-pro.26.17	He that passeth by, [and] meddleth with strife [belonging] not to him, [is like] one that taketh a dog by the ears.
-pro.26.18	As a mad [man] who casteth firebrands, arrows, and death,
-pro.26.19	So [is] the man [that] deceiveth his neighbour, and saith, Am not I in sport?
-pro.26.20	Where no wood is, [there] the fire goeth out: so where [there is] no talebearer, the strife ceaseth.
-pro.26.21	[As] coals [are] to burning coals, and wood to fire; so [is] a contentious man to kindle strife.
-pro.26.22	The words of a talebearer [are] as wounds, and they go down into the innermost parts of the belly.
-pro.26.23	Burning lips and a wicked heart [are like] a potsherd covered with silver dross.
-pro.26.24	He that hateth dissembleth with his lips, and layeth up deceit within him;
-pro.26.25	When he speaketh fair, believe him not: for [there are] seven abominations in his heart.
-pro.26.26	[Whose] hatred is covered by deceit, his wickedness shall be shewed before the [whole] congregation.
-pro.26.27	Whoso diggeth a pit shall fall therein: and he that rolleth a stone, it will return upon him.
-pro.26.28	A lying tongue hateth [those that are] afflicted by it; and a flattering mouth worketh ruin.
+id	text	strong
+pro.26.1	As snow in summer, and as rain in harvest, so honour is not seemly for a fool.	3-7=H7950 11-17=H7019 26-30=H4306 34-41=H7105 46-52=H3519 60-66=H5000 73-77=H3684
+pro.26.2	As the bird by wandering, as the swallow by flying, so the curse causeless shall not come.	7-11=H6833 15-24=H5110 33-40=H1866 44-50=H5774 59-64=H7045 65-74=H2600 85-89=H0935
+pro.26.3	A whip for the horse, a bridle for the ass, and a rod for the fool’s back.	2-6=H7752 15-20=H5483 24-30=H4964 39-42=H2543 50-53=H7626 62-68=H3684 69-73=H1460
+pro.26.4	Answer not a fool according to his folly, lest thou also be like unto him.	0-6=H6030 13-17=H3684 35-40=H0200 60-64=H7737
+pro.26.5	Answer a fool according to his folly, lest he be wise in his own conceit.	0-6=H6030 9-13=H3684 31-36=H0200 49-53=H2450 65-72=H5869
+pro.26.6	He that sendeth a message by the hand of a fool cutteth off the feet, [and] drinketh damage.	8-15=H7971 18-25=H1697 33-37=H3027 43-47=H3684 56-59=H7096 64-68=H7272 76-84=H8354 85-91=H2555
+pro.26.7	The legs of the lame are not equal: so [is] a parable in the mouth of fools.	4-8=H7785 16-20=H6455 29-34=H1809 46-53=H4912 61-66=H6310 70-75=H3684
+pro.26.8	As he that bindeth a stone in a sling, so [is] he that giveth honour to a fool.	11-18=H6872 21-26=H0068 32-37=H4773 55-61=H5414 62-68=H3519 74-78=H3684
+pro.26.9	[As] a thorn goeth up into the hand of a drunkard, so [is] a parable in the mouth of fools.	7-12=H2336 19-21=H5927 31-35=H3027 41-49=H7910 61-68=H4912 76-81=H6310 85-90=H3684
+pro.26.10	The great [God] that formed all [things] both rewardeth the fool, and rewardeth transgressors.	4-9=H7227 21-27=H2342 46-55=H7936 60-64=H3684 70-79=H7936 80-93=H5674
+pro.26.11	As a dog returneth to his vomit, [so] a fool returneth to his folly.	5-8=H3611 9-18=H7725 26-31=H6892 40-44=H3684 45-54=H8138 62-67=H0200
+pro.26.12	Seest thou a man wise in his own conceit? [there is] more hope of a fool than of him.	0-5=H7200 13-16=H0376 17-21=H2450 33-40=H5869 58-62=H8615 68-72=H3684
+pro.26.13	The slothful [man] saith, [There is] a lion in the way; a lion [is] in the streets.	4-12=H6102 19-24=H0559 39-43=H7826 51-54=H1870 58-62=H0738 75-82=H7339
+pro.26.14	[As] the door turneth upon his hinges, so [doth] the slothful upon his bed.	9-13=H1817 14-21=H5437 31-37=H6735 53-61=H6102 71-74=H4296
+pro.26.15	The slothful hideth his hand in [his] bosom; it grieveth him to bring it again to his mouth.	4-12=H6102 13-19=H2934 24-28=H3027 38-43=H6747 48-56=H3811 73-78=H7725 86-91=H6310
+pro.26.16	The sluggard [is] wiser in his own conceit than seven men that can render a reason.	4-12=H6102 18-23=H2450 35-42=H5869 54-57=H7651 67-73=H7725 76-82=H2940
+pro.26.17	He that passeth by, [and] meddleth with strife [belonging] not to him, [is like] one that taketh a dog by the ears.	16-18=H5674 26-34=H5674 40-46=H7379 90-96=H2388 99-102=H3611 110-114=H0241
+pro.26.18	As a mad [man] who casteth firebrands, arrows, and death,	5-8=H3856 19-26=H3384 27-37=H2131 39-45=H2671 51-56=H4194
+pro.26.19	So [is] the man [that] deceiveth his neighbour, and saith, Am not I in sport?	12-15=H0376 23-32=H7411 37-46=H7453 52-57=H0559 71-76=H7832
+pro.26.20	Where no wood is, [there] the fire goeth out: so where [there is] no talebearer, the strife ceaseth.	6-8=H0657 9-13=H6086 30-34=H0784 41-44=H3518 69-79=H5372 85-91=H4066 92-99=H8367
+pro.26.21	[As] coals [are] to burning coals, and wood to fire; so [is] a contentious man to kindle strife.	5-10=H6352 28-33=H1513 39-43=H6086 47-51=H0784 63-74=H4079 75-78=H0376 82-88=H2787 89-95=H7379
+pro.26.22	The words of a talebearer [are] as wounds, and they go down into the innermost parts of the belly.	4-9=H1697 15-25=H5372 35-41=H3859 55-59=H3381 79-84=H2315 92-97=H0990
+pro.26.23	Burning lips and a wicked heart [are like] a potsherd covered with silver dross.	0-7=H1814 8-12=H8193 19-25=H7451 26-31=H3820 45-53=H2789 54-61=H6823 67-73=H3701 74-79=H5509
+pro.26.24	He that hateth dissembleth with his lips, and layeth up deceit within him;	8-14=H8130 15-26=H5234 36-40=H8193 53-55=H7896 56-62=H4820 63-69=H7130
+pro.26.25	When he speaketh fair, believe him not: for [there are] seven abominations in his heart.	8-16=H6963 17-21=H2603 23-30=H0539 56-61=H7651 62-74=H8441 82-87=H3820
+pro.26.26	[Whose] hatred is covered by deceit, his wickedness shall be shewed before the [whole] congregation.	8-14=H8135 18-25=H3680 29-35=H4860 41-51=H7451 61-67=H1540 87-99=H6951
+pro.26.27	Whoso diggeth a pit shall fall therein: and he that rolleth a stone, it will return upon him.	6-13=H3738 16-19=H7845 26-30=H5307 52-59=H1556 62-67=H0068 77-83=H7725
+pro.26.28	A lying tongue hateth [those that are] afflicted by it; and a flattering mouth worketh ruin.	2-7=H8267 8-14=H3956 15-21=H8130 39-48=H1790 62-72=H2509 73-78=H6310 79-86=H6213 87-91=H4072

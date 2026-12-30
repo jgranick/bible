@@ -1,19 +1,19 @@
-id	text
-psa.10.1	Why standest thou afar off, O LORD? [why] hidest thou [thyself] in times of trouble?
-psa.10.2	The wicked in [his] pride doth persecute the poor: let them be taken in the devices that they have imagined.
-psa.10.3	For the wicked boasteth of his heart’s desire, and blesseth the covetous, [whom] the LORD abhorreth.
-psa.10.4	The wicked, through the pride of his countenance, will not seek [after God:] God [is] not in all his thoughts.
-psa.10.5	His ways are always grievous; thy judgments [are] far above out of his sight: [as for] all his enemies, he puffeth at them.
-psa.10.6	He hath said in his heart, I shall not be moved: for [I shall] never [be] in adversity.
-psa.10.7	His mouth is full of cursing and deceit and fraud: under his tongue [is] mischief and vanity.
-psa.10.8	He sitteth in the lurking places of the villages: in the secret places doth he murder the innocent: his eyes are privily set against the poor.
-psa.10.9	He lieth in wait secretly as a lion in his den: he lieth in wait to catch the poor: he doth catch the poor, when he draweth him into his net.
-psa.10.10	He croucheth, [and] humbleth himself, that the poor may fall by his strong ones.
-psa.10.11	He hath said in his heart, God hath forgotten: he hideth his face; he will never see [it].
-psa.10.12	Arise, O LORD; O God, lift up thine hand: forget not the humble.
-psa.10.13	Wherefore doth the wicked contemn God? he hath said in his heart, Thou wilt not require [it].
-psa.10.14	Thou hast seen [it;] for thou beholdest mischief and spite, to requite [it] with thy hand: the poor committeth himself unto thee; thou art the helper of the fatherless.
-psa.10.15	Break thou the arm of the wicked and the evil [man:] seek out his wickedness [till] thou find none.
-psa.10.16	The LORD [is] King for ever and ever: the heathen are perished out of his land.
-psa.10.17	LORD, thou hast heard the desire of the humble: thou wilt prepare their heart, thou wilt cause thine ear to hear:
-psa.10.18	To judge the fatherless and the oppressed, that the man of the earth may no more oppress.
+id	text	strong
+psa.10.1	Why standest thou afar off, O LORD? [why] hidest thou [thyself] in times of trouble?	4-12=H5975 23-26=H7350 30-34=H3068 42-48=H5956 67-72=H6256 76-83=H6869
+psa.10.2	The wicked in [his] pride doth persecute the poor: let them be taken in the devices that they have imagined.	4-10=H7563 20-25=H1346 31-40=H1814 45-49=H6041 63-68=H8610 76-83=H4209 84-88=H2098 99-107=H2803
+psa.10.3	For the wicked boasteth of his heart’s desire, and blesseth the covetous, [whom] the LORD abhorreth.	8-14=H7563 15-23=H1984 31-38=H5315 39-45=H8378 51-59=H1288 64-72=H1214 85-89=H3068 90-99=H5006
+psa.10.4	The wicked, through the pride of his countenance, will not seek [after God:] God [is] not in all his thoughts.	4-10=H7563 24-29=H1363 37-48=H0639 59-63=H1875 77-80=H0430 101-109=H4209
+psa.10.5	His ways are always grievous; thy judgments [are] far above out of his sight: [as for] all his enemies, he puffeth at them.	4-8=H1870 13-19=H6256 20-28=H2342 34-43=H4941 54-59=H4791 95-102=H6887 107-114=H6315
+psa.10.6	He hath said in his heart, I shall not be moved: for [I shall] never [be] in adversity.	8-12=H0559 20-25=H3820 42-47=H4131 63-68=H1755 77-86=H7451
+psa.10.7	His mouth is full of cursing and deceit and fraud: under his tongue [is] mischief and vanity.	4-9=H6310 13-17=H4390 21-28=H0423 33-39=H4820 44-49=H8496 61-67=H3956 73-81=H5999 86-92=H0205
+psa.10.8	He sitteth in the lurking places of the villages: in the secret places doth he murder the innocent: his eyes are privily set against the poor.	3-10=H3427 26-32=H3993 40-48=H2691 64-70=H4565 79-85=H2026 90-98=H5355 104-108=H5869 121-124=H6845 137-141=H2489
+psa.10.9	He lieth in wait secretly as a lion in his den: he lieth in wait to catch the poor: he doth catch the poor, when he draweth him into his net.	12-16=H0693 17-25=H4565 31-35=H0738 43-46=H5520 60-64=H0693 68-73=H2414 78-82=H6041 92-97=H2414 102-106=H6041 116-123=H4900 137-140=H7568
+psa.10.10	He croucheth, [and] humbleth himself, that the poor may fall by his strong ones.	3-12=H1794 20-28=H7817 47-51=H2426 56-60=H5307 75-79=H6099
+psa.10.11	He hath said in his heart, God hath forgotten: he hideth his face; he will never see [it].	8-12=H0559 20-25=H3820 27-30=H0410 36-45=H7911 50-56=H5641 61-65=H6440 75-80=H5331 81-84=H7200
+psa.10.12	Arise, O LORD; O God, lift up thine hand: forget not the humble.	0-5=H6965 9-13=H3068 17-20=H0410 27-29=H5375 36-40=H3027 42-48=H7911 57-63=H6035
+psa.10.13	Wherefore doth the wicked contemn God? he hath said in his heart, Thou wilt not require [it].	19-25=H7563 26-33=H5006 34-37=H0430 47-51=H0559 59-64=H3820 80-87=H1875
+psa.10.14	Thou hast seen [it;] for thou beholdest mischief and spite, to requite [it] with thy hand: the poor committeth himself unto thee; thou art the helper of the fatherless.	10-14=H7200 30-39=H5027 40-48=H5999 53-58=H3708 63-70=H5414 85-89=H3027 95-99=H2489 100-110=H5800 143-149=H5826 157-167=H3490
+psa.10.15	Break thou the arm of the wicked and the evil [man:] seek out his wickedness [till] thou find none.	0-5=H7665 15-18=H2220 26-32=H7563 41-45=H7451 58-61=H1875 66-76=H7562 89-93=H4672 94-98=H1077
+psa.10.16	The LORD [is] King for ever and ever: the heathen are perished out of his land.	4-8=H3068 14-18=H4428 23-27=H5769 32-36=H5703 42-49=H1471 54-62=H0006 74-78=H0776
+psa.10.17	LORD, thou hast heard the desire of the humble: thou wilt prepare their heart, thou wilt cause thine ear to hear:	0-4=H3068 16-21=H8085 26-32=H8378 40-46=H6035 58-65=H3559 72-77=H3820 101-104=H0241 108-112=H7181
+psa.10.18	To judge the fatherless and the oppressed, that the man of the earth may no more oppress.	3-8=H8199 13-23=H3490 32-41=H1790 52-55=H0582 63-68=H0776 76-80=H3254 81-88=H6206

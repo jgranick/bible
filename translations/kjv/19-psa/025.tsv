@@ -1,23 +1,23 @@
-id	text
-psa.25.1	[A Psalm] of David. Unto thee, O LORD, do I lift up my soul.
-psa.25.2	O my God, I trust in thee: let me not be ashamed, let not mine enemies triumph over me.
-psa.25.3	Yea, let none that wait on thee be ashamed: let them be ashamed which transgress without cause.
-psa.25.4	Shew me thy ways, O LORD; teach me thy paths.
-psa.25.5	Lead me in thy truth, and teach me: for thou [art] the God of my salvation; on thee do I wait all the day.
-psa.25.6	Remember, O LORD, thy tender mercies and thy lovingkindnesses; for they [have been] ever of old.
-psa.25.7	Remember not the sins of my youth, nor my transgressions: according to thy mercy remember thou me for thy goodness’ sake, O LORD.
-psa.25.8	Good and upright [is] the LORD: therefore will he teach sinners in the way.
-psa.25.9	The meek will he guide in judgment: and the meek will he teach his way.
-psa.25.10	All the paths of the LORD [are] mercy and truth unto such as keep his covenant and his testimonies.
-psa.25.11	For thy name’s sake, O LORD, pardon mine iniquity; for it [is] great.
-psa.25.12	What man [is] he that feareth the LORD? him shall he teach in the way [that] he shall choose.
-psa.25.13	His soul shall dwell at ease; and his seed shall inherit the earth.
-psa.25.14	The secret of the LORD [is] with them that fear him; and he will shew them his covenant.
-psa.25.15	Mine eyes [are] ever toward the LORD; for he shall pluck my feet out of the net.
-psa.25.16	Turn thee unto me, and have mercy upon me; for I [am] desolate and afflicted.
-psa.25.17	The troubles of my heart are enlarged: [O] bring thou me out of my distresses.
-psa.25.18	Look upon mine affliction and my pain; and forgive all my sins.
-psa.25.19	Consider mine enemies; for they are many; and they hate me with cruel hatred.
-psa.25.20	O keep my soul, and deliver me: let me not be ashamed; for I put my trust in thee.
-psa.25.21	Let integrity and uprightness preserve me; for I wait on thee.
-psa.25.22	Redeem Israel, O God, out of all his troubles.
+id	text	strong
+psa.25.1	[A Psalm] of David. Unto thee, O LORD, do I lift up my soul.	13-18=H1732 33-37=H3068 49-51=H5375 55-59=H5315
+psa.25.2	O my God, I trust in thee: let me not be ashamed, let not mine enemies triumph over me.	5-8=H0430 12-17=H0982 41-48=H0954 63-70=H0341 71-78=H5970
+psa.25.3	Yea, let none that wait on thee be ashamed: let them be ashamed which transgress without cause.	19-23=H6960 35-42=H0954 56-63=H0954 70-80=H0898 89-94=H7387
+psa.25.4	Shew me thy ways, O LORD; teach me thy paths.	0-4=H3045 12-16=H1870 20-24=H3068 26-31=H3925 39-44=H0734
+psa.25.5	Lead me in thy truth, and teach me: for thou [art] the God of my salvation; on thee do I wait all the day.	0-4=H1869 15-20=H0571 26-31=H3925 55-58=H0430 65-74=H3468 89-93=H6960 102-105=H3117
+psa.25.6	Remember, O LORD, thy tender mercies and thy lovingkindnesses; for they [have been] ever of old.	0-8=H2142 12-16=H3068 29-36=H7356 45-61=H2617 92-95=H5769
+psa.25.7	Remember not the sins of my youth, nor my transgressions: according to thy mercy remember thou me for thy goodness’ sake, O LORD.	0-8=H2142 17-21=H2403 28-33=H5271 42-56=H6588 75-80=H2617 81-89=H2142 106-115=H2898 124-128=H3068
+psa.25.8	Good and upright [is] the LORD: therefore will he teach sinners in the way.	0-4=H2896 9-16=H3477 26-30=H3068 50-55=H3384 56-63=H2400 71-74=H1870
+psa.25.9	The meek will he guide in judgment: and the meek will he teach his way.	4-8=H6035 17-22=H1869 26-34=H4941 44-48=H6035 57-62=H3925 67-70=H1870
+psa.25.10	All the paths of the LORD [are] mercy and truth unto such as keep his covenant and his testimonies.	8-13=H0734 21-25=H3068 32-37=H2617 42-47=H0571 61-65=H5341 70-78=H1285 87-98=H5713
+psa.25.11	For thy name’s sake, O LORD, pardon mine iniquity; for it [is] great.	8-14=H8034 23-27=H3068 29-35=H5545 41-49=H5771 63-68=H7227
+psa.25.12	What man [is] he that feareth the LORD? him shall he teach in the way [that] he shall choose.	5-8=H0376 22-29=H3373 34-38=H3068 53-58=H3384 66-69=H1870 86-92=H0977
+psa.25.13	His soul shall dwell at ease; and his seed shall inherit the earth.	4-8=H5315 15-20=H3885 24-28=H2896 38-42=H2233 49-56=H3423 61-66=H0776
+psa.25.14	The secret of the LORD [is] with them that fear him; and he will shew them his covenant.	4-10=H5475 18-22=H3068 43-47=H3373 65-69=H3045 79-87=H1285
+psa.25.15	Mine eyes [are] ever toward the LORD; for he shall pluck my feet out of the net.	5-9=H5869 16-20=H8548 32-36=H3068 51-56=H3318 60-64=H7272 76-79=H7568
+psa.25.16	Turn thee unto me, and have mercy upon me; for I [am] desolate and afflicted.	0-4=H6437 28-33=H2603 54-62=H3173 67-76=H6041
+psa.25.17	The troubles of my heart are enlarged: [O] bring thou me out of my distresses.	4-12=H6869 19-24=H3824 29-37=H7337 57-60=H3318 67-77=H4691
+psa.25.18	Look upon mine affliction and my pain; and forgive all my sins.	0-4=H7200 15-25=H6040 33-37=H5999 43-50=H5375 58-62=H2403
+psa.25.19	Consider mine enemies; for they are many; and they hate me with cruel hatred.	0-8=H7200 14-21=H0341 36-40=H7231 51-55=H8130 64-69=H2555 70-76=H8135
+psa.25.20	O keep my soul, and deliver me: let me not be ashamed; for I put my trust in thee.	2-6=H8104 10-14=H5315 20-27=H5337 46-53=H0954 68-73=H2620
+psa.25.21	Let integrity and uprightness preserve me; for I wait on thee.	4-13=H8537 18-29=H3476 30-38=H5341 49-53=H6960
+psa.25.22	Redeem Israel, O God, out of all his troubles.	0-6=H6299 7-13=H3478 17-20=H0430 37-45=H6869

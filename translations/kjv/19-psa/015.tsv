@@ -1,6 +1,6 @@
-id	text
-psa.15.1	A Psalm of David. LORD, who shall abide in thy tabernacle? who shall dwell in thy holy hill?
-psa.15.2	He that walketh uprightly, and worketh righteousness, and speaketh the truth in his heart.
-psa.15.3	[He that] backbiteth not with his tongue, nor doeth evil to his neighbour, nor taketh up a reproach against his neighbour.
-psa.15.4	In whose eyes a vile person is contemned; but he honoureth them that fear the LORD. [He that] sweareth to [his own] hurt, and changeth not.
-psa.15.5	[He that] putteth not out his money to usury, nor taketh reward against the innocent. He that doeth these [things] shall never be moved.
+id	text	strong
+psa.15.1	A Psalm of David. LORD, who shall abide in thy tabernacle? who shall dwell in thy holy hill?	2-7=H4210 11-16=H1732 18-22=H3068 34-39=H1481 47-57=H0168 69-74=H7931 82-86=H6944 87-91=H2022
+psa.15.2	He that walketh uprightly, and worketh righteousness, and speaketh the truth in his heart.	8-15=H1980 16-25=H8549 31-38=H6466 39-52=H6664 58-66=H1696 71-76=H0571 84-89=H3824
+psa.15.3	[He that] backbiteth not with his tongue, nor doeth evil to his neighbour, nor taketh up a reproach against his neighbour.	10-20=H7270 34-40=H3956 46-51=H6213 52-56=H7451 64-73=H7453 86-88=H5375 91-99=H2781 112-121=H7138
+psa.15.4	In whose eyes a vile person is contemned; but he honoureth them that fear the LORD. [He that] sweareth to [his own] hurt, and changeth not.	9-13=H5869 21-27=H3988 31-40=H0959 49-58=H3513 69-73=H3373 78-82=H3068 94-102=H7650 116-120=H7489 126-134=H4171
+psa.15.5	[He that] putteth not out his money to usury, nor taketh reward against the innocent. He that doeth these [things] shall never be moved.	22-25=H5414 30-35=H3701 39-44=H5392 50-56=H3947 57-63=H7810 76-84=H5355 94-99=H6213 121-126=H5769 130-135=H4131

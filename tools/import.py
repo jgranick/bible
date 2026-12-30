@@ -8,7 +8,8 @@
 Writes:
     text/<lang>/<book>/<chapter>.tsv        base tokens (regenerated, never hand-edited)
     translations/bsb/<book>/<chapter>.tsv     Berean Standard Bible, one verse per line
-    translations/kjv/<book>/<chapter>.tsv     King James Version, one verse per line
+    translations/kjv/<book>/<chapter>.tsv     King James Version, one verse per line, with the
+                                              Strong's numbers its source tags words with
     lexicon/<lang>.tsv                      adds seed lines for new lemmas only;
                                             existing lines are never touched
 """
@@ -194,31 +195,59 @@ def import_bsb(raw, selection):
     return len(chapters)
 
 
-# The book codes of the eBible.org verse-per-line file that differ from ours.
-KJV_BOOKS = {"1JO": "1JN", "2JO": "2JN", "3JO": "3JN", "EZE": "EZK", "JAM": "JAS", "JOE": "JOL",
-             "JOH": "JHN", "MAR": "MRK", "NAH": "NAM", "PHI": "PHP", "SOL": "SNG"}
-
-
 def import_kjv(raw, selection):
-    """The King James Version as its file gives it: "[was]" marks a word the translators
-    supplied (its italics) and a pilcrow the start of one of its paragraphs."""
-    path = raw / "kjv" / "vpl" / "eng-kjv2006_vpl.txt"
-    if not path.exists():
-        return 0
+    """The King James Version from eBible.org's tagged files, one verse per line. "[was]"
+    marks a word the translators supplied (its italics) and a pilcrow the start of one of
+    its paragraphs; a psalm's title stands at the head of its first verse. The `strong`
+    column lists the words the files tag with a Strong's number, as start-end=number over
+    the characters of `text`. The tagging is the files' own and is not complete."""
+    folder = raw / "kjv" / "usfm"
     chapters = collections.defaultdict(list)
-    with open(path, encoding="utf-8-sig") as f:
-        for line in f:
-            m = re.match(r"(\w+) (\d+):(\d+) (.*)", line.rstrip("\n"))
-            if not m:
+    for path in sorted(folder.glob("*.usfm")):
+        book, ch, verse, title, verses = None, 0, None, "", {}
+        with open(path, encoding="utf-8-sig") as f:
+            for line in f:
+                m = re.match(r"\\(\w+)\s?(.*)", line.rstrip("\n"))
+                if not m:
+                    continue
+                tag, rest = m.groups()
+                if tag == "id":
+                    book = rest.split()[0]
+                elif tag == "c":
+                    ch, verse = int(rest.split()[0]), None
+                elif tag == "d":
+                    title += rest + " "
+                elif tag == "v":
+                    n, _, rest = rest.partition(" ")
+                    verse = (ch, int(n))
+                    verses[verse] = title + rest + " "
+                    title = ""
+                elif tag in ("q1", "p", "b") and verse and rest.strip():
+                    verses[verse] += rest + " "
+        if book not in NUM:
+            continue
+        for (ch, vs), raw_text in verses.items():
+            if not wanted(selection, book, ch):
                 continue
-            book, ch, vs = KJV_BOOKS.get(m.group(1), m.group(1)), int(m.group(2)), int(m.group(3))
-            if book in NUM and wanted(selection, book, ch):
-                chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", m.group(4).strip()])
+            raw_text = re.sub(r"\\f .*?\\f\*", "", raw_text)
+            raw_text = re.sub(r"\\\+?add\*", "]", raw_text)
+            raw_text = re.sub(r"\\\+?add ?", "[", raw_text)
+            raw_text = re.sub(r"\\\+?(?:nd|wj|tl)(?:\*| )", "", raw_text)
+            text, spans, pos = "", [], 0
+            for m in re.finditer(r'\\\+?w (.*?)\|strong="([GH]\d+)"\\\+?w\*', raw_text):
+                text = re.sub(r"\s+", " ", text + raw_text[pos:m.start()]).lstrip()
+                text = re.sub(r"\[ $", "[", text)
+                word = re.sub(r"\s+", " ", m.group(1)).strip()
+                spans.append(f"{len(text)}-{len(text) + len(word)}={m.group(2)[0]}{int(m.group(2)[1:]):04d}")
+                text += word
+                pos = m.end()
+            tail = re.sub(r"\s+", " ", raw_text[pos:]).rstrip()
+            text += tail
+            chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", text, " ".join(spans)])
     for (book, ch), lines in chapters.items():
         write_tsv(ROOT / "translations" / "kjv" / book_dir(book) / f"{ch:03d}.tsv",
-                  ["id", "text"], lines)
+                  ["id", "text", "strong"], lines)
     return len(chapters)
-
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)

@@ -1,21 +1,21 @@
-id	text
-ecc.5.1	Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.
-ecc.5.2	Be not rash with thy mouth, and let not thine heart be hasty to utter [any] thing before God: for God [is] in heaven, and thou upon earth: therefore let thy words be few.
-ecc.5.3	For a dream cometh through the multitude of business; and a fool’s voice [is known] by multitude of words.
-ecc.5.4	When thou vowest a vow unto God, defer not to pay it; for [he hath] no pleasure in fools: pay that which thou hast vowed.
-ecc.5.5	Better [is it] that thou shouldest not vow, than that thou shouldest vow and not pay.
-ecc.5.6	Suffer not thy mouth to cause thy flesh to sin; neither say thou before the angel, that it [was] an error: wherefore should God be angry at thy voice, and destroy the work of thine hands?
-ecc.5.7	For in the multitude of dreams and many words [there are] also [divers] vanities: but fear thou God.
-ecc.5.8	¶ If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for [he that is] higher than the highest regardeth; and [there be] higher than they.
-ecc.5.9	¶ Moreover the profit of the earth is for all: the king [himself] is served by the field.
-ecc.5.10	He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this [is] also vanity.
-ecc.5.11	When goods increase, they are increased that eat them: and what good [is there] to the owners thereof, saving the beholding [of them] with their eyes?
-ecc.5.12	The sleep of a labouring man [is] sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep.
-ecc.5.13	There is a sore evil [which] I have seen under the sun, [namely], riches kept for the owners thereof to their hurt.
-ecc.5.14	But those riches perish by evil travail: and he begetteth a son, and [there is] nothing in his hand.
-ecc.5.15	As he came forth of his mother’s womb, naked shall he return to go as he came, and shall take nothing of his labour, which he may carry away in his hand.
-ecc.5.16	And this also [is] a sore evil, [that] in all points as he came, so shall he go: and what profit hath he that hath laboured for the wind?
-ecc.5.17	All his days also he eateth in darkness, and [he hath] much sorrow and wrath with his sickness.
-ecc.5.18	¶ Behold [that] which I have seen: [it is] good and comely [for one] to eat and to drink, and to enjoy the good of all his labour that he taketh under the sun all the days of his life, which God giveth him: for it [is] his portion.
-ecc.5.19	Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this [is] the gift of God.
-ecc.5.20	For he shall not much remember the days of his life; because God answereth [him] in the joy of his heart.
+id	text	strong
+ecc.5.1	Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.	0-4=H8104 9-13=H7272 24-29=H3212 37-42=H1004 46-49=H0430 63-68=H7138 72-76=H8085 86-90=H5414 95-104=H2077 108-113=H3684 124-132=H3045 147-149=H6213 150-154=H7451
+ecc.5.2	Be not rash with thy mouth, and let not thine heart be hasty to utter [any] thing before God: for God [is] in heaven, and thou upon earth: therefore let thy words be few.	7-11=H0926 21-26=H6310 46-51=H3820 55-60=H4116 64-69=H3318 76-81=H1697 82-88=H6440 89-92=H0430 98-101=H0430 110-116=H8064 132-137=H0776 157-162=H1697 166-169=H4592
+ecc.5.3	For a dream cometh through the multitude of business; and a fool’s voice [is known] by multitude of words.	6-11=H2472 12-18=H0935 31-40=H7230 44-52=H6045 60-66=H3684 67-72=H6963 87-96=H7230 100-105=H1697
+ecc.5.4	When thou vowest a vow unto God, defer not to pay it; for [he hath] no pleasure in fools: pay that which thou hast vowed.	10-16=H5087 19-22=H5088 28-31=H0430 33-38=H0309 46-49=H7999 71-79=H2656 83-88=H3684 90-93=H7999 115-120=H5087
+ecc.5.5	Better [is it] that thou shouldest not vow, than that thou shouldest vow and not pay.	0-6=H2896 39-42=H5087 69-72=H5087 81-84=H7999
+ecc.5.6	Suffer not thy mouth to cause thy flesh to sin; neither say thou before the angel, that it [was] an error: wherefore should God be angry at thy voice, and destroy the work of thine hands?	0-6=H5414 15-20=H6310 34-39=H1320 43-46=H2398 56-59=H0559 65-71=H6440 76-81=H4397 100-105=H7684 124-127=H0430 131-136=H7107 144-149=H6963 155-162=H2254 167-171=H4639 181-186=H3027
+ecc.5.7	For in the multitude of dreams and many words [there are] also [divers] vanities: but fear thou God.	11-20=H7230 24-30=H2472 35-39=H7235 40-45=H1697 72-80=H1892 86-90=H3372 96-99=H0430
+ecc.5.8	¶ If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for [he that is] higher than the highest regardeth; and [there be] higher than they.	10-15=H7200 20-30=H6233 38-42=H7326 48-55=H1499 70-78=H4941 83-90=H6664 96-104=H4082 106-112=H8539 124-130=H2656 149-155=H1364 165-172=H1364 173-182=H8104 199-205=H1364 211-215=H5921
+ecc.5.9	¶ Moreover the profit of the earth is for all: the king [himself] is served by the field.	15-21=H3504 29-34=H0776 51-55=H4428 69-75=H5647 83-88=H7704
+ecc.5.10	He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this [is] also vanity.	8-14=H0157 15-21=H3701 35-44=H7646 50-56=H3701 70-76=H0157 77-86=H1995 92-100=H8393 117-123=H1892
+ecc.5.11	When goods increase, they are increased that eat them: and what good [is there] to the owners thereof, saving the beholding [of them] with their eyes?	5-10=H2896 11-19=H7235 30-39=H7231 45-48=H0398 64-68=H3788 87-93=H1167 103-109=H0518 114-123=H7207 145-149=H5869
+ecc.5.12	The sleep of a labouring man [is] sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep.	4-9=H8142 25-28=H5647 34-39=H4966 52-55=H0398 56-62=H4592 66-70=H7235 80-89=H7647 97-101=H6223 111-117=H3240 125-130=H3462
+ecc.5.13	There is a sore evil [which] I have seen under the sun, [namely], riches kept for the owners thereof to their hurt.	6-8=H3426 11-15=H2470 16-20=H7451 36-40=H7200 51-54=H8121 66-72=H6239 73-77=H8104 86-92=H1167 110-114=H7451
+ecc.5.14	But those riches perish by evil travail: and he begetteth a son, and [there is] nothing in his hand.	10-16=H6239 17-23=H0006 27-31=H7451 32-39=H6045 48-57=H3205 60-63=H1121 80-87=H3972 95-99=H3027
+ecc.5.15	As he came forth of his mother’s womb, naked shall he return to go as he came, and shall take nothing of his labour, which he may carry away in his hand.	11-16=H3318 24-32=H0517 33-37=H0990 39-44=H6174 54-60=H7725 64-66=H3212 73-77=H0935 89-93=H5375 94-101=H3972 109-115=H5999 136-140=H3212 148-152=H3027
+ecc.5.16	And this also [is] a sore evil, [that] in all points as he came, so shall he go: and what profit hath he that hath laboured for the wind?	4-8=H2090 21-25=H2470 26-30=H7451 46-52=H5980 59-63=H0935 77-79=H3212 90-96=H3504 115-123=H5998 132-136=H7307
+ecc.5.17	All his days also he eateth in darkness, and [he hath] much sorrow and wrath with his sickness.	8-12=H3117 21-27=H0398 31-39=H2822 55-59=H7235 60-66=H3707 71-76=H7110 86-94=H2483
+ecc.5.18	¶ Behold [that] which I have seen: [it is] good and comely [for one] to eat and to drink, and to enjoy the good of all his labour that he taketh under the sun all the days of his life, which God giveth him: for it [is] his portion.	29-33=H7200 43-47=H2896 52-58=H3303 72-75=H0398 83-88=H8354 97-102=H7200 107-111=H2896 123-129=H5999 138-144=H5998 155-158=H8121 159-162=H4557 167-171=H3117 179-183=H2416 191-194=H0430 195-201=H5414 223-230=H2506
+ecc.5.19	Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this [is] the gift of God.	6-9=H0120 23-26=H0430 32-37=H5414 38-44=H6239 49-55=H5233 76-81=H7980 85-88=H0398 105-109=H5375 114-121=H2506 130-137=H8055 145-151=H5999 153-157=H2090 167-171=H4991 175-178=H0430
+ecc.5.20	For he shall not much remember the days of his life; because God answereth [him] in the joy of his heart.	17-21=H7235 22-30=H2142 35-39=H3117 47-51=H2416 61-64=H0430 65-74=H6031 88-91=H8057 99-104=H3820

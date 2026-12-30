@@ -1,21 +1,21 @@
-id	text
-psa.49.1	To the chief Musician, A Psalm for the sons of Korah. Hear this, all [ye] people; give ear, all [ye] inhabitants of the world:
-psa.49.2	Both low and high, rich and poor, together.
-psa.49.3	My mouth shall speak of wisdom; and the meditation of my heart [shall be] of understanding.
-psa.49.4	I will incline mine ear to a parable: I will open my dark saying upon the harp.
-psa.49.5	Wherefore should I fear in the days of evil, [when] the iniquity of my heels shall compass me about?
-psa.49.6	They that trust in their wealth, and boast themselves in the multitude of their riches;
-psa.49.7	None [of them] can by any means redeem his brother, nor give to God a ransom for him:
-psa.49.8	(For the redemption of their soul [is] precious, and it ceaseth for ever:)
-psa.49.9	That he should still live for ever, [and] not see corruption.
-psa.49.10	For he seeth [that] wise men die, likewise the fool and the brutish person perish, and leave their wealth to others.
-psa.49.11	Their inward thought [is, that] their houses [shall continue] for ever, [and] their dwelling places to all generations; they call [their] lands after their own names.
-psa.49.12	Nevertheless man [being] in honour abideth not: he is like the beasts [that] perish.
-psa.49.13	This their way [is] their folly: yet their posterity approve their sayings. Selah.
-psa.49.14	Like sheep they are laid in the grave; death shall feed on them; and the upright shall have dominion over them in the morning; and their beauty shall consume in the grave from their dwelling.
-psa.49.15	But God will redeem my soul from the power of the grave: for he shall receive me. Selah.
-psa.49.16	Be not thou afraid when one is made rich, when the glory of his house is increased;
-psa.49.17	For when he dieth he shall carry nothing away: his glory shall not descend after him.
-psa.49.18	Though while he lived he blessed his soul: and [men] will praise thee, when thou doest well to thyself.
-psa.49.19	He shall go to the generation of his fathers; they shall never see light.
-psa.49.20	Man [that is] in honour, and understandeth not, is like the beasts [that] perish.
+id	text	strong
+psa.49.1	To the chief Musician, A Psalm for the sons of Korah. Hear this, all [ye] people; give ear, all [ye] inhabitants of the world:	13-21=H5329 25-30=H4210 39-43=H1121 47-52=H7141 54-58=H8085 74-80=H5971 87-90=H0238 101-112=H3427 120-125=H2465
+psa.49.2	Both low and high, rich and poor, together.	5-8=H1121 13-17=H1121 19-23=H6223 28-32=H0034 34-42=H3162
+psa.49.3	My mouth shall speak of wisdom; and the meditation of my heart [shall be] of understanding.	3-8=H6310 15-20=H1696 24-30=H2454 40-50=H1900 57-62=H3820 77-90=H8394
+psa.49.4	I will incline mine ear to a parable: I will open my dark saying upon the harp.	7-14=H5186 20-23=H0241 29-36=H4912 45-49=H6605 58-64=H2420 74-78=H3658
+psa.49.5	Wherefore should I fear in the days of evil, [when] the iniquity of my heels shall compass me about?	19-23=H3372 31-35=H3117 39-43=H7451 56-64=H5771 71-76=H6120 83-90=H5437
+psa.49.6	They that trust in their wealth, and boast themselves in the multitude of their riches;	10-15=H0982 25-31=H2428 37-42=H1984 61-70=H7230 80-86=H6239
+psa.49.7	None [of them] can by any means redeem his brother, nor give to God a ransom for him:	15-18=H0376 26-31=H6299 32-38=H6299 43-50=H0251 56-60=H5414 64-67=H0430 70-76=H3724
+psa.49.8	(For the redemption of their soul [is] precious, and it ceaseth for ever:)	9-19=H6306 29-33=H5315 39-47=H3365 56-63=H2308 68-72=H5769
+psa.49.9	That he should still live for ever, [and] not see corruption.	21-25=H2421 30-34=H5331 46-49=H7200 50-60=H7845
+psa.49.10	For he seeth [that] wise men die, likewise the fool and the brutish person perish, and leave their wealth to others.	7-12=H7200 25-28=H2450 29-32=H4191 34-42=H3162 47-51=H3684 68-74=H1198 75-81=H0006 87-92=H5800 99-105=H2428 109-115=H0312
+psa.49.11	Their inward thought [is, that] their houses [shall continue] for ever, [and] their dwelling places to all generations; they call [their] lands after their own names.	6-12=H7130 38-44=H1004 66-70=H5769 84-92=H4908 103-106=H1755 107-118=H1755 125-129=H7121 138-143=H0127 160-165=H8034
+psa.49.12	Nevertheless man [being] in honour abideth not: he is like the beasts [that] perish.	13-16=H0120 28-34=H3366 35-42=H3885 54-58=H4911 63-69=H0929 77-83=H1820
+psa.49.13	This their way [is] their folly: yet their posterity approve their sayings. Selah.	11-14=H1870 26-31=H3689 43-52=H0310 53-60=H7521 67-74=H6310 76-81=H5542
+psa.49.14	Like sheep they are laid in the grave; death shall feed on them; and the upright shall have dominion over them in the morning; and their beauty shall consume in the grave from their dwelling.	5-10=H6629 20-24=H8371 32-37=H7585 39-44=H4194 51-55=H7462 73-80=H3477 92-100=H7287 118-125=H1242 137-143=H6697 150-157=H1086 165-170=H7585 182-190=H2073
+psa.49.15	But God will redeem my soul from the power of the grave: for he shall receive me. Selah.	4-7=H0430 13-19=H6299 23-27=H5315 37-42=H3027 50-55=H7585 70-77=H3947 82-87=H5542
+psa.49.16	Be not thou afraid when one is made rich, when the glory of his house is increased;	12-18=H3372 24-27=H0376 36-40=H6238 51-56=H3519 64-69=H1004 73-82=H7235
+psa.49.17	For when he dieth he shall carry nothing away: his glory shall not descend after him.	12-17=H4194 41-45=H3947 51-56=H3519 67-74=H3381 75-80=H0310
+psa.49.18	Though while he lived he blessed his soul: and [men] will praise thee, when thou doest well to thyself.	16-21=H2416 25-32=H1288 37-41=H5315 58-64=H3034 87-91=H3190
+psa.49.19	He shall go to the generation of his fathers; they shall never see light.	9-11=H0935 19-29=H1755 37-44=H0001 57-62=H3808 63-66=H7200 67-72=H0216
+psa.49.20	Man [that is] in honour, and understandeth not, is like the beasts [that] perish.	0-3=H0120 17-23=H3366 29-42=H0995 51-55=H4911 60-66=H0929 74-80=H1820

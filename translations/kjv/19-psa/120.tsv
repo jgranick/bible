@@ -1,8 +1,8 @@
-id	text
-psa.120.1	A Song of degrees. In my distress I cried unto the LORD, and he heard me.
-psa.120.2	Deliver my soul, O LORD, from lying lips, [and] from a deceitful tongue.
-psa.120.3	What shall be given unto thee? or what shall be done unto thee, thou false tongue?
-psa.120.4	Sharp arrows of the mighty, with coals of juniper.
-psa.120.5	Woe is me, that I sojourn in Mesech, [that] I dwell in the tents of Kedar!
-psa.120.6	My soul hath long dwelt with him that hateth peace.
-psa.120.7	I [am for] peace: but when I speak, they [are] for war.
+id	text	strong
+psa.120.1	A Song of degrees. In my distress I cried unto the LORD, and he heard me.	2-6=H7892 10-17=H4609 25-33=H6869 36-41=H7121 51-55=H3068 64-69=H6030
+psa.120.2	Deliver my soul, O LORD, from lying lips, [and] from a deceitful tongue.	0-7=H5337 11-15=H5315 19-23=H3068 30-35=H8267 36-40=H8193 55-64=H7423 65-71=H3956
+psa.120.3	What shall be given unto thee? or what shall be done unto thee, thou false tongue?	14-19=H5414 48-52=H3254 69-74=H7423 75-81=H3956
+psa.120.4	Sharp arrows of the mighty, with coals of juniper.	0-5=H8150 6-12=H2671 20-26=H1368 33-38=H1513 42-49=H7574
+psa.120.5	Woe is me, that I sojourn in Mesech, [that] I dwell in the tents of Kedar!	0-3=H0190 18-25=H1481 29-35=H4902 46-51=H7931 59-64=H0168 68-73=H6938
+psa.120.6	My soul hath long dwelt with him that hateth peace.	3-7=H5315 13-17=H7227 18-23=H7931 38-44=H8130 45-50=H7965
+psa.120.7	I [am for] peace: but when I speak, they [are] for war.	11-16=H7965 29-34=H1696 51-54=H4421

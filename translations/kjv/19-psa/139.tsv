@@ -1,25 +1,25 @@
-id	text
-psa.139.1	To the chief Musician, A Psalm of David. O LORD, thou hast searched me, and known [me].
-psa.139.2	Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.
-psa.139.3	Thou compassest my path and my lying down, and art acquainted [with] all my ways.
-psa.139.4	For [there is] not a word in my tongue, [but], lo, O LORD, thou knowest it altogether.
-psa.139.5	Thou hast beset me behind and before, and laid thine hand upon me.
-psa.139.6	[Such] knowledge [is] too wonderful for me; it is high, I cannot [attain] unto it.
-psa.139.7	Whither shall I go from thy spirit? or whither shall I flee from thy presence?
-psa.139.8	If I ascend up into heaven, thou [art] there: if I make my bed in hell, behold, thou [art there].
-psa.139.9	[If] I take the wings of the morning, [and] dwell in the uttermost parts of the sea;
-psa.139.10	Even there shall thy hand lead me, and thy right hand shall hold me.
-psa.139.11	If I say, Surely the darkness shall cover me; even the night shall be light about me.
-psa.139.12	Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light [are] both alike [to thee].
-psa.139.13	For thou hast possessed my reins: thou hast covered me in my mother’s womb.
-psa.139.14	I will praise thee; for I am fearfully [and] wonderfully made: marvellous [are] thy works; and [that] my soul knoweth right well.
-psa.139.15	My substance was not hid from thee, when I was made in secret, [and] curiously wrought in the lowest parts of the earth.
-psa.139.16	Thine eyes did see my substance, yet being unperfect; and in thy book all [my members] were written, [which] in continuance were fashioned, when [as yet there was] none of them.
-psa.139.17	How precious also are thy thoughts unto me, O God! how great is the sum of them!
-psa.139.18	[If] I should count them, they are more in number than the sand: when I awake, I am still with thee.
-psa.139.19	Surely thou wilt slay the wicked, O God: depart from me therefore, ye bloody men.
-psa.139.20	For they speak against thee wickedly, [and] thine enemies take [thy name] in vain.
-psa.139.21	Do not I hate them, O LORD, that hate thee? and am not I grieved with those that rise up against thee?
-psa.139.22	I hate them with perfect hatred: I count them mine enemies.
-psa.139.23	Search me, O God, and know my heart: try me, and know my thoughts:
-psa.139.24	And see if [there be any] wicked way in me, and lead me in the way everlasting.
+id	text	strong
+psa.139.1	To the chief Musician, A Psalm of David. O LORD, thou hast searched me, and known [me].	13-21=H5329 25-30=H4210 34-39=H1732 43-47=H3068 59-67=H2713 76-81=H3045
+psa.139.2	Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.	5-12=H3045 16-27=H3427 37-45=H6965 52-65=H0995 69-76=H7454 82-85=H7350
+psa.139.3	Thou compassest my path and my lying down, and art acquainted [with] all my ways.	5-15=H2219 19-23=H0734 37-41=H7252 51-61=H5532 76-80=H1870
+psa.139.4	For [there is] not a word in my tongue, [but], lo, O LORD, thou knowest it altogether.	21-25=H4405 32-38=H3956 53-57=H3068 64-71=H3045
+psa.139.5	Thou hast beset me behind and before, and laid thine hand upon me.	10-15=H6696 19-25=H0268 30-36=H6924 42-46=H7896 53-57=H3709
+psa.139.6	[Such] knowledge [is] too wonderful for me; it is high, I cannot [attain] unto it.	7-16=H1847 26-35=H6383 50-54=H7682 58-64=H3201
+psa.139.7	Whither shall I go from thy spirit? or whither shall I flee from thy presence?	16-18=H3212 28-34=H7307 55-59=H1272 69-77=H6440
+psa.139.8	If I ascend up into heaven, thou [art] there: if I make my bed in hell, behold, thou [art there].	12-14=H5266 20-26=H8064 59-62=H3331 66-70=H7585
+psa.139.9	[If] I take the wings of the morning, [and] dwell in the uttermost parts of the sea;	7-11=H5375 16-21=H3671 29-36=H7837 44-49=H7931 67-72=H0319 80-83=H3220
+psa.139.10	Even there shall thy hand lead me, and thy right hand shall hold me.	21-25=H3027 26-30=H5148 49-53=H3225 60-64=H0270
+psa.139.11	If I say, Surely the darkness shall cover me; even the night shall be light about me.	5-8=H0559 21-29=H2822 36-41=H7779 55-60=H3915 70-75=H0216 82-84=H1157
+psa.139.12	Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light [are] both alike [to thee].	9-17=H2822 18-24=H2821 48-53=H3915 54-61=H0215 69-72=H3117 78-86=H2825 95-100=H0219
+psa.139.13	For thou hast possessed my reins: thou hast covered me in my mother’s womb.	14-23=H7069 27-32=H3629 44-51=H5526 61-69=H0517 70-74=H0990
+psa.139.14	I will praise thee; for I am fearfully [and] wonderfully made: marvellous [are] thy works; and [that] my soul knoweth right well.	7-13=H3034 29-38=H3372 57-61=H6395 63-73=H6381 84-89=H4639 105-109=H5315 110-117=H3045 124-128=H3966
+psa.139.15	My substance was not hid from thee, when I was made in secret, [and] curiously wrought in the lowest parts of the earth.	3-12=H6108 21-24=H3582 47-51=H6213 55-61=H5643 79-86=H7551 101-106=H8482 114-119=H0776
+psa.139.16	Thine eyes did see my substance, yet being unperfect; and in thy book all [my members] were written, [which] in continuance were fashioned, when [as yet there was] none of them.	6-10=H5869 15-18=H7200 43-52=H1564 65-69=H5612 92-99=H3789 112-123=H3117 129-138=H3335 164-168=H0259
+psa.139.17	How precious also are thy thoughts unto me, O God! how great is the sum of them!	4-12=H3365 26-34=H7454 46-49=H0410 55-60=H6105 68-71=H7218
+psa.139.18	[If] I should count them, they are more in number than the sand: when I awake, I am still with thee.	14-19=H5608 43-49=H7235 59-63=H2344 72-77=H6974 84-89=H5750
+psa.139.19	Surely thou wilt slay the wicked, O God: depart from me therefore, ye bloody men.	17-21=H6991 26-32=H7563 36-39=H0433 41-47=H5493 70-76=H1818 77-80=H0582
+psa.139.20	For they speak against thee wickedly, [and] thine enemies take [thy name] in vain.	9-14=H0559 28-36=H4209 50-57=H6145 58-62=H5375 77-81=H7723
+psa.139.21	Do not I hate them, O LORD, that hate thee? and am not I grieved with those that rise up against thee?	9-13=H8130 22-26=H3068 33-37=H8130 57-64=H6962 86-88=H8618
+psa.139.22	I hate them with perfect hatred: I count them mine enemies.	2-6=H8130 17-24=H8503 25-31=H8135 51-58=H0341
+psa.139.23	Search me, O God, and know my heart: try me, and know my thoughts:	0-6=H2713 13-16=H0410 22-26=H3045 30-35=H3824 37-40=H0974 49-53=H3045 57-65=H8312
+psa.139.24	And see if [there be any] wicked way in me, and lead me in the way everlasting.	4-7=H7200 26-32=H6090 33-36=H1870 48-52=H5148 63-66=H1870 67-78=H5769

@@ -1,26 +1,26 @@
-id	text
-heb.13.1	Let brotherly love continue.
-heb.13.2	Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
-heb.13.3	Remember them that are in bonds, as bound with them; [and] them which suffer adversity, as being yourselves also in the body.
-heb.13.4	Marriage [is] honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
-heb.13.5	[Let your] conversation [be] without covetousness; [and be] content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.
-heb.13.6	So that we may boldly say, The Lord [is] my helper, and I will not fear what man shall do unto me.
-heb.13.7	Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of [their] conversation.
-heb.13.8	Jesus Christ the same yesterday, and to day, and for ever.
-heb.13.9	Be not carried about with divers and strange doctrines. For [it is] a good thing that the heart be established with grace; not with meats, which have not profited them that have been occupied therein.
-heb.13.10	We have an altar, whereof they have no right to eat which serve the tabernacle.
-heb.13.11	For the bodies of those beasts, whose blood is brought into the sanctuary by the high priest for sin, are burned without the camp.
-heb.13.12	Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate.
-heb.13.13	Let us go forth therefore unto him without the camp, bearing his reproach.
-heb.13.14	For here have we no continuing city, but we seek one to come.
-heb.13.15	By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of [our] lips giving thanks to his name.
-heb.13.16	But to do good and to communicate forget not: for with such sacrifices God is well pleased.
-heb.13.17	Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that [is] unprofitable for you.
-heb.13.18	Pray for us: for we trust we have a good conscience, in all things willing to live honestly.
-heb.13.19	But I beseech [you] the rather to do this, that I may be restored to you the sooner.
-heb.13.20	Now the God of peace, that brought again from the dead our Lord Jesus, that great shepherd of the sheep, through the blood of the everlasting covenant,
-heb.13.21	Make you perfect in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ; to whom [be] glory for ever and ever. Amen.
-heb.13.22	And I beseech you, brethren, suffer the word of exhortation: for I have written a letter unto you in few words.
-heb.13.23	Know ye that [our] brother Timothy is set at liberty; with whom, if he come shortly, I will see you.
-heb.13.24	Salute all them that have the rule over you, and all the saints. They of Italy salute you.
-heb.13.25	Grace [be] with you all. Amen.
+id	text	strong
+heb.13.1	Let brotherly love continue.	0-3=G3306 14-18=G5360 19-27=G3306
+heb.13.2	Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.	0-2=G1950 3-6=G3361 7-16=G1950 30-39=G5381 41-44=G1063 45-50=G3778 50-52=G1223 53-57=G5100 63-74=G3579 75-81=G0032 82-90=G2990
+heb.13.3	Remember them that are in bonds, as bound with them; [and] them which suffer adversity, as being yourselves also in the body.	0-8=G3403 26-31=G1198 33-35=G5613 47-51=G4887 77-86=G2558 88-90=G5613 91-96=G5607 97-107=G0846 108-112=G2532 113-115=G1722 120-124=G4983
+heb.13.4	Marriage [is] honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.	0-8=G1062 14-24=G5093 25-27=G1722 28-31=G3956 33-36=G2532 41-44=G2845 45-54=G0283 56-59=G1161 60-72=G4205 73-76=G2532 77-87=G3432 88-91=G2316 97-102=G2919
+heb.13.5	[Let your] conversation [be] without covetousness; [and be] content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.	11-23=G5158 37-49=G0866 60-67=G0714 91-95=G3918 97-100=G1063 101-103=G0846 109-113=G2046 117-121=G0447 122-127=G3756 128-133=G0447 134-138=G4571 140-143=G3761 144-151=G1459 152-156=G4571
+heb.13.6	So that we may boldly say, The Lord [is] my helper, and I will not fear what man shall do unto me.	3-7=G5620 8-10=G2248 11-14=G3004 15-21=G2292 22-25=G3004 31-35=G2962 41-43=G1698 44-50=G0998 52-55=G2532 58-62=G5399 63-66=G3756 67-71=G5399 72-76=G5101 77-80=G0444 87-89=G4160 95-97=G3427
+heb.13.7	Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of [their] conversation.	0-8=G3421 34-38=G2233 39-42=G5216 44-47=G3748 53-59=G2980 65-68=G5213 73-77=G3056 81-84=G2316 86-91=G3739 92-97=G4102 98-104=G3401 106-117=G0333 122-125=G1545 126-128=G0391 137-149=G0391
+heb.13.8	Jesus Christ the same yesterday, and to day, and for ever.	0-5=G2424 6-12=G5547 17-21=G0846 22-31=G5504 33-36=G2532 40-43=G4594 45-48=G2532 49-52=G1519 53-57=G0165
+heb.13.9	Be not carried about with divers and strange doctrines. For [it is] a good thing that the heart be established with grace; not with meats, which have not profited them that have been occupied therein.	0-2=G4064 3-6=G3361 15-20=G4064 26-32=G4164 33-36=G2532 37-44=G3581 45-54=G1322 56-59=G1063 75-80=G2570 81-85=G0950 90-95=G2588 99-110=G0950 116-121=G5485 123-126=G3756 132-137=G1033 139-144=G3739 145-149=G5623 150-153=G3756 154-162=G5623 183-191=G4043 192-199=G1722
+heb.13.10	We have an altar, whereof they have no right to eat which serve the tabernacle.	3-7=G2192 11-16=G2379 18-23=G3739 23-25=G1537 31-35=G2192 36-38=G3756 39-44=G1849 48-51=G5315 58-63=G3000 68-78=G4633
+heb.13.11	For the bodies of those beasts, whose blood is brought into the sanctuary by the high priest for sin, are burned without the camp.	0-3=G1063 8-14=G4983 15-17=G2226 18-23=G5130 24-30=G2226 32-37=G3739 38-43=G0129 47-54=G1533 55-59=G1519 64-73=G0039 74-76=G1223 86-92=G0749 93-96=G4012 97-100=G0266 106-112=G2618 113-120=G1854 125-129=G3925
+heb.13.12	Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate.	0-9=G1352 10-15=G2424 16-20=G2532 22-26=G2443 36-44=G0037 49-55=G2992 56-60=G1223 65-68=G2398 69-74=G0129 76-84=G3958 85-92=G1854 97-101=G4439
+heb.13.13	Let us go forth therefore unto him without the camp, bearing his reproach.	10-15=G1831 16-25=G5106 26-30=G4314 31-34=G0846 35-42=G1854 47-51=G3925 53-60=G5342 61-64=G0846 65-73=G3680
+heb.13.14	For here have we no continuing city, but we seek one to come.	0-3=G1063 4-8=G5602 14-16=G2192 17-19=G3756 20-30=G3306 31-35=G4172 37-40=G0235 44-48=G1934 56-60=G3195
+heb.13.15	By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of [our] lips giving thanks to his name.	0-2=G1223 3-6=G0846 7-16=G3767 24-29=G0399 34-43=G2378 47-53=G0133 57-60=G2316 61-72=G1275 74-78=G5124 79-81=G2076 87-92=G2590 93-95=G5491 102-106=G5491 114-120=G3670 121-123=G3686 124-127=G0846 128-132=G3686
+heb.13.16	But to do good and to communicate forget not: for with such sacrifices God is well pleased.	0-3=G1161 10-14=G2140 15-18=G2532 22-33=G2842 34-40=G1950 41-44=G3361 46-49=G1063 55-59=G5108 60-70=G2378 71-74=G2316 83-90=G2100
+heb.13.17	Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that [is] unprofitable for you.	0-4=G3982 29-33=G2233 34-37=G5216 39-42=G2532 50-60=G5226 62-65=G1063 66-70=G0846 71-76=G0069 77-80=G5228 81-85=G5216 86-91=G5590 93-95=G5613 111-115=G0591 116-123=G3056 125-129=G2443 139-141=G4160 142-144=G5124 145-149=G3326 150-153=G5479 155-158=G2532 159-162=G3361 168-173=G4727 175-178=G1063 179-183=G5124 189-201=G0255 206-209=G5213
+heb.13.18	Pray for us: for we trust we have a good conscience, in all things willing to live honestly.	0-4=G4336 5-8=G4012 9-11=G2257 13-16=G1063 20-25=G3982 29-33=G2192 34-35=G4893 36-40=G2570 41-51=G4893 53-55=G1722 60-66=G3956 67-74=G2309 78-82=G0390 83-91=G2573
+heb.13.19	But I beseech [you] the rather to do this, that I may be restored to you the sooner.	0-3=G1161 6-13=G3870 24-30=G4056 34-36=G4160 37-41=G5124 43-47=G2443 57-65=G0600 69-72=G5213 77-83=G5032
+heb.13.20	Now the God of peace, that brought again from the dead our Lord Jesus, that great shepherd of the sheep, through the blood of the everlasting covenant,	0-3=G1161 8-11=G2316 15-20=G1515 35-40=G0321 41-45=G1537 50-54=G3498 55-58=G2257 59-63=G2962 64-69=G2424 71-75=G4166 76-81=G3173 82-90=G4166 98-103=G4263 105-112=G1722 117-122=G0129 126-129=G1242 130-141=G0166 142-150=G1242
+heb.13.21	Make you perfect in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ; to whom [be] glory for ever and ever. Amen.	0-4=G2675 5-8=G5209 9-16=G2675 17-19=G1722 20-25=G3956 26-30=G0018 31-35=G2041 36-38=G1519 39-41=G4160 42-45=G0846 46-50=G2307 52-59=G4160 60-62=G1722 63-66=G5213 81-93=G2101 94-96=G1799 97-100=G0846 101-106=G1799 108-115=G1223 116-121=G2424 122-128=G5547 133-137=G3739 143-148=G1391 149-152=G1519 153-157=G0165 162-166=G0165 168-172=G0281
+heb.13.22	And I beseech you, brethren, suffer the word of exhortation: for I have written a letter unto you in few words.	0-3=G1161 6-13=G3870 14-17=G5209 19-27=G0080 29-35=G0430 40-44=G3056 48-59=G3874 61-64=G1063 82-88=G1989 94-97=G5213 98-100=G1223 105-110=G1024
+heb.13.23	Know ye that [our] brother Timothy is set at liberty; with whom, if he come shortly, I will see you.	5-7=G1097 8-12=G0080 19-26=G0080 27-34=G5095 45-52=G0630 54-58=G3326 59-63=G3739 65-67=G1437 71-75=G2064 76-83=G5032 92-95=G3700 96-99=G5209
+heb.13.24	Salute all them that have the rule over you, and all the saints. They of Italy salute you.	0-6=G0782 7-10=G3956 35-39=G2233 40-43=G5216 45-48=G2532 49-52=G3956 57-63=G0040 65-69=G0782 70-72=G0575 73-78=G2482 79-85=G0782 86-89=G5209
+heb.13.25	Grace [be] with you all. Amen.	0-5=G5485 11-15=G3326 16-19=G5216 20-23=G3956 25-29=G0281

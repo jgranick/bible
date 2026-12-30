@@ -1,44 +1,44 @@
-id	text
-psa.107.1	O give thanks unto the LORD, for [he is] good: for his mercy [endureth] for ever.
-psa.107.2	Let the redeemed of the LORD say [so], whom he hath redeemed from the hand of the enemy;
-psa.107.3	And gathered them out of the lands, from the east, and from the west, from the north, and from the south.
-psa.107.4	They wandered in the wilderness in a solitary way; they found no city to dwell in.
-psa.107.5	Hungry and thirsty, their soul fainted in them.
-psa.107.6	Then they cried unto the LORD in their trouble, [and] he delivered them out of their distresses.
-psa.107.7	And he led them forth by the right way, that they might go to a city of habitation.
-psa.107.8	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!
-psa.107.9	For he satisfieth the longing soul, and filleth the hungry soul with goodness.
-psa.107.10	Such as sit in darkness and in the shadow of death, [being] bound in affliction and iron;
-psa.107.11	Because they rebelled against the words of God, and contemned the counsel of the most High:
-psa.107.12	Therefore he brought down their heart with labour; they fell down, and [there was] none to help.
-psa.107.13	Then they cried unto the LORD in their trouble, [and] he saved them out of their distresses.
-psa.107.14	He brought them out of darkness and the shadow of death, and brake their bands in sunder.
-psa.107.15	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!
-psa.107.16	For he hath broken the gates of brass, and cut the bars of iron in sunder.
-psa.107.17	Fools because of their transgression, and because of their iniquities, are afflicted.
-psa.107.18	Their soul abhorreth all manner of meat; and they draw near unto the gates of death.
-psa.107.19	Then they cry unto the LORD in their trouble, [and] he saveth them out of their distresses.
-psa.107.20	He sent his word, and healed them, and delivered [them] from their destructions.
-psa.107.21	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!
-psa.107.22	And let them sacrifice the sacrifices of thanksgiving, and declare his works with rejoicing.
-psa.107.23	They that go down to the sea in ships, that do business in great waters;
-psa.107.24	These see the works of the LORD, and his wonders in the deep.
-psa.107.25	For he commandeth, and raiseth the stormy wind, which lifteth up the waves thereof.
-psa.107.26	They mount up to the heaven, they go down again to the depths: their soul is melted because of trouble.
-psa.107.27	They reel to and fro, and stagger like a drunken man, and are at their wits’ end.
-psa.107.28	Then they cry unto the LORD in their trouble, and he bringeth them out of their distresses.
-psa.107.29	He maketh the storm a calm, so that the waves thereof are still.
-psa.107.30	Then are they glad because they be quiet; so he bringeth them unto their desired haven.
-psa.107.31	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!
-psa.107.32	Let them exalt him also in the congregation of the people, and praise him in the assembly of the elders.
-psa.107.33	He turneth rivers into a wilderness, and the watersprings into dry ground;
-psa.107.34	A fruitful land into barrenness, for the wickedness of them that dwell therein.
-psa.107.35	He turneth the wilderness into a standing water, and dry ground into watersprings.
-psa.107.36	And there he maketh the hungry to dwell, that they may prepare a city for habitation;
-psa.107.37	And sow the fields, and plant vineyards, which may yield fruits of increase.
-psa.107.38	He blesseth them also, so that they are multiplied greatly; and suffereth not their cattle to decrease.
-psa.107.39	Again, they are minished and brought low through oppression, affliction, and sorrow.
-psa.107.40	He poureth contempt upon princes, and causeth them to wander in the wilderness, [where there is] no way.
-psa.107.41	Yet setteth he the poor on high from affliction, and maketh [him] families like a flock.
-psa.107.42	The righteous shall see [it], and rejoice: and all iniquity shall stop her mouth.
-psa.107.43	Whoso [is] wise, and will observe these [things], even they shall understand the lovingkindness of the LORD.
+id	text	strong
+psa.107.1	O give thanks unto the LORD, for [he is] good: for his mercy [endureth] for ever.	7-13=H3034 23-27=H3068 41-45=H2896 55-60=H2617 76-80=H5769
+psa.107.2	Let the redeemed of the LORD say [so], whom he hath redeemed from the hand of the enemy;	8-16=H1350 24-28=H3068 29-32=H0559 52-60=H1350 70-74=H3027 82-87=H6862
+psa.107.3	And gathered them out of the lands, from the east, and from the west, from the north, and from the south.	4-12=H6908 29-34=H0776 45-49=H4217 64-68=H4628 79-84=H6828 99-104=H3220
+psa.107.4	They wandered in the wilderness in a solitary way; they found no city to dwell in.	5-13=H8582 21-31=H4057 37-45=H3452 46-49=H1870 56-61=H4672 65-69=H5892 73-78=H4186
+psa.107.5	Hungry and thirsty, their soul fainted in them.	0-6=H7457 11-18=H6771 26-30=H5315 31-38=H5848
+psa.107.6	Then they cried unto the LORD in their trouble, [and] he delivered them out of their distresses.	10-15=H6817 25-29=H3068 39-46=H6862 57-66=H5337 85-95=H4691
+psa.107.7	And he led them forth by the right way, that they might go to a city of habitation.	16-21=H1869 29-34=H3477 35-38=H1870 56-58=H3212 64-68=H5892 72-82=H4186
+psa.107.8	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!	20-26=H3034 31-35=H3068 46-54=H2617 80-85=H6381 93-101=H1121 105-108=H0120
+psa.107.9	For he satisfieth the longing soul, and filleth the hungry soul with goodness.	7-17=H7646 22-29=H8264 30-34=H5315 40-47=H4390 52-58=H7457 59-63=H5315 69-77=H2896
+psa.107.10	Such as sit in darkness and in the shadow of death, [being] bound in affliction and iron;	8-11=H3427 15-23=H2822 45-50=H6757 60-65=H0615 69-79=H6040 84-88=H1270
+psa.107.11	Because they rebelled against the words of God, and contemned the counsel of the most High:	13-21=H4784 34-39=H0561 43-46=H0410 52-61=H5006 66-73=H6098 86-90=H5945
+psa.107.12	Therefore he brought down their heart with labour; they fell down, and [there was] none to help.	21-25=H3665 32-37=H3820 43-49=H5999 61-65=H3782 91-95=H5826
+psa.107.13	Then they cried unto the LORD in their trouble, [and] he saved them out of their distresses.	10-15=H2199 25-29=H3068 39-46=H6862 57-62=H3467 81-91=H4691
+psa.107.14	He brought them out of darkness and the shadow of death, and brake their bands in sunder.	16-19=H3318 23-31=H2822 50-55=H6757 61-66=H5423 73-78=H4147 82-88=H5423
+psa.107.15	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!	20-26=H3034 31-35=H3068 46-54=H2617 80-85=H6381 93-101=H1121 105-108=H0120
+psa.107.16	For he hath broken the gates of brass, and cut the bars of iron in sunder.	12-18=H7665 23-28=H1817 32-37=H5178 43-46=H1438 51-55=H1280 59-63=H1270 67-73=H1438
+psa.107.17	Fools because of their transgression, and because of their iniquities, are afflicted.	0-5=H0191 6-13=H1870 23-36=H6588 59-69=H5771 75-84=H6031
+psa.107.18	Their soul abhorreth all manner of meat; and they draw near unto the gates of death.	6-10=H5315 11-20=H8581 35-39=H0400 55-59=H5060 69-74=H8179 78-83=H4194
+psa.107.19	Then they cry unto the LORD in their trouble, [and] he saveth them out of their distresses.	10-13=H2199 23-27=H3068 37-44=H6862 55-61=H3467 80-90=H4691
+psa.107.20	He sent his word, and healed them, and delivered [them] from their destructions.	3-7=H7971 12-16=H1697 22-28=H7495 39-48=H4422 67-79=H7825
+psa.107.21	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!	20-26=H3034 31-35=H3068 46-54=H2617 80-85=H6381 93-101=H1121 105-108=H0120
+psa.107.22	And let them sacrifice the sacrifices of thanksgiving, and declare his works with rejoicing.	13-22=H2076 27-37=H2077 41-53=H8426 59-66=H5608 71-76=H4639 82-91=H7440
+psa.107.23	They that go down to the sea in ships, that do business in great waters;	13-17=H3381 25-28=H3220 32-37=H0591 44-46=H6213 47-55=H4399 59-64=H7227 65-71=H4325
+psa.107.24	These see the works of the LORD, and his wonders in the deep.	6-9=H7200 14-19=H4639 27-31=H3068 41-48=H6381 56-60=H4688
+psa.107.25	For he commandeth, and raiseth the stormy wind, which lifteth up the waves thereof.	7-17=H0559 23-30=H5975 35-41=H5591 42-46=H7307 62-64=H7311 69-74=H1530
+psa.107.26	They mount up to the heaven, they go down again to the depths: their soul is melted because of trouble.	11-13=H5927 21-27=H8064 37-41=H3381 55-61=H8415 69-73=H5315 77-83=H4127 95-102=H7451
+psa.107.27	They reel to and fro, and stagger like a drunken man, and are at their wits’ end.	17-20=H2287 26-33=H5128 49-52=H7910 71-76=H2451 77-80=H1104
+psa.107.28	Then they cry unto the LORD in their trouble, and he bringeth them out of their distresses.	10-13=H6817 23-27=H3068 37-44=H6862 67-70=H3318 80-90=H4691
+psa.107.29	He maketh the storm a calm, so that the waves thereof are still.	3-9=H6965 14-19=H5591 22-26=H1827 40-45=H1530 58-63=H2814
+psa.107.30	Then are they glad because they be quiet; so he bringeth them unto their desired haven.	14-18=H8055 35-40=H8367 48-56=H5148 73-80=H2656 81-86=H4231
+psa.107.31	Oh that [men] would praise the LORD [for] his goodness, and [for] his wonderful works to the children of men!	20-26=H3034 31-35=H3068 46-54=H2617 80-85=H6381 93-101=H1121 105-108=H0120
+psa.107.32	Let them exalt him also in the congregation of the people, and praise him in the assembly of the elders.	9-14=H7311 31-43=H6951 51-57=H5971 63-69=H1984 81-89=H4186 97-103=H2205
+psa.107.33	He turneth rivers into a wilderness, and the watersprings into dry ground;	3-10=H7760 11-17=H5104 25-35=H4057 45-57=H4325 67-73=H6774
+psa.107.34	A fruitful land into barrenness, for the wickedness of them that dwell therein.	2-10=H6529 11-15=H0776 21-31=H4420 41-51=H7451 65-70=H3427
+psa.107.35	He turneth the wilderness into a standing water, and dry ground into watersprings.	3-10=H7760 15-25=H4057 33-41=H0098 42-47=H4325 53-56=H6723 57-63=H0776 69-81=H4325
+psa.107.36	And there he maketh the hungry to dwell, that they may prepare a city for habitation;	24-30=H7457 34-39=H3427 55-62=H3559 65-69=H5892 74-84=H4186
+psa.107.37	And sow the fields, and plant vineyards, which may yield fruits of increase.	4-7=H2232 12-18=H7704 24-29=H5193 30-39=H3754 51-56=H6213 57-63=H6529 67-75=H8393
+psa.107.38	He blesseth them also, so that they are multiplied greatly; and suffereth not their cattle to decrease.	3-11=H1288 40-50=H7235 51-58=H3966 64-73=H4591 84-90=H0929 94-102=H4591
+psa.107.39	Again, they are minished and brought low through oppression, affliction, and sorrow.	16-24=H4591 37-40=H7817 49-59=H6115 61-71=H7451 77-83=H3015
+psa.107.40	He poureth contempt upon princes, and causeth them to wander in the wilderness, [where there is] no way.	3-10=H8210 11-19=H0937 25-32=H5081 54-60=H8582 68-78=H8414 100-103=H1870
+psa.107.41	Yet setteth he the poor on high from affliction, and maketh [him] families like a flock.	19-23=H0034 27-31=H7682 37-47=H6040 53-59=H7760 66-74=H4940 82-87=H6629
+psa.107.42	The righteous shall see [it], and rejoice: and all iniquity shall stop her mouth.	4-13=H3477 20-23=H7200 34-41=H8055 51-59=H5766 66-70=H7092 75-80=H6310
+psa.107.43	Whoso [is] wise, and will observe these [things], even they shall understand the lovingkindness of the LORD.	11-15=H2450 26-33=H8104 66-76=H0995 81-95=H2617 103-107=H3068

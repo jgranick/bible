@@ -236,7 +236,11 @@ issue reference. An override replaces the word, not the grammar: form tags still
 
 `translations/bsb` is the Berean Standard Bible as published, and `translations/kjv` the
 King James Version (1769 text), where `[was]` marks a word its translators supplied (its
-italics) and `¶` the start of one of its paragraphs. Neither is edited. To start your own
+italics) and `¶` the start of one of its paragraphs. Neither is edited. The King James
+files have a third column, `strong`: the words its source tags with a Strong's number, as
+`start-end=number` over the characters of `text` (`7-16=H7225`). The tagging is the
+source's, is not complete, and in the New Testament follows the Greek text the King James
+was made from, which is not ours. To start your own
 translation, copy it to a new directory (say `translations/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
@@ -444,7 +448,12 @@ What the reader does:
   the translation under each verse.
 - **A choice of translation.** On the Translation view a small switch beside the chapter
   heading changes between the translations (`BSB`, `KJV`); the choice is kept. A verse's
-  panel shows every translation, the one in use first. The translations offered and their
+  panel shows every translation, the one in use first. A King James word tagged with a
+  Strong's number is a word like any other: selecting it opens the word of that verse with
+  the same number (the first such word at the first such token, and so on), and selecting
+  a word in any view marks its King James counterparts. A tagged word the verse does not
+  hold in our text is underlined with dots and leads to that word's page if our text has
+  it anywhere. These links are a way in, never evidence for a gloss. The translations offered and their
   order come from `TRANSLATIONS` in `tools/export.py`.
 - **Verses three ways** (Settings): one per line with its number, running text with small
   numbers, or running text with no numbers, as the original is written. A selected word's
@@ -487,7 +496,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | File | Contents |
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
-| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |

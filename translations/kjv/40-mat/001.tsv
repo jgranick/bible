@@ -1,26 +1,26 @@
-id	text
-mat.1.1	The book of the generation of Jesus Christ, the son of David, the son of Abraham.
-mat.1.2	Abraham begat Isaac; and Isaac begat Jacob; and Jacob begat Judas and his brethren;
-mat.1.3	And Judas begat Phares and Zara of Thamar; and Phares begat Esrom; and Esrom begat Aram;
-mat.1.4	And Aram begat Aminadab; and Aminadab begat Naasson; and Naasson begat Salmon;
-mat.1.5	And Salmon begat Booz of Rachab; and Booz begat Obed of Ruth; and Obed begat Jesse;
-mat.1.6	And Jesse begat David the king; and David the king begat Solomon of her [that had been the wife] of Urias;
-mat.1.7	And Solomon begat Roboam; and Roboam begat Abia; and Abia begat Asa;
-mat.1.8	And Asa begat Josaphat; and Josaphat begat Joram; and Joram begat Ozias;
-mat.1.9	And Ozias begat Joatham; and Joatham begat Achaz; and Achaz begat Ezekias;
-mat.1.10	And Ezekias begat Manasses; and Manasses begat Amon; and Amon begat Josias;
-mat.1.11	And Josias begat Jechonias and his brethren, about the time they were carried away to Babylon:
-mat.1.12	And after they were brought to Babylon, Jechonias begat Salathiel; and Salathiel begat Zorobabel;
-mat.1.13	And Zorobabel begat Abiud; and Abiud begat Eliakim; and Eliakim begat Azor;
-mat.1.14	And Azor begat Sadoc; and Sadoc begat Achim; and Achim begat Eliud;
-mat.1.15	And Eliud begat Eleazar; and Eleazar begat Matthan; and Matthan begat Jacob;
-mat.1.16	And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ.
-mat.1.17	So all the generations from Abraham to David [are] fourteen generations; and from David until the carrying away into Babylon [are] fourteen generations; and from the carrying away into Babylon unto Christ [are] fourteen generations.
-mat.1.18	¶ Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
-mat.1.19	Then Joseph her husband, being a just [man], and not willing to make her a publick example, was minded to put her away privily.
-mat.1.20	But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.
-mat.1.21	And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
-mat.1.22	Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying,
-mat.1.23	Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.
-mat.1.24	Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:
-mat.1.25	And knew her not till she had brought forth her firstborn son: and he called his name JESUS.
+id	text	strong
+mat.1.1	The book of the generation of Jesus Christ, the son of David, the son of Abraham.	4-8=G0976 16-26=G1078 30-35=G2424 36-42=G5547 48-51=G5207 55-60=G1138 66-69=G5207 73-80=G0011
+mat.1.2	Abraham begat Isaac; and Isaac begat Jacob; and Jacob begat Judas and his brethren;	0-7=G0011 8-13=G1080 14-19=G2464 21-24=G1161 25-30=G2464 31-36=G1080 37-42=G2384 44-47=G1161 48-53=G2384 54-59=G1080 60-65=G2455 66-69=G2532 70-73=G0846 74-82=G0080
+mat.1.3	And Judas begat Phares and Zara of Thamar; and Phares begat Esrom; and Esrom begat Aram;	0-3=G1161 4-9=G2455 10-15=G1080 16-22=G5329 23-26=G2532 27-31=G2196 32-34=G1537 35-41=G2283 43-46=G1161 47-53=G5329 54-59=G1080 60-65=G2074 67-70=G1161 71-76=G2074 77-82=G1080 83-87=G0689
+mat.1.4	And Aram begat Aminadab; and Aminadab begat Naasson; and Naasson begat Salmon;	0-3=G1161 4-8=G0689 9-14=G1080 15-23=G0284 25-28=G1161 29-37=G0284 38-43=G1080 44-51=G3476 53-56=G1161 57-64=G3476 65-70=G1080 71-77=G4533
+mat.1.5	And Salmon begat Booz of Rachab; and Booz begat Obed of Ruth; and Obed begat Jesse;	0-3=G1161 4-10=G4533 11-16=G1080 17-21=G1003 22-24=G1537 25-31=G4477 33-36=G1161 37-41=G1003 42-47=G1080 48-52=G5601 53-55=G1537 56-60=G4503 62-65=G1161 66-70=G5601 71-76=G1080 77-82=G2421
+mat.1.6	And Jesse begat David the king; and David the king begat Solomon of her [that had been the wife] of Urias;	0-3=G1161 4-9=G2421 10-15=G1080 16-21=G1138 26-30=G0935 32-35=G1161 36-41=G1138 46-50=G0935 51-56=G1080 57-64=G4672 65-67=G1537 68-71=G3588 100-105=G3774
+mat.1.7	And Solomon begat Roboam; and Roboam begat Abia; and Abia begat Asa;	0-3=G1161 4-11=G4672 12-17=G1080 18-24=G4497 26-29=G1161 30-36=G4497 37-42=G1080 43-47=G0007 49-52=G1161 53-57=G0007 58-63=G1080 64-67=G0760
+mat.1.8	And Asa begat Josaphat; and Josaphat begat Joram; and Joram begat Ozias;	0-3=G1161 4-7=G0760 8-13=G1080 14-22=G2498 24-27=G1161 28-36=G2498 37-42=G1080 43-48=G2496 50-53=G1161 54-59=G2496 60-65=G1080 66-71=G3604
+mat.1.9	And Ozias begat Joatham; and Joatham begat Achaz; and Achaz begat Ezekias;	0-3=G1161 4-9=G3604 10-15=G1080 16-23=G2488 25-28=G1161 29-36=G2488 37-42=G1080 43-48=G0881 50-53=G1161 54-59=G0881 60-65=G1080 66-73=G1478
+mat.1.10	And Ezekias begat Manasses; and Manasses begat Amon; and Amon begat Josias;	0-3=G1161 4-11=G1478 12-17=G1080 18-26=G3128 28-31=G1161 32-40=G3128 41-46=G1080 47-51=G0300 53-56=G1161 57-61=G0300 62-67=G1080 68-74=G2502
+mat.1.11	And Josias begat Jechonias and his brethren, about the time they were carried away to Babylon:	0-3=G1161 4-10=G2502 11-16=G1080 17-26=G2423 27-30=G2532 35-43=G0080 55-59=G1909 60-64=G0846 83-85=G3350 86-93=G0897
+mat.1.12	And after they were brought to Babylon, Jechonias begat Salathiel; and Salathiel begat Zorobabel;	0-3=G1161 4-9=G3326 28-30=G3350 31-38=G0897 40-49=G2423 50-55=G1080 56-65=G4528 67-70=G1161 71-80=G4528 81-86=G1080 87-96=G2216
+mat.1.13	And Zorobabel begat Abiud; and Abiud begat Eliakim; and Eliakim begat Azor;	0-3=G1161 4-13=G2216 14-19=G1080 20-25=G0010 27-30=G1161 31-36=G0010 37-42=G1080 43-50=G1662 52-55=G1161 56-63=G1662 64-69=G1080 70-74=G0107
+mat.1.14	And Azor begat Sadoc; and Sadoc begat Achim; and Achim begat Eliud;	0-3=G1161 4-8=G0107 9-14=G1080 15-20=G4524 22-25=G1161 26-31=G4524 32-37=G1080 38-43=G0885 45-48=G1161 49-54=G0885 55-60=G1080 61-66=G1664
+mat.1.15	And Eliud begat Eleazar; and Eleazar begat Matthan; and Matthan begat Jacob;	0-3=G1161 4-9=G1664 10-15=G1080 16-23=G1648 25-28=G1161 29-36=G1648 37-42=G1080 43-50=G3157 52-55=G1161 56-63=G3157 64-69=G1080 70-75=G2384
+mat.1.16	And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ.	0-3=G1161 4-9=G2384 10-15=G1080 16-22=G2501 27-34=G0435 38-42=G3137 44-46=G1537 47-51=G3739 56-60=G1080 61-66=G2424 75-81=G3004 82-88=G5547
+mat.1.17	So all the generations from Abraham to David [are] fourteen generations; and from David until the carrying away into Babylon [are] fourteen generations; and from the carrying away into Babylon unto Christ [are] fourteen generations.	0-2=G3767 3-6=G3956 11-22=G1074 23-27=G0575 28-35=G0011 36-38=G2193 39-44=G1138 51-59=G1180 60-71=G1074 73-76=G2532 77-81=G0575 82-87=G1138 88-93=G2193 112-116=G3350 117-124=G0897 131-139=G1180 140-151=G1074 153-156=G2532 157-161=G0575 180-184=G3350 185-192=G0897 193-197=G2193 198-204=G5547 211-219=G1180 220-231=G1074
+mat.1.18	¶ Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.	2-5=G1161 10-15=G1083 19-24=G2424 25-31=G5547 32-35=G2258 44-48=G3779 55-57=G1063 58-61=G0846 62-68=G3384 69-73=G3137 78-86=G3423 90-96=G2501 98-104=G4250 105-109=G0846 115-123=G4905 133-138=G2147 139-143=G2192 144-149=G1064 150-152=G1537 153-156=G4151 157-161=G0040 162-167=G4151
+mat.1.19	Then Joseph her husband, being a just [man], and not willing to make her a publick example, was minded to put her away privily.	0-4=G1161 5-11=G2501 12-15=G0846 16-23=G0435 25-30=G5607 33-37=G1342 45-48=G2532 49-52=G3361 53-60=G2309 64-68=G3856 69-72=G0846 83-90=G3856 96-102=G1014 106-109=G0630 110-113=G0846 114-118=G0630 119-126=G2977
+mat.1.20	But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.	0-3=G1161 4-9=G1760 10-12=G0846 21-23=G1760 30-36=G5023 38-44=G2400 50-55=G0032 63-67=G2962 68-76=G5316 82-85=G0846 86-88=G2596 91-96=G3677 98-104=G3004 106-112=G2501 119-122=G5207 126-131=G1138 133-137=G5399 138-141=G3361 155-159=G3880 160-164=G3137 165-168=G4675 169-173=G1135 179-183=G1063 184-189=G3588 193-202=G1080 203-205=G1722 206-209=G0846 210-212=G2076 213-215=G1537 216-219=G4151 220-224=G0040 225-230=G4151
+mat.1.21	And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.	0-3=G1161 20-25=G5088 28-31=G5207 33-36=G2532 48-52=G2564 53-56=G0846 57-61=G3686 62-67=G2424 69-72=G1063 73-75=G0846 82-86=G4982 87-90=G0846 91-97=G2992 98-102=G0575 103-108=G0846 109-113=G0266
+mat.1.22	Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying,	0-3=G1161 4-7=G3650 8-12=G5124 17-21=G1096 28-30=G2443 40-49=G4137 50-55=G3588 60-66=G4483 67-69=G5259 74-78=G2962 79-81=G1223 86-93=G4396 95-101=G3004
+mat.1.23	Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.	0-6=G2400 10-16=G3933 23-25=G2192 26-30=G1722 31-36=G1064 38-41=G2532 54-59=G5088 62-65=G5207 67-70=G2532 82-86=G2564 87-90=G0846 91-95=G3686 96-104=G1694 106-111=G3739 118-129=G3177 130-132=G2076 134-137=G2316 138-142=G3326 143-145=G2257
+mat.1.24	Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:	0-4=G1161 5-11=G2501 18-24=G1326 25-29=G0575 30-35=G5258 36-39=G4160 40-42=G5613 47-52=G0032 60-64=G2962 69-75=G4367 76-79=G0846 81-84=G2532 95-98=G3880 99-102=G0846 103-107=G1135
+mat.1.25	And knew her not till she had brought forth her firstborn son: and he called his name JESUS.	0-3=G2532 4-8=G1097 9-12=G0846 13-16=G3756 17-21=G2193 38-43=G5088 44-47=G0846 48-57=G4416 58-61=G5207 63-66=G2532 70-76=G2564 77-80=G0846 81-85=G3686 86-91=G2424

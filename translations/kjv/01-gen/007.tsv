@@ -1,25 +1,25 @@
-id	text
-gen.7.1	And the LORD said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.
-gen.7.2	Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that [are] not clean by two, the male and his female.
-gen.7.3	Of fowls also of the air by sevens, the male and the female; to keep seed alive upon the face of all the earth.
-gen.7.4	For yet seven days, and I will cause it to rain upon the earth forty days and forty nights; and every living substance that I have made will I destroy from off the face of the earth.
-gen.7.5	And Noah did according unto all that the LORD commanded him.
-gen.7.6	And Noah [was] six hundred years old when the flood of waters was upon the earth.
-gen.7.7	¶ And Noah went in, and his sons, and his wife, and his sons’ wives with him, into the ark, because of the waters of the flood.
-gen.7.8	Of clean beasts, and of beasts that [are] not clean, and of fowls, and of every thing that creepeth upon the earth,
-gen.7.9	There went in two and two unto Noah into the ark, the male and the female, as God had commanded Noah.
-gen.7.10	And it came to pass after seven days, that the waters of the flood were upon the earth.
-gen.7.11	¶ In the six hundredth year of Noah’s life, in the second month, the seventeenth day of the month, the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.
-gen.7.12	And the rain was upon the earth forty days and forty nights.
-gen.7.13	In the selfsame day entered Noah, and Shem, and Ham, and Japheth, the sons of Noah, and Noah’s wife, and the three wives of his sons with them, into the ark;
-gen.7.14	They, and every beast after his kind, and all the cattle after their kind, and every creeping thing that creepeth upon the earth after his kind, and every fowl after his kind, every bird of every sort.
-gen.7.15	And they went in unto Noah into the ark, two and two of all flesh, wherein [is] the breath of life.
-gen.7.16	And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in.
-gen.7.17	And the flood was forty days upon the earth; and the waters increased, and bare up the ark, and it was lift up above the earth.
-gen.7.18	And the waters prevailed, and were increased greatly upon the earth; and the ark went upon the face of the waters.
-gen.7.19	And the waters prevailed exceedingly upon the earth; and all the high hills, that [were] under the whole heaven, were covered.
-gen.7.20	Fifteen cubits upward did the waters prevail; and the mountains were covered.
-gen.7.21	And all flesh died that moved upon the earth, both of fowl, and of cattle, and of beast, and of every creeping thing that creepeth upon the earth, and every man:
-gen.7.22	All in whose nostrils [was] the breath of life, of all that [was] in the dry [land], died.
-gen.7.23	And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained [alive], and they that [were] with him in the ark.
-gen.7.24	And the waters prevailed upon the earth an hundred and fifty days.
+id	text	strong
+gen.7.1	And the LORD said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.	8-12=H3068 13-17=H0559 23-27=H5146 29-33=H0935 51-56=H1004 66-69=H8392 87-91=H7200 92-101=H6662 109-111=H6440 115-119=H2088 120-130=H1755
+gen.7.2	Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that [are] not clean by two, the male and his female.	9-14=H2889 15-20=H0929 32-36=H3947 48-54=H7651 60-64=H0376 73-79=H0802 88-94=H0929 110-115=H2889 119-122=H8147 128-132=H0376 141-147=H0802
+gen.7.3	Of fowls also of the air by sevens, the male and the female; to keep seed alive upon the face of all the earth.	3-8=H5775 21-24=H8064 28-34=H7651 40-44=H2145 53-59=H5347 64-68=H2421 69-73=H2233 74-79=H2421 89-93=H6440 105-110=H0776
+gen.7.4	For yet seven days, and I will cause it to rain upon the earth forty days and forty nights; and every living substance that I have made will I destroy from off the face of the earth.	4-7=H5750 8-13=H7651 14-18=H3117 43-47=H4305 57-62=H0776 63-68=H0705 69-73=H3117 78-83=H0705 84-90=H3915 96-101=H3605 109-118=H3351 131-135=H6213 143-150=H4229 156-159=H5921 164-168=H6440 176-181=H0127
+gen.7.5	And Noah did according unto all that the LORD commanded him.	4-8=H5146 9-12=H6213 41-45=H3068 46-55=H6680
+gen.7.6	And Noah [was] six hundred years old when the flood of waters was upon the earth.	4-8=H5146 15-18=H8337 19-26=H3967 27-32=H8141 33-36=H1121 46-51=H3999 55-61=H4325 75-80=H0776
+gen.7.7	¶ And Noah went in, and his sons, and his wife, and his sons’ wives with him, into the ark, because of the waters of the flood.	6-10=H5146 16-18=H0935 28-32=H1121 42-46=H0802 56-61=H1121 62-67=H0802 87-90=H8392 100-102=H6440 107-113=H4325 121-126=H3999
+gen.7.8	Of clean beasts, and of beasts that [are] not clean, and of fowls, and of every thing that creepeth upon the earth,	3-8=H2889 9-15=H0929 24-30=H0929 46-51=H2889 60-65=H5775 91-99=H7430 109-114=H0127
+gen.7.9	There went in two and two unto Noah into the ark, the male and the female, as God had commanded Noah.	11-13=H0935 14-17=H8147 22-25=H8147 31-35=H5146 45-48=H8392 54-58=H2145 67-73=H5347 75-77=H0834 78-81=H0430 86-95=H6680 96-100=H5146
+gen.7.10	And it came to pass after seven days, that the waters of the flood were upon the earth.	26-31=H7651 32-36=H3117 47-53=H4325 61-66=H3999 81-86=H0776
+gen.7.11	¶ In the six hundredth year of Noah’s life, in the second month, the seventeenth day of the month, the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.	2-4=H8141 9-12=H8337 13-22=H3967 23-27=H8141 31-37=H5146 38-42=H2416 51-57=H8145 58-63=H2320 69-80=H7651 81-84=H3117 92-97=H2320 103-107=H2088 108-111=H3117 125-134=H4599 142-147=H7227 148-152=H8415 160-162=H1234 172-179=H0699 183-189=H8064 195-201=H6605
+gen.7.12	And the rain was upon the earth forty days and forty nights.	8-12=H1653 26-31=H0776 32-37=H0705 38-42=H3117 47-52=H0705 53-59=H3915
+gen.7.13	In the selfsame day entered Noah, and Shem, and Ham, and Japheth, the sons of Noah, and Noah’s wife, and the three wives of his sons with them, into the ark;	7-15=H6106 16-19=H3117 20-27=H0935 28-32=H5146 38-42=H8035 48-51=H2526 57-64=H3315 70-74=H1121 78-82=H5146 88-94=H5146 95-99=H0802 109-114=H7969 115-120=H0802 128-132=H1121 153-156=H8392
+gen.7.14	They, and every beast after his kind, and all the cattle after their kind, and every creeping thing that creepeth upon the earth after his kind, and every fowl after his kind, every bird of every sort.	0-4=H1992 16-21=H2416 32-36=H4327 50-56=H0929 69-73=H4327 94-99=H7431 105-113=H7430 123-128=H0776 139-143=H4327 155-159=H5775 170-174=H4327 182-186=H6833 196-200=H3671
+gen.7.15	And they went in unto Noah into the ark, two and two of all flesh, wherein [is] the breath of life.	14-16=H0935 22-26=H5146 36-39=H8392 41-44=H8147 49-52=H8147 60-65=H1320 67-74=H0834 84-90=H7307 94-98=H2416
+gen.7.16	And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in.	19-21=H0935 28-30=H0935 31-35=H2145 40-46=H5347 54-59=H1320 64-67=H0430 72-81=H6680 95-99=H3068 109-111=H5462
+gen.7.17	And the flood was forty days upon the earth; and the waters increased, and bare up the ark, and it was lift up above the earth.	8-13=H3999 18-23=H0705 24-28=H3117 38-43=H0776 53-59=H4325 60-69=H7235 80-82=H5375 87-90=H8392 108-110=H7311 121-126=H0776
+gen.7.18	And the waters prevailed, and were increased greatly upon the earth; and the ark went upon the face of the waters.	8-14=H4325 15-24=H1396 35-44=H7235 45-52=H3966 62-67=H0776 77-80=H8392 81-85=H3212 95-99=H6440 107-113=H4325
+gen.7.19	And the waters prevailed exceedingly upon the earth; and all the high hills, that [were] under the whole heaven, were covered.	8-14=H4325 15-24=H1396 25-36=H3966 46-51=H0776 65-69=H1364 70-75=H2022 89-94=H8478 105-111=H8064 118-125=H3680
+gen.7.20	Fifteen cubits upward did the waters prevail; and the mountains were covered.	0-7=H6240 8-14=H0520 15-21=H4605 30-36=H4325 37-44=H1396 54-63=H2022 69-76=H3680
+gen.7.21	And all flesh died that moved upon the earth, both of fowl, and of cattle, and of beast, and of every creeping thing that creepeth upon the earth, and every man:	8-13=H1320 14-18=H1478 24-29=H7430 39-44=H0776 54-58=H5775 67-73=H0929 82-87=H2416 111-116=H8318 122-130=H8317 140-145=H0776 157-160=H0120
+gen.7.22	All in whose nostrils [was] the breath of life, of all that [was] in the dry [land], died.	13-21=H0639 32-38=H5397 42-46=H2416 73-76=H2724 85-89=H4191
+gen.7.23	And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained [alive], and they that [were] with him in the ark.	17-26=H3351 31-40=H4229 60-64=H6440 72-78=H0127 85-88=H0120 94-100=H0929 119-125=H7431 135-139=H5775 147-153=H8064 169-178=H4229 188-193=H0776 199-203=H5146 204-208=H0389 209-217=H7604 236-240=H0834 264-267=H8392
+gen.7.24	And the waters prevailed upon the earth an hundred and fifty days.	8-14=H4325 15-24=H1396 34-39=H0776 43-50=H3967 55-60=H2572 61-65=H3117

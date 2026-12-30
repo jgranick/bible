@@ -1,37 +1,37 @@
-id	text
-mat.14.1	At that time Herod the tetrarch heard of the fame of Jesus,
-mat.14.2	And said unto his servants, This is John the Baptist; he is risen from the dead; and therefore mighty works do shew forth themselves in him.
-mat.14.3	¶ For Herod had laid hold on John, and bound him, and put [him] in prison for Herodias’ sake, his brother Philip’s wife.
-mat.14.4	For John said unto him, It is not lawful for thee to have her.
-mat.14.5	And when he would have put him to death, he feared the multitude, because they counted him as a prophet.
-mat.14.6	But when Herod’s birthday was kept, the daughter of Herodias danced before them, and pleased Herod.
-mat.14.7	Whereupon he promised with an oath to give her whatsoever she would ask.
-mat.14.8	And she, being before instructed of her mother, said, Give me here John Baptist’s head in a charger.
-mat.14.9	And the king was sorry: nevertheless for the oath’s sake, and them which sat with him at meat, he commanded [it] to be given [her].
-mat.14.10	And he sent, and beheaded John in the prison.
-mat.14.11	And his head was brought in a charger, and given to the damsel: and she brought [it] to her mother.
-mat.14.12	And his disciples came, and took up the body, and buried it, and went and told Jesus.
-mat.14.13	¶ When Jesus heard [of it], he departed thence by ship into a desert place apart: and when the people had heard [thereof], they followed him on foot out of the cities.
-mat.14.14	And Jesus went forth, and saw a great multitude, and was moved with compassion toward them, and he healed their sick.
-mat.14.15	¶ And when it was evening, his disciples came to him, saying, This is a desert place, and the time is now past; send the multitude away, that they may go into the villages, and buy themselves victuals.
-mat.14.16	But Jesus said unto them, They need not depart; give ye them to eat.
-mat.14.17	And they say unto him, We have here but five loaves, and two fishes.
-mat.14.18	He said, Bring them hither to me.
-mat.14.19	And he commanded the multitude to sit down on the grass, and took the five loaves, and the two fishes, and looking up to heaven, he blessed, and brake, and gave the loaves to [his] disciples, and the disciples to the multitude.
-mat.14.20	And they did all eat, and were filled: and they took up of the fragments that remained twelve baskets full.
-mat.14.21	And they that had eaten were about five thousand men, beside women and children.
-mat.14.22	¶ And straightway Jesus constrained his disciples to get into a ship, and to go before him unto the other side, while he sent the multitudes away.
-mat.14.23	And when he had sent the multitudes away, he went up into a mountain apart to pray: and when the evening was come, he was there alone.
-mat.14.24	But the ship was now in the midst of the sea, tossed with waves: for the wind was contrary.
-mat.14.25	And in the fourth watch of the night Jesus went unto them, walking on the sea.
-mat.14.26	And when the disciples saw him walking on the sea, they were troubled, saying, It is a spirit; and they cried out for fear.
-mat.14.27	But straightway Jesus spake unto them, saying, Be of good cheer; it is I; be not afraid.
-mat.14.28	And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water.
-mat.14.29	And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus.
-mat.14.30	But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.
-mat.14.31	And immediately Jesus stretched forth [his] hand, and caught him, and said unto him, O thou of little faith, wherefore didst thou doubt?
-mat.14.32	And when they were come into the ship, the wind ceased.
-mat.14.33	Then they that were in the ship came and worshipped him, saying, Of a truth thou art the Son of God.
-mat.14.34	¶ And when they were gone over, they came into the land of Gennesaret.
-mat.14.35	And when the men of that place had knowledge of him, they sent out into all that country round about, and brought unto him all that were diseased;
-mat.14.36	And besought him that they might only touch the hem of his garment: and as many as touched were made perfectly whole.
+id	text	strong
+mat.14.1	At that time Herod the tetrarch heard of the fame of Jesus,	0-2=G1722 3-7=G1565 8-12=G2540 13-18=G2264 23-31=G5076 32-37=G0191 45-49=G0189 53-58=G2424
+mat.14.2	And said unto his servants, This is John the Baptist; he is risen from the dead; and therefore mighty works do shew forth themselves in him.	0-3=G2532 4-8=G2036 9-13=G3816 14-17=G0846 18-26=G3816 28-32=G3778 33-35=G2076 36-40=G2491 45-52=G0910 54-56=G0846 60-65=G1453 66-70=G0575 75-79=G3498 81-84=G2532 85-94=G1223 102-107=G1411 122-132=G1754 133-135=G1722 136-139=G0846
+mat.14.3	¶ For Herod had laid hold on John, and bound him, and put [him] in prison for Herodias’ sake, his brother Philip’s wife.	2-5=G1063 6-11=G2264 26-28=G2902 29-33=G2491 39-44=G1210 45-48=G0846 50-53=G2532 54-57=G5087 64-66=G1722 67-73=G5438 74-77=G1223 78-92=G2266 94-97=G0846 98-105=G0080 106-114=G5376 115-119=G1135
+mat.14.4	For John said unto him, It is not lawful for thee to have her.	0-3=G1063 4-8=G2491 9-13=G3004 19-22=G0846 27-29=G1832 30-33=G3756 34-40=G1832 45-49=G4671 53-57=G2192 58-61=G0846
+mat.14.5	And when he would have put him to death, he feared the multitude, because they counted him as a prophet.	0-3=G2532 4-8=G2309 9-11=G0846 18-22=G2309 34-39=G0615 44-50=G5399 55-64=G3793 66-73=G3754 79-86=G2192 87-90=G0846 91-93=G5613 96-103=G4396
+mat.14.6	But when Herod’s birthday was kept, the daughter of Herodias danced before them, and pleased Herod.	4-8=G1161 9-16=G2264 17-25=G1077 30-34=G0071 40-48=G2364 52-60=G2266 61-67=G3738 68-74=G1722 75-79=G3319 81-84=G2532 85-92=G0700 93-98=G2264
+mat.14.7	Whereupon he promised with an oath to give her whatsoever she would ask.	0-9=G3606 13-21=G3670 22-26=G3326 30-34=G3727 38-42=G1325 43-46=G0846 47-57=G3739 58-61=G1437 68-71=G0154
+mat.14.8	And she, being before instructed of her mother, said, Give me here John Baptist’s head in a charger.	0-3=G1161 22-32=G4264 33-35=G5259 36-39=G0846 40-46=G3384 48-52=G5346 54-58=G1325 59-61=G3427 62-66=G5602 67-71=G2491 72-81=G0910 82-86=G2776 87-89=G1909 92-99=G4094
+mat.14.9	And the king was sorry: nevertheless for the oath’s sake, and them which sat with him at meat, he commanded [it] to be given [her].	0-3=G2532 8-12=G0935 17-22=G3076 24-36=G1161 37-40=G1223 45-56=G3727 58-61=G2532 89-93=G4873 98-107=G2753 119-124=G1325
+mat.14.10	And he sent, and beheaded John in the prison.	0-3=G2532 7-11=G3992 17-25=G0607 26-30=G2491 31-33=G1722 38-44=G5438
+mat.14.11	And his head was brought in a charger, and given to the damsel: and she brought [it] to her mother.	0-3=G2532 4-7=G0846 8-12=G2776 17-24=G5342 25-27=G1909 30-37=G4094 39-42=G2532 43-48=G1325 56-62=G2877 64-67=G2532 72-79=G5342 85-87=G3384 88-91=G0846 92-98=G3384
+mat.14.12	And his disciples came, and took up the body, and buried it, and went and told Jesus.	0-3=G2532 4-7=G0846 8-17=G3101 18-22=G4334 33-35=G0142 40-44=G4983 46-49=G2532 50-56=G2290 57-59=G0846 61-64=G2532 65-69=G2064 74-78=G0518 79-84=G2424
+mat.14.13	¶ When Jesus heard [of it], he departed thence by ship into a desert place apart: and when the people had heard [thereof], they followed him on foot out of the cities.	2-6=G2532 7-12=G2424 13-18=G0191 31-39=G0402 40-46=G1564 47-49=G1722 50-54=G4143 55-59=G1519 62-68=G2048 69-74=G5117 75-80=G2398 86-90=G2532 95-101=G3793 106-111=G0191 128-136=G0190 137-140=G0846 144-148=G3979 153-155=G0575 160-166=G4172
+mat.14.14	And Jesus went forth, and saw a great multitude, and was moved with compassion toward them, and he healed their sick.	0-3=G2532 4-9=G2424 15-20=G1831 26-29=G1492 32-37=G4183 38-47=G3793 49-52=G2532 68-78=G4697 79-85=G1909 86-90=G0846 92-95=G2532 99-105=G2323 106-111=G0846 112-116=G0732
+mat.14.15	¶ And when it was evening, his disciples came to him, saying, This is a desert place, and the time is now past; send the multitude away, that they may go into the villages, and buy themselves victuals.	2-5=G1161 14-17=G1096 18-25=G3798 27-30=G0846 31-40=G3101 41-45=G4334 49-52=G0846 54-60=G3004 67-69=G2076 72-78=G2048 79-84=G5117 86-89=G2532 94-98=G5610 99-101=G3928 102-105=G2235 106-110=G3928 112-116=G0630 121-130=G3793 131-135=G0630 137-141=G2443 147-150=G0059 151-153=G0565 154-158=G1519 163-171=G2968 177-180=G0059 181-191=G1438 192-200=G1033
+mat.14.16	But Jesus said unto them, They need not depart; give ye them to eat.	0-3=G1161 4-9=G2424 10-14=G2036 20-24=G0846 26-30=G2192 31-35=G5532 36-39=G3756 40-46=G0565 48-52=G1325 53-55=G5210 56-60=G0846 61-67=G5315
+mat.14.17	And they say unto him, We have here but five loaves, and two fishes.	0-3=G1161 9-12=G3004 18-21=G0846 26-30=G2192 31-35=G5602 36-39=G1487 40-44=G4002 45-51=G0740 53-56=G2532 57-60=G1417 61-67=G2486
+mat.14.18	He said, Bring them hither to me.	3-7=G2036 9-14=G5342 15-19=G0846 20-26=G5602 27-32=G3427
+mat.14.19	And he commanded the multitude to sit down on the grass, and took the five loaves, and the two fishes, and looking up to heaven, he blessed, and brake, and gave the loaves to [his] disciples, and the disciples to the multitude.	0-3=G2532 7-16=G2753 21-30=G3793 38-42=G0347 43-45=G1909 50-55=G5528 57-60=G2532 61-65=G2983 66-69=G0740 70-74=G4002 75-81=G0740 83-86=G2532 87-90=G2486 91-94=G1417 95-101=G2486 115-117=G0308 118-120=G1519 121-127=G3772 132-139=G2127 141-144=G2532 145-150=G2806 156-160=G1325 165-171=G0740 172-174=G3101 181-190=G3101 192-195=G1161 200-209=G3101 217-226=G3793
+mat.14.20	And they did all eat, and were filled: and they took up of the fragments that remained twelve baskets full.	0-3=G2532 9-12=G5315 13-16=G3956 17-20=G5315 22-25=G2532 31-37=G5526 39-42=G2532 53-55=G0142 63-72=G2801 78-86=G4052 87-93=G1427 94-101=G2894 102-106=G4134
+mat.14.21	And they that had eaten were about five thousand men, beside women and children.	0-3=G1161 18-23=G2068 24-28=G2258 29-34=G5616 40-48=G4000 49-52=G0435 54-60=G5565 61-66=G1135 67-70=G2532 71-79=G3813
+mat.14.22	¶ And straightway Jesus constrained his disciples to get into a ship, and to go before him unto the other side, while he sent the multitudes away.	2-5=G2532 6-17=G2112 18-23=G2424 24-35=G0315 36-39=G0846 40-49=G3101 53-56=G1684 57-61=G1519 64-68=G4143 70-73=G2532 80-86=G4254 87-90=G0846 91-95=G1519 106-110=G4008 112-117=G2193 121-125=G0630 130-140=G3793 141-145=G0630
+mat.14.23	And when he had sent the multitudes away, he went up into a mountain apart to pray: and when the evening was come, he was there alone.	0-3=G2532 16-20=G0630 25-35=G3793 36-40=G0630 50-52=G0305 53-57=G1519 60-68=G3735 69-74=G2398 78-82=G4336 88-92=G1161 97-104=G3798 109-113=G1096 118-121=G2258 122-127=G1563 128-133=G3441
+mat.14.24	But the ship was now in the midst of the sea, tossed with waves: for the wind was contrary.	0-3=G1161 8-12=G4143 13-16=G2258 17-20=G2235 28-33=G3319 41-44=G2281 46-52=G0928 53-57=G5259 58-63=G2949 65-68=G1063 73-77=G0417 78-81=G2258 82-90=G1727
+mat.14.25	And in the fourth watch of the night Jesus went unto them, walking on the sea.	0-3=G1161 11-17=G5067 18-23=G5438 31-36=G3571 37-42=G2424 43-47=G0565 48-52=G4314 53-57=G0846 59-66=G4043 67-69=G1909 74-77=G2281
+mat.14.26	And when the disciples saw him walking on the sea, they were troubled, saying, It is a spirit; and they cried out for fear.	4-8=G2532 13-22=G3101 23-26=G1492 27-30=G0846 31-38=G4043 39-41=G1909 46-49=G2281 61-69=G5015 71-77=G3004 82-84=G2076 87-93=G5326 95-98=G2532 110-113=G2896 114-117=G0575 118-122=G5401
+mat.14.27	But straightway Jesus spake unto them, saying, Be of good cheer; it is I; be not afraid.	0-3=G1161 4-15=G2112 16-21=G2424 22-27=G2980 33-37=G0846 39-45=G3004 47-63=G2293 65-70=G1510 71-72=G1473 74-76=G5399 77-80=G3361 81-87=G5399
+mat.14.28	And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water.	0-3=G1161 4-9=G4074 10-18=G0611 19-22=G0846 27-31=G2036 33-37=G2962 39-41=G1487 45-47=G1488 48-52=G4771 54-57=G2753 58-60=G3165 61-65=G2064 66-70=G4314 71-75=G4571 76-78=G1909 83-88=G5204
+mat.14.29	And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus.	0-3=G1161 7-11=G2036 13-17=G2064 23-27=G2532 28-33=G4074 43-47=G2597 48-51=G0575 59-63=G4143 68-74=G4043 75-77=G1909 82-87=G5204 92-94=G2064 95-97=G4314 98-103=G2424
+mat.14.30	But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.	0-3=G1161 12-15=G0991 20-24=G0417 25-35=G2478 44-50=G5399 52-55=G2532 56-65=G0756 69-73=G2670 78-83=G2896 85-91=G3004 93-97=G2962 99-103=G4982 104-106=G3165
+mat.14.31	And immediately Jesus stretched forth [his] hand, and caught him, and said unto him, O thou of little faith, wherefore didst thou doubt?	0-3=G1161 4-15=G2112 16-21=G2424 32-37=G1614 44-48=G5495 54-60=G1949 61-64=G0846 66-69=G2532 70-74=G3004 80-83=G0846 85-107=G3640 109-118=G5101 119-135=G1365
+mat.14.32	And when they were come into the ship, the wind ceased.	0-3=G2532 9-13=G0846 19-23=G1684 24-28=G1519 33-37=G4143 43-47=G0417 48-54=G2869
+mat.14.33	Then they that were in the ship came and worshipped him, saying, Of a truth thou art the Son of God.	0-4=G1161 15-19=G3588 20-22=G1722 27-31=G4143 32-36=G2064 41-51=G4352 52-55=G0846 57-63=G3004 70-75=G0230 81-84=G1488 89-92=G5207 96-99=G2316
+mat.14.34	¶ And when they were gone over, they came into the land of Gennesaret.	2-5=G2532 26-30=G1276 37-41=G2064 42-46=G1519 51-55=G1093 59-69=G1082
+mat.14.35	And when the men of that place had knowledge of him, they sent out into all that country round about, and brought unto him all that were diseased;	4-8=G2532 13-16=G0435 20-24=G1565 25-30=G5117 45-47=G1921 48-51=G0846 63-66=G0649 67-71=G1519 72-75=G3650 76-80=G1565 95-100=G4066 102-105=G2532 106-113=G4374 119-122=G0846 123-126=G3956 132-136=G2192 137-145=G2560
+mat.14.36	And besought him that they might only touch the hem of his garment: and as many as touched were made perfectly whole.	0-3=G2532 4-12=G3870 13-16=G0846 17-21=G2443 27-32=G0680 33-37=G3440 38-43=G0680 48-51=G2899 55-58=G0846 59-66=G2440 68-71=G2532 80-82=G3745 83-90=G0680 111-116=G1295

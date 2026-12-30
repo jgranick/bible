@@ -1,13 +1,13 @@
-id	text
-deu.34.1	And Moses went up from the plains of Moab unto the mountain of Nebo, to the top of Pisgah, that [is] over against Jericho. And the LORD shewed him all the land of Gilead, unto Dan,
-deu.34.2	And all Naphtali, and the land of Ephraim, and Manasseh, and all the land of Judah, unto the utmost sea,
-deu.34.3	And the south, and the plain of the valley of Jericho, the city of palm trees, unto Zoar.
-deu.34.4	And the LORD said unto him, This [is] the land which I sware unto Abraham, unto Isaac, and unto Jacob, saying, I will give it unto thy seed: I have caused thee to see [it] with thine eyes, but thou shalt not go over thither.
-deu.34.5	¶ So Moses the servant of the LORD died there in the land of Moab, according to the word of the LORD.
-deu.34.6	And he buried him in a valley in the land of Moab, over against Beth-peor: but no man knoweth of his sepulchre unto this day.
-deu.34.7	¶ And Moses [was] an hundred and twenty years old when he died: his eye was not dim, nor his natural force abated.
-deu.34.8	¶ And the children of Israel wept for Moses in the plains of Moab thirty days: so the days of weeping [and] mourning for Moses were ended.
-deu.34.9	¶ And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.
-deu.34.10	¶ And there arose not a prophet since in Israel like unto Moses, whom the LORD knew face to face,
-deu.34.11	In all the signs and the wonders, which the LORD sent him to do in the land of Egypt to Pharaoh, and to all his servants, and to all his land,
-deu.34.12	And in all that mighty hand, and in all the great terror which Moses shewed in the sight of all Israel.
+id	text	strong
+deu.34.1	And Moses went up from the plains of Moab unto the mountain of Nebo, to the top of Pisgah, that [is] over against Jericho. And the LORD shewed him all the land of Gilead, unto Dan,	4-9=H4872 15-17=H5927 27-33=H6160 37-41=H4124 51-59=H2022 63-67=H5015 76-79=H7218 83-89=H6449 106-113=H6440 114-121=H3405 131-135=H3068 136-142=H7200 155-159=H0776 163-169=H1568 176-179=H1835
+deu.34.2	And all Naphtali, and the land of Ephraim, and Manasseh, and all the land of Judah, unto the utmost sea,	8-16=H5321 26-30=H0776 34-41=H0669 47-55=H4519 69-73=H0776 77-82=H3063 93-99=H0314 100-103=H3220
+deu.34.3	And the south, and the plain of the valley of Jericho, the city of palm trees, unto Zoar.	8-13=H5045 23-28=H3603 36-42=H1237 46-53=H3405 59-63=H5892 72-77=H8558 84-88=H6820
+deu.34.4	And the LORD said unto him, This [is] the land which I sware unto Abraham, unto Isaac, and unto Jacob, saying, I will give it unto thy seed: I have caused thee to see [it] with thine eyes, but thou shalt not go over thither.	8-12=H3068 13-17=H0559 42-46=H0776 55-60=H7650 66-73=H0085 80-85=H3327 96-101=H3290 103-109=H0559 118-122=H5414 135-139=H2233 163-166=H7200 183-187=H5869 211-215=H5674
+deu.34.5	¶ So Moses the servant of the LORD died there in the land of Moab, according to the word of the LORD.	5-10=H4872 15-22=H5650 30-34=H3068 35-39=H4191 53-57=H0776 61-65=H4124 84-88=H6310 96-100=H3068
+deu.34.6	And he buried him in a valley in the land of Moab, over against Beth-peor: but no man knoweth of his sepulchre unto this day.	7-13=H6912 23-29=H1516 37-41=H0776 45-49=H4124 56-63=H4136 64-73=H1047 82-85=H0376 86-93=H3045 101-110=H6900 121-124=H3117
+deu.34.7	¶ And Moses [was] an hundred and twenty years old when he died: his eye was not dim, nor his natural force abated.	6-11=H4872 21-28=H3967 33-39=H6242 40-45=H8141 46-49=H1121 58-62=H4194 68-71=H5869 80-83=H3543 101-106=H3893 107-113=H5127
+deu.34.8	¶ And the children of Israel wept for Moses in the plains of Moab thirty days: so the days of weeping [and] mourning for Moses were ended.	10-18=H1121 22-28=H3478 29-33=H1058 38-43=H4872 51-57=H6160 61-65=H4124 66-72=H7970 73-77=H3117 86-90=H3117 94-101=H1065 108-116=H0060 121-126=H4872 132-137=H8552
+deu.34.9	¶ And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.	6-12=H3091 17-20=H1121 24-27=H5126 32-36=H4392 44-50=H7307 54-60=H2451 66-71=H4872 76-80=H5564 85-90=H3027 109-117=H1121 121-127=H3478 128-137=H8085 152-155=H6213 163-167=H3068 168-177=H6680 178-183=H4872
+deu.34.10	¶ And there arose not a prophet since in Israel like unto Moses, whom the LORD knew face to face,	12-17=H6965 24-31=H5030 32-37=H5750 41-47=H3478 58-63=H4872 74-78=H3068 79-83=H3045 84-88=H6440 92-96=H6440
+deu.34.11	In all the signs and the wonders, which the LORD sent him to do in the land of Egypt to Pharaoh, and to all his servants, and to all his land,	11-16=H0226 25-32=H4159 44-48=H3068 49-53=H7971 61-63=H6213 71-75=H0776 79-84=H4714 88-95=H6547 112-120=H5650 137-141=H0776
+deu.34.12	And in all that mighty hand, and in all the great terror which Moses shewed in the sight of all Israel.	16-22=H2389 23-27=H3027 44-49=H1419 50-56=H4172 63-68=H4872 69-75=H6213 83-88=H5869 96-102=H3478

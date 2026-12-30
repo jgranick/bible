@@ -1,18 +1,18 @@
-id	text
-psa.40.1	To the chief Musician, A Psalm of David. I waited patiently for the LORD; and he inclined unto me, and heard my cry.
-psa.40.2	He brought me up also out of an horrible pit, out of the miry clay, and set my feet upon a rock, [and] established my goings.
-psa.40.3	And he hath put a new song in my mouth, [even] praise unto our God: many shall see [it], and fear, and shall trust in the LORD.
-psa.40.4	Blessed [is] that man that maketh the LORD his trust, and respecteth not the proud, nor such as turn aside to lies.
-psa.40.5	Many, O LORD my God, [are] thy wonderful works [which] thou hast done, and thy thoughts [which are] to us-ward: they cannot be reckoned up in order unto thee: [if] I would declare and speak [of them], they are more than can be numbered.
-psa.40.6	Sacrifice and offering thou didst not desire; mine ears hast thou opened: burnt offering and sin offering hast thou not required.
-psa.40.7	Then said I, Lo, I come: in the volume of the book [it is] written of me,
-psa.40.8	I delight to do thy will, O my God: yea, thy law [is] within my heart.
-psa.40.9	I have preached righteousness in the great congregation: lo, I have not refrained my lips, O LORD, thou knowest.
-psa.40.10	I have not hid thy righteousness within my heart; I have declared thy faithfulness and thy salvation: I have not concealed thy lovingkindness and thy truth from the great congregation.
-psa.40.11	Withhold not thou thy tender mercies from me, O LORD: let thy lovingkindness and thy truth continually preserve me.
-psa.40.12	For innumerable evils have compassed me about: mine iniquities have taken hold upon me, so that I am not able to look up; they are more than the hairs of mine head: therefore my heart faileth me.
-psa.40.13	Be pleased, O LORD, to deliver me: O LORD, make haste to help me.
-psa.40.14	Let them be ashamed and confounded together that seek after my soul to destroy it; let them be driven backward and put to shame that wish me evil.
-psa.40.15	Let them be desolate for a reward of their shame that say unto me, Aha, aha.
-psa.40.16	Let all those that seek thee rejoice and be glad in thee: let such as love thy salvation say continually, The LORD be magnified.
-psa.40.17	But I [am] poor and needy; [yet] the Lord thinketh upon me: thou [art] my help and my deliverer; make no tarrying, O my God.
+id	text	strong
+psa.40.1	To the chief Musician, A Psalm of David. I waited patiently for the LORD; and he inclined unto me, and heard my cry.	13-21=H5329 25-30=H4210 34-39=H1732 43-49=H6960 50-59=H6960 68-72=H3068 81-89=H5186 103-108=H8085 112-115=H7775
+psa.40.2	He brought me up also out of an horrible pit, out of the miry clay, and set my feet upon a rock, [and] established my goings.	14-16=H5927 32-40=H7588 41-44=H0953 57-61=H3121 62-66=H2916 72-75=H6965 79-83=H7272 91-95=H5553 103-114=H3559 118-124=H0838
+psa.40.3	And he hath put a new song in my mouth, [even] praise unto our God: many shall see [it], and fear, and shall trust in the LORD.	12-15=H5414 18-21=H2319 22-26=H7892 33-38=H6310 47-53=H8416 63-66=H0430 68-72=H7227 79-82=H7200 93-97=H3372 109-114=H0982 122-126=H3068
+psa.40.4	Blessed [is] that man that maketh the LORD his trust, and respecteth not the proud, nor such as turn aside to lies.	0-7=H0835 18-21=H1397 27-33=H7760 38-42=H3068 47-52=H4009 58-68=H6437 77-82=H7295 101-106=H7750 110-114=H3577
+psa.40.5	Many, O LORD my God, [are] thy wonderful works [which] thou hast done, and thy thoughts [which are] to us-ward: they cannot be reckoned up in order unto thee: [if] I would declare and speak [of them], they are more than can be numbered.	0-4=H7227 8-12=H3068 16-19=H0430 31-40=H6381 65-69=H6213 79-87=H4284 142-147=H6186 172-179=H5046 184-189=H1696 210-214=H6105 227-235=H5608
+psa.40.6	Sacrifice and offering thou didst not desire; mine ears hast thou opened: burnt offering and sin offering hast thou not required.	0-9=H2077 14-22=H4503 38-44=H2654 51-55=H0241 66-72=H3738 80-88=H5930 97-105=H2401 120-128=H7592
+psa.40.7	Then said I, Lo, I come: in the volume of the book [it is] written of me,	5-9=H0559 19-23=H0935 32-38=H4039 46-50=H5612 59-66=H3789
+psa.40.8	I delight to do thy will, O my God: yea, thy law [is] within my heart.	2-9=H2654 13-15=H6213 20-24=H7522 31-34=H0430 45-48=H8451 54-60=H8432 64-69=H4578
+psa.40.9	I have preached righteousness in the great congregation: lo, I have not refrained my lips, O LORD, thou knowest.	7-15=H1319 16-29=H6664 37-42=H7227 43-55=H6951 72-81=H3607 85-89=H8193 93-97=H3068 104-111=H3045
+psa.40.10	I have not hid thy righteousness within my heart; I have declared thy faithfulness and thy salvation: I have not concealed thy lovingkindness and thy truth from the great congregation.	11-14=H3680 19-32=H6666 33-39=H8432 43-48=H3820 57-65=H0559 70-82=H0530 91-100=H8668 113-122=H3582 127-141=H2617 150-155=H0571 165-170=H7227 171-183=H6951
+psa.40.11	Withhold not thou thy tender mercies from me, O LORD: let thy lovingkindness and thy truth continually preserve me.	0-8=H3607 29-36=H7356 48-52=H3068 62-76=H2617 85-90=H0571 91-102=H8548 103-111=H5341
+psa.40.12	For innumerable evils have compassed me about: mine iniquities have taken hold upon me, so that I am not able to look up; they are more than the hairs of mine head: therefore my heart faileth me.	4-15=H4557 16-21=H7451 27-36=H0661 52-62=H5771 74-78=H5381 105-109=H3201 118-120=H7200 131-135=H6105 145-150=H8185 159-163=H7218 178-183=H3820 184-191=H5800
+psa.40.13	Be pleased, O LORD, to deliver me: O LORD, make haste to help me.	3-10=H7521 14-18=H3068 23-30=H5337 37-41=H3068 48-53=H2363 57-61=H5833
+psa.40.14	Let them be ashamed and confounded together that seek after my soul to destroy it; let them be driven backward and put to shame that wish me evil.	12-19=H0954 24-34=H2659 35-43=H3162 49-53=H1245 63-67=H5315 71-78=H5595 95-101=H5472 102-110=H0268 122-127=H3637 133-137=H2655 141-145=H7451
+psa.40.15	Let them be desolate for a reward of their shame that say unto me, Aha, aha.	12-20=H8074 27-33=H6118 43-48=H1322 54-57=H0559 67-70=H1889 72-75=H1889
+psa.40.16	Let all those that seek thee rejoice and be glad in thee: let such as love thy salvation say continually, The LORD be magnified.	19-23=H1245 29-36=H7797 44-48=H8055 70-74=H0157 79-88=H8668 89-92=H0559 93-104=H8548 110-114=H3068 118-127=H1431
+psa.40.17	But I [am] poor and needy; [yet] the Lord thinketh upon me: thou [art] my help and my deliverer; make no tarrying, O my God.	11-15=H6041 20-25=H0034 37-41=H0136 42-50=H2803 74-78=H5833 86-95=H6403 105-113=H0309 120-123=H0430

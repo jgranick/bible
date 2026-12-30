@@ -1,38 +1,38 @@
-id	text
-job.34.1	Furthermore Elihu answered and said,
-job.34.2	Hear my words, O ye wise [men;] and give ear unto me, ye that have knowledge.
-job.34.3	For the ear trieth words, as the mouth tasteth meat.
-job.34.4	Let us choose to us judgment: let us know among ourselves what [is] good.
-job.34.5	For Job hath said, I am righteous: and God hath taken away my judgment.
-job.34.6	Should I lie against my right? my wound [is] incurable without transgression.
-job.34.7	What man [is] like Job, [who] drinketh up scorning like water?
-job.34.8	Which goeth in company with the workers of iniquity, and walketh with wicked men.
-job.34.9	For he hath said, It profiteth a man nothing that he should delight himself with God.
-job.34.10	Therefore hearken unto me, ye men of understanding: far be it from God, [that he should do] wickedness; and [from] the Almighty, [that he should commit] iniquity.
-job.34.11	For the work of a man shall he render unto him, and cause every man to find according to [his] ways.
-job.34.12	Yea, surely God will not do wickedly, neither will the Almighty pervert judgment.
-job.34.13	Who hath given him a charge over the earth? or who hath disposed the whole world?
-job.34.14	If he set his heart upon man, [if] he gather unto himself his spirit and his breath;
-job.34.15	All flesh shall perish together, and man shall turn again unto dust.
-job.34.16	If now [thou hast] understanding, hear this: hearken to the voice of my words.
-job.34.17	Shall even he that hateth right govern? and wilt thou condemn him that is most just?
-job.34.18	[Is it fit] to say to a king, [Thou art] wicked? [and] to princes, [Ye are] ungodly?
-job.34.19	[How much less to him] that accepteth not the persons of princes, nor regardeth the rich more than the poor? for they all [are] the work of his hands.
-job.34.20	In a moment shall they die, and the people shall be troubled at midnight, and pass away: and the mighty shall be taken away without hand.
-job.34.21	For his eyes [are] upon the ways of man, and he seeth all his goings.
-job.34.22	[There is] no darkness, nor shadow of death, where the workers of iniquity may hide themselves.
-job.34.23	For he will not lay upon man more [than right;] that he should enter into judgment with God.
-job.34.24	He shall break in pieces mighty men without number, and set others in their stead.
-job.34.25	Therefore he knoweth their works, and he overturneth [them] in the night, so that they are destroyed.
-job.34.26	He striketh them as wicked men in the open sight of others;
-job.34.27	Because they turned back from him, and would not consider any of his ways:
-job.34.28	So that they cause the cry of the poor to come unto him, and he heareth the cry of the afflicted.
-job.34.29	When he giveth quietness, who then can make trouble? and when he hideth [his] face, who then can behold him? whether [it be done] against a nation, or against a man only:
-job.34.30	That the hypocrite reign not, lest the people be ensnared.
-job.34.31	Surely it is meet to be said unto God, I have borne [chastisement], I will not offend [any more:]
-job.34.32	[That which] I see not teach thou me: if I have done iniquity, I will do no more.
-job.34.33	[Should it be] according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I: therefore speak what thou knowest.
-job.34.34	Let men of understanding tell me, and let a wise man hearken unto me.
-job.34.35	Job hath spoken without knowledge, and his words [were] without wisdom.
-job.34.36	My desire [is that] Job may be tried unto the end because of [his] answers for wicked men.
-job.34.37	For he addeth rebellion unto his sin, he clappeth [his hands] among us, and multiplieth his words against God.
+id	text	strong
+job.34.1	Furthermore Elihu answered and said,	12-17=H0453 18-26=H6030 31-35=H0559
+job.34.2	Hear my words, O ye wise [men;] and give ear unto me, ye that have knowledge.	0-4=H8085 8-13=H4405 20-24=H2450 41-44=H0238 67-76=H3045
+job.34.3	For the ear trieth words, as the mouth tasteth meat.	8-11=H0241 12-18=H0974 19-24=H4405 33-38=H2441 39-46=H2938 47-51=H0398
+job.34.4	Let us choose to us judgment: let us know among ourselves what [is] good.	7-13=H0977 20-28=H4941 37-41=H3045 68-72=H2896
+job.34.5	For Job hath said, I am righteous: and God hath taken away my judgment.	4-7=H0347 13-17=H0559 24-33=H6663 39-42=H0410 54-58=H5493 62-70=H4941
+job.34.6	Should I lie against my right? my wound [is] incurable without transgression.	9-12=H3576 24-29=H4941 34-39=H2671 45-54=H0605 63-76=H6588
+job.34.7	What man [is] like Job, [who] drinketh up scorning like water?	5-8=H1397 19-22=H0347 39-41=H8354 42-50=H3933 56-61=H4325
+job.34.8	Which goeth in company with the workers of iniquity, and walketh with wicked men.	6-11=H0732 15-22=H2274 32-39=H6466 43-51=H0205 57-64=H3212 70-76=H7562 77-80=H0582
+job.34.9	For he hath said, It profiteth a man nothing that he should delight himself with God.	12-16=H0559 21-30=H5532 33-36=H1397 60-67=H7521 81-84=H0430
+job.34.10	Therefore hearken unto me, ye men of understanding: far be it from God, [that he should do] wickedness; and [from] the Almighty, [that he should commit] iniquity.	10-17=H8085 30-33=H0582 37-50=H3824 59-61=H2486 67-70=H0410 92-102=H7562 119-127=H7706 153-161=H5766
+job.34.11	For the work of a man shall he render unto him, and cause every man to find according to [his] ways.	8-12=H6467 18-21=H0120 31-37=H7999 64-67=H0376 71-75=H4672 95-99=H0734
+job.34.12	Yea, surely God will not do wickedly, neither will the Almighty pervert judgment.	5-11=H0551 12-15=H0410 28-36=H7561 55-63=H7706 64-71=H5791 72-80=H4941
+job.34.13	Who hath given him a charge over the earth? or who hath disposed the whole world?	21-27=H6485 37-42=H0776 56-64=H7760 75-80=H8398
+job.34.14	If he set his heart upon man, [if] he gather unto himself his spirit and his breath;	6-9=H7760 14-19=H3820 38-44=H0622 62-68=H7307 77-83=H5397
+job.34.15	All flesh shall perish together, and man shall turn again unto dust.	4-9=H1320 16-22=H1478 23-31=H3162 37-40=H0120 52-57=H7725 63-67=H6083
+job.34.16	If now [thou hast] understanding, hear this: hearken to the voice of my words.	19-32=H0998 34-38=H8085 45-52=H0238 60-65=H6963 72-77=H4405
+job.34.17	Shall even he that hateth right govern? and wilt thou condemn him that is most just?	19-25=H8130 26-31=H4941 32-38=H2280 54-61=H7561 74-78=H3524 79-83=H6662
+job.34.18	[Is it fit] to say to a king, [Thou art] wicked? [and] to princes, [Ye are] ungodly?	15-18=H0559 24-28=H4428 41-47=H1100 58-65=H5081 76-83=H7563
+job.34.19	[How much less to him] that accepteth not the persons of princes, nor regardeth the rich more than the poor? for they all [are] the work of his hands.	28-37=H5375 46-53=H6440 57-64=H8269 70-79=H5234 84-88=H7771 94-98=H6440 103-107=H1800 132-136=H4639 144-149=H3027
+job.34.20	In a moment shall they die, and the people shall be troubled at midnight, and pass away: and the mighty shall be taken away without hand.	5-11=H7281 23-26=H4191 36-42=H5971 52-60=H1607 64-72=H2676 83-87=H5674 97-103=H0047 119-123=H5493 132-136=H3027
+job.34.21	For his eyes [are] upon the ways of man, and he seeth all his goings.	8-12=H5869 28-32=H1870 36-39=H0376 48-53=H7200 62-68=H6806
+job.34.22	[There is] no darkness, nor shadow of death, where the workers of iniquity may hide themselves.	14-22=H2822 38-43=H6757 55-62=H6466 66-74=H0205 79-83=H5641
+job.34.23	For he will not lay upon man more [than right;] that he should enter into judgment with God.	16-19=H7760 25-28=H0376 63-68=H1980 74-82=H4941 88-91=H0410
+job.34.24	He shall break in pieces mighty men without number, and set others in their stead.	18-24=H7489 32-35=H3524 44-50=H2714 56-59=H5975 60-66=H0312
+job.34.25	Therefore he knoweth their works, and he overturneth [them] in the night, so that they are destroyed.	13-20=H5234 27-32=H4566 41-52=H2015 67-72=H3915 91-100=H1792
+job.34.26	He striketh them as wicked men in the open sight of others;	3-11=H5606 17-19=H8478 27-30=H7563 38-42=H4725 43-48=H7200
+job.34.27	Because they turned back from him, and would not consider any of his ways:	20-24=H5493 30-33=H0310 49-57=H7919 69-73=H1870
+job.34.28	So that they cause the cry of the poor to come unto him, and he heareth the cry of the afflicted.	23-26=H6818 34-38=H1800 42-46=H0935 64-71=H8085 76-79=H6818 87-96=H6041
+job.34.29	When he giveth quietness, who then can make trouble? and when he hideth [his] face, who then can behold him? whether [it be done] against a nation, or against a man only:	15-24=H8252 44-51=H7561 65-71=H5641 78-82=H6440 97-103=H7789 140-146=H1471 161-164=H0120 165-169=H3162
+job.34.30	That the hypocrite reign not, lest the people be ensnared.	9-18=H0120 19-24=H4427 39-45=H5971 49-57=H4170
+job.34.31	Surely it is meet to be said unto God, I have borne [chastisement], I will not offend [any more:]	24-28=H0559 34-37=H0410 46-51=H5375 79-85=H2254
+job.34.32	[That which] I see not teach thou me: if I have done iniquity, I will do no more.	15-18=H2372 19-22=H1107 23-28=H3384 48-52=H6466 53-61=H5766 70-72=H3254
+job.34.33	[Should it be] according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I: therefore speak what thou knowest.	46-56=H7999 74-80=H3588 98-104=H0977 127-132=H1696 143-150=H3045
+job.34.34	Let men of understanding tell me, and let a wise man hearken unto me.	4-7=H0582 11-24=H3824 25-29=H0559 44-48=H2450 49-52=H1397 53-60=H8085
+job.34.35	Job hath spoken without knowledge, and his words [were] without wisdom.	0-3=H0347 9-15=H1696 24-33=H1847 43-48=H1697 64-70=H7919
+job.34.36	My desire [is that] Job may be tried unto the end because of [his] answers for wicked men.	3-9=H0015 20-23=H0347 31-36=H0974 46-49=H5331 67-74=H8666 79-85=H0205 86-89=H0582
+job.34.37	For he addeth rebellion unto his sin, he clappeth [his hands] among us, and multiplieth his words against God.	7-13=H3254 14-23=H6588 33-36=H2403 41-49=H5606 76-87=H7235 92-97=H0561 106-109=H0410

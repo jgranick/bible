@@ -1,16 +1,16 @@
-id	text
-psa.144.1	[A Psalm] of David. Blessed [be] the LORD my strength, which teacheth my hands to war, [and] my fingers to fight:
-psa.144.2	My goodness, and my fortress; my high tower, and my deliverer; my shield, and [he] in whom I trust; who subdueth my people under me.
-psa.144.3	LORD, what [is] man, that thou takest knowledge of him! [or] the son of man, that thou makest account of him!
-psa.144.4	Man is like to vanity: his days [are] as a shadow that passeth away.
-psa.144.5	Bow thy heavens, O LORD, and come down: touch the mountains, and they shall smoke.
-psa.144.6	Cast forth lightning, and scatter them: shoot out thine arrows, and destroy them.
-psa.144.7	Send thine hand from above; rid me, and deliver me out of great waters, from the hand of strange children;
-psa.144.8	Whose mouth speaketh vanity, and their right hand [is] a right hand of falsehood.
-psa.144.9	I will sing a new song unto thee, O God: upon a psaltery [and] an instrument of ten strings will I sing praises unto thee.
-psa.144.10	[It is he] that giveth salvation unto kings: who delivereth David his servant from the hurtful sword.
-psa.144.11	Rid me, and deliver me from the hand of strange children, whose mouth speaketh vanity, and their right hand [is] a right hand of falsehood:
-psa.144.12	That our sons [may be] as plants grown up in their youth; [that] our daughters [may be] as corner stones, polished [after] the similitude of a palace:
-psa.144.13	[That] our garners [may be] full, affording all manner of store: [that] our sheep may bring forth thousands and ten thousands in our streets:
-psa.144.14	[That] our oxen [may be] strong to labour; [that there be] no breaking in, nor going out; that [there be] no complaining in our streets.
-psa.144.15	Happy [is that] people, that is in such a case: [yea], happy [is that] people, whose God [is] the LORD.
+id	text	strong
+psa.144.1	[A Psalm] of David. Blessed [be] the LORD my strength, which teacheth my hands to war, [and] my fingers to fight:	13-18=H1732 20-27=H1288 37-41=H3068 45-53=H6697 61-69=H3925 73-78=H3027 82-85=H7128 96-103=H0676 107-112=H4421
+psa.144.2	My goodness, and my fortress; my high tower, and my deliverer; my shield, and [he] in whom I trust; who subdueth my people under me.	3-11=H2617 20-28=H4686 38-43=H4869 52-61=H6403 66-72=H4043 93-98=H2620 104-112=H7286 116-122=H5971
+psa.144.3	LORD, what [is] man, that thou takest knowledge of him! [or] the son of man, that thou makest account of him!	0-4=H3068 16-19=H0120 38-47=H3045 65-68=H1121 72-75=H0582 94-101=H2803
+psa.144.4	Man is like to vanity: his days [are] as a shadow that passeth away.	0-3=H0120 7-11=H1819 15-21=H1892 27-31=H3117 43-49=H6738 63-67=H5674
+psa.144.5	Bow thy heavens, O LORD, and come down: touch the mountains, and they shall smoke.	0-3=H5186 8-15=H8064 19-23=H3068 34-38=H3381 40-45=H5060 50-59=H2022 76-81=H6225
+psa.144.6	Cast forth lightning, and scatter them: shoot out thine arrows, and destroy them.	5-10=H1299 11-20=H1300 26-33=H6327 46-49=H7971 56-62=H2671 68-75=H2000
+psa.144.7	Send thine hand from above; rid me, and deliver me out of great waters, from the hand of strange children;	0-4=H7971 11-15=H3027 21-26=H4791 28-31=H6475 40-47=H5337 58-63=H7227 64-70=H4325 81-85=H3027 89-96=H5236 97-105=H1121
+psa.144.8	Whose mouth speaketh vanity, and their right hand [is] a right hand of falsehood.	6-11=H6310 12-20=H1696 21-27=H7723 45-49=H3225 63-67=H3225 71-80=H8267
+psa.144.9	I will sing a new song unto thee, O God: upon a psaltery [and] an instrument of ten strings will I sing praises unto thee.	7-11=H7891 14-17=H2319 18-22=H7892 36-39=H0430 48-56=H5035 84-91=H6218 104-111=H2167
+psa.144.10	[It is he] that giveth salvation unto kings: who delivereth David his servant from the hurtful sword.	16-22=H5414 23-32=H8668 38-43=H4428 49-59=H6475 60-65=H1732 70-77=H5650 87-94=H7451 95-100=H2719
+psa.144.11	Rid me, and deliver me from the hand of strange children, whose mouth speaketh vanity, and their right hand [is] a right hand of falsehood:	0-3=H6475 12-19=H5337 32-36=H3027 40-47=H5236 48-56=H1121 64-69=H6310 70-78=H1696 79-85=H7723 103-107=H3225 121-125=H3225 129-138=H8267
+psa.144.12	That our sons [may be] as plants grown up in their youth; [that] our daughters [may be] as corner stones, polished [after] the similitude of a palace:	9-13=H1121 26-32=H5195 39-41=H1431 51-56=H5271 69-78=H1323 98-104=H2106 106-114=H2404 127-137=H8403 143-149=H1964
+psa.144.13	[That] our garners [may be] full, affording all manner of store: [that] our sheep may bring forth thousands and ten thousands in our streets:	11-18=H4200 28-32=H4392 34-43=H6329 58-63=H2177 76-81=H6629 98-107=H0503 116-125=H7231 133-140=H2351
+psa.144.14	[That] our oxen [may be] strong to labour; [that there be] no breaking in, nor going out; that [there be] no complaining in our streets.	11-15=H0441 35-41=H5445 71-73=H6556 85-88=H3318 109-120=H6682 128-135=H7339
+psa.144.15	Happy [is that] people, that is in such a case: [yea], happy [is that] people, whose God [is] the LORD.	0-5=H0835 16-22=H5971 42-46=H3602 55-60=H0835 71-77=H5971 85-88=H0430 98-102=H3068

@@ -1,52 +1,52 @@
-id	text
-jhn.1.1	In the beginning was the Word, and the Word was with God, and the Word was God.
-jhn.1.2	The same was in the beginning with God.
-jhn.1.3	All things were made by him; and without him was not any thing made that was made.
-jhn.1.4	In him was life; and the life was the light of men.
-jhn.1.5	And the light shineth in darkness; and the darkness comprehended it not.
-jhn.1.6	¶ There was a man sent from God, whose name [was] John.
-jhn.1.7	The same came for a witness, to bear witness of the Light, that all [men] through him might believe.
-jhn.1.8	He was not that Light, but [was sent] to bear witness of that Light.
-jhn.1.9	[That] was the true Light, which lighteth every man that cometh into the world.
-jhn.1.10	He was in the world, and the world was made by him, and the world knew him not.
-jhn.1.11	He came unto his own, and his own received him not.
-jhn.1.12	But as many as received him, to them gave he power to become the sons of God, [even] to them that believe on his name:
-jhn.1.13	Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.
-jhn.1.14	And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
-jhn.1.15	¶ John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.
-jhn.1.16	And of his fulness have all we received, and grace for grace.
-jhn.1.17	For the law was given by Moses, [but] grace and truth came by Jesus Christ.
-jhn.1.18	No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared [him.]
-jhn.1.19	¶ And this is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, Who art thou?
-jhn.1.20	And he confessed, and denied not; but confessed, I am not the Christ.
-jhn.1.21	And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.
-jhn.1.22	Then said they unto him, Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?
-jhn.1.23	He said, I [am] the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.
-jhn.1.24	And they which were sent were of the Pharisees.
-jhn.1.25	And they asked him, and said unto him, Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet?
-jhn.1.26	John answered them, saying, I baptize with water: but there standeth one among you, whom ye know not;
-jhn.1.27	He it is, who coming after me is preferred before me, whose shoe’s latchet I am not worthy to unloose.
-jhn.1.28	These things were done in Bethabara beyond Jordan, where John was baptizing.
-jhn.1.29	¶ The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.
-jhn.1.30	This is he of whom I said, After me cometh a man which is preferred before me: for he was before me.
-jhn.1.31	And I knew him not: but that he should be made manifest to Israel, therefore am I come baptizing with water.
-jhn.1.32	And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon him.
-jhn.1.33	And I knew him not: but he that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost.
-jhn.1.34	And I saw, and bare record that this is the Son of God.
-jhn.1.35	¶ Again the next day after John stood, and two of his disciples;
-jhn.1.36	And looking upon Jesus as he walked, he saith, Behold the Lamb of God!
-jhn.1.37	And the two disciples heard him speak, and they followed Jesus.
-jhn.1.38	Then Jesus turned, and saw them following, and saith unto them, What seek ye? They said unto him, Rabbi, (which is to say, being interpreted, Master,) where dwellest thou?
-jhn.1.39	He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.
-jhn.1.40	One of the two which heard John [speak], and followed him, was Andrew, Simon Peter’s brother.
-jhn.1.41	He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.
-jhn.1.42	And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone.
-jhn.1.43	¶ The day following Jesus would go forth into Galilee, and findeth Philip, and saith unto him, Follow me.
-jhn.1.44	Now Philip was of Bethsaida, the city of Andrew and Peter.
-jhn.1.45	Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.
-jhn.1.46	And Nathanael said unto him, Can there any good thing come out of Nazareth? Philip saith unto him, Come and see.
-jhn.1.47	Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!
-jhn.1.48	Nathanael saith unto him, Whence knowest thou me? Jesus answered and said unto him, Before that Philip called thee, when thou wast under the fig tree, I saw thee.
-jhn.1.49	Nathanael answered and saith unto him, Rabbi, thou art the Son of God; thou art the King of Israel.
-jhn.1.50	Jesus answered and said unto him, Because I said unto thee, I saw thee under the fig tree, believest thou? thou shalt see greater things than these.
-jhn.1.51	And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.
+id	text	strong
+jhn.1.1	In the beginning was the Word, and the Word was with God, and the Word was God.	0-2=G1722 7-16=G0746 17-20=G2258 25-29=G3056 31-34=G2532 39-43=G3056 44-47=G2258 48-52=G4314 53-56=G2316 58-61=G2532 66-70=G3056 71-74=G2258 75-78=G2316
+jhn.1.2	The same was in the beginning with God.	4-8=G3778 9-12=G2258 13-15=G1722 20-29=G0746 30-34=G4314 35-38=G2316
+jhn.1.3	All things were made by him; and without him was not any thing made that was made.	4-10=G3956 16-20=G1096 21-23=G1223 24-27=G0846 29-32=G2532 33-40=G5565 41-44=G0846 45-48=G1096 49-52=G3761 57-62=G1520 63-67=G1096 68-72=G3739 77-81=G1096
+jhn.1.4	In him was life; and the life was the light of men.	0-2=G1722 3-6=G0846 7-10=G2258 11-15=G2222 17-20=G2532 25-29=G2222 30-33=G2258 38-43=G5457 47-50=G0444
+jhn.1.5	And the light shineth in darkness; and the darkness comprehended it not.	0-3=G2532 8-13=G5457 14-21=G5316 22-24=G1722 25-33=G4653 35-38=G2532 43-51=G4653 52-64=G2638 65-67=G0846 68-71=G3756
+jhn.1.6	¶ There was a man sent from God, whose name [was] John.	8-11=G1096 14-17=G0444 18-22=G0649 23-27=G3844 28-31=G2316 33-38=G0846 39-43=G3686 50-54=G2491
+jhn.1.7	The same came for a witness, to bear witness of the Light, that all [men] through him might believe.	4-8=G3778 9-13=G2064 14-17=G1519 20-27=G3141 29-31=G2443 37-44=G3140 45-47=G4012 52-57=G5457 59-63=G2443 64-67=G3956 74-81=G1223 82-85=G0846 92-99=G4100
+jhn.1.8	He was not that Light, but [was sent] to bear witness of that Light.	3-6=G2258 7-10=G3756 11-15=G1565 16-21=G5457 23-26=G0235 38-40=G2443 46-53=G3140 54-56=G4012 62-67=G5457
+jhn.1.9	[That] was the true Light, which lighteth every man that cometh into the world.	7-10=G2258 15-19=G0228 20-25=G5457 27-32=G3739 33-41=G5461 42-47=G3956 48-51=G0444 57-63=G2064 64-68=G1519 73-78=G2889
+jhn.1.10	He was in the world, and the world was made by him, and the world knew him not.	3-6=G2258 7-9=G1722 14-19=G2889 21-24=G2532 29-34=G2889 39-43=G1096 44-46=G1223 47-50=G0846 52-55=G2532 60-65=G2889 66-70=G1097 71-74=G0846 75-78=G3756
+jhn.1.11	He came unto his own, and his own received him not.	3-7=G2064 8-12=G1519 17-20=G2398 22-25=G2532 30-33=G2398 34-42=G3880 43-46=G0846 47-50=G3756
+jhn.1.12	But as many as received him, to them gave he power to become the sons of God, [even] to them that believe on his name:	0-3=G1161 12-14=G3745 15-23=G2983 24-27=G0846 32-36=G0846 42-44=G1325 45-50=G1849 54-60=G1096 65-69=G5043 73-76=G2316 88-92=G3588 98-105=G4100 106-108=G1519 109-112=G0846 113-117=G3686
+jhn.1.13	Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.	0-5=G3739 11-15=G1080 17-20=G3756 21-23=G1537 24-29=G0129 31-34=G3761 35-37=G1537 42-46=G2307 54-59=G4561 61-64=G3761 65-67=G1537 72-76=G2307 80-83=G0435 85-88=G0235 89-91=G1537 92-95=G2316
+jhn.1.14	And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.	0-3=G2532 8-12=G3056 17-21=G1096 22-27=G4561 29-32=G2532 33-38=G4637 39-44=G1722 45-47=G2254 50-53=G2532 57-63=G2300 64-67=G0846 68-73=G1391 79-84=G1391 85-87=G5613 100-108=G3439 109-111=G3844 116-122=G3962 125-129=G4134 133-138=G5485 139-142=G2532 143-148=G0225
+jhn.1.15	¶ John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.	2-6=G2491 12-19=G3140 20-22=G4012 23-26=G0846 28-31=G2532 32-37=G2896 39-45=G3004 47-51=G3778 52-55=G2258 62-66=G3739 69-74=G2036 79-83=G3588 84-90=G2064 91-96=G3694 97-99=G3450 103-112=G1096 113-119=G1715 120-122=G3450 124-127=G3754 131-134=G2258 135-141=G4413 142-144=G3450
+jhn.1.16	And of his fulness have all we received, and grace for grace.	0-3=G2532 4-6=G1537 7-10=G0846 11-18=G4138 19-23=G2983 24-27=G3956 28-30=G2249 31-39=G2983 41-44=G2532 45-50=G5485 51-54=G0473 55-60=G5485
+jhn.1.17	For the law was given by Moses, [but] grace and truth came by Jesus Christ.	0-3=G3754 8-11=G3551 16-21=G1325 22-24=G1223 25-30=G3475 38-43=G5485 44-47=G2532 48-53=G0225 54-58=G1096 59-61=G1223 62-67=G2424 68-74=G5547
+jhn.1.18	No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared [him.]	3-6=G3762 12-16=G3708 17-20=G2316 28-32=G4455 43-51=G3439 52-55=G5207 57-62=G3588 63-65=G5607 66-68=G1519 73-78=G2859 86-92=G3962 94-96=G1565 102-110=G1834
+jhn.1.19	¶ And this is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, Who art thou?	2-5=G2532 6-10=G3778 11-13=G2076 18-24=G3141 28-32=G2491 34-38=G3753 43-47=G2453 48-52=G0649 53-60=G2409 61-64=G2532 65-72=G3019 73-77=G1537 78-87=G2414 88-90=G2443 91-94=G2065 95-98=G0846 100-103=G5101 104-107=G1488 108-112=G4771
+jhn.1.20	And he confessed, and denied not; but confessed, I am not the Christ.	0-3=G2532 7-16=G3670 18-21=G2532 22-28=G0720 29-32=G3756 34-37=G2532 38-47=G3670 49-50=G1473 51-53=G1510 54-57=G3756 62-68=G5547
+jhn.1.21	And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.	0-3=G2532 9-14=G2065 15-18=G0846 20-24=G5101 25-29=G3767 31-34=G1488 35-39=G4771 40-45=G2243 47-50=G2532 54-59=G3004 63-65=G1510 66-69=G3756 71-74=G1488 75-79=G4771 85-92=G4396 94-97=G2532 101-109=G0611 111-113=G3756
+jhn.1.22	Then said they unto him, Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?	0-4=G3767 10-14=G2036 20-23=G0846 25-28=G5101 33-37=G1488 39-43=G2443 51-55=G1325 59-65=G0612 69-73=G3588 79-83=G3992 84-86=G2248 88-92=G5101 100-104=G3004 105-107=G4012 108-115=G4572
+jhn.1.23	He said, I [am] the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.	3-7=G5346 9-10=G1473 20-25=G5456 33-39=G0994 40-42=G1722 47-57=G2048 64-72=G2116 77-80=G3598 88-92=G2962 94-96=G2531 97-101=G2036 106-113=G4396 114-120=G2268
+jhn.1.24	And they which were sent were of the Pharisees.	0-3=G2532 4-8=G3588 20-24=G0649 25-29=G2258 30-32=G1537 37-46=G5330
+jhn.1.25	And they asked him, and said unto him, Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet?	0-3=G2532 9-14=G2065 15-18=G0846 20-23=G2532 24-28=G2036 34-37=G0846 39-42=G5101 53-57=G0907 58-62=G3767 64-66=G1487 67-71=G4771 72-74=G1488 75-78=G3756 84-90=G5547 92-95=G3777 96-101=G2243 103-110=G3777 116-123=G4396
+jhn.1.26	John answered them, saying, I baptize with water: but there standeth one among you, whom ye know not;	0-4=G2491 5-13=G0611 14-18=G0846 20-26=G3004 28-29=G1473 30-37=G0907 38-42=G1722 43-48=G5204 50-53=G1161 60-68=G2476 73-78=G3319 79-82=G5216 84-88=G3739 89-91=G5210 92-96=G1492 97-100=G3756
+jhn.1.27	He it is, who coming after me is preferred before me, whose shoe’s latchet I am not worthy to unloose.	0-2=G0846 6-8=G2076 10-13=G3739 14-20=G2064 21-26=G3694 27-29=G3450 33-42=G1096 43-49=G1715 50-52=G3450 54-59=G3739 60-66=G5266 67-74=G2438 75-76=G1473 77-79=G1510 80-83=G3756 84-90=G0514 94-101=G3089
+jhn.1.28	These things were done in Bethabara beyond Jordan, where John was baptizing.	6-12=G5023 18-22=G1096 23-25=G1722 26-35=G0962 36-42=G4008 43-49=G2446 51-56=G3699 57-61=G2491 62-65=G2258 66-75=G0907
+jhn.1.29	¶ The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.	11-14=G1887 15-19=G2491 20-25=G0991 26-31=G2424 32-38=G2064 39-43=G4314 44-47=G0846 49-52=G2532 53-58=G3004 60-66=G1492 71-75=G0286 79-82=G2316 84-89=G3588 97-101=G0142 106-109=G0266 117-122=G2889
+jhn.1.30	This is he of whom I said, After me cometh a man which is preferred before me: for he was before me.	0-4=G3778 5-7=G2076 11-13=G4012 14-18=G3739 19-20=G1473 21-25=G2036 27-32=G3694 33-35=G3450 36-42=G2064 45-48=G0435 49-54=G3739 58-67=G1096 68-74=G1715 75-77=G3450 79-82=G3754 86-89=G2258 90-96=G4413 97-99=G3450
+jhn.1.31	And I knew him not: but that he should be made manifest to Israel, therefore am I come baptizing with water.	4-5=G2504 6-10=G1492 11-14=G0846 15-18=G3756 20-23=G0235 24-28=G2443 47-55=G5319 59-65=G2474 67-76=G1223 77-79=G2064 80-81=G1473 82-86=G2064 87-96=G0907 97-101=G1722 102-107=G5204
+jhn.1.32	And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon him.	0-3=G2532 4-8=G2491 14-20=G3140 22-28=G3004 32-35=G2300 40-46=G4151 47-57=G2597 58-62=G1537 63-69=G3772 70-74=G5616 77-81=G4058 83-86=G2532 90-95=G3306 96-100=G1909 101-104=G0846
+jhn.1.33	And I knew him not: but he that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost.	0-3=G2504 6-10=G1492 11-14=G0846 15-18=G3756 20-23=G0235 24-26=G3588 32-36=G3992 37-39=G3165 43-50=G0907 51-55=G1722 56-61=G5204 67-71=G1565 72-76=G2036 82-84=G3427 86-90=G1909 91-95=G3739 107-110=G1492 115-121=G4151 122-132=G2597 134-137=G2532 138-147=G3306 148-150=G1909 151-154=G0846 160-164=G3778 165-167=G2076 168-170=G3588 177-186=G0907 187-191=G1722 192-195=G4151 196-200=G0040 201-206=G4151
+jhn.1.34	And I saw, and bare record that this is the Son of God.	0-3=G2504 6-9=G3708 11-14=G2532 20-26=G3140 27-31=G3754 32-36=G3778 37-39=G2076 44-47=G5207 51-54=G2316
+jhn.1.35	¶ Again the next day after John stood, and two of his disciples;	2-7=G3825 17-20=G1887 21-26=G2476 27-31=G2491 32-37=G2476 39-42=G2532 43-46=G1417 47-49=G1537 50-53=G0846 54-63=G3101
+jhn.1.36	And looking upon Jesus as he walked, he saith, Behold the Lamb of God!	0-3=G2532 4-11=G1689 17-22=G2424 29-35=G4043 40-45=G3004 47-53=G1492 58-62=G0286 66-69=G2316
+jhn.1.37	And the two disciples heard him speak, and they followed Jesus.	0-3=G2532 8-11=G1417 12-21=G3101 22-27=G0191 28-31=G0846 32-37=G2980 39-42=G2532 48-56=G0190 57-62=G2424
+jhn.1.38	Then Jesus turned, and saw them following, and saith unto them, What seek ye? They said unto him, Rabbi, (which is to say, being interpreted, Master,) where dwellest thou?	0-4=G1161 5-10=G2424 11-17=G4762 19-22=G2532 23-26=G2300 27-31=G0846 32-41=G0190 47-52=G3004 58-62=G0846 64-68=G5101 69-76=G2212 83-87=G2036 93-96=G0846 98-103=G4461 106-111=G3739 118-121=G3004 129-140=G2059 142-148=G1320 151-156=G4226 166-170=G3306
+jhn.1.39	He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.	3-8=G3004 14-18=G0846 20-24=G2064 25-28=G2532 29-32=G1492 39-43=G2064 44-47=G2532 48-51=G1492 52-57=G4225 61-66=G3306 68-71=G2532 72-77=G3306 78-82=G3844 83-86=G0846 87-91=G1565 92-95=G2250 97-100=G1161 104-107=G2258 108-113=G5613 118-123=G1182 124-128=G5610
+jhn.1.40	One of the two which heard John [speak], and followed him, was Andrew, Simon Peter’s brother.	0-3=G1520 4-6=G1537 11-14=G1417 15-20=G3588 21-26=G0191 27-31=G2491 41-44=G2532 45-53=G0190 54-57=G0846 59-62=G2258 63-69=G0406 71-76=G4613 77-84=G4074 85-92=G0080
+jhn.1.41	He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.	0-2=G3778 3-8=G4413 9-16=G2147 21-24=G2398 25-32=G0080 33-38=G4613 40-43=G2532 44-49=G3004 55-58=G0846 68-73=G2147 78-85=G3323 87-92=G3739 93-95=G2076 103-114=G3177 120-126=G5547
+jhn.1.42	And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone.	0-3=G2532 7-14=G0071 15-18=G0846 19-21=G4314 22-27=G2424 29-32=G1161 33-37=G1689 38-43=G2424 44-50=G1689 51-54=G0846 59-63=G2036 65-69=G4771 70-73=G1488 74-79=G4613 80-87=G5207 88-95=G2495 97-101=G4771 102-117=G2564 118-124=G2786 126-131=G3739 138-152=G2059 156-161=G4074
+jhn.1.43	¶ The day following Jesus would go forth into Galilee, and findeth Philip, and saith unto him, Follow me.	10-19=G1887 20-25=G2424 26-31=G2309 35-40=G1831 41-45=G1519 46-53=G1056 55-58=G2532 59-66=G2147 67-73=G5376 75-78=G2532 79-84=G3004 90-93=G0846 95-101=G0190 102-104=G3427
+jhn.1.44	Now Philip was of Bethsaida, the city of Andrew and Peter.	0-3=G1161 4-10=G5376 11-14=G2258 15-17=G0575 18-27=G0966 33-37=G4172 41-47=G0406 48-51=G2532 52-57=G4074
+jhn.1.45	Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.	0-6=G5376 7-14=G2147 15-24=G3482 26-29=G2532 30-35=G3004 41-44=G0846 54-59=G2147 68-72=G3739 73-78=G3475 79-81=G1722 86-89=G3551 91-94=G2532 99-107=G4396 113-118=G1125 120-125=G2424 126-128=G0575 129-137=G3478 143-146=G5207 150-156=G2501
+jhn.1.46	And Nathanael said unto him, Can there any good thing come out of Nazareth? Philip saith unto him, Come and see.	0-3=G2532 4-13=G3482 14-18=G2036 24-27=G0846 33-38=G1410 39-42=G5101 43-47=G0018 48-53=G5101 54-58=G1511 63-65=G1537 66-74=G3478 76-82=G5376 83-88=G3004 94-97=G0846 99-103=G2064 104-107=G2532 108-111=G1492
+jhn.1.47	Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!	0-5=G2424 6-9=G1492 10-19=G3482 20-26=G2064 27-29=G4314 30-33=G0846 35-38=G2532 39-44=G3004 45-47=G4012 48-51=G0846 53-59=G1492 60-72=G2475 73-79=G0230 81-83=G1722 84-88=G3739 89-91=G2076 92-94=G3756 95-100=G1388
+jhn.1.48	Nathanael saith unto him, Whence knowest thou me? Jesus answered and said unto him, Before that Philip called thee, when thou wast under the fig tree, I saw thee.	0-9=G3482 10-15=G3004 21-24=G0846 26-32=G4159 41-45=G1097 46-48=G3165 50-55=G2424 56-64=G0611 65-68=G2532 69-73=G2036 79-82=G0846 84-90=G4253 91-95=G3588 96-102=G5376 103-109=G5455 110-114=G4571 116-130=G5607 131-136=G5259 137-149=G4808 151-156=G1492 157-161=G4571
+jhn.1.49	Nathanael answered and saith unto him, Rabbi, thou art the Son of God; thou art the King of Israel.	0-9=G3482 10-18=G0611 19-22=G2532 23-28=G3004 34-37=G0846 39-44=G4461 46-50=G4771 51-54=G1488 59-62=G5207 66-69=G2316 71-75=G4771 76-79=G1488 84-88=G0935 92-98=G2474
+jhn.1.50	Jesus answered and said unto him, Because I said unto thee, I saw thee under the fig tree, believest thou? thou shalt see greater things than these.	0-5=G2424 6-14=G0611 15-18=G2532 19-23=G2036 29-32=G0846 34-41=G3754 42-48=G2036 49-58=G4671 60-65=G1492 66-70=G4571 71-76=G5270 77-89=G4808 91-105=G4100 107-121=G3700 122-141=G3173 142-147=G5130
+jhn.1.51	And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.	0-3=G2532 7-12=G3004 18-21=G0846 23-29=G0281 31-37=G0281 39-44=G3004 45-53=G5213 55-64=G0575 65-77=G3700 78-84=G3772 85-89=G0455 91-94=G2532 95-105=G0032 106-112=G2316 113-122=G0305 123-126=G2532 127-137=G2597 138-142=G1909 143-150=G5207 151-157=G0444

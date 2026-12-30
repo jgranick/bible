@@ -1,40 +1,40 @@
-id	text
-neh.10.1	Now those that sealed [were], Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah,
-neh.10.2	Seraiah, Azariah, Jeremiah,
-neh.10.3	Pashur, Amariah, Malchijah,
-neh.10.4	Hattush, Shebaniah, Malluch,
-neh.10.5	Harim, Meremoth, Obadiah,
-neh.10.6	Daniel, Ginnethon, Baruch,
-neh.10.7	Meshullam, Abijah, Mijamin,
-neh.10.8	Maaziah, Bilgai, Shemaiah: these [were] the priests.
-neh.10.9	And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel;
-neh.10.10	And their brethren, Shebaniah, Hodijah, Kelita, Pelaiah, Hanan,
-neh.10.11	Micha, Rehob, Hashabiah,
-neh.10.12	Zaccur, Sherebiah, Shebaniah,
-neh.10.13	Hodijah, Bani, Beninu.
-neh.10.14	The chief of the people; Parosh, Pahath-moab, Elam, Zatthu, Bani,
-neh.10.15	Bunni, Azgad, Bebai,
-neh.10.16	Adonijah, Bigvai, Adin,
-neh.10.17	Ater, Hizkijah, Azzur,
-neh.10.18	Hodijah, Hashum, Bezai,
-neh.10.19	Hariph, Anathoth, Nebai,
-neh.10.20	Magpiash, Meshullam, Hezir,
-neh.10.21	Meshezabeel, Zadok, Jaddua,
-neh.10.22	Pelatiah, Hanan, Anaiah,
-neh.10.23	Hoshea, Hananiah, Hashub,
-neh.10.24	Hallohesh, Pileha, Shobek,
-neh.10.25	Rehum, Hashabnah, Maaseiah,
-neh.10.26	And Ahijah, Hanan, Anan,
-neh.10.27	Malluch, Harim, Baanah.
-neh.10.28	¶ And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;
-neh.10.29	They clave to their brethren, their nobles, and entered into a curse, and into an oath, to walk in God’s law, which was given by Moses the servant of God, and to observe and do all the commandments of the LORD our Lord, and his judgments and his statutes;
-neh.10.30	And that we would not give our daughters unto the people of the land, nor take their daughters for our sons:
-neh.10.31	And [if] the people of the land bring ware or any victuals on the sabbath day to sell, [that] we would not buy it of them on the sabbath, or on the holy day: and [that] we would leave the seventh year, and the exaction of every debt.
-neh.10.32	Also we made ordinances for us, to charge ourselves yearly with the third part of a shekel for the service of the house of our God;
-neh.10.33	For the shewbread, and for the continual meat offering, and for the continual burnt offering, of the sabbaths, of the new moons, for the set feasts, and for the holy [things], and for the sin offerings to make an atonement for Israel, and [for] all the work of the house of our God.
-neh.10.34	And we cast the lots among the priests, the Levites, and the people, for the wood offering, to bring [it] into the house of our God, after the houses of our fathers, at times appointed year by year, to burn upon the altar of the LORD our God, as [it is] written in the law:
-neh.10.35	And to bring the firstfruits of our ground, and the firstfruits of all fruit of all trees, year by year, unto the house of the LORD:
-neh.10.36	Also the firstborn of our sons, and of our cattle, as [it is] written in the law, and the firstlings of our herds and of our flocks, to bring to the house of our God, unto the priests that minister in the house of our God:
-neh.10.37	And [that] we should bring the firstfruits of our dough, and our offerings, and the fruit of all manner of trees, of wine and of oil, unto the priests, to the chambers of the house of our God; and the tithes of our ground unto the Levites, that the same Levites might have the tithes in all the cities of our tillage.
-neh.10.38	And the priest the son of Aaron shall be with the Levites, when the Levites take tithes: and the Levites shall bring up the tithe of the tithes unto the house of our God, to the chambers, into the treasure house.
-neh.10.39	For the children of Israel and the children of Levi shall bring the offering of the corn, of the new wine, and the oil, unto the chambers, where [are] the vessels of the sanctuary, and the priests that minister, and the porters, and the singers: and we will not forsake the house of our God.
+id	text	strong
+neh.10.1	Now those that sealed [were], Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah,	15-21=H2856 30-38=H5166 44-53=H8660 59-62=H1121 66-75=H2446 81-89=H6667
+neh.10.2	Seraiah, Azariah, Jeremiah,	0-7=H8304 9-16=H5838 18-26=H3414
+neh.10.3	Pashur, Amariah, Malchijah,	0-6=H6583 8-15=H0568 17-26=H4441
+neh.10.4	Hattush, Shebaniah, Malluch,	0-7=H2407 9-18=H7645 20-27=H4409
+neh.10.5	Harim, Meremoth, Obadiah,	0-5=H2766 7-15=H4822 17-24=H5662
+neh.10.6	Daniel, Ginnethon, Baruch,	0-6=H1840 8-17=H1599 19-25=H1263
+neh.10.7	Meshullam, Abijah, Mijamin,	0-9=H4918 11-17=H0029 19-26=H4326
+neh.10.8	Maaziah, Bilgai, Shemaiah: these [were] the priests.	0-7=H4590 9-15=H1084 17-25=H8098 44-51=H3548
+neh.10.9	And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel;	8-15=H3881 22-28=H3442 33-36=H1121 40-47=H0245 49-55=H1131 63-67=H1121 71-78=H2582 80-87=H6934
+neh.10.10	And their brethren, Shebaniah, Hodijah, Kelita, Pelaiah, Hanan,	10-18=H0251 20-29=H7645 31-38=H1941 40-46=H7042 48-55=H6411 57-62=H2605
+neh.10.11	Micha, Rehob, Hashabiah,	0-5=H4316 7-12=H7340 14-23=H2811
+neh.10.12	Zaccur, Sherebiah, Shebaniah,	0-6=H2139 8-17=H8274 19-28=H7645
+neh.10.13	Hodijah, Bani, Beninu.	0-7=H1941 9-13=H1137 15-21=H1148
+neh.10.14	The chief of the people; Parosh, Pahath-moab, Elam, Zatthu, Bani,	4-9=H7218 17-23=H5971 25-31=H6551 33-44=H6355 46-50=H5867 52-58=H2240 60-64=H1137
+neh.10.15	Bunni, Azgad, Bebai,	0-5=H1138 7-12=H5803 14-19=H0893
+neh.10.16	Adonijah, Bigvai, Adin,	0-8=H0138 10-16=H0902 18-22=H5720
+neh.10.17	Ater, Hizkijah, Azzur,	0-4=H0333 6-14=H2396 16-21=H5809
+neh.10.18	Hodijah, Hashum, Bezai,	0-7=H1941 9-15=H2828 17-22=H1209
+neh.10.19	Hariph, Anathoth, Nebai,	0-6=H2756 8-16=H6068 18-23=H5109
+neh.10.20	Magpiash, Meshullam, Hezir,	0-8=H4047 10-19=H4918 21-26=H2387
+neh.10.21	Meshezabeel, Zadok, Jaddua,	0-11=H4898 13-18=H6659 20-26=H3037
+neh.10.22	Pelatiah, Hanan, Anaiah,	0-8=H6410 10-15=H2605 17-23=H6043
+neh.10.23	Hoshea, Hananiah, Hashub,	0-6=H1954 8-16=H2608 18-24=H2815
+neh.10.24	Hallohesh, Pileha, Shobek,	0-9=H3873 11-17=H6401 19-25=H7733
+neh.10.25	Rehum, Hashabnah, Maaseiah,	0-5=H7348 7-16=H2812 18-26=H4641
+neh.10.26	And Ahijah, Hanan, Anan,	4-10=H0281 12-17=H2605 19-23=H6052
+neh.10.27	Malluch, Harim, Baanah.	0-7=H4409 9-14=H2766 16-22=H1196
+neh.10.28	¶ And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;	10-14=H7605 22-28=H5971 34-41=H3548 47-54=H3881 60-67=H7778 73-80=H7891 86-95=H5411 119-128=H0914 149-155=H5971 163-168=H0776 178-181=H8451 185-188=H0430 196-201=H0802 209-213=H1121 225-234=H1323 253-262=H3045 275-288=H0995
+neh.10.29	They clave to their brethren, their nobles, and entered into a curse, and into an oath, to walk in God’s law, which was given by Moses the servant of God, and to observe and do all the commandments of the LORD our Lord, and his judgments and his statutes;	5-10=H2388 20-28=H0251 36-42=H0117 48-55=H0935 63-68=H0423 82-86=H7621 91-95=H3212 99-104=H0430 105-108=H8451 120-125=H5414 126-128=H3027 129-134=H4872 139-146=H5650 150-153=H0430 162-169=H8104 174-176=H6213 185-197=H4687 205-209=H3068 214-218=H0113 228-237=H4941 246-254=H2706
+neh.10.30	And that we would not give our daughters unto the people of the land, nor take their daughters for our sons:	22-26=H5414 31-40=H1323 50-56=H5971 64-68=H0776 74-78=H3947 85-94=H1323 103-107=H1121
+neh.10.31	And [if] the people of the land bring ware or any victuals on the sabbath day to sell, [that] we would not buy it of them on the sabbath, or on the holy day: and [that] we would leave the seventh year, and the exaction of every debt.	13-19=H5971 27-31=H0776 32-37=H0935 38-42=H4728 50-58=H7668 66-73=H7676 74-77=H3117 81-85=H4376 107-110=H3947 129-136=H7676 148-152=H6944 153-156=H3117 178-183=H5203 188-195=H7637 196-200=H8141 210-218=H4853 228-232=H3027
+neh.10.32	Also we made ordinances for us, to charge ourselves yearly with the third part of a shekel for the service of the house of our God;	8-12=H5975 13-23=H4687 35-41=H5414 52-58=H8141 74-78=H7992 84-90=H8255 99-106=H5656 114-119=H1004 127-130=H0430
+neh.10.33	For the shewbread, and for the continual meat offering, and for the continual burnt offering, of the sabbaths, of the new moons, for the set feasts, and for the holy [things], and for the sin offerings to make an atonement for Israel, and [for] all the work of the house of our God.	8-17=H4635 31-40=H8548 46-54=H4503 68-77=H8548 84-92=H5930 101-109=H7676 122-127=H2320 141-147=H4150 161-165=H6944 192-201=H2403 213-222=H3722 227-233=H3478 253-257=H4399 265-270=H1004 278-281=H0430
+neh.10.34	And we cast the lots among the priests, the Levites, and the people, for the wood offering, to bring [it] into the house of our God, after the houses of our fathers, at times appointed year by year, to burn upon the altar of the LORD our God, as [it is] written in the law:	7-11=H5307 16-20=H1486 31-38=H3548 44-51=H3881 61-67=H5971 77-81=H6086 82-90=H7133 95-100=H0935 115-120=H1004 128-131=H0430 143-149=H1004 157-164=H0001 169-174=H6256 175-184=H2163 185-189=H8141 193-197=H8141 202-206=H1197 216-221=H4196 229-233=H3068 238-241=H0430 254-261=H3789 269-272=H8451
+neh.10.35	And to bring the firstfruits of our ground, and the firstfruits of all fruit of all trees, year by year, unto the house of the LORD:	7-12=H0935 17-28=H1061 36-42=H0127 52-63=H1061 71-76=H6529 84-89=H6086 91-95=H8141 99-103=H8141 114-119=H1004 127-131=H3068
+neh.10.36	Also the firstborn of our sons, and of our cattle, as [it is] written in the law, and the firstlings of our herds and of our flocks, to bring to the house of our God, unto the priests that minister in the house of our God:	9-18=H1060 26-30=H1121 43-49=H0929 62-69=H3789 77-80=H8451 90-100=H1062 108-113=H1241 125-131=H6629 136-141=H0935 149-154=H1004 162-165=H0430 176-183=H3548 189-197=H8334 205-210=H1004 218-221=H0430
+neh.10.37	And [that] we should bring the firstfruits of our dough, and our offerings, and the fruit of all manner of trees, of wine and of oil, unto the priests, to the chambers of the house of our God; and the tithes of our ground unto the Levites, that the same Levites might have the tithes in all the cities of our tillage.	21-26=H0935 31-42=H7225 50-55=H6182 65-74=H8641 84-89=H6529 107-112=H6086 117-121=H8492 129-132=H3323 143-150=H3548 159-167=H3957 175-180=H1004 188-191=H0430 201-207=H4643 215-221=H0127 231-238=H3881 254-261=H3881 277-283=H6237 295-301=H5892 309-316=H5656
+neh.10.38	And the priest the son of Aaron shall be with the Levites, when the Levites take tithes: and the Levites shall bring up the tithe of the tithes unto the house of our God, to the chambers, into the treasure house.	8-14=H3548 19-22=H1121 26-31=H0175 50-57=H3881 68-75=H3881 81-87=H6237 97-104=H3881 117-119=H5927 124-129=H4643 137-143=H4643 153-158=H1004 166-169=H0430 178-186=H3957 197-205=H0214 206-211=H1004
+neh.10.39	For the children of Israel and the children of Levi shall bring the offering of the corn, of the new wine, and the oil, unto the chambers, where [are] the vessels of the sanctuary, and the priests that minister, and the porters, and the singers: and we will not forsake the house of our God.	8-16=H1121 20-26=H3478 35-43=H1121 47-51=H3878 58-63=H0935 68-76=H8641 84-88=H1715 101-105=H8492 115-118=H3323 129-137=H3957 155-162=H3627 170-179=H4720 189-196=H3548 202-210=H8334 220-227=H7778 237-244=H7891 262-269=H5800 274-279=H1004 287-290=H0430

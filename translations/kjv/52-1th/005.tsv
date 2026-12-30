@@ -1,29 +1,29 @@
-id	text
-1th.5.1	But of the times and the seasons, brethren, ye have no need that I write unto you.
-1th.5.2	For yourselves know perfectly that the day of the Lord so cometh as a thief in the night.
-1th.5.3	For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
-1th.5.4	But ye, brethren, are not in darkness, that that day should overtake you as a thief.
-1th.5.5	Ye are all the children of light, and the children of the day: we are not of the night, nor of darkness.
-1th.5.6	Therefore let us not sleep, as [do] others; but let us watch and be sober.
-1th.5.7	For they that sleep sleep in the night; and they that be drunken are drunken in the night.
-1th.5.8	But let us, who are of the day, be sober, putting on the breastplate of faith and love; and for an helmet, the hope of salvation.
-1th.5.9	For God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ,
-1th.5.10	Who died for us, that, whether we wake or sleep, we should live together with him.
-1th.5.11	Wherefore comfort yourselves together, and edify one another, even as also ye do.
-1th.5.12	And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;
-1th.5.13	And to esteem them very highly in love for their work’s sake. [And] be at peace among yourselves.
-1th.5.14	Now we exhort you, brethren, warn them that are unruly, comfort the feebleminded, support the weak, be patient toward all [men].
-1th.5.15	See that none render evil for evil unto any [man]; but ever follow that which is good, both among yourselves, and to all [men].
-1th.5.16	Rejoice evermore.
-1th.5.17	Pray without ceasing.
-1th.5.18	In every thing give thanks: for this is the will of God in Christ Jesus concerning you.
-1th.5.19	Quench not the Spirit.
-1th.5.20	Despise not prophesyings.
-1th.5.21	Prove all things; hold fast that which is good.
-1th.5.22	Abstain from all appearance of evil.
-1th.5.23	And the very God of peace sanctify you wholly; and [I pray God] your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ.
-1th.5.24	Faithful [is] he that calleth you, who also will do [it.]
-1th.5.25	Brethren, pray for us.
-1th.5.26	Greet all the brethren with an holy kiss.
-1th.5.27	I charge you by the Lord that this epistle be read unto all the holy brethren.
-1th.5.28	The grace of our Lord Jesus Christ [be] with you. Amen.
+id	text	strong
+1th.5.1	But of the times and the seasons, brethren, ye have no need that I write unto you.	0-3=G1161 4-6=G4012 11-16=G5550 17-20=G2532 25-32=G2540 34-42=G0080 47-51=G2192 52-54=G3756 55-59=G5532 73-77=G1125 78-81=G5213
+1th.5.2	For yourselves know perfectly that the day of the Lord so cometh as a thief in the night.	0-3=G1063 4-14=G0846 15-19=G1492 20-29=G0199 30-34=G3754 39-42=G2250 50-54=G2962 55-57=G3779 58-64=G2064 65-67=G5613 70-75=G2812 76-78=G1722 83-88=G3571
+1th.5.3	For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.	0-3=G1063 4-8=G3752 20-23=G3004 25-30=G1515 31-34=G2532 35-41=G0803 43-47=G5119 48-54=G0160 55-66=G3639 67-73=G2186 79-83=G0846 85-87=G5618 88-95=G5604 96-100=G3588 103-108=G2192 109-113=G1722 114-119=G1064 121-124=G2532 130-135=G1628 136-139=G3361 140-146=G1628
+1th.5.4	But ye, brethren, are not in darkness, that that day should overtake you as a thief.	0-3=G1161 4-6=G5210 8-16=G0080 18-21=G2075 22-25=G3756 26-28=G1722 29-37=G4655 39-43=G2443 49-52=G2250 60-68=G2638 69-72=G5209 73-75=G5613 78-83=G2812
+1th.5.5	Ye are all the children of light, and the children of the day: we are not of the night, nor of darkness.	0-2=G5210 3-6=G2075 7-10=G3956 15-23=G5207 27-32=G5457 34-37=G2532 42-50=G5207 58-61=G2250 66-69=G2070 70-73=G3756 81-86=G3571 88-91=G3761 95-103=G4655
+1th.5.6	Therefore let us not sleep, as [do] others; but let us watch and be sober.	0-9=G3767 14-16=G2518 17-20=G3361 21-26=G2518 28-30=G5613 36-42=G3062 44-47=G0235 55-60=G1127 61-64=G2532 68-73=G3525
+1th.5.7	For they that sleep sleep in the night; and they that be drunken are drunken in the night.	0-3=G1063 4-8=G2518 14-19=G2518 20-25=G2518 33-38=G3571 40-43=G2532 44-48=G3184 57-64=G3182 69-76=G3184 84-89=G3571
+1th.5.8	But let us, who are of the day, be sober, putting on the breastplate of faith and love; and for an helmet, the hope of salvation.	0-3=G1161 4-7=G3525 8-10=G2249 16-19=G5607 27-30=G2250 35-40=G3525 50-52=G1746 57-68=G2382 72-77=G4102 78-81=G2532 82-86=G0026 88-91=G2532 99-105=G4030 111-115=G1680 119-128=G4991
+1th.5.9	For God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ,	0-3=G3754 4-7=G2316 8-12=G5087 13-16=G3756 17-26=G5087 27-29=G2248 30-32=G1519 33-38=G3709 40-43=G0235 44-46=G1519 47-53=G4047 54-63=G4991 64-66=G1223 67-70=G2257 71-75=G2962 76-81=G2424 82-88=G5547
+1th.5.10	Who died for us, that, whether we wake or sleep, we should live together with him.	4-8=G0599 9-12=G5228 13-15=G2257 17-21=G2443 23-30=G1535 34-38=G1127 39-41=G1535 42-47=G2518 59-63=G2198 64-72=G0260 73-77=G4862 78-81=G0846
+1th.5.11	Wherefore comfort yourselves together, and edify one another, even as also ye do.	0-9=G1352 10-17=G3870 29-37=G0240 39-42=G2532 43-48=G3618 49-52=G1520 53-60=G1520 67-69=G2531 70-74=G2532 78-80=G4160
+1th.5.12	And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;	0-3=G1161 7-14=G2065 15-18=G5209 20-28=G0080 33-37=G1492 49-55=G2872 56-61=G1722 62-65=G5213 67-70=G2532 75-79=G4291 80-83=G5216 84-86=G1722 91-95=G2962 97-100=G2532 101-109=G3560 110-113=G5209
+1th.5.13	And to esteem them very highly in love for their work’s sake. [And] be at peace among yourselves.	0-3=G2532 7-13=G2233 14-18=G0846 19-23=G5228 24-30=G4057 31-33=G1722 34-38=G0026 39-42=G1223 43-48=G0846 49-55=G2041 56-60=G1223 74-79=G1514 80-85=G1722 86-96=G1438
+1th.5.14	Now we exhort you, brethren, warn them that are unruly, comfort the feebleminded, support the weak, be patient toward all [men].	0-3=G1161 7-13=G3870 14-17=G5209 19-27=G0080 29-33=G3560 44-47=G3588 48-54=G0813 56-63=G3888 68-80=G3642 82-89=G0472 94-98=G0772 103-110=G3114 111-117=G4314 118-121=G3956
+1th.5.15	See that none render evil for evil unto any [man]; but ever follow that which is good, both among yourselves, and to all [men].	0-3=G3708 9-13=G3361 14-20=G0591 21-25=G2556 26-29=G0473 30-34=G2556 40-43=G5100 51-54=G0235 55-59=G3842 60-66=G1377 81-85=G0018 87-91=G2532 92-97=G1519 98-108=G0240 110-113=G2532 114-116=G1519 117-120=G3956
+1th.5.16	Rejoice evermore.	0-7=G5463 8-16=G3842
+1th.5.17	Pray without ceasing.	0-4=G4336 13-20=G0089
+1th.5.18	In every thing give thanks: for this is the will of God in Christ Jesus concerning you.	0-2=G1722 9-14=G3956 20-26=G2168 28-31=G1063 32-36=G5124 44-48=G2307 52-55=G2316 56-58=G1722 59-65=G5547 66-71=G2424 72-82=G1519 83-86=G5209
+1th.5.19	Quench not the Spirit.	0-6=G4570 7-10=G3361 15-21=G4151
+1th.5.20	Despise not prophesyings.	0-7=G1848 8-11=G3361 12-24=G4394
+1th.5.21	Prove all things; hold fast that which is good.	0-5=G1381 10-16=G3956 23-27=G2722 42-46=G2570
+1th.5.22	Abstain from all appearance of evil.	0-7=G0567 8-12=G0575 13-16=G3956 17-27=G1491 31-35=G4190
+1th.5.23	And the very God of peace sanctify you wholly; and [I pray God] your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ.	0-3=G1161 8-12=G0846 13-16=G2316 20-25=G1515 26-34=G0037 35-38=G5209 39-45=G3651 47-50=G2532 64-68=G5216 69-74=G3648 75-81=G4151 82-85=G2532 86-90=G5590 91-94=G2532 95-99=G4983 103-112=G5083 113-122=G0274 123-127=G1722 132-138=G3952 142-145=G2257 146-150=G2962 151-156=G2424 157-163=G5547
+1th.5.24	Faithful [is] he that calleth you, who also will do [it.]	0-8=G4103 22-29=G2564 30-33=G5209 35-38=G3739 39-43=G2532 49-51=G4160
+1th.5.25	Brethren, pray for us.	0-8=G0080 10-14=G4336 15-18=G4012 19-21=G2257
+1th.5.26	Greet all the brethren with an holy kiss.	0-5=G0782 6-9=G3956 14-22=G0080 23-27=G1722 31-35=G0040 36-40=G5370
+1th.5.27	I charge you by the Lord that this epistle be read unto all the holy brethren.	2-8=G3726 9-12=G5209 20-24=G2962 25-29=G0314 30-34=G3588 35-42=G1992 46-50=G0314 56-59=G3956 64-68=G0040 69-77=G0080
+1th.5.28	The grace of our Lord Jesus Christ [be] with you. Amen.	4-9=G5485 13-16=G2257 17-21=G2962 22-27=G2424 28-34=G5547 40-44=G3326 45-48=G5216 50-54=G0281

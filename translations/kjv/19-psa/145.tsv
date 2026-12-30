@@ -1,22 +1,22 @@
-id	text
-psa.145.1	David’s [Psalm] of praise. I will extol thee, my God, O king; and I will bless thy name for ever and ever.
-psa.145.2	Every day will I bless thee; and I will praise thy name for ever and ever.
-psa.145.3	Great [is] the LORD, and greatly to be praised; and his greatness [is] unsearchable.
-psa.145.4	One generation shall praise thy works to another, and shall declare thy mighty acts.
-psa.145.5	I will speak of the glorious honour of thy majesty, and of thy wondrous works.
-psa.145.6	And [men] shall speak of the might of thy terrible acts: and I will declare thy greatness.
-psa.145.7	They shall abundantly utter the memory of thy great goodness, and shall sing of thy righteousness.
-psa.145.8	The LORD [is] gracious, and full of compassion; slow to anger, and of great mercy.
-psa.145.9	The LORD [is] good to all: and his tender mercies [are] over all his works.
-psa.145.10	All thy works shall praise thee, O LORD; and thy saints shall bless thee.
-psa.145.11	They shall speak of the glory of thy kingdom, and talk of thy power;
-psa.145.12	To make known to the sons of men his mighty acts, and the glorious majesty of his kingdom.
-psa.145.13	Thy kingdom [is] an everlasting kingdom, and thy dominion [endureth] throughout all generations.
-psa.145.14	The LORD upholdeth all that fall, and raiseth up all [those that be] bowed down.
-psa.145.15	The eyes of all wait upon thee; and thou givest them their meat in due season.
-psa.145.16	Thou openest thine hand, and satisfiest the desire of every living thing.
-psa.145.17	The LORD [is] righteous in all his ways, and holy in all his works.
-psa.145.18	The LORD [is] nigh unto all them that call upon him, to all that call upon him in truth.
-psa.145.19	He will fulfil the desire of them that fear him: he also will hear their cry, and will save them.
-psa.145.20	The LORD preserveth all them that love him: but all the wicked will he destroy.
-psa.145.21	My mouth shall speak the praise of the LORD: and let all flesh bless his holy name for ever and ever.
+id	text	strong
+psa.145.1	David’s [Psalm] of praise. I will extol thee, my God, O king; and I will bless thy name for ever and ever.	0-7=H1732 19-25=H8416 34-39=H7311 49-52=H0430 56-60=H4428 73-78=H1288 83-87=H8034 92-96=H5769 101-105=H5703
+psa.145.2	Every day will I bless thee; and I will praise thy name for ever and ever.	6-9=H3117 17-22=H1288 40-46=H1984 51-55=H8034 60-64=H5769 69-73=H5703
+psa.145.3	Great [is] the LORD, and greatly to be praised; and his greatness [is] unsearchable.	0-5=H1419 15-19=H3068 25-32=H3966 39-46=H1984 56-65=H1420 71-83=H2714
+psa.145.4	One generation shall praise thy works to another, and shall declare thy mighty acts.	0-3=H1755 4-14=H1755 21-27=H7623 32-37=H4639 60-67=H5046 79-83=H1369
+psa.145.5	I will speak of the glorious honour of thy majesty, and of thy wondrous works.	7-12=H7878 20-28=H3519 29-35=H1926 43-50=H1935 63-71=H6381 72-77=H1697
+psa.145.6	And [men] shall speak of the might of thy terrible acts: and I will declare thy greatness.	16-21=H0559 29-34=H5807 51-55=H3372 68-75=H5608 80-89=H1420
+psa.145.7	They shall abundantly utter the memory of thy great goodness, and shall sing of thy righteousness.	22-27=H5042 32-38=H2143 46-51=H7227 52-60=H2898 72-76=H7442 84-97=H6666
+psa.145.8	The LORD [is] gracious, and full of compassion; slow to anger, and of great mercy.	4-8=H3068 14-22=H2587 36-46=H7349 48-52=H0750 56-61=H0639 70-75=H1419 76-81=H2617
+psa.145.9	The LORD [is] good to all: and his tender mercies [are] over all his works.	4-8=H3068 14-18=H2896 42-49=H7356 69-74=H4639
+psa.145.10	All thy works shall praise thee, O LORD; and thy saints shall bless thee.	8-13=H4639 20-26=H3034 35-39=H3068 49-55=H2623 62-67=H1288
+psa.145.11	They shall speak of the glory of thy kingdom, and talk of thy power;	11-16=H0559 24-29=H3519 37-44=H4438 50-54=H1696 62-67=H1369
+psa.145.12	To make known to the sons of men his mighty acts, and the glorious majesty of his kingdom.	8-13=H3045 21-25=H1121 29-32=H0120 44-48=H1369 58-66=H3519 67-74=H1926 82-89=H4438
+psa.145.13	Thy kingdom [is] an everlasting kingdom, and thy dominion [endureth] throughout all generations.	4-11=H4438 20-31=H5769 32-39=H4438 49-57=H4475 80-83=H1755 84-95=H1755
+psa.145.14	The LORD upholdeth all that fall, and raiseth up all [those that be] bowed down.	4-8=H3068 9-18=H5564 28-32=H5307 46-48=H2210 75-79=H3721
+psa.145.15	The eyes of all wait upon thee; and thou givest them their meat in due season.	4-8=H5869 16-20=H7663 41-47=H5414 59-63=H0400 71-77=H6256
+psa.145.16	Thou openest thine hand, and satisfiest the desire of every living thing.	5-12=H6605 19-23=H3027 29-39=H7646 44-50=H7522 67-72=H2416
+psa.145.17	The LORD [is] righteous in all his ways, and holy in all his works.	4-8=H3068 14-23=H6662 35-39=H1870 45-49=H2623 61-66=H4639
+psa.145.18	The LORD [is] nigh unto all them that call upon him, to all that call upon him in truth.	4-8=H3068 14-18=H7138 38-42=H7121 65-69=H7121 82-87=H0571
+psa.145.19	He will fulfil the desire of them that fear him: he also will hear their cry, and will save them.	8-14=H6213 19-25=H7522 39-43=H3373 62-66=H8085 73-76=H7775 87-91=H3467
+psa.145.20	The LORD preserveth all them that love him: but all the wicked will he destroy.	4-8=H3068 9-19=H8104 34-38=H0157 56-62=H7563 71-78=H8045
+psa.145.21	My mouth shall speak the praise of the LORD: and let all flesh bless his holy name for ever and ever.	3-8=H6310 15-20=H1696 25-31=H8416 39-43=H3068 57-62=H1320 63-68=H1288 73-77=H6944 78-82=H8034 87-91=H5769 96-100=H5703

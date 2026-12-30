@@ -1,18 +1,18 @@
-id	text
-job.42.1	Then Job answered the LORD, and said,
-job.42.2	I know that thou canst do every [thing], and [that] no thought can be withholden from thee.
-job.42.3	Who [is] he that hideth counsel without knowledge? therefore have I uttered that I understood not; things too wonderful for me, which I knew not.
-job.42.4	Hear, I beseech thee, and I will speak: I will demand of thee, and declare thou unto me.
-job.42.5	I have heard of thee by the hearing of the ear: but now mine eye seeth thee.
-job.42.6	Wherefore I abhor [myself], and repent in dust and ashes.
-job.42.7	¶ And it was [so], that after the LORD had spoken these words unto Job, the LORD said to Eliphaz the Temanite, My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me [the thing that is] right, as my servant Job [hath].
-job.42.8	Therefore take unto you now seven bullocks and seven rams, and go to my servant Job, and offer up for yourselves a burnt offering; and my servant Job shall pray for you: for him will I accept: lest I deal with you [after your] folly, in that ye have not spoken of me [the thing which is] right, like my servant Job.
-job.42.9	So Eliphaz the Temanite and Bildad the Shuhite [and] Zophar the Naamathite went, and did according as the LORD commanded them: the LORD also accepted Job.
-job.42.10	And the LORD turned the captivity of Job, when he prayed for his friends: also the LORD gave Job twice as much as he had before.
-job.42.11	Then came there unto him all his brethren, and all his sisters, and all they that had been of his acquaintance before, and did eat bread with him in his house: and they bemoaned him, and comforted him over all the evil that the LORD had brought upon him: every man also gave him a piece of money, and every one an earring of gold.
-job.42.12	So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses.
-job.42.13	He had also seven sons and three daughters.
-job.42.14	And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Keren-happuch.
-job.42.15	And in all the land were no women found [so] fair as the daughters of Job: and their father gave them inheritance among their brethren.
-job.42.16	After this lived Job an hundred and forty years, and saw his sons, and his sons’ sons, [even] four generations.
-job.42.17	So Job died, [being] old and full of days.
+id	text	strong
+job.42.1	Then Job answered the LORD, and said,	5-8=H0347 9-17=H6030 22-26=H3068 32-36=H0559
+job.42.2	I know that thou canst do every [thing], and [that] no thought can be withholden from thee.	2-6=H3045 23-25=H3201 55-62=H4209 70-80=H1219
+job.42.3	Who [is] he that hideth counsel without knowledge? therefore have I uttered that I understood not; things too wonderful for me, which I knew not.	17-23=H5956 24-31=H6098 40-49=H1847 68-75=H5046 83-93=H0995 110-119=H6381 136-140=H3045
+job.42.4	Hear, I beseech thee, and I will speak: I will demand of thee, and declare thou unto me.	0-4=H8085 33-38=H1696 47-53=H7592 67-74=H3045
+job.42.5	I have heard of thee by the hearing of the ear: but now mine eye seeth thee.	7-12=H8085 28-35=H8088 43-46=H0241 61-64=H5869 65-70=H7200
+job.42.6	Wherefore I abhor [myself], and repent in dust and ashes.	12-17=H3988 32-38=H5162 42-46=H6083 51-56=H0665
+job.42.7	¶ And it was [so], that after the LORD had spoken these words unto Job, the LORD said to Eliphaz the Temanite, My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me [the thing that is] right, as my servant Job [hath].	24-29=H0310 34-38=H3068 43-49=H1696 56-61=H1697 67-70=H0347 76-80=H3068 81-85=H0559 89-96=H0464 101-109=H8489 114-119=H0639 123-130=H2734 161-164=H8147 165-172=H7453 190-196=H1696 223-228=H3559 236-243=H5650 244-247=H0347
+job.42.8	Therefore take unto you now seven bullocks and seven rams, and go to my servant Job, and offer up for yourselves a burnt offering; and my servant Job shall pray for you: for him will I accept: lest I deal with you [after your] folly, in that ye have not spoken of me [the thing which is] right, like my servant Job.	10-14=H3947 28-33=H7651 34-42=H6499 47-52=H7651 53-57=H0352 63-65=H3212 72-79=H5650 80-83=H0347 95-97=H5927 121-129=H5930 138-145=H5650 146-149=H0347 156-160=H6419 174-177=H6440 185-191=H5375 200-204=H6213 227-232=H5039 254-260=H1696 288-293=H3559 303-310=H5650 311-314=H0347
+job.42.9	So Eliphaz the Temanite and Bildad the Shuhite [and] Zophar the Naamathite went, and did according as the LORD commanded them: the LORD also accepted Job.	3-10=H0464 15-23=H8489 28-34=H1085 39-46=H7747 53-59=H6691 64-74=H5284 75-79=H3212 85-88=H6213 106-110=H3068 111-120=H1696 131-135=H3068 141-149=H5375 150-153=H6440
+job.42.10	And the LORD turned the captivity of Job, when he prayed for his friends: also the LORD gave Job twice as much as he had before.	8-12=H3068 13-19=H7725 24-33=H7622 37-40=H0347 50-56=H6419 65-72=H7453 83-87=H3068 88-92=H3254 93-96=H0347 106-110=H4932
+job.42.11	Then came there unto him all his brethren, and all his sisters, and all they that had been of his acquaintance before, and did eat bread with him in his house: and they bemoaned him, and comforted him over all the evil that the LORD had brought upon him: every man also gave him a piece of money, and every one an earring of gold.	5-9=H0935 33-41=H0251 55-62=H0269 98-110=H3045 111-117=H6440 127-130=H0398 131-136=H3899 153-158=H1004 169-177=H5110 187-196=H5162 214-218=H7451 228-232=H3068 237-244=H0935 261-264=H0376 270-274=H5414 279-280=H0259 290-295=H7192 307-310=H0376 314-321=H5141 325-329=H2091
+job.42.12	So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses.	7-11=H3068 12-19=H1288 31-34=H0319 38-41=H0347 56-65=H7225 78-86=H0702 87-95=H0505 96-101=H6629 107-110=H8337 111-119=H0505 120-126=H1581 134-142=H0505 143-147=H6776 151-155=H1241 163-171=H0505 176-181=H0860
+job.42.13	He had also seven sons and three daughters.	12-17=H7658 18-22=H1121 27-32=H7969 33-42=H1323
+job.42.14	And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Keren-happuch.	7-13=H7121 18-22=H8034 30-35=H0259 37-43=H3224 53-57=H8034 65-71=H8145 73-78=H7103 88-92=H8034 100-105=H7992 107-120=H7163
+job.42.15	And in all the land were no women found [so] fair as the daughters of Job: and their father gave them inheritance among their brethren.	15-19=H0776 28-33=H0802 34-39=H4672 45-49=H3303 57-66=H1323 70-73=H0347 85-91=H0001 92-96=H5414 102-113=H5159 114-119=H8432 126-134=H0251
+job.42.16	After this lived Job an hundred and forty years, and saw his sons, and his sons’ sons, [even] four generations.	0-5=H0310 11-16=H2421 17-20=H0347 24-31=H3967 36-41=H0705 42-47=H8141 53-56=H7200 61-65=H1121 75-80=H1121 81-85=H1121 94-98=H0702 99-110=H1755
+job.42.17	So Job died, [being] old and full of days.	3-6=H0347 7-11=H4191 21-24=H2205 29-33=H7649 37-41=H3117

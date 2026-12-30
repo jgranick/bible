@@ -508,6 +508,11 @@
   background: var(--accent-soft);
 }
 
+.far {
+  cursor: pointer;
+  border-bottom: 1px dotted var(--rule);
+}
+
 .w.same {
   background: var(--same);
 }

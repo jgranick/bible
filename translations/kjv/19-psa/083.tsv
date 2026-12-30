@@ -1,19 +1,19 @@
-id	text
-psa.83.1	A Song [or] Psalm of Asaph. Keep not thou silence, O God: hold not thy peace, and be not still, O God.
-psa.83.2	For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
-psa.83.3	They have taken crafty counsel against thy people, and consulted against thy hidden ones.
-psa.83.4	They have said, Come, and let us cut them off from [being] a nation; that the name of Israel may be no more in remembrance.
-psa.83.5	For they have consulted together with one consent: they are confederate against thee:
-psa.83.6	The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
-psa.83.7	Gebal, and Ammon, and Amalek; the Philistines with the inhabitants of Tyre;
-psa.83.8	Assur also is joined with them: they have holpen the children of Lot. Selah.
-psa.83.9	Do unto them as [unto] the Midianites; as [to] Sisera, as [to] Jabin, at the brook of Kison:
-psa.83.10	[Which] perished at Endor: they became [as] dung for the earth.
-psa.83.11	Make their nobles like Oreb, and like Zeeb: yea, all their princes as Zebah, and as Zalmunna:
-psa.83.12	Who said, Let us take to ourselves the houses of God in possession.
-psa.83.13	O my God, make them like a wheel; as the stubble before the wind.
-psa.83.14	As the fire burneth a wood, and as the flame setteth the mountains on fire;
-psa.83.15	So persecute them with thy tempest, and make them afraid with thy storm.
-psa.83.16	Fill their faces with shame; that they may seek thy name, O LORD.
-psa.83.17	Let them be confounded and troubled for ever; yea, let them be put to shame, and perish:
-psa.83.18	That [men] may know that thou, whose name alone [is] JEHOVAH, [art] the most high over all the earth.
+id	text	strong
+psa.83.1	A Song [or] Psalm of Asaph. Keep not thou silence, O God: hold not thy peace, and be not still, O God.	2-6=H7892 12-17=H4210 21-26=H0623 42-49=H1824 53-56=H0430 71-76=H2790 89-94=H8252 98-101=H0410
+psa.83.2	For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.	15-22=H0341 30-36=H1993 52-56=H8130 74-76=H5375 81-85=H7218
+psa.83.3	They have taken crafty counsel against thy people, and consulted against thy hidden ones.	16-22=H6191 23-30=H5475 43-49=H5971 55-64=H3289 84-88=H6845
+psa.83.4	They have said, Come, and let us cut them off from [being] a nation; that the name of Israel may be no more in remembrance.	10-14=H0559 16-20=H3212 42-45=H3582 61-67=H1471 78-82=H8034 86-92=H3478 111-122=H2142
+psa.83.5	For they have consulted together with one consent: they are confederate against thee:	14-23=H3289 24-32=H3162 42-49=H3820 56-59=H3772 60-71=H1285
+psa.83.6	The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;	4-15=H0168 19-23=H0123 33-44=H3459 49-53=H4124 63-72=H1905
+psa.83.7	Gebal, and Ammon, and Amalek; the Philistines with the inhabitants of Tyre;	0-5=H1381 11-16=H5983 22-28=H6002 34-45=H6429 55-66=H3427 70-74=H6865
+psa.83.8	Assur also is joined with them: they have holpen the children of Lot. Selah.	0-5=H0804 14-20=H3867 42-48=H2220 53-61=H1121 65-68=H3876 70-75=H5542
+psa.83.9	Do unto them as [unto] the Midianites; as [to] Sisera, as [to] Jabin, at the brook of Kison:	0-2=H6213 27-37=H4080 47-53=H5516 63-68=H2985 77-82=H5158 86-91=H7028
+psa.83.10	[Which] perished at Endor: they became [as] dung for the earth.	8-16=H8045 20-25=H5874 44-48=H1828 57-62=H0127
+psa.83.11	Make their nobles like Oreb, and like Zeeb: yea, all their princes as Zebah, and as Zalmunna:	0-4=H7896 11-17=H5081 23-27=H6159 38-42=H2062 59-66=H5257 70-75=H2078 84-92=H6759
+psa.83.12	Who said, Let us take to ourselves the houses of God in possession.	4-8=H0559 39-45=H4999 49-52=H0430 56-66=H3423
+psa.83.13	O my God, make them like a wheel; as the stubble before the wind.	5-8=H0430 10-14=H7896 27-32=H1534 41-48=H7179 49-55=H6440 60-64=H7307
+psa.83.14	As the fire burneth a wood, and as the flame setteth the mountains on fire;	7-11=H0784 12-19=H1197 22-26=H3293 39-44=H3852 45-52=H3857 57-66=H2022 70-74=H3857
+psa.83.15	So persecute them with thy tempest, and make them afraid with thy storm.	3-12=H7291 27-34=H5591 50-56=H0926 66-71=H5492
+psa.83.16	Fill their faces with shame; that they may seek thy name, O LORD.	0-4=H4390 11-16=H6440 22-27=H7036 43-47=H1245 52-56=H8034 60-64=H3068
+psa.83.17	Let them be confounded and troubled for ever; yea, let them be put to shame, and perish:	12-22=H0954 27-35=H0926 40-44=H5703 70-75=H2659 81-87=H0006
+psa.83.18	That [men] may know that thou, whose name alone [is] JEHOVAH, [art] the most high over all the earth.	15-19=H3045 37-41=H8034 53-60=H3068 77-81=H5945 95-100=H0776

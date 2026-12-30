@@ -1,28 +1,28 @@
-id	text
-pro.29.1	He, that being often reproved hardeneth [his] neck, shall suddenly be destroyed, and that without remedy.
-pro.29.2	When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn.
-pro.29.3	Whoso loveth wisdom rejoiceth his father: but he that keepeth company with harlots spendeth [his] substance.
-pro.29.4	The king by judgment establisheth the land: but he that receiveth gifts overthroweth it.
-pro.29.5	A man that flattereth his neighbour spreadeth a net for his feet.
-pro.29.6	In the transgression of an evil man [there is] a snare: but the righteous doth sing and rejoice.
-pro.29.7	The righteous considereth the cause of the poor: [but] the wicked regardeth not to know [it].
-pro.29.8	Scornful men bring a city into a snare: but wise [men] turn away wrath.
-pro.29.9	[If] a wise man contendeth with a foolish man, whether he rage or laugh, [there is] no rest.
-pro.29.10	The bloodthirsty hate the upright: but the just seek his soul.
-pro.29.11	A fool uttereth all his mind: but a wise [man] keepeth it in till afterwards.
-pro.29.12	If a ruler hearken to lies, all his servants [are] wicked.
-pro.29.13	The poor and the deceitful man meet together: the LORD lighteneth both their eyes.
-pro.29.14	The king that faithfully judgeth the poor, his throne shall be established for ever.
-pro.29.15	The rod and reproof give wisdom: but a child left [to himself] bringeth his mother to shame.
-pro.29.16	When the wicked are multiplied, transgression increaseth: but the righteous shall see their fall.
-pro.29.17	Correct thy son, and he shall give thee rest; yea, he shall give delight unto thy soul.
-pro.29.18	Where [there is] no vision, the people perish: but he that keepeth the law, happy [is] he.
-pro.29.19	A servant will not be corrected by words: for though he understand he will not answer.
-pro.29.20	Seest thou a man [that is] hasty in his words? [there is] more hope of a fool than of him.
-pro.29.21	He that delicately bringeth up his servant from a child shall have him become [his] son at the length.
-pro.29.22	An angry man stirreth up strife, and a furious man aboundeth in transgression.
-pro.29.23	A man’s pride shall bring him low: but honour shall uphold the humble in spirit.
-pro.29.24	Whoso is partner with a thief hateth his own soul: he heareth cursing, and bewrayeth [it] not.
-pro.29.25	The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.
-pro.29.26	Many seek the ruler’s favour; but [every] man’s judgment [cometh] from the LORD.
-pro.29.27	An unjust man [is] an abomination to the just: and [he that is] upright in the way [is] abomination to the wicked.
+id	text	strong
+pro.29.1	He, that being often reproved hardeneth [his] neck, shall suddenly be destroyed, and that without remedy.	0-2=H0376 21-29=H8433 30-39=H7185 46-50=H6203 58-66=H6621 70-79=H7665 98-104=H4832
+pro.29.2	When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn.	9-18=H6662 26-35=H7235 41-47=H5971 48-55=H8055 70-76=H7563 85-89=H4910 95-101=H5971 102-107=H0584
+pro.29.3	Whoso loveth wisdom rejoiceth his father: but he that keepeth company with harlots spendeth [his] substance.	0-5=H0376 6-12=H0157 13-19=H2451 20-29=H8055 34-40=H0001 62-69=H7462 75-82=H2181 83-91=H0006 98-107=H1952
+pro.29.4	The king by judgment establisheth the land: but he that receiveth gifts overthroweth it.	4-8=H4428 12-20=H4941 21-33=H5975 38-42=H0776 48-50=H0376 66-71=H8641 72-84=H2040
+pro.29.5	A man that flattereth his neighbour spreadeth a net for his feet.	2-5=H1397 11-21=H2505 26-35=H7453 36-45=H6566 48-51=H7568 60-64=H6471
+pro.29.6	In the transgression of an evil man [there is] a snare: but the righteous doth sing and rejoice.	7-20=H6588 27-31=H7451 32-35=H0376 49-54=H4170 64-73=H6662 79-83=H7442 88-95=H8056
+pro.29.7	The righteous considereth the cause of the poor: [but] the wicked regardeth not to know [it].	4-13=H6662 14-25=H3045 30-35=H1779 43-47=H1800 59-65=H7563 66-75=H0995 83-87=H1847
+pro.29.8	Scornful men bring a city into a snare: but wise [men] turn away wrath.	0-8=H3944 9-12=H0582 13-18=H6315 21-25=H7151 33-38=H6315 44-48=H2450 60-64=H7725 65-70=H0639
+pro.29.9	[If] a wise man contendeth with a foolish man, whether he rage or laugh, [there is] no rest.	7-11=H2450 12-15=H0376 16-26=H8199 34-41=H0191 42-45=H0376 58-62=H7264 66-71=H7832 87-91=H5183
+pro.29.10	The bloodthirsty hate the upright: but the just seek his soul.	4-16=H0582 17-21=H8130 26-33=H8535 43-47=H3477 48-52=H1245 57-61=H5315
+pro.29.11	A fool uttereth all his mind: but a wise [man] keepeth it in till afterwards.	2-6=H3684 7-15=H3318 24-28=H7307 36-40=H2450 47-54=H7623 66-76=H0268
+pro.29.12	If a ruler hearken to lies, all his servants [are] wicked.	5-10=H4910 11-18=H7181 22-26=H1697 36-44=H8334 51-57=H7563
+pro.29.13	The poor and the deceitful man meet together: the LORD lighteneth both their eyes.	4-8=H7326 17-26=H8501 27-30=H0376 36-44=H6298 50-54=H3068 55-65=H0215 66-70=H8147 77-81=H5869
+pro.29.14	The king that faithfully judgeth the poor, his throne shall be established for ever.	4-8=H4428 14-24=H0571 25-32=H8199 37-41=H1800 47-53=H3678 63-74=H3559 79-83=H5703
+pro.29.15	The rod and reproof give wisdom: but a child left [to himself] bringeth his mother to shame.	4-7=H7626 12-19=H8433 20-24=H5414 25-31=H2451 39-44=H5288 45-49=H7971 76-82=H0517 86-91=H0954
+pro.29.16	When the wicked are multiplied, transgression increaseth: but the righteous shall see their fall.	9-15=H7563 20-30=H7235 32-45=H6588 46-56=H7235 66-75=H6662 82-85=H7200 92-96=H4658
+pro.29.17	Correct thy son, and he shall give thee rest; yea, he shall give delight unto thy soul.	0-7=H3256 12-15=H1121 40-44=H5117 60-64=H5414 65-72=H4574 82-86=H5315
+pro.29.18	Where [there is] no vision, the people perish: but he that keepeth the law, happy [is] he.	20-26=H2377 32-38=H5971 39-45=H6544 59-66=H8104 71-74=H8451 76-81=H0835
+pro.29.19	A servant will not be corrected by words: for though he understand he will not answer.	2-9=H5650 22-31=H3256 35-40=H1697 56-66=H0995 79-85=H4617
+pro.29.20	Seest thou a man [that is] hasty in his words? [there is] more hope of a fool than of him.	0-5=H2372 13-16=H0376 27-32=H0213 40-45=H1697 63-67=H8615 73-77=H3684
+pro.29.21	He that delicately bringeth up his servant from a child shall have him become [his] son at the length.	28-30=H6445 35-42=H5650 50-55=H5290 84-87=H4497 95-101=H0319
+pro.29.22	An angry man stirreth up strife, and a furious man aboundeth in transgression.	3-8=H0639 9-12=H0376 22-24=H1624 25-31=H4066 39-46=H2534 47-50=H1167 61-63=H7227 64-77=H6588
+pro.29.23	A man’s pride shall bring him low: but honour shall uphold the humble in spirit.	2-7=H0120 8-13=H1346 30-33=H8213 39-45=H3519 52-58=H8551 63-69=H8217 73-79=H7307
+pro.29.24	Whoso is partner with a thief hateth his own soul: he heareth cursing, and bewrayeth [it] not.	9-16=H2505 24-29=H1590 30-36=H8130 45-49=H5315 54-61=H8085 62-69=H0423 75-84=H5046
+pro.29.25	The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.	4-8=H2731 12-15=H0120 16-24=H5414 27-32=H4170 56-61=H0982 69-73=H3068 83-87=H7682
+pro.29.26	Many seek the ruler’s favour; but [every] man’s judgment [cometh] from the LORD.	0-4=H7227 5-9=H1245 14-21=H4910 22-28=H6440 42-47=H0376 48-56=H4941 75-79=H3068
+pro.29.27	An unjust man [is] an abomination to the just: and [he that is] upright in the way [is] abomination to the wicked.	3-9=H5766 10-13=H0376 22-33=H8441 41-45=H6662 64-71=H3477 79-82=H1870 88-99=H8441 107-113=H7563

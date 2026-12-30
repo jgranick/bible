@@ -1,17 +1,17 @@
-id	text
-sng.5.1	I am come into my garden, my sister, [my] spouse: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk: eat, O friends; drink, yea, drink abundantly, O beloved.
-sng.5.2	¶ I sleep, but my heart waketh: [it is] the voice of my beloved that knocketh, [saying], Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, [and] my locks with the drops of the night.
-sng.5.3	I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?
-sng.5.4	My beloved put in his hand by the hole [of the door], and my bowels were moved for him.
-sng.5.5	I rose up to open to my beloved; and my hands dropped [with] myrrh, and my fingers [with] sweet smelling myrrh, upon the handles of the lock.
-sng.5.6	I opened to my beloved; but my beloved had withdrawn himself, [and] was gone: my soul failed when he spake: I sought him, but I could not find him; I called him, but he gave me no answer.
-sng.5.7	The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.
-sng.5.8	I charge you, O daughters of Jerusalem, if ye find my beloved, that ye tell him, that I [am] sick of love.
-sng.5.9	¶ What [is] thy beloved more than [another] beloved, O thou fairest among women? what [is] thy beloved more than [another] beloved, that thou dost so charge us?
-sng.5.10	My beloved [is] white and ruddy, the chiefest among ten thousand.
-sng.5.11	His head [is as] the most fine gold, his locks [are] bushy, [and] black as a raven.
-sng.5.12	His eyes [are] as [the eyes] of doves by the rivers of waters, washed with milk, [and] fitly set.
-sng.5.13	His cheeks [are] as a bed of spices, [as] sweet flowers: his lips [like] lilies, dropping sweet smelling myrrh.
-sng.5.14	His hands [are as] gold rings set with the beryl: his belly [is as] bright ivory overlaid [with] sapphires.
-sng.5.15	His legs [are as] pillars of marble, set upon sockets of fine gold: his countenance [is] as Lebanon, excellent as the cedars.
-sng.5.16	His mouth [is] most sweet: yea, he [is] altogether lovely. This [is] my beloved, and this [is] my friend, O daughters of Jerusalem.
+id	text	strong
+sng.5.1	I am come into my garden, my sister, [my] spouse: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk: eat, O friends; drink, yea, drink abundantly, O beloved.	5-9=H0935 18-24=H1588 29-35=H0269 42-48=H3618 57-65=H0717 69-74=H4753 83-88=H1313 97-102=H0398 106-115=H3293 124-129=H1706 138-143=H8354 147-151=H3196 160-164=H2461 166-169=H0398 173-180=H7453 182-187=H8354 200-210=H7937 214-221=H1730
+sng.5.2	¶ I sleep, but my heart waketh: [it is] the voice of my beloved that knocketh, [saying], Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, [and] my locks with the drops of the night.	4-9=H3463 18-23=H3820 24-30=H5782 44-49=H6963 56-63=H1730 69-77=H1849 89-93=H6605 104-110=H0269 115-119=H7474 124-128=H3123 133-142=H8535 151-155=H7218 159-165=H4390 171-174=H2919 185-190=H6977 200-205=H7447 213-218=H3915
+sng.5.3	I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?	11-14=H6584 18-22=H3801 24-27=H0349 43-45=H3847 54-60=H7364 64-68=H7272 70-73=H0349 82-88=H2936
+sng.5.4	My beloved put in his hand by the hole [of the door], and my bowels were moved for him.	3-10=H1730 15-17=H7971 22-26=H3027 27-29=H4480 34-38=H2356 61-67=H4578 73-78=H1993
+sng.5.5	I rose up to open to my beloved; and my hands dropped [with] myrrh, and my fingers [with] sweet smelling myrrh, upon the handles of the lock.	7-9=H6965 13-17=H6605 24-31=H1730 40-45=H3027 46-53=H5197 61-66=H4753 75-82=H0676 96-104=H5674 105-110=H4753 121-128=H3709 136-140=H4514
+sng.5.6	I opened to my beloved; but my beloved had withdrawn himself, [and] was gone: my soul failed when he spake: I sought him, but I could not find him; I called him, but he gave me no answer.	2-8=H6605 15-22=H1730 31-38=H1730 43-52=H2559 72-76=H5674 81-85=H5315 86-92=H3318 101-106=H1696 110-116=H1245 138-142=H4672 150-156=H7121 180-186=H6030
+sng.5.7	The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.	4-12=H8104 23-28=H5437 33-37=H5892 38-43=H4672 53-58=H5221 68-75=H6481 84-91=H8104 99-104=H2346 110-114=H5375 118-122=H7289
+sng.5.8	I charge you, O daughters of Jerusalem, if ye find my beloved, that ye tell him, that I [am] sick of love.	2-8=H7650 16-25=H1323 29-38=H3389 46-50=H4672 54-61=H1730 71-75=H5046 93-97=H2470 101-105=H0160
+sng.5.9	¶ What [is] thy beloved more than [another] beloved, O thou fairest among women? what [is] thy beloved more than [another] beloved, that thou dost so charge us?	16-23=H1730 44-51=H1730 60-67=H3303 74-79=H0802 95-102=H1730 123-130=H1730 137-141=H3602 150-156=H7650
+sng.5.10	My beloved [is] white and ruddy, the chiefest among ten thousand.	3-10=H1730 16-21=H6703 26-31=H0122 37-45=H1713 56-64=H7233
+sng.5.11	His head [is as] the most fine gold, his locks [are] bushy, [and] black as a raven.	4-8=H7218 21-25=H3800 31-35=H6337 41-46=H6977 53-58=H8534 66-71=H7838 77-82=H6158
+sng.5.12	His eyes [are] as [the eyes] of doves by the rivers of waters, washed with milk, [and] fitly set.	4-8=H5869 32-37=H3123 45-51=H0650 55-61=H4325 63-69=H7364 75-79=H2461 93-96=H3427
+sng.5.13	His cheeks [are] as a bed of spices, [as] sweet flowers: his lips [like] lilies, dropping sweet smelling myrrh.	4-10=H3895 22-25=H6170 29-35=H1314 42-47=H4840 48-55=H4026 61-65=H8193 73-79=H7799 81-89=H5197 96-104=H5674 105-110=H4753
+sng.5.14	His hands [are as] gold rings set with the beryl: his belly [is as] bright ivory overlaid [with] sapphires.	4-9=H3027 19-23=H2091 24-29=H1550 30-33=H4390 43-48=H8658 54-59=H4578 68-74=H6247 75-80=H8127 81-89=H5968 97-106=H5601
+sng.5.15	His legs [are as] pillars of marble, set upon sockets of fine gold: his countenance [is] as Lebanon, excellent as the cedars.	4-8=H7785 18-25=H5982 29-35=H8336 37-40=H3245 46-53=H0134 62-66=H6337 72-83=H4758 92-99=H3844 101-110=H0977 118-124=H0730
+sng.5.16	His mouth [is] most sweet: yea, he [is] altogether lovely. This [is] my beloved, and this [is] my friend, O daughters of Jerusalem.	4-9=H2441 20-25=H4477 51-57=H4261 72-79=H1730 98-104=H7453 108-117=H1323 121-130=H3389

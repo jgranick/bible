@@ -1,19 +1,19 @@
-id	text
-ecc.1.1	The words of the Preacher, the son of David, king in Jerusalem.
-ecc.1.2	Vanity of vanities, saith the Preacher, vanity of vanities; all [is] vanity.
-ecc.1.3	What profit hath a man of all his labour which he taketh under the sun?
-ecc.1.4	[One] generation passeth away, and [another] generation cometh: but the earth abideth for ever.
-ecc.1.5	The sun also ariseth, and the sun goeth down, and hasteth to his place where he arose.
-ecc.1.6	The wind goeth toward the south, and turneth about unto the north; it whirleth about continually, and the wind returneth again according to his circuits.
-ecc.1.7	All the rivers run into the sea; yet the sea [is] not full; unto the place from whence the rivers come, thither they return again.
-ecc.1.8	All things [are] full of labour; man cannot utter [it:] the eye is not satisfied with seeing, nor the ear filled with hearing.
-ecc.1.9	The thing that hath been, it [is that] which shall be; and that which is done [is] that which shall be done: and [there is] no new [thing] under the sun.
-ecc.1.10	Is there [any] thing whereof it may be said, See, this [is] new? it hath been already of old time, which was before us.
-ecc.1.11	[There is] no remembrance of former [things;] neither shall there be [any] remembrance of [things] that are to come with [those] that shall come after.
-ecc.1.12	¶ I the Preacher was king over Israel in Jerusalem.
-ecc.1.13	And I gave my heart to seek and search out by wisdom concerning all [things] that are done under heaven: this sore travail hath God given to the sons of man to be exercised therewith.
-ecc.1.14	I have seen all the works that are done under the sun; and, behold, all [is] vanity and vexation of spirit.
-ecc.1.15	[That which is] crooked cannot be made straight: and that which is wanting cannot be numbered.
-ecc.1.16	I communed with mine own heart, saying, Lo, I am come to great estate, and have gotten more wisdom than all [they] that have been before me in Jerusalem: yea, my heart had great experience of wisdom and knowledge.
-ecc.1.17	And I gave my heart to know wisdom, and to know madness and folly: I perceived that this also is vexation of spirit.
-ecc.1.18	For in much wisdom [is] much grief: and he that increaseth knowledge increaseth sorrow.
+id	text	strong
+ecc.1.1	The words of the Preacher, the son of David, king in Jerusalem.	4-9=H1697 17-25=H6953 31-34=H1121 38-43=H1732 45-49=H4428 53-62=H3389
+ecc.1.2	Vanity of vanities, saith the Preacher, vanity of vanities; all [is] vanity.	0-6=H1892 10-18=H1892 20-25=H0559 30-38=H6953 40-46=H1892 50-58=H1892 69-75=H1892
+ecc.1.3	What profit hath a man of all his labour which he taketh under the sun?	5-11=H3504 19-22=H0120 34-40=H5999 50-56=H5998 67-70=H8121
+ecc.1.4	[One] generation passeth away, and [another] generation cometh: but the earth abideth for ever.	6-16=H1755 25-29=H1980 45-55=H1755 56-62=H0935 72-77=H0776 78-85=H5975 90-94=H5769
+ecc.1.5	The sun also ariseth, and the sun goeth down, and hasteth to his place where he arose.	4-7=H8121 13-20=H2224 30-33=H8121 40-44=H0935 50-57=H7602 65-70=H4725 80-85=H2224
+ecc.1.6	The wind goeth toward the south, and turneth about unto the north; it whirleth about continually, and the wind returneth again according to his circuits.	4-8=H7307 9-14=H1980 26-31=H1864 45-50=H5437 60-65=H6828 85-96=H1980 106-110=H7307 121-126=H7725 144-152=H5439
+ecc.1.7	All the rivers run into the sea; yet the sea [is] not full; unto the place from whence the rivers come, thither they return again.	8-14=H5158 15-18=H1980 28-31=H3220 41-44=H3220 54-58=H4392 69-74=H4725 91-97=H5158 98-102=H1980 117-123=H7725 124-129=H3212
+ecc.1.8	All things [are] full of labour; man cannot utter [it:] the eye is not satisfied with seeing, nor the ear filled with hearing.	4-10=H1697 25-31=H3023 33-36=H0376 37-43=H3201 44-49=H1696 60-63=H5869 71-80=H7646 86-92=H7200 102-105=H0241 106-112=H4390 118-125=H8085
+ecc.1.9	The thing that hath been, it [is that] which shall be; and that which is done [is] that which shall be done: and [there is] no new [thing] under the sun.	73-77=H6213 103-107=H6213 127-130=H2319 149-152=H8121
+ecc.1.10	Is there [any] thing whereof it may be said, See, this [is] new? it hath been already of old time, which was before us.	3-8=H3426 15-20=H1697 39-43=H0559 45-48=H7200 60-63=H2319 78-85=H3528 93-97=H5769 109-115=H6440
+ecc.1.11	[There is] no remembrance of former [things;] neither shall there be [any] remembrance of [things] that are to come with [those] that shall come after.	14-25=H2146 29-35=H7223 75-86=H2146 111-115=H0314 145-150=H0314
+ecc.1.12	¶ I the Preacher was king over Israel in Jerusalem.	8-16=H6953 21-25=H4428 31-37=H3478 41-50=H3389
+ecc.1.13	And I gave my heart to seek and search out by wisdom concerning all [things] that are done under heaven: this sore travail hath God given to the sons of man to be exercised therewith.	6-10=H5414 14-19=H3820 23-27=H1875 39-42=H8446 46-52=H2451 86-90=H6213 97-103=H8064 110-114=H7451 115-122=H6045 128-131=H0430 132-137=H5414 145-149=H1121 153-156=H0120 163-172=H6031
+ecc.1.14	I have seen all the works that are done under the sun; and, behold, all [is] vanity and vexation of spirit.	7-11=H7200 20-25=H4639 35-39=H6213 50-53=H8121 77-83=H1892 88-96=H7469 100-106=H7307
+ecc.1.15	[That which is] crooked cannot be made straight: and that which is wanting cannot be numbered.	16-23=H5791 24-30=H3201 39-47=H8626 67-74=H2642 75-81=H3201 85-93=H4487
+ecc.1.16	I communed with mine own heart, saying, Lo, I am come to great estate, and have gotten more wisdom than all [they] that have been before me in Jerusalem: yea, my heart had great experience of wisdom and knowledge.	2-10=H1696 25-30=H3820 32-38=H0559 63-69=H1431 80-86=H3254 92-98=H2451 130-136=H6440 143-152=H3389 162-167=H3820 172-177=H7235 178-188=H7200 192-198=H2451 203-212=H1847
+ecc.1.17	And I gave my heart to know wisdom, and to know madness and folly: I perceived that this also is vexation of spirit.	6-10=H5414 14-19=H3820 23-27=H3045 28-34=H2451 43-47=H3045 48-55=H1947 60-65=H5531 69-78=H3045 84-88=H1571 97-105=H7475 109-115=H7307
+ecc.1.18	For in much wisdom [is] much grief: and he that increaseth knowledge increaseth sorrow.	7-11=H7230 12-18=H2451 24-28=H7230 29-34=H3708 48-58=H3254 59-68=H1847 69-79=H3254 80-86=H4341

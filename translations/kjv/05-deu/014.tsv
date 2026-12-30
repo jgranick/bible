@@ -1,30 +1,30 @@
-id	text
-deu.14.1	Ye [are] the children of the LORD your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead.
-deu.14.2	For thou [art] an holy people unto the LORD thy God, and the LORD hath chosen thee to be a peculiar people unto himself, above all the nations that [are] upon the earth.
-deu.14.3	¶ Thou shalt not eat any abominable thing.
-deu.14.4	These [are] the beasts which ye shall eat: the ox, the sheep, and the goat,
-deu.14.5	The hart, and the roebuck, and the fallow deer, and the wild goat, and the pygarg, and the wild ox, and the chamois.
-deu.14.6	And every beast that parteth the hoof, and cleaveth the cleft into two claws, [and] cheweth the cud among the beasts, that ye shall eat.
-deu.14.7	Nevertheless these ye shall not eat of them that chew the cud, or of them that divide the cloven hoof; [as] the camel, and the hare, and the coney: for they chew the cud, but divide not the hoof; [therefore] they [are] unclean unto you.
-deu.14.8	And the swine, because it divideth the hoof, yet cheweth not the cud, it [is] unclean unto you: ye shall not eat of their flesh, nor touch their dead carcase.
-deu.14.9	¶ These ye shall eat of all that [are] in the waters: all that have fins and scales shall ye eat:
-deu.14.10	And whatsoever hath not fins and scales ye may not eat; it [is] unclean unto you.
-deu.14.11	¶ [Of] all clean birds ye shall eat.
-deu.14.12	But these [are they] of which ye shall not eat: the eagle, and the ossifrage, and the ospray,
-deu.14.13	And the glede, and the kite, and the vulture after his kind,
-deu.14.14	And every raven after his kind,
-deu.14.15	And the owl, and the night hawk, and the cuckow, and the hawk after his kind,
-deu.14.16	The little owl, and the great owl, and the swan,
-deu.14.17	And the pelican, and the gier eagle, and the cormorant,
-deu.14.18	And the stork, and the heron after her kind, and the lapwing, and the bat.
-deu.14.19	And every creeping thing that flieth [is] unclean unto you: they shall not be eaten.
-deu.14.20	[But of] all clean fowls ye may eat.
-deu.14.21	¶ Ye shall not eat [of] any thing that dieth of itself: thou shalt give it unto the stranger that [is] in thy gates, that he may eat it; or thou mayest sell it unto an alien: for thou [art] an holy people unto the LORD thy God. Thou shalt not seethe a kid in his mother’s milk.
-deu.14.22	Thou shalt truly tithe all the increase of thy seed, that the field bringeth forth year by year.
-deu.14.23	And thou shalt eat before the LORD thy God, in the place which he shall choose to place his name there, the tithe of thy corn, of thy wine, and of thine oil, and the firstlings of thy herds and of thy flocks; that thou mayest learn to fear the LORD thy God always.
-deu.14.24	And if the way be too long for thee, so that thou art not able to carry it; [or] if the place be too far from thee, which the LORD thy God shall choose to set his name there, when the LORD thy God hath blessed thee:
-deu.14.25	Then shalt thou turn [it] into money, and bind up the money in thine hand, and shalt go unto the place which the LORD thy God shall choose:
-deu.14.26	And thou shalt bestow that money for whatsoever thy soul lusteth after, for oxen, or for sheep, or for wine, or for strong drink, or for whatsoever thy soul desireth: and thou shalt eat there before the LORD thy God, and thou shalt rejoice, thou, and thine household,
-deu.14.27	And the Levite that [is] within thy gates; thou shalt not forsake him; for he hath no part nor inheritance with thee.
-deu.14.28	¶ At the end of three years thou shalt bring forth all the tithe of thine increase the same year, and shalt lay [it] up within thy gates:
-deu.14.29	And the Levite, (because he hath no part nor inheritance with thee,) and the stranger, and the fatherless, and the widow, which [are] within thy gates, shall come, and shall eat and be satisfied; that the LORD thy God may bless thee in all the work of thine hand which thou doest.
+id	text	strong
+deu.14.1	Ye [are] the children of the LORD your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead.	13-21=H1121 29-33=H3068 39-42=H0430 57-60=H1413 77-81=H7760 86-94=H7144 108-112=H5869 121-125=H4191
+deu.14.2	For thou [art] an holy people unto the LORD thy God, and the LORD hath chosen thee to be a peculiar people unto himself, above all the nations that [are] upon the earth.	18-22=H6918 23-29=H5971 39-43=H3068 48-51=H0430 61-65=H3068 71-77=H0977 91-99=H5459 100-106=H5971 135-142=H5971 154-158=H6440 163-168=H0127
+deu.14.3	¶ Thou shalt not eat any abominable thing.	17-20=H0398 36-41=H8441
+deu.14.4	These [are] the beasts which ye shall eat: the ox, the sheep, and the goat,	16-22=H0929 38-41=H0398 47-49=H7794 55-60=H7716 70-74=H5795
+deu.14.5	The hart, and the roebuck, and the fallow deer, and the wild goat, and the pygarg, and the wild ox, and the chamois.	4-8=H0354 18-25=H6643 42-46=H3180 61-65=H0689 75-81=H1788 96-98=H8377 108-115=H2169
+deu.14.6	And every beast that parteth the hoof, and cleaveth the cleft into two claws, [and] cheweth the cud among the beasts, that ye shall eat.	10-15=H0929 21-28=H6536 33-37=H6541 43-51=H8157 56-61=H8156 67-70=H8147 71-76=H6541 84-91=H5927 96-99=H1625 110-116=H0929 132-135=H0398
+deu.14.7	Nevertheless these ye shall not eat of them that chew the cud, or of them that divide the cloven hoof; [as] the camel, and the hare, and the coney: for they chew the cud, but divide not the hoof; [therefore] they [are] unclean unto you.	32-35=H0398 49-53=H5927 58-61=H1625 79-85=H6536 90-96=H8156 97-101=H6541 112-117=H1581 127-131=H0768 141-146=H8227 157-161=H5927 166-169=H1625 175-181=H6536 190-194=H6541 219-226=H2931
+deu.14.8	And the swine, because it divideth the hoof, yet cheweth not the cud, it [is] unclean unto you: ye shall not eat of their flesh, nor touch their dead carcase.	8-13=H2386 26-34=H6536 39-43=H6541 65-68=H1625 78-85=H2931 109-112=H0398 122-127=H1320 133-138=H5060 150-157=H5038
+deu.14.9	¶ These ye shall eat of all that [are] in the waters: all that have fins and scales shall ye eat:	17-20=H0398 46-52=H4325 68-72=H5579 77-83=H7193 93-96=H0398
+deu.14.10	And whatsoever hath not fins and scales ye may not eat; it [is] unclean unto you.	24-28=H5579 33-39=H7193 51-54=H0398 64-71=H2931
+deu.14.11	¶ [Of] all clean birds ye shall eat.	11-16=H2889 17-22=H6833 32-35=H0398
+deu.14.12	But these [are they] of which ye shall not eat: the eagle, and the ossifrage, and the ospray,	43-46=H0398 52-57=H5404 67-76=H6538 86-92=H5822
+deu.14.13	And the glede, and the kite, and the vulture after his kind,	8-13=H7201 23-27=H0344 37-44=H1772 55-59=H4327
+deu.14.14	And every raven after his kind,	10-15=H6158 26-30=H4327
+deu.14.15	And the owl, and the night hawk, and the cuckow, and the hawk after his kind,	8-11=H1323 27-31=H8464 41-47=H7828 57-61=H5322 72-76=H4327
+deu.14.16	The little owl, and the great owl, and the swan,	11-14=H3563 30-33=H3244 43-47=H8580
+deu.14.17	And the pelican, and the gier eagle, and the cormorant,	8-15=H6893 30-35=H7360 45-54=H7994
+deu.14.18	And the stork, and the heron after her kind, and the lapwing, and the bat.	8-13=H2624 23-28=H0601 39-43=H4327 53-60=H1744 70-73=H5847
+deu.14.19	And every creeping thing that flieth [is] unclean unto you: they shall not be eaten.	19-24=H8318 30-36=H5775 42-49=H2931 78-83=H0398
+deu.14.20	[But of] all clean fowls ye may eat.	13-18=H2889 19-24=H5775 32-35=H0398
+deu.14.21	¶ Ye shall not eat [of] any thing that dieth of itself: thou shalt give it unto the stranger that [is] in thy gates, that he may eat it; or thou mayest sell it unto an alien: for thou [art] an holy people unto the LORD thy God. Thou shalt not seethe a kid in his mother’s milk.	15-18=H0398 48-54=H5038 67-71=H5414 84-92=H1616 110-115=H8179 129-132=H0398 152-156=H4376 168-173=H5237 193-197=H6918 198-204=H5971 214-218=H3068 223-226=H0430 243-249=H1310 252-255=H1423 263-271=H0517 272-276=H2461
+deu.14.22	Thou shalt truly tithe all the increase of thy seed, that the field bringeth forth year by year.	11-16=H6237 17-22=H6237 31-39=H8393 47-51=H2233 62-67=H7704 77-82=H3318 83-87=H8141 91-95=H8141
+deu.14.23	And thou shalt eat before the LORD thy God, in the place which he shall choose to place his name there, the tithe of thy corn, of thy wine, and of thine oil, and the firstlings of thy herds and of thy flocks; that thou mayest learn to fear the LORD thy God always.	15-18=H0398 19-25=H6440 30-34=H3068 39-42=H0430 51-56=H4725 72-78=H0977 82-87=H7931 92-96=H8034 108-113=H4643 121-125=H1715 134-138=H8492 153-156=H3323 166-176=H1062 184-189=H1241 201-207=H6629 226-231=H3925 235-239=H3372 244-248=H3068 253-256=H0430 257-263=H3117
+deu.14.24	And if the way be too long for thee, so that thou art not able to carry it; [or] if the place be too far from thee, which the LORD thy God shall choose to set his name there, when the LORD thy God hath blessed thee:	11-14=H1870 22-26=H7235 40-44=H3588 58-62=H3201 66-71=H5375 88-93=H4725 101-104=H7368 126-130=H3068 135-138=H0430 145-151=H0977 155-158=H7760 163-167=H8034 184-188=H3068 193-196=H0430 202-209=H1288
+deu.14.25	Then shalt thou turn [it] into money, and bind up the money in thine hand, and shalt go unto the place which the LORD thy God shall choose:	16-20=H5414 31-36=H3701 47-49=H6696 54-59=H3701 69-73=H3027 85-87=H1980 97-102=H4725 113-117=H3068 122-125=H0430 132-138=H0977
+deu.14.26	And thou shalt bestow that money for whatsoever thy soul lusteth after, for oxen, or for sheep, or for wine, or for strong drink, or for whatsoever thy soul desireth: and thou shalt eat there before the LORD thy God, and thou shalt rejoice, thou, and thine household,	15-21=H5414 27-32=H3701 52-56=H5315 65-70=H0183 76-80=H1241 89-94=H6629 103-107=H3196 123-128=H7941 152-156=H5315 157-165=H7592 182-185=H0398 192-198=H6440 203-207=H3068 212-215=H0430 232-239=H8055 257-266=H1004
+deu.14.27	And the Levite that [is] within thy gates; thou shalt not forsake him; for he hath no part nor inheritance with thee.	8-14=H3881 36-41=H8179 58-65=H5800 86-90=H2506 95-106=H5159
+deu.14.28	¶ At the end of three years thou shalt bring forth all the tithe of thine increase the same year, and shalt lay [it] up within thy gates:	9-12=H7097 16-21=H7969 22-27=H8141 45-50=H3318 59-64=H4643 74-82=H8393 92-96=H8141 117-119=H3240 131-136=H8179
+deu.14.29	And the Levite, (because he hath no part nor inheritance with thee,) and the stranger, and the fatherless, and the widow, which [are] within thy gates, shall come, and shall eat and be satisfied; that the LORD thy God may bless thee in all the work of thine hand which thou doest.	8-14=H3881 36-40=H2506 45-56=H5159 77-85=H1616 95-105=H3490 115-120=H0490 145-150=H8179 158-162=H0935 174-177=H0398 185-194=H7646 205-209=H3068 214-217=H0430 222-227=H1288 244-248=H4639 258-262=H3027 274-279=H6213

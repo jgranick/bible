@@ -1,23 +1,23 @@
-id	text
-job.14.1	Man [that is] born of a woman [is] of few days, and full of trouble.
-job.14.2	He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.
-job.14.3	And dost thou open thine eyes upon such an one, and bringest me into judgment with thee?
-job.14.4	Who can bring a clean [thing] out of an unclean? not one.
-job.14.5	Seeing his days [are] determined, the number of his months [are] with thee, thou hast appointed his bounds that he cannot pass;
-job.14.6	Turn from him, that he may rest, till he shall accomplish, as an hireling, his day.
-job.14.7	For there is hope of a tree, if it be cut down, that it will sprout again, and that the tender branch thereof will not cease.
-job.14.8	Though the root thereof wax old in the earth, and the stock thereof die in the ground;
-job.14.9	[Yet] through the scent of water it will bud, and bring forth boughs like a plant.
-job.14.10	But man dieth, and wasteth away: yea, man giveth up the ghost, and where [is] he?
-job.14.11	[As] the waters fail from the sea, and the flood decayeth and drieth up:
-job.14.12	So man lieth down, and riseth not: till the heavens [be] no more, they shall not awake, nor be raised out of their sleep.
-job.14.13	O that thou wouldest hide me in the grave, that thou wouldest keep me secret, until thy wrath be past, that thou wouldest appoint me a set time, and remember me!
-job.14.14	If a man die, shall he live [again]? all the days of my appointed time will I wait, till my change come.
-job.14.15	Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands.
-job.14.16	For now thou numberest my steps: dost thou not watch over my sin?
-job.14.17	My transgression [is] sealed up in a bag, and thou sewest up mine iniquity.
-job.14.18	And surely the mountain falling cometh to nought, and the rock is removed out of his place.
-job.14.19	The waters wear the stones: thou washest away the things which grow [out] of the dust of the earth; and thou destroyest the hope of man.
-job.14.20	Thou prevailest for ever against him, and he passeth: thou changest his countenance, and sendest him away.
-job.14.21	His sons come to honour, and he knoweth [it] not; and they are brought low, but he perceiveth [it] not of them.
-job.14.22	But his flesh upon him shall have pain, and his soul within him shall mourn.
+id	text	strong
+job.14.1	Man [that is] born of a woman [is] of few days, and full of trouble.	0-3=H0120 14-18=H3205 24-29=H0802 38-41=H7116 42-46=H3117 52-56=H7649 60-67=H7267
+job.14.2	He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not.	10-15=H3318 23-29=H6731 42-46=H5243 51-57=H1272 68-74=H6738 80-90=H5975
+job.14.3	And dost thou open thine eyes upon such an one, and bringest me into judgment with thee?	14-18=H6491 25-29=H5869 43-46=H2088 52-60=H0935 69-77=H4941
+job.14.4	Who can bring a clean [thing] out of an unclean? not one.	8-13=H5414 16-21=H2889 40-47=H2931 53-56=H0259
+job.14.5	Seeing his days [are] determined, the number of his months [are] with thee, thou hast appointed his bounds that he cannot pass;	0-6=H0518 11-15=H3117 22-32=H2782 38-44=H4557 52-58=H2320 86-95=H6213 100-106=H2706 122-126=H5674
+job.14.6	Turn from him, that he may rest, till he shall accomplish, as an hireling, his day.	0-4=H8159 27-31=H2308 47-57=H7521 65-73=H7916 79-82=H3117
+job.14.7	For there is hope of a tree, if it be cut down, that it will sprout again, and that the tender branch thereof will not cease.	10-12=H3426 13-17=H8615 23-27=H6086 42-46=H3772 68-73=H2498 95-101=H3127 119-124=H2308
+job.14.8	Though the root thereof wax old in the earth, and the stock thereof die in the ground;	11-15=H8328 28-31=H2204 39-44=H0776 54-59=H1503 68-71=H4191 79-85=H6083
+job.14.9	[Yet] through the scent of water it will bud, and bring forth boughs like a plant.	18-23=H7381 27-32=H4325 41-44=H6524 56-61=H6213 62-68=H7105 76-81=H5194
+job.14.10	But man dieth, and wasteth away: yea, man giveth up the ghost, and where [is] he?	4-7=H1397 8-13=H4191 27-31=H2522 38-41=H0120 56-61=H1478
+job.14.11	[As] the waters fail from the sea, and the flood decayeth and drieth up:	9-15=H4325 16-20=H0235 30-33=H3220 43-48=H5104 49-57=H2717 69-71=H3001
+job.14.12	So man lieth down, and riseth not: till the heavens [be] no more, they shall not awake, nor be raised out of their sleep.	3-6=H0376 13-17=H7901 23-29=H6965 44-51=H8064 60-64=H1115 81-86=H6974 102-105=H5782 115-120=H8142
+job.14.13	O that thou wouldest hide me in the grave, that thou wouldest keep me secret, until thy wrath be past, that thou wouldest appoint me a set time, and remember me!	2-6=H5414 21-25=H6845 36-41=H7585 70-76=H5641 88-93=H0639 97-101=H7725 122-129=H7896 139-143=H2706 149-157=H2142
+job.14.14	If a man die, shall he live [again]? all the days of my appointed time will I wait, till my change come.	5-8=H1397 9-12=H4191 23-27=H2421 45-49=H3117 66-70=H6635 78-82=H3176 92-98=H2487 99-103=H0935
+job.14.15	Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands.	11-15=H7121 28-34=H6030 58-64=H3700 72-76=H4639 86-91=H3027
+job.14.16	For now thou numberest my steps: dost thou not watch over my sin?	13-22=H5608 26-31=H6806 47-52=H8104 61-64=H2403
+job.14.17	My transgression [is] sealed up in a bag, and thou sewest up mine iniquity.	3-16=H6588 29-31=H2856 37-40=H6872 58-60=H2950 66-74=H5771
+job.14.18	And surely the mountain falling cometh to nought, and the rock is removed out of his place.	4-10=H0199 15-23=H2022 24-31=H5307 42-48=H5034 58-62=H6697 66-73=H6275 85-90=H4725
+job.14.19	The waters wear the stones: thou washest away the things which grow [out] of the dust of the earth; and thou destroyest the hope of man.	4-10=H4325 11-15=H7833 20-26=H0068 41-45=H7857 63-67=H5599 81-85=H6083 93-98=H0776 109-119=H0006 124-128=H8615 132-135=H0582
+job.14.20	Thou prevailest for ever against him, and he passeth: thou changest his countenance, and sendest him away.	5-15=H8630 20-24=H5331 45-52=H1980 59-67=H8138 72-83=H6440 101-105=H7971
+job.14.21	His sons come to honour, and he knoweth [it] not; and they are brought low, but he perceiveth [it] not of them.	4-8=H1121 17-23=H3513 32-39=H3045 71-74=H6819 83-93=H0995
+job.14.22	But his flesh upon him shall have pain, and his soul within him shall mourn.	8-13=H1320 34-38=H3510 48-52=H5315 70-75=H0056

@@ -1,24 +1,24 @@
-id	text
-psa.50.1	A Psalm of Asaph. The mighty God, [even] the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof.
-psa.50.2	Out of Zion, the perfection of beauty, God hath shined.
-psa.50.3	Our God shall come, and shall not keep silence: a fire shall devour before him, and it shall be very tempestuous round about him.
-psa.50.4	He shall call to the heavens from above, and to the earth, that he may judge his people.
-psa.50.5	Gather my saints together unto me; those that have made a covenant with me by sacrifice.
-psa.50.6	And the heavens shall declare his righteousness: for God [is] judge himself. Selah.
-psa.50.7	Hear, O my people, and I will speak; O Israel, and I will testify against thee: I [am] God, [even] thy God.
-psa.50.8	I will not reprove thee for thy sacrifices or thy burnt offerings, [to have been] continually before me.
-psa.50.9	I will take no bullock out of thy house, [nor] he goats out of thy folds.
-psa.50.10	For every beast of the forest [is] mine, [and] the cattle upon a thousand hills.
-psa.50.11	I know all the fowls of the mountains: and the wild beasts of the field [are] mine.
-psa.50.12	If I were hungry, I would not tell thee: for the world [is] mine, and the fulness thereof.
-psa.50.13	Will I eat the flesh of bulls, or drink the blood of goats?
-psa.50.14	Offer unto God thanksgiving; and pay thy vows unto the most High:
-psa.50.15	And call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.
-psa.50.16	But unto the wicked God saith, What hast thou to do to declare my statutes, or [that] thou shouldest take my covenant in thy mouth?
-psa.50.17	Seeing thou hatest instruction, and castest my words behind thee.
-psa.50.18	When thou sawest a thief, then thou consentedst with him, and hast been partaker with adulterers.
-psa.50.19	Thou givest thy mouth to evil, and thy tongue frameth deceit.
-psa.50.20	Thou sittest [and] speakest against thy brother; thou slanderest thine own mother’s son.
-psa.50.21	These [things] hast thou done, and I kept silence; thou thoughtest that I was altogether [such an one] as thyself: [but] I will reprove thee, and set [them] in order before thine eyes.
-psa.50.22	Now consider this, ye that forget God, lest I tear [you] in pieces, and [there be] none to deliver.
-psa.50.23	Whoso offereth praise glorifieth me: and to him that ordereth [his] conversation [aright] will I shew the salvation of God.
+id	text	strong
+psa.50.1	A Psalm of Asaph. The mighty God, [even] the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof.	2-7=H4210 11-16=H0623 22-28=H0410 29-32=H0430 45-49=H3068 56-62=H1696 68-74=H7121 79-84=H0776 94-100=H4217 108-111=H8121 127-131=H3996
+psa.50.2	Out of Zion, the perfection of beauty, God hath shined.	7-11=H6726 17-27=H4359 31-37=H3308 39-42=H0430 48-54=H3313
+psa.50.3	Our God shall come, and shall not keep silence: a fire shall devour before him, and it shall be very tempestuous round about him.	4-7=H0430 14-18=H0935 39-46=H2790 50-54=H0784 61-67=H0398 68-74=H6440 96-100=H3966 101-112=H8175 119-124=H5439
+psa.50.4	He shall call to the heavens from above, and to the earth, that he may judge his people.	9-13=H7121 21-28=H8064 34-39=H5920 52-57=H0776 71-76=H1777 81-87=H5971
+psa.50.5	Gather my saints together unto me; those that have made a covenant with me by sacrifice.	0-6=H0622 10-16=H2623 51-55=H3772 58-66=H1285 78-87=H2077
+psa.50.6	And the heavens shall declare his righteousness: for God [is] judge himself. Selah.	8-15=H8064 22-29=H5046 34-47=H6664 53-56=H0430 62-67=H8199 77-82=H5542
+psa.50.7	Hear, O my people, and I will speak; O Israel, and I will testify against thee: I [am] God, [even] thy God.	0-4=H8085 11-17=H5971 30-35=H1696 39-45=H3478 58-65=H5749 87-90=H0430 103-106=H0430
+psa.50.8	I will not reprove thee for thy sacrifices or thy burnt offerings, [to have been] continually before me.	11-18=H3198 32-42=H2077 56-65=H5930 82-93=H8548
+psa.50.9	I will take no bullock out of thy house, [nor] he goats out of thy folds.	7-11=H3947 15-22=H6499 34-39=H1004 50-55=H6260 67-72=H4356
+psa.50.10	For every beast of the forest [is] mine, [and] the cattle upon a thousand hills.	10-15=H2416 23-29=H3293 51-57=H0929 65-73=H0505 74-79=H2042
+psa.50.11	I know all the fowls of the mountains: and the wild beasts of the field [are] mine.	2-6=H3045 15-20=H5775 28-37=H2022 52-58=H2123 66-71=H7704 78-82=H5978
+psa.50.12	If I were hungry, I would not tell thee: for the world [is] mine, and the fulness thereof.	10-16=H7456 30-34=H0559 49-54=H8398 74-81=H4393
+psa.50.13	Will I eat the flesh of bulls, or drink the blood of goats?	7-10=H0398 15-20=H1320 24-29=H0047 34-39=H8354 44-49=H1818 53-58=H6260
+psa.50.14	Offer unto God thanksgiving; and pay thy vows unto the most High:	0-5=H2076 11-14=H0430 15-27=H8426 33-36=H7999 41-45=H5088 60-64=H5945
+psa.50.15	And call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.	4-8=H7121 24-27=H3117 31-38=H6869 47-54=H2502 76-83=H3513
+psa.50.16	But unto the wicked God saith, What hast thou to do to declare my statutes, or [that] thou shouldest take my covenant in thy mouth?	13-19=H7563 20-23=H0430 24-29=H0559 55-62=H5608 66-74=H2706 101-105=H5375 109-117=H1285 125-130=H6310
+psa.50.17	Seeing thou hatest instruction, and castest my words behind thee.	12-18=H8130 19-30=H4148 36-43=H7993 47-52=H1697 53-59=H0310
+psa.50.18	When thou sawest a thief, then thou consentedst with him, and hast been partaker with adulterers.	10-16=H7200 19-24=H1590 36-47=H7521 72-80=H2506 86-96=H5003
+psa.50.19	Thou givest thy mouth to evil, and thy tongue frameth deceit.	5-11=H7971 16-21=H6310 25-29=H7451 39-45=H3956 46-53=H6775 54-60=H4820
+psa.50.20	Thou sittest [and] speakest against thy brother; thou slanderest thine own mother’s son.	5-12=H3427 19-27=H1696 40-47=H0251 49-53=H5414 54-64=H1848 75-83=H0517 84-87=H1121
+psa.50.21	These [things] hast thou done, and I kept silence; thou thoughtest that I was altogether [such an one] as thyself: [but] I will reprove thee, and set [them] in order before thine eyes.	25-29=H6213 42-49=H2790 56-66=H1819 78-88=H1961 128-135=H3198 160-165=H6186 179-183=H5869
+psa.50.22	Now consider this, ye that forget God, lest I tear [you] in pieces, and [there be] none to deliver.	4-12=H0995 27-33=H7911 34-37=H0433 60-66=H2963 91-98=H5337
+psa.50.23	Whoso offereth praise glorifieth me: and to him that ordereth [his] conversation [aright] will I shew the salvation of God.	6-14=H2076 15-21=H8426 22-32=H3513 53-61=H7760 68-80=H1870 97-101=H7200 106-115=H3468 119-122=H0430

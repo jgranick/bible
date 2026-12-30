@@ -1,32 +1,32 @@
-id	text
-pro.21.1	The king’s heart [is] in the hand of the LORD, [as] the rivers of water: he turneth it whithersoever he will.
-pro.21.2	Every way of a man [is] right in his own eyes: but the LORD pondereth the hearts.
-pro.21.3	To do justice and judgment [is] more acceptable to the LORD than sacrifice.
-pro.21.4	An high look, and a proud heart, [and] the plowing of the wicked, [is] sin.
-pro.21.5	The thoughts of the diligent [tend] only to plenteousness; but of every one [that is] hasty only to want.
-pro.21.6	The getting of treasures by a lying tongue [is] a vanity tossed to and fro of them that seek death.
-pro.21.7	The robbery of the wicked shall destroy them; because they refuse to do judgment.
-pro.21.8	The way of man [is] froward and strange: but [as for] the pure, his work [is] right.
-pro.21.9	[It is] better to dwell in a corner of the housetop, than with a brawling woman in a wide house.
-pro.21.10	The soul of the wicked desireth evil: his neighbour findeth no favour in his eyes.
-pro.21.11	When the scorner is punished, the simple is made wise: and when the wise is instructed, he receiveth knowledge.
-pro.21.12	The righteous [man] wisely considereth the house of the wicked: [but God] overthroweth the wicked for [their] wickedness.
-pro.21.13	Whoso stoppeth his ears at the cry of the poor, he also shall cry himself, but shall not be heard.
-pro.21.14	A gift in secret pacifieth anger: and a reward in the bosom strong wrath.
-pro.21.15	[It is] joy to the just to do judgment: but destruction [shall be] to the workers of iniquity.
-pro.21.16	The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
-pro.21.17	He that loveth pleasure [shall be] a poor man: he that loveth wine and oil shall not be rich.
-pro.21.18	The wicked [shall be] a ransom for the righteous, and the transgressor for the upright.
-pro.21.19	[It is] better to dwell in the wilderness, than with a contentious and an angry woman.
-pro.21.20	[There is] treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.
-pro.21.21	He that followeth after righteousness and mercy findeth life, righteousness, and honour.
-pro.21.22	A wise [man] scaleth the city of the mighty, and casteth down the strength of the confidence thereof.
-pro.21.23	Whoso keepeth his mouth and his tongue keepeth his soul from troubles.
-pro.21.24	Proud [and] haughty scorner [is] his name, who dealeth in proud wrath.
-pro.21.25	The desire of the slothful killeth him; for his hands refuse to labour.
-pro.21.26	He coveteth greedily all the day long: but the righteous giveth and spareth not.
-pro.21.27	The sacrifice of the wicked [is] abomination: how much more, [when] he bringeth it with a wicked mind?
-pro.21.28	A false witness shall perish: but the man that heareth speaketh constantly.
-pro.21.29	A wicked man hardeneth his face: but [as for] the upright, he directeth his way.
-pro.21.30	[There is] no wisdom nor understanding nor counsel against the LORD.
-pro.21.31	The horse [is] prepared against the day of battle: but safety [is] of the LORD.
+id	text	strong
+pro.21.1	The king’s heart [is] in the hand of the LORD, [as] the rivers of water: he turneth it whithersoever he will.	4-10=H4428 11-16=H3820 29-33=H3027 41-45=H3068 56-62=H6388 66-71=H4325 76-83=H5186 104-108=H2654
+pro.21.2	Every way of a man [is] right in his own eyes: but the LORD pondereth the hearts.	6-9=H1870 15-18=H0376 24-29=H3477 41-45=H5869 55-59=H3068 60-69=H8505 74-80=H3826
+pro.21.3	To do justice and judgment [is] more acceptable to the LORD than sacrifice.	3-5=H6213 6-13=H6666 18-26=H4941 37-47=H0977 55-59=H3068 65-74=H2077
+pro.21.4	An high look, and a proud heart, [and] the plowing of the wicked, [is] sin.	3-7=H7312 8-12=H5869 20-25=H7342 26-31=H3820 43-50=H5215 58-64=H7563 71-74=H2403
+pro.21.5	The thoughts of the diligent [tend] only to plenteousness; but of every one [that is] hasty only to want.	4-12=H4284 20-28=H2742 44-57=H4195 86-91=H0213 100-104=H4270
+pro.21.6	The getting of treasures by a lying tongue [is] a vanity tossed to and fro of them that seek death.	4-11=H6467 15-24=H0214 30-35=H8267 36-42=H3956 50-56=H1892 75-77=H5086 88-92=H1245 93-98=H4194
+pro.21.7	The robbery of the wicked shall destroy them; because they refuse to do judgment.	4-11=H7701 19-25=H7563 32-39=H1641 59-65=H3985 69-71=H6213 72-80=H4941
+pro.21.8	The way of man [is] froward and strange: but [as for] the pure, his work [is] right.	4-7=H1870 11-14=H0376 20-27=H2019 32-39=H2054 58-62=H2134 68-72=H6467 78-83=H3477
+pro.21.9	[It is] better to dwell in a corner of the housetop, than with a brawling woman in a wide house.	8-14=H2896 18-23=H3427 29-35=H6438 43-51=H1406 65-73=H4079 74-79=H0802 85-89=H2267 90-95=H1004
+pro.21.10	The soul of the wicked desireth evil: his neighbour findeth no favour in his eyes.	4-8=H5315 16-22=H7563 23-31=H0183 32-36=H7451 42-51=H7453 63-69=H2603 77-81=H5869
+pro.21.11	When the scorner is punished, the simple is made wise: and when the wise is instructed, he receiveth knowledge.	9-16=H3887 20-28=H6064 34-40=H6612 49-53=H2449 68-72=H2450 76-86=H7919 91-100=H3947 101-110=H1847
+pro.21.12	The righteous [man] wisely considereth the house of the wicked: [but God] overthroweth the wicked for [their] wickedness.	4-13=H6662 27-38=H7919 43-48=H1004 56-62=H7563 74-86=H5557 91-97=H7563 110-120=H7451
+pro.21.13	Whoso stoppeth his ears at the cry of the poor, he also shall cry himself, but shall not be heard.	6-14=H0331 19-23=H0241 31-34=H2201 42-46=H1800 62-65=H7121 92-97=H6030
+pro.21.14	A gift in secret pacifieth anger: and a reward in the bosom strong wrath.	2-6=H4976 10-16=H5643 17-26=H3711 27-32=H0639 40-46=H7810 54-59=H2436 60-66=H5794 67-72=H2534
+pro.21.15	[It is] joy to the just to do judgment: but destruction [shall be] to the workers of iniquity.	8-11=H8057 19-23=H6662 27-29=H6213 30-38=H4941 44-55=H4288 74-81=H6466 85-93=H0205
+pro.21.16	The man that wandereth out of the way of understanding shall remain in the congregation of the dead.	4-7=H0120 13-22=H8582 34-37=H1870 41-54=H7919 61-67=H5117 75-87=H6951 95-99=H7496
+pro.21.17	He that loveth pleasure [shall be] a poor man: he that loveth wine and oil shall not be rich.	8-14=H0157 15-23=H8057 37-41=H4270 42-45=H0376 55-61=H0157 62-66=H3196 71-74=H8081 88-92=H6238
+pro.21.18	The wicked [shall be] a ransom for the righteous, and the transgressor for the upright.	4-10=H7563 24-30=H3724 39-48=H6662 58-70=H0898 79-86=H3477
+pro.21.19	[It is] better to dwell in the wilderness, than with a contentious and an angry woman.	8-14=H2896 18-23=H3427 31-41=H0776 55-66=H4079 74-79=H3708 80-85=H0802
+pro.21.20	[There is] treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.	11-19=H0214 26-33=H2530 38-41=H8081 49-57=H5116 65-69=H2450 77-84=H3684 85-88=H0120 101-103=H1104
+pro.21.21	He that followeth after righteousness and mercy findeth life, righteousness, and honour.	8-17=H7291 24-37=H6666 42-47=H2617 48-55=H4672 56-60=H2416 62-75=H6666 81-87=H3519
+pro.21.22	A wise [man] scaleth the city of the mighty, and casteth down the strength of the confidence thereof.	2-6=H2450 13-20=H5927 25-29=H5892 37-43=H1368 57-61=H3381 66-74=H5797 82-92=H4009
+pro.21.23	Whoso keepeth his mouth and his tongue keepeth his soul from troubles.	6-13=H8104 18-23=H6310 32-38=H3956 39-46=H8104 51-55=H5315 61-69=H6869
+pro.21.24	Proud [and] haughty scorner [is] his name, who dealeth in proud wrath.	0-5=H2086 12-19=H3093 20-27=H3887 37-41=H8034 47-54=H6213 58-63=H2087 64-69=H5678
+pro.21.25	The desire of the slothful killeth him; for his hands refuse to labour.	4-10=H8378 18-26=H6102 27-34=H4191 48-53=H3027 54-60=H3985 64-70=H6213
+pro.21.26	He coveteth greedily all the day long: but the righteous giveth and spareth not.	3-11=H0183 12-20=H8378 29-32=H3117 47-56=H6662 57-63=H5414 68-75=H2820
+pro.21.27	The sacrifice of the wicked [is] abomination: how much more, [when] he bringeth it with a wicked mind?	4-13=H2077 21-27=H7563 33-44=H8441 71-79=H0935 97-101=H2154
+pro.21.28	A false witness shall perish: but the man that heareth speaketh constantly.	2-7=H3577 8-15=H5707 22-28=H0006 38-41=H0376 47-54=H8085 55-63=H1696 64-74=H5331
+pro.21.29	A wicked man hardeneth his face: but [as for] the upright, he directeth his way.	2-8=H7563 9-12=H0376 13-22=H5810 27-31=H6440 50-57=H3477 62-71=H0995 76-79=H1870
+pro.21.30	[There is] no wisdom nor understanding nor counsel against the LORD.	14-20=H2451 25-38=H8394 43-50=H6098 63-67=H3068
+pro.21.31	The horse [is] prepared against the day of battle: but safety [is] of the LORD.	4-9=H5483 15-23=H3559 36-39=H3117 43-49=H4421 55-61=H8668 74-78=H3068

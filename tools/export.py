@@ -21,6 +21,10 @@ views, and is never stored:
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
 
+A translation's verse is [English verse id, text], with a third item where the translation
+tags its words with Strong's numbers: [start, end, number, token] over the characters of the
+text, the token being the index of the word of this verse with that number, or -1.
+
 A word in a view is [gloss, token, after]: the index of its token in the verse (-1 for a
 mark that has none, such as the pause "/"), and the text that follows it (a space,
 punctuation, a hyphen, or nothing).
@@ -55,7 +59,8 @@ TRANSLATIONS = {
     "bsb": {"name": "Berean Standard Bible", "short": "BSB", "credit": "Berean Standard Bible, 2023. Public domain."},
     "kjv": {"name": "King James Version", "short": "KJV",
             "credit": "King James Version, 1769 text. Public domain outside the United Kingdom. "
-                      "Slanted words are those its translators supplied.", "supplied": True},
+                      "Slanted words are those its translators supplied. Its words are linked "
+                      "to ours by the Strong's numbers eBible.org tags them with.", "supplied": True},
 }
 
 # The dictionaries, in the order the app shows them. They are other people's accounts of a
@@ -269,7 +274,8 @@ def main():
         if (name, bdir, ch) not in translation_cache:
             path = build.ROOT / "translations" / name / bdir / f"{ch:03d}.tsv"
             translation_cache[name, bdir, ch] = (
-                {r["id"]: r["text"] for r in build.read_tsv(path)} if path.exists() else {})
+                {r["id"]: (r["text"], r.get("strong", "")) for r in build.read_tsv(path)}
+                if path.exists() else {})
         return translation_cache[name, bdir, ch]
 
     for lang, path in build.chapter_files():
@@ -318,6 +324,10 @@ def main():
                 elif after != "\u05be":
                     after = "".join(c for c in after if c not in ("\u05e4", "\u05e1")).strip() + " "
                 rows.append([t["text"], key, t["morph"], full[t["id"]], after])
+            by_number = collections.defaultdict(list)
+            for i, t in enumerate(vtokens):
+                for number in re.findall(r"[GH]\d{4}", t.get("strong", "")):
+                    by_number[number].append(i)
             pitems = plain.get(verse, [])
             assert line(pitems) == check.get(verse, ""), verse
             ritems = reading_items(read.get(verse, []))
@@ -325,9 +335,27 @@ def main():
             eng = {name: [] for name in TRANSLATIONS}
             for e in versemap.to_eng(verse):
                 for name in TRANSLATIONS:
-                    text = translation(name, bdir, int(e.split(".")[1])).get(e)
-                    if text is not None:
+                    found = translation(name, bdir, int(e.split(".")[1])).get(e)
+                    if found is None:
+                        continue
+                    text, tagged = found
+                    if not tagged:
                         eng[name].append([e, text])
+                        continue
+                    # A word the translation tags with a Strong's number points at the token
+                    # of this verse with that number: the first such word at the first such
+                    # token, the second at the second, the last token again after that. A
+                    # number the verse does not hold (the translation followed another text,
+                    # or split the words otherwise) keeps the number and points at none.
+                    met, spans = collections.Counter(), []
+                    for span in tagged.split():
+                        place, number = span.split("=")
+                        start, end = place.split("-")
+                        here = by_number.get(number, [])
+                        token = here[min(met[number], len(here) - 1)] if here else -1
+                        met[number] += 1
+                        spans.append([int(start), int(end), number, token])
+                    eng[name].append([e, text, spans])
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
                            "plain": link(pitems), "reading": link(ritems), "tr": eng})
         out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"

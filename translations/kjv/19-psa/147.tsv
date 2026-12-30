@@ -1,21 +1,21 @@
-id	text
-psa.147.1	Praise ye the LORD: for [it is] good to sing praises unto our God; for [it is] pleasant; [and] praise is comely.
-psa.147.2	The LORD doth build up Jerusalem: he gathereth together the outcasts of Israel.
-psa.147.3	He healeth the broken in heart, and bindeth up their wounds.
-psa.147.4	He telleth the number of the stars; he calleth them all by [their] names.
-psa.147.5	Great [is] our Lord, and of great power: his understanding [is] infinite.
-psa.147.6	The LORD lifteth up the meek: he casteth the wicked down to the ground.
-psa.147.7	Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God:
-psa.147.8	Who covereth the heaven with clouds, who prepareth rain for the earth, who maketh grass to grow upon the mountains.
-psa.147.9	He giveth to the beast his food, [and] to the young ravens which cry.
-psa.147.10	He delighteth not in the strength of the horse: he taketh not pleasure in the legs of a man.
-psa.147.11	The LORD taketh pleasure in them that fear him, in those that hope in his mercy.
-psa.147.12	Praise the LORD, O Jerusalem; praise thy God, O Zion.
-psa.147.13	For he hath strengthened the bars of thy gates; he hath blessed thy children within thee.
-psa.147.14	He maketh peace [in] thy borders, [and] filleth thee with the finest of the wheat.
-psa.147.15	He sendeth forth his commandment [upon] earth: his word runneth very swiftly.
-psa.147.16	He giveth snow like wool: he scattereth the hoarfrost like ashes.
-psa.147.17	He casteth forth his ice like morsels: who can stand before his cold?
-psa.147.18	He sendeth out his word, and melteth them: he causeth his wind to blow, [and] the waters flow.
-psa.147.19	He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
-psa.147.20	He hath not dealt so with any nation: and [as for his] judgments, they have not known them. Praise ye the LORD.
+id	text	strong
+psa.147.1	Praise ye the LORD: for [it is] good to sing praises unto our God; for [it is] pleasant; [and] praise is comely.	0-6=H1984 14-18=H3050 32-36=H2896 45-52=H2167 62-65=H0430 79-87=H5273 95-101=H8416 105-111=H5000
+psa.147.2	The LORD doth build up Jerusalem: he gathereth together the outcasts of Israel.	4-8=H3068 20-22=H1129 23-32=H3389 47-55=H3664 60-68=H1760 72-78=H3478
+psa.147.3	He healeth the broken in heart, and bindeth up their wounds.	3-10=H7495 15-21=H7665 25-30=H3820 44-46=H2280 53-59=H6094
+psa.147.4	He telleth the number of the stars; he calleth them all by [their] names.	3-10=H4487 15-21=H4557 29-34=H3556 39-46=H7121 67-72=H8034
+psa.147.5	Great [is] our Lord, and of great power: his understanding [is] infinite.	0-5=H1419 15-19=H0113 28-33=H7227 34-39=H3581 45-58=H8394 64-72=H4557
+psa.147.6	The LORD lifteth up the meek: he casteth the wicked down to the ground.	4-8=H3068 17-19=H5749 24-28=H6035 33-40=H8213 45-51=H7563 52-56=H8213 64-70=H0776
+psa.147.7	Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God:	0-4=H6030 14-18=H3068 24-36=H8426 43-49=H2167 59-63=H3658 73-76=H0430
+psa.147.8	Who covereth the heaven with clouds, who prepareth rain for the earth, who maketh grass to grow upon the mountains.	4-12=H3680 17-23=H8064 29-35=H5645 41-50=H3559 51-55=H4306 64-69=H0776 82-87=H2682 91-95=H6779 105-114=H2022
+psa.147.9	He giveth to the beast his food, [and] to the young ravens which cry.	3-9=H5414 17-22=H0929 27-31=H3899 46-51=H1121 52-58=H6158 65-68=H7121
+psa.147.10	He delighteth not in the strength of the horse: he taketh not pleasure in the legs of a man.	3-13=H2654 25-33=H1369 41-46=H5483 62-70=H7521 78-82=H7785 88-91=H0376
+psa.147.11	The LORD taketh pleasure in them that fear him, in those that hope in his mercy.	4-8=H3068 16-24=H7521 38-42=H3373 62-66=H3176 74-79=H2617
+psa.147.12	Praise the LORD, O Jerusalem; praise thy God, O Zion.	0-6=H7623 11-15=H3068 19-28=H3389 30-36=H1984 41-44=H0430 48-52=H6726
+psa.147.13	For he hath strengthened the bars of thy gates; he hath blessed thy children within thee.	12-24=H2388 29-33=H1280 41-46=H8179 56-63=H1288 68-76=H1121 77-83=H7130
+psa.147.14	He maketh peace [in] thy borders, [and] filleth thee with the finest of the wheat.	3-9=H7760 10-15=H7965 25-32=H1366 40-47=H7646 62-68=H2459 76-81=H2406
+psa.147.15	He sendeth forth his commandment [upon] earth: his word runneth very swiftly.	11-16=H7971 21-32=H0565 40-45=H0776 51-55=H1697 56-63=H7323 69-76=H4120
+psa.147.16	He giveth snow like wool: he scattereth the hoarfrost like ashes.	3-9=H5414 10-14=H7950 20-24=H6785 29-39=H6340 44-53=H3713 59-64=H0665
+psa.147.17	He casteth forth his ice like morsels: who can stand before his cold?	11-16=H7993 21-24=H7140 30-37=H6595 47-52=H5975 53-59=H6440 64-68=H7135
+psa.147.18	He sendeth out his word, and melteth them: he causeth his wind to blow, [and] the waters flow.	11-14=H7971 19-23=H1697 29-36=H4529 58-62=H7307 66-70=H5380 82-88=H4325 89-93=H5140
+psa.147.19	He sheweth his word unto Jacob, his statutes and his judgments unto Israel.	3-10=H5046 15-19=H1697 25-30=H3290 36-44=H2706 53-62=H4941 68-74=H3478
+psa.147.20	He hath not dealt so with any nation: and [as for his] judgments, they have not known them. Praise ye the LORD.	12-17=H6213 30-36=H1471 55-64=H4941 80-85=H3045 92-98=H1984 106-110=H3050

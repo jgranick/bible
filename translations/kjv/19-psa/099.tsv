@@ -1,10 +1,10 @@
-id	text
-psa.99.1	The LORD reigneth; let the people tremble: he sitteth [between] the cherubims; let the earth be moved.
-psa.99.2	The LORD [is] great in Zion; and he [is] high above all the people.
-psa.99.3	Let them praise thy great and terrible name; [for] it [is] holy.
-psa.99.4	The king’s strength also loveth judgment; thou dost establish equity, thou executest judgment and righteousness in Jacob.
-psa.99.5	Exalt ye the LORD our God, and worship at his footstool; [for] he [is] holy.
-psa.99.6	Moses and Aaron among his priests, and Samuel among them that call upon his name; they called upon the LORD, and he answered them.
-psa.99.7	He spake unto them in the cloudy pillar: they kept his testimonies, and the ordinance [that] he gave them.
-psa.99.8	Thou answeredst them, O LORD our God: thou wast a God that forgavest them, though thou tookest vengeance of their inventions.
-psa.99.9	Exalt the LORD our God, and worship at his holy hill; for the LORD our God [is] holy.
+id	text	strong
+psa.99.1	The LORD reigneth; let the people tremble: he sitteth [between] the cherubims; let the earth be moved.	4-8=H3068 9-17=H4427 27-33=H5971 34-41=H7264 46-53=H3427 68-77=H3742 87-92=H0776 96-101=H5120
+psa.99.2	The LORD [is] great in Zion; and he [is] high above all the people.	4-8=H3068 14-19=H1419 23-27=H6726 41-45=H7311 60-66=H5971
+psa.99.3	Let them praise thy great and terrible name; [for] it [is] holy.	9-15=H3034 20-25=H1419 30-38=H3372 39-43=H8034 59-63=H6918
+psa.99.4	The king’s strength also loveth judgment; thou dost establish equity, thou executest judgment and righteousness in Jacob.	4-10=H4428 11-19=H5797 25-31=H0157 32-40=H4941 52-61=H3559 62-68=H4339 75-84=H6213 85-93=H4941 98-111=H6666 115-120=H3290
+psa.99.5	Exalt ye the LORD our God, and worship at his footstool; [for] he [is] holy.	0-5=H7311 13-17=H3068 22-25=H0430 31-38=H7812 46-55=H7272 71-75=H6918
+psa.99.6	Moses and Aaron among his priests, and Samuel among them that call upon his name; they called upon the LORD, and he answered them.	0-5=H4872 10-15=H0175 26-33=H3548 39-45=H8050 62-66=H7121 76-80=H8034 87-93=H7121 103-107=H3068 116-124=H6030
+psa.99.7	He spake unto them in the cloudy pillar: they kept his testimonies, and the ordinance [that] he gave them.	3-8=H1696 26-32=H6051 33-39=H5982 46-50=H8104 55-66=H5713 76-85=H2706 96-100=H5414
+psa.99.8	Thou answeredst them, O LORD our God: thou wast a God that forgavest them, though thou tookest vengeance of their inventions.	5-15=H6030 24-28=H3068 33-36=H0430 50-53=H0410 59-68=H5375 95-104=H5358 114-124=H5949
+psa.99.9	Exalt the LORD our God, and worship at his holy hill; for the LORD our God [is] holy.	0-5=H7311 10-14=H3068 19-22=H0430 28-35=H7812 43-47=H6944 48-52=H2022 62-66=H3068 71-74=H0430 80-84=H6918

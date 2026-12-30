@@ -1,24 +1,24 @@
-id	text
-psa.74.1	Maschil of Asaph. O God, why hast thou cast [us] off for ever? [why] doth thine anger smoke against the sheep of thy pasture?
-psa.74.2	Remember thy congregation, [which] thou hast purchased of old; the rod of thine inheritance, [which] thou hast redeemed; this mount Zion, wherein thou hast dwelt.
-psa.74.3	Lift up thy feet unto the perpetual desolations; [even] all [that] the enemy hath done wickedly in the sanctuary.
-psa.74.4	Thine enemies roar in the midst of thy congregations; they set up their ensigns [for] signs.
-psa.74.5	[A man] was famous according as he had lifted up axes upon the thick trees.
-psa.74.6	But now they break down the carved work thereof at once with axes and hammers.
-psa.74.7	They have cast fire into thy sanctuary, they have defiled [by casting down] the dwelling place of thy name to the ground.
-psa.74.8	They said in their hearts, Let us destroy them together: they have burned up all the synagogues of God in the land.
-psa.74.9	We see not our signs: [there is] no more any prophet: neither [is there] among us any that knoweth how long.
-psa.74.10	O God, how long shall the adversary reproach? shall the enemy blaspheme thy name for ever?
-psa.74.11	Why withdrawest thou thy hand, even thy right hand? pluck [it] out of thy bosom.
-psa.74.12	For God [is] my King of old, working salvation in the midst of the earth.
-psa.74.13	Thou didst divide the sea by thy strength: thou brakest the heads of the dragons in the waters.
-psa.74.14	Thou brakest the heads of leviathan in pieces, [and] gavest him [to be] meat to the people inhabiting the wilderness.
-psa.74.15	Thou didst cleave the fountain and the flood: thou driedst up mighty rivers.
-psa.74.16	The day [is] thine, the night also [is] thine: thou hast prepared the light and the sun.
-psa.74.17	Thou hast set all the borders of the earth: thou hast made summer and winter.
-psa.74.18	Remember this, [that] the enemy hath reproached, O LORD, and [that] the foolish people have blasphemed thy name.
-psa.74.19	O deliver not the soul of thy turtledove unto the multitude [of the wicked:] forget not the congregation of thy poor for ever.
-psa.74.20	Have respect unto the covenant: for the dark places of the earth are full of the habitations of cruelty.
-psa.74.21	O let not the oppressed return ashamed: let the poor and needy praise thy name.
-psa.74.22	Arise, O God, plead thine own cause: remember how the foolish man reproacheth thee daily.
-psa.74.23	Forget not the voice of thine enemies: the tumult of those that rise up against thee increaseth continually.
+id	text	strong
+psa.74.1	Maschil of Asaph. O God, why hast thou cast [us] off for ever? [why] doth thine anger smoke against the sheep of thy pasture?	0-7=H4905 11-16=H0623 20-23=H0430 49-52=H2186 57-61=H5331 80-85=H0639 86-91=H6225 104-109=H6629 117-124=H4830
+psa.74.2	Remember thy congregation, [which] thou hast purchased of old; the rod of thine inheritance, [which] thou hast redeemed; this mount Zion, wherein thou hast dwelt.	0-8=H2142 13-25=H5712 45-54=H7069 58-61=H6924 67-70=H7626 80-91=H5159 111-119=H1350 126-131=H2022 132-136=H6726 156-161=H7931
+psa.74.3	Lift up thy feet unto the perpetual desolations; [even] all [that] the enemy hath done wickedly in the sanctuary.	5-7=H7311 12-16=H6471 26-35=H5331 36-47=H4876 71-76=H0341 87-95=H7489 103-112=H6944
+psa.74.4	Thine enemies roar in the midst of thy congregations; they set up their ensigns [for] signs.	6-13=H6887 14-18=H7580 26-31=H7130 39-52=H4150 63-65=H7760 72-79=H0226 86-91=H0226
+psa.74.5	[A man] was famous according as he had lifted up axes upon the thick trees.	12-18=H3045 46-48=H0935 49-53=H7134 63-68=H5442 69-74=H6086
+psa.74.6	But now they break down the carved work thereof at once with axes and hammers.	19-23=H1986 35-39=H6603 51-55=H3162 61-65=H3781 70-77=H3597
+psa.74.7	They have cast fire into thy sanctuary, they have defiled [by casting down] the dwelling place of thy name to the ground.	10-14=H7971 15-19=H0784 29-38=H4720 50-57=H2490 89-94=H4908 102-106=H8034 114-120=H0776
+psa.74.8	They said in their hearts, Let us destroy them together: they have burned up all the synagogues of God in the land.	5-9=H0559 19-25=H3820 34-41=H3238 47-55=H3162 74-76=H8313 85-95=H4150 99-102=H0410 110-114=H0776
+psa.74.9	We see not our signs: [there is] no more any prophet: neither [is there] among us any that knoweth how long.	3-6=H7200 15-20=H0226 45-52=H5030 91-98=H3045 103-107=H5704
+psa.74.10	O God, how long shall the adversary reproach? shall the enemy blaspheme thy name for ever?	2-5=H0430 26-35=H6862 36-44=H2778 56-61=H0341 62-71=H5006 76-80=H8034 85-89=H5331
+psa.74.11	Why withdrawest thou thy hand, even thy right hand? pluck [it] out of thy bosom.	4-15=H7725 25-29=H3027 46-50=H3225 52-57=H3615 67-69=H7130 74-79=H2436
+psa.74.12	For God [is] my King of old, working salvation in the midst of the earth.	4-7=H0430 16-20=H4428 24-27=H6924 29-36=H6466 37-46=H3444 54-59=H7130 67-72=H0776
+psa.74.13	Thou didst divide the sea by thy strength: thou brakest the heads of the dragons in the waters.	11-17=H6565 22-25=H3220 33-41=H5797 48-55=H7665 60-65=H7218 73-80=H8577 88-94=H4325
+psa.74.14	Thou brakest the heads of leviathan in pieces, [and] gavest him [to be] meat to the people inhabiting the wilderness.	5-12=H7533 17-22=H7218 26-35=H3882 53-59=H5414 72-76=H3978 84-90=H5971 106-116=H6728
+psa.74.15	Thou didst cleave the fountain and the flood: thou driedst up mighty rivers.	11-17=H1234 22-30=H4599 39-44=H5158 59-61=H3001 62-68=H0386 69-75=H5104
+psa.74.16	The day [is] thine, the night also [is] thine: thou hast prepared the light and the sun.	4-7=H3117 24-29=H3915 57-65=H3559 70-75=H3974 84-87=H8121
+psa.74.17	Thou hast set all the borders of the earth: thou hast made summer and winter.	10-13=H5324 22-29=H1367 37-42=H0776 54-58=H3335 59-65=H7019 70-76=H2779
+psa.74.18	Remember this, [that] the enemy hath reproached, O LORD, and [that] the foolish people have blasphemed thy name.	0-8=H2142 26-31=H0341 37-47=H2778 51-55=H3068 72-79=H5036 80-86=H5971 92-102=H5006 107-111=H8034
+psa.74.19	O deliver not the soul of thy turtledove unto the multitude [of the wicked:] forget not the congregation of thy poor for ever.	2-9=H5414 18-22=H5315 30-40=H8449 50-59=H2416 77-83=H7911 92-104=H2416 112-116=H6041 121-125=H5331
+psa.74.20	Have respect unto the covenant: for the dark places of the earth are full of the habitations of cruelty.	5-12=H5027 22-30=H1285 40-44=H4285 59-64=H0776 69-73=H4390 81-92=H4999 96-103=H2555
+psa.74.21	O let not the oppressed return ashamed: let the poor and needy praise thy name.	14-23=H1790 24-30=H7725 31-38=H3637 48-52=H6041 57-62=H0034 63-69=H1984 74-78=H8034
+psa.74.22	Arise, O God, plead thine own cause: remember how the foolish man reproacheth thee daily.	0-5=H6965 9-12=H0430 14-19=H7378 30-35=H7379 37-45=H2142 62-65=H5036 66-77=H2781 83-88=H3117
+psa.74.23	Forget not the voice of thine enemies: the tumult of those that rise up against thee increaseth continually.	0-6=H7911 15-20=H6963 30-37=H6887 43-49=H7588 69-71=H6965 85-95=H5927 96-107=H8548

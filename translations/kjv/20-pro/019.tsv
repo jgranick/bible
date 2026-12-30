@@ -1,30 +1,30 @@
-id	text
-pro.19.1	Better [is] the poor that walketh in his integrity, than [he that is] perverse in his lips, and is a fool.
-pro.19.2	Also, [that] the soul [be] without knowledge, [it is] not good; and he that hasteth with [his] feet sinneth.
-pro.19.3	The foolishness of man perverteth his way: and his heart fretteth against the LORD.
-pro.19.4	Wealth maketh many friends; but the poor is separated from his neighbour.
-pro.19.5	A false witness shall not be unpunished, and [he that] speaketh lies shall not escape.
-pro.19.6	Many will intreat the favour of the prince: and every man [is] a friend to him that giveth gifts.
-pro.19.7	All the brethren of the poor do hate him: how much more do his friends go far from him? he pursueth [them with] words, [yet] they [are] wanting [to him].
-pro.19.8	He that getteth wisdom loveth his own soul: he that keepeth understanding shall find good.
-pro.19.9	A false witness shall not be unpunished, and [he that] speaketh lies shall perish.
-pro.19.10	Delight is not seemly for a fool; much less for a servant to have rule over princes.
-pro.19.11	The discretion of a man deferreth his anger; and [it is] his glory to pass over a transgression.
-pro.19.12	The king’s wrath [is] as the roaring of a lion; but his favour [is] as dew upon the grass.
-pro.19.13	A foolish son [is] the calamity of his father: and the contentions of a wife [are] a continual dropping.
-pro.19.14	House and riches [are] the inheritance of fathers: and a prudent wife [is] from the LORD.
-pro.19.15	Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger.
-pro.19.16	He that keepeth the commandment keepeth his own soul; [but] he that despiseth his ways shall die.
-pro.19.17	He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.
-pro.19.18	Chasten thy son while there is hope, and let not thy soul spare for his crying.
-pro.19.19	A man of great wrath shall suffer punishment: for if thou deliver [him], yet thou must do it again.
-pro.19.20	Hear counsel, and receive instruction, that thou mayest be wise in thy latter end.
-pro.19.21	[There are] many devices in a man’s heart; nevertheless the counsel of the LORD, that shall stand.
-pro.19.22	The desire of a man [is] his kindness: and a poor man [is] better than a liar.
-pro.19.23	The fear of the LORD [tendeth] to life: and [he that hath it] shall abide satisfied; he shall not be visited with evil.
-pro.19.24	A slothful [man] hideth his hand in [his] bosom, and will not so much as bring it to his mouth again.
-pro.19.25	Smite a scorner, and the simple will beware: and reprove one that hath understanding, [and] he will understand knowledge.
-pro.19.26	He that wasteth [his] father, [and] chaseth away [his] mother, [is] a son that causeth shame, and bringeth reproach.
-pro.19.27	Cease, my son, to hear the instruction [that causeth] to err from the words of knowledge.
-pro.19.28	An ungodly witness scorneth judgment: and the mouth of the wicked devoureth iniquity.
-pro.19.29	Judgments are prepared for scorners, and stripes for the back of fools.
+id	text	strong
+pro.19.1	Better [is] the poor that walketh in his integrity, than [he that is] perverse in his lips, and is a fool.	0-6=H2896 16-20=H7326 26-33=H1980 41-50=H8537 70-78=H6141 86-90=H8193 101-105=H3684
+pro.19.2	Also, [that] the soul [be] without knowledge, [it is] not good; and he that hasteth with [his] feet sinneth.	17-21=H5315 35-44=H1847 58-62=H2896 76-83=H0213 95-99=H7272 100-107=H2398
+pro.19.3	The foolishness of man perverteth his way: and his heart fretteth against the LORD.	4-15=H0200 19-22=H0120 23-33=H5557 38-41=H1870 51-56=H3820 57-65=H2196 78-82=H3068
+pro.19.4	Wealth maketh many friends; but the poor is separated from his neighbour.	0-6=H1952 7-13=H3254 14-18=H7227 19-26=H7453 36-40=H1800 44-53=H6504 63-72=H7453
+pro.19.5	A false witness shall not be unpunished, and [he that] speaketh lies shall not escape.	2-7=H8267 8-15=H5707 29-39=H5352 55-63=H6315 64-68=H3577 79-85=H4422
+pro.19.6	Many will intreat the favour of the prince: and every man [is] a friend to him that giveth gifts.	0-4=H7227 10-17=H2470 22-28=H6440 36-42=H5081 65-71=H7453 75-78=H0376 91-96=H4976
+pro.19.7	All the brethren of the poor do hate him: how much more do his friends go far from him? he pursueth [them with] words, [yet] they [are] wanting [to him].	8-16=H0251 24-28=H7326 32-36=H8130 63-70=H4828 74-77=H7368 91-99=H7291 112-117=H0561
+pro.19.8	He that getteth wisdom loveth his own soul: he that keepeth understanding shall find good.	8-15=H7069 16-22=H3820 23-29=H0157 38-42=H5315 52-59=H8104 60-73=H8394 80-84=H4672 85-89=H2896
+pro.19.9	A false witness shall not be unpunished, and [he that] speaketh lies shall perish.	2-7=H8267 8-15=H5707 29-39=H5352 55-63=H6315 64-68=H3577 75-81=H0006
+pro.19.10	Delight is not seemly for a fool; much less for a servant to have rule over princes.	0-7=H8588 15-21=H5000 28-32=H3684 50-57=H5650 66-70=H4910 76-83=H8269
+pro.19.11	The discretion of a man deferreth his anger; and [it is] his glory to pass over a transgression.	4-14=H7922 20-23=H0120 24-33=H0748 38-43=H0639 61-66=H8597 75-79=H5674 82-95=H6588
+pro.19.12	The king’s wrath [is] as the roaring of a lion; but his favour [is] as dew upon the grass.	4-10=H4428 11-16=H2197 29-36=H5099 42-46=H3715 56-62=H7522 71-74=H2919 84-89=H6212
+pro.19.13	A foolish son [is] the calamity of his father: and the contentions of a wife [are] a continual dropping.	2-9=H3684 10-13=H1121 23-31=H1942 39-45=H0001 55-66=H4079 72-76=H0802 85-94=H2956 95-103=H1812
+pro.19.14	House and riches [are] the inheritance of fathers: and a prudent wife [is] from the LORD.	0-5=H1004 10-16=H1952 27-38=H5159 42-49=H0001 57-64=H7919 65-69=H0802 84-88=H3068
+pro.19.15	Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger.	0-12=H6103 13-20=H5307 33-38=H8639 47-51=H7423 52-56=H5315 70-76=H7456
+pro.19.16	He that keepeth the commandment keepeth his own soul; [but] he that despiseth his ways shall die.	8-15=H8104 20-31=H4687 32-39=H8104 48-52=H5315 68-77=H0959 82-86=H1870 93-96=H4191
+pro.19.17	He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.	13-17=H2603 27-31=H1800 32-39=H3867 49-53=H3068 78-83=H1576 100-105=H7999
+pro.19.18	Chasten thy son while there is hope, and let not thy soul spare for his crying.	0-7=H3256 12-15=H1121 28-30=H3426 31-35=H8615 53-57=H5315 58-63=H5375 72-78=H4191
+pro.19.19	A man of great wrath shall suffer punishment: for if thou deliver [him], yet thou must do it again.	2-5=H1419 9-14=H1632 15-20=H2534 27-33=H5375 34-44=H6066 58-65=H5337 93-98=H3254
+pro.19.20	Hear counsel, and receive instruction, that thou mayest be wise in thy latter end.	0-4=H8085 5-12=H6098 18-25=H6901 26-37=H4148 59-63=H2449 78-81=H0319
+pro.19.21	[There are] many devices in a man’s heart; nevertheless the counsel of the LORD, that shall stand.	12-16=H7227 17-24=H4284 30-35=H0376 36-41=H3820 60-67=H6098 75-79=H3068 92-97=H6965
+pro.19.22	The desire of a man [is] his kindness: and a poor man [is] better than a liar.	4-10=H8378 16-19=H0120 29-37=H2617 50-53=H7326 59-65=H2896 66-70=H0376 73-77=H3577
+pro.19.23	The fear of the LORD [tendeth] to life: and [he that hath it] shall abide satisfied; he shall not be visited with evil.	4-8=H3374 16-20=H3068 34-38=H2416 68-73=H3885 74-83=H7649 101-108=H6485 114-118=H7451
+pro.19.24	A slothful [man] hideth his hand in [his] bosom, and will not so much as bring it to his mouth again.	2-10=H6102 17-23=H2934 28-32=H3027 42-47=H6747 73-78=H7725 89-94=H6310 95-100=H7725
+pro.19.25	Smite a scorner, and the simple will beware: and reprove one that hath understanding, [and] he will understand knowledge.	0-5=H5221 8-15=H3887 25-31=H6612 37-43=H6191 49-56=H3198 71-84=H0995 100-110=H0995 111-120=H1847
+pro.19.26	He that wasteth [his] father, [and] chaseth away [his] mother, [is] a son that causeth shame, and bringeth reproach.	8-15=H7703 22-28=H0001 44-48=H1272 55-61=H0517 70-73=H1121 87-92=H0954 107-115=H2659
+pro.19.27	Cease, my son, to hear the instruction [that causeth] to err from the words of knowledge.	0-5=H2308 10-13=H1121 18-22=H8085 27-38=H4148 57-60=H7686 70-75=H0561 79-88=H1847
+pro.19.28	An ungodly witness scorneth judgment: and the mouth of the wicked devoureth iniquity.	3-10=H1100 11-18=H5707 19-27=H3887 28-36=H4941 46-51=H6310 59-65=H7563 66-75=H1104 76-84=H0205
+pro.19.29	Judgments are prepared for scorners, and stripes for the back of fools.	0-9=H8201 14-22=H3559 27-35=H3887 41-48=H4112 57-61=H1460 65-70=H3684

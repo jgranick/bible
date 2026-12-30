@@ -1,29 +1,29 @@
-id	text
-psa.102.1	A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before the LORD. Hear my prayer, O LORD, and let my cry come unto thee.
-psa.102.2	Hide not thy face from me in the day [when] I am in trouble; incline thine ear unto me: in the day [when] I call answer me speedily.
-psa.102.3	For my days are consumed like smoke, and my bones are burned as an hearth.
-psa.102.4	My heart is smitten, and withered like grass; so that I forget to eat my bread.
-psa.102.5	By reason of the voice of my groaning my bones cleave to my skin.
-psa.102.6	I am like a pelican of the wilderness: I am like an owl of the desert.
-psa.102.7	I watch, and am as a sparrow alone upon the house top.
-psa.102.8	Mine enemies reproach me all the day; [and] they that are mad against me are sworn against me.
-psa.102.9	For I have eaten ashes like bread, and mingled my drink with weeping,
-psa.102.10	Because of thine indignation and thy wrath: for thou hast lifted me up, and cast me down.
-psa.102.11	My days [are] like a shadow that declineth; and I am withered like grass.
-psa.102.12	But thou, O LORD, shalt endure for ever; and thy remembrance unto all generations.
-psa.102.13	Thou shalt arise, [and] have mercy upon Zion: for the time to favour her, yea, the set time, is come.
-psa.102.14	For thy servants take pleasure in her stones, and favour the dust thereof.
-psa.102.15	So the heathen shall fear the name of the LORD, and all the kings of the earth thy glory.
-psa.102.16	When the LORD shall build up Zion, he shall appear in his glory.
-psa.102.17	He will regard the prayer of the destitute, and not despise their prayer.
-psa.102.18	This shall be written for the generation to come: and the people which shall be created shall praise the LORD.
-psa.102.19	For he hath looked down from the height of his sanctuary; from heaven did the LORD behold the earth;
-psa.102.20	To hear the groaning of the prisoner; to loose those that are appointed to death;
-psa.102.21	To declare the name of the LORD in Zion, and his praise in Jerusalem;
-psa.102.22	When the people are gathered together, and the kingdoms, to serve the LORD.
-psa.102.23	He weakened my strength in the way; he shortened my days.
-psa.102.24	I said, O my God, take me not away in the midst of my days: thy years [are] throughout all generations.
-psa.102.25	Of old hast thou laid the foundation of the earth: and the heavens [are] the work of thy hands.
-psa.102.26	They shall perish, but thou shalt endure: yea, all of them shall wax old like a garment; as a vesture shalt thou change them, and they shall be changed:
-psa.102.27	But thou [art] the same, and thy years shall have no end.
-psa.102.28	The children of thy servants shall continue, and their seed shall be established before thee.
+id	text	strong
+psa.102.1	A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before the LORD. Hear my prayer, O LORD, and let my cry come unto thee.	2-8=H8605 16-25=H6041 38-49=H5848 63-66=H8210 71-80=H7879 81-87=H6440 92-96=H3068 98-102=H8085 106-112=H8605 116-120=H3068 133-136=H7775 137-141=H0935
+psa.102.2	Hide not thy face from me in the day [when] I am in trouble; incline thine ear unto me: in the day [when] I call answer me speedily.	0-4=H5641 13-17=H6440 33-36=H3117 52-59=H6862 61-68=H5186 75-78=H0241 95-98=H3117 108-112=H7121 113-119=H6030 123-131=H4118
+psa.102.3	For my days are consumed like smoke, and my bones are burned as an hearth.	7-11=H3117 16-24=H3615 30-35=H6227 44-49=H6106 54-60=H2787 67-73=H4168
+psa.102.4	My heart is smitten, and withered like grass; so that I forget to eat my bread.	3-8=H3820 12-19=H5221 25-33=H3001 39-44=H6212 56-62=H7911 66-69=H0398 73-78=H3899
+psa.102.5	By reason of the voice of my groaning my bones cleave to my skin.	17-22=H6963 29-37=H0585 41-46=H6106 47-53=H1692 60-64=H1320
+psa.102.6	I am like a pelican of the wilderness: I am like an owl of the desert.	5-9=H1819 12-19=H6893 27-37=H4057 52-55=H3563 63-69=H2723
+psa.102.7	I watch, and am as a sparrow alone upon the house top.	2-7=H8245 21-28=H6833 29-34=H0909 50-53=H1406
+psa.102.8	Mine enemies reproach me all the day; [and] they that are mad against me are sworn against me.	5-12=H0341 13-21=H2778 33-36=H3117 58-61=H1984 77-82=H7650
+psa.102.9	For I have eaten ashes like bread, and mingled my drink with weeping,	11-16=H0398 17-22=H0665 28-33=H3899 39-46=H4537 50-55=H8249 61-68=H1065
+psa.102.10	Because of thine indignation and thy wrath: for thou hast lifted me up, and cast me down.	0-7=H6440 17-28=H2195 37-42=H7110 68-70=H5375 84-88=H7993
+psa.102.11	My days [are] like a shadow that declineth; and I am withered like grass.	3-7=H3117 21-27=H6738 33-42=H5186 53-61=H3001 67-72=H6212
+psa.102.12	But thou, O LORD, shalt endure for ever; and thy remembrance unto all generations.	12-16=H3068 24-30=H3427 35-39=H5769 49-60=H2143 66-69=H1755 70-81=H1755
+psa.102.13	Thou shalt arise, [and] have mercy upon Zion: for the time to favour her, yea, the set time, is come.	11-16=H6965 29-34=H7355 40-44=H6726 54-58=H6256 62-68=H2603 87-91=H4150 96-100=H0935
+psa.102.14	For thy servants take pleasure in her stones, and favour the dust thereof.	8-16=H5650 22-30=H7521 38-44=H0068 50-56=H2603 61-65=H6083
+psa.102.15	So the heathen shall fear the name of the LORD, and all the kings of the earth thy glory.	7-14=H1471 21-25=H3372 30-34=H8034 42-46=H3068 60-65=H4428 73-78=H0776 83-88=H3519
+psa.102.16	When the LORD shall build up Zion, he shall appear in his glory.	9-13=H3068 26-28=H1129 29-33=H6726 44-50=H7200 58-63=H3519
+psa.102.17	He will regard the prayer of the destitute, and not despise their prayer.	8-14=H6437 19-25=H8605 33-42=H6199 52-59=H0959 66-72=H8605
+psa.102.18	This shall be written for the generation to come: and the people which shall be created shall praise the LORD.	14-21=H3789 30-40=H1755 44-48=H0314 58-64=H5971 80-87=H1254 94-100=H1984 105-109=H3050
+psa.102.19	For he hath looked down from the height of his sanctuary; from heaven did the LORD behold the earth;	19-23=H8259 33-39=H4791 47-56=H6944 63-69=H8064 78-82=H3068 83-89=H5027 94-99=H0776
+psa.102.20	To hear the groaning of the prisoner; to loose those that are appointed to death;	3-7=H8085 12-20=H0603 28-36=H0615 41-46=H6605 62-71=H1121 75-80=H8546
+psa.102.21	To declare the name of the LORD in Zion, and his praise in Jerusalem;	3-10=H5608 15-19=H8034 27-31=H3068 35-39=H6726 49-55=H8416 59-68=H3389
+psa.102.22	When the people are gathered together, and the kingdoms, to serve the LORD.	9-15=H5971 20-28=H6908 29-37=H3162 47-55=H4467 60-65=H5647 70-74=H3068
+psa.102.23	He weakened my strength in the way; he shortened my days.	3-11=H6031 15-23=H3581 31-34=H1870 39-48=H7114 52-56=H3117
+psa.102.24	I said, O my God, take me not away in the midst of my days: thy years [are] throughout all generations.	2-6=H0559 13-16=H0410 30-34=H5927 42-47=H2677 54-58=H3117 64-69=H8141 87-90=H1755 91-102=H1755
+psa.102.25	Of old hast thou laid the foundation of the earth: and the heavens [are] the work of thy hands.	3-6=H6440 26-36=H3245 44-49=H0776 59-66=H8064 77-81=H4639 89-94=H3027
+psa.102.26	They shall perish, but thou shalt endure: yea, all of them shall wax old like a garment; as a vesture shalt thou change them, and they shall be changed:	11-17=H0006 34-40=H5975 69-72=H1086 80-87=H0899 94-101=H3830 113-119=H2498 144-151=H2498
+psa.102.27	But thou [art] the same, and thy years shall have no end.	33-38=H8141 53-56=H8552
+psa.102.28	The children of thy servants shall continue, and their seed shall be established before thee.	4-12=H1121 20-28=H5650 35-43=H7931 55-59=H2233 69-80=H3559 81-87=H6440

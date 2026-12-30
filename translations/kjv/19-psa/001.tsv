@@ -1,7 +1,7 @@
-id	text
-psa.1.1	Blessed [is] the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.
-psa.1.2	But his delight [is] in the law of the LORD; and in his law doth he meditate day and night.
-psa.1.3	And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper.
-psa.1.4	The ungodly [are] not so: but [are] like the chaff which the wind driveth away.
-psa.1.5	Therefore the ungodly shall not stand in the judgment, nor sinners in the congregation of the righteous.
-psa.1.6	For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish.
+id	text	strong
+psa.1.1	Blessed [is] the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.	0-7=H0835 17-20=H0376 26-33=H1980 45-52=H6098 60-67=H7563 73-81=H5975 89-92=H1870 96-103=H2400 109-116=H3427 124-128=H4186 136-144=H3887
+psa.1.2	But his delight [is] in the law of the LORD; and in his law doth he meditate day and night.	8-15=H2656 28-31=H8451 39-43=H3068 56-59=H8451 68-76=H1897 77-80=H3119 85-90=H3915
+psa.1.3	And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper.	23-27=H6086 28-35=H8362 43-49=H6388 53-58=H4325 74-79=H5414 84-89=H6529 97-103=H6256 109-113=H5929 129-135=H5034 155-160=H6213 167-174=H6743
+psa.1.4	The ungodly [are] not so: but [are] like the chaff which the wind driveth away.	4-11=H7563 45-50=H4671 61-65=H7307 74-78=H5086
+psa.1.5	Therefore the ungodly shall not stand in the judgment, nor sinners in the congregation of the righteous.	14-21=H7563 32-37=H6965 45-53=H4941 59-66=H2400 74-86=H5712 94-103=H6662
+psa.1.6	For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish.	8-12=H3068 13-20=H3045 25-28=H1870 36-45=H6662 55-58=H1870 66-73=H7563 80-86=H0006

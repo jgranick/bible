@@ -1,29 +1,29 @@
-id	text
-pro.25.1	These [are] also proverbs of Solomon, which the men of Hezekiah king of Judah copied out.
-pro.25.2	[It is] the glory of God to conceal a thing: but the honour of kings [is] to search out a matter.
-pro.25.3	The heaven for height, and the earth for depth, and the heart of kings [is] unsearchable.
-pro.25.4	Take away the dross from the silver, and there shall come forth a vessel for the finer.
-pro.25.5	Take away the wicked [from] before the king, and his throne shall be established in righteousness.
-pro.25.6	Put not forth thyself in the presence of the king, and stand not in the place of great [men:]
-pro.25.7	For better [it is] that it be said unto thee, Come up hither; than that thou shouldest be put lower in the presence of the prince whom thine eyes have seen.
-pro.25.8	Go not forth hastily to strive, lest [thou know not] what to do in the end thereof, when thy neighbour hath put thee to shame.
-pro.25.9	Debate thy cause with thy neighbour [himself;] and discover not a secret to another:
-pro.25.10	Lest he that heareth [it] put thee to shame, and thine infamy turn not away.
-pro.25.11	A word fitly spoken [is like] apples of gold in pictures of silver.
-pro.25.12	[As] an earring of gold, and an ornament of fine gold, [so is] a wise reprover upon an obedient ear.
-pro.25.13	As the cold of snow in the time of harvest, [so is] a faithful messenger to them that send him: for he refresheth the soul of his masters.
-pro.25.14	Whoso boasteth himself of a false gift [is like] clouds and wind without rain.
-pro.25.15	By long forbearing is a prince persuaded, and a soft tongue breaketh the bone.
-pro.25.16	Hast thou found honey? eat so much as is sufficient for thee, lest thou be filled therewith, and vomit it.
-pro.25.17	Withdraw thy foot from thy neighbour’s house; lest he be weary of thee, and [so] hate thee.
-pro.25.18	A man that beareth false witness against his neighbour [is] a maul, and a sword, and a sharp arrow.
-pro.25.19	Confidence in an unfaithful man in time of trouble [is like] a broken tooth, and a foot out of joint.
-pro.25.20	[As] he that taketh away a garment in cold weather, [and as] vinegar upon nitre, so [is] he that singeth songs to an heavy heart.
-pro.25.21	If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink:
-pro.25.22	For thou shalt heap coals of fire upon his head, and the LORD shall reward thee.
-pro.25.23	The north wind driveth away rain: so [doth] an angry countenance a backbiting tongue.
-pro.25.24	[It is] better to dwell in the corner of the housetop, than with a brawling woman and in a wide house.
-pro.25.25	[As] cold waters to a thirsty soul, so [is] good news from a far country.
-pro.25.26	A righteous man falling down before the wicked [is as] a troubled fountain, and a corrupt spring.
-pro.25.27	[It is] not good to eat much honey: so [for men] to search their own glory [is not] glory.
-pro.25.28	He that [hath] no rule over his own spirit [is like] a city [that is] broken down, [and] without walls.
+id	text	strong
+pro.25.1	These [are] also proverbs of Solomon, which the men of Hezekiah king of Judah copied out.	17-25=H4912 29-36=H8010 48-51=H0582 55-63=H2396 64-68=H4428 72-77=H3063 85-88=H6275
+pro.25.2	[It is] the glory of God to conceal a thing: but the honour of kings [is] to search out a matter.	12-17=H3519 21-24=H0430 28-35=H5641 38-43=H1697 53-59=H3519 63-68=H4428 84-87=H2713 90-96=H1697
+pro.25.3	The heaven for height, and the earth for depth, and the heart of kings [is] unsearchable.	4-10=H8064 15-21=H7312 31-36=H0776 41-46=H6011 56-61=H3820 65-70=H4428 76-88=H2714
+pro.25.4	Take away the dross from the silver, and there shall come forth a vessel for the finer.	5-9=H1898 14-19=H5509 29-35=H3701 58-63=H3318 66-72=H3627 81-86=H6884
+pro.25.5	Take away the wicked [from] before the king, and his throne shall be established in righteousness.	5-9=H1898 14-20=H7563 28-34=H6440 39-43=H4428 53-59=H3678 69-80=H3559 84-97=H6664
+pro.25.6	Put not forth thyself in the presence of the king, and stand not in the place of great [men:]	8-13=H1921 29-37=H6440 45-49=H4428 55-60=H5975 72-77=H4725 81-86=H1419
+pro.25.7	For better [it is] that it be said unto thee, Come up hither; than that thou shouldest be put lower in the presence of the prince whom thine eyes have seen.	4-10=H2896 30-34=H0559 51-53=H5927 94-99=H8213 107-115=H6440 123-129=H5081 141-145=H5869 151-155=H7200
+pro.25.8	Go not forth hastily to strive, lest [thou know not] what to do in the end thereof, when thy neighbour hath put thee to shame.	7-12=H3318 13-20=H4118 24-30=H7378 61-63=H6213 71-74=H0319 93-102=H7453 120-125=H3637
+pro.25.9	Debate thy cause with thy neighbour [himself;] and discover not a secret to another:	0-6=H7378 11-16=H7379 26-35=H7453 51-59=H1540 66-72=H5475 76-83=H0312
+pro.25.10	Lest he that heareth [it] put thee to shame, and thine infamy turn not away.	13-20=H8085 38-43=H2616 55-61=H1681 71-75=H7725
+pro.25.11	A word fitly spoken [is like] apples of gold in pictures of silver.	2-6=H1697 7-12=H0212 13-19=H1696 30-36=H8598 40-44=H2091 48-56=H4906 60-66=H3701
+pro.25.12	[As] an earring of gold, and an ornament of fine gold, [so is] a wise reprover upon an obedient ear.	8-15=H5141 19-23=H2091 32-40=H2481 49-53=H3800 65-69=H2450 70-78=H3198 87-95=H8085 96-99=H0241
+pro.25.13	As the cold of snow in the time of harvest, [so is] a faithful messenger to them that send him: for he refresheth the soul of his masters.	7-11=H6793 15-19=H7950 27-31=H3117 35-42=H7105 54-62=H0539 63-72=H6735 86-90=H7971 103-113=H7725 118-122=H5315 130-137=H0113
+pro.25.14	Whoso boasteth himself of a false gift [is like] clouds and wind without rain.	0-5=H0376 6-14=H1984 28-33=H8267 34-38=H4991 49-55=H5387 60-64=H7307 73-77=H1653
+pro.25.15	By long forbearing is a prince persuaded, and a soft tongue breaketh the bone.	3-7=H0753 8-18=H0639 24-30=H7101 31-40=H6601 48-52=H7390 53-59=H3956 60-68=H7665 73-77=H1634
+pro.25.16	Hast thou found honey? eat so much as is sufficient for thee, lest thou be filled therewith, and vomit it.	10-15=H4672 16-21=H1706 23-26=H0398 41-51=H1767 75-81=H7646 97-102=H6958
+pro.25.17	Withdraw thy foot from thy neighbour’s house; lest he be weary of thee, and [so] hate thee.	0-8=H3365 13-17=H7272 27-38=H7453 39-44=H1004 57-62=H7646 81-85=H8130
+pro.25.18	A man that beareth false witness against his neighbour [is] a maul, and a sword, and a sharp arrow.	2-5=H0376 11-18=H6030 19-24=H8267 25-32=H5707 45-54=H7453 62-66=H4650 74-79=H2719 87-92=H8150 93-98=H2671
+pro.25.19	Confidence in an unfaithful man in time of trouble [is like] a broken tooth, and a foot out of joint.	0-10=H4009 28-31=H0898 35-39=H3117 43-50=H6869 63-69=H7465 70-75=H8127 83-87=H7272 95-100=H4154
+pro.25.20	[As] he that taketh away a garment in cold weather, [and as] vinegar upon nitre, so [is] he that singeth songs to an heavy heart.	20-24=H5710 27-34=H0899 38-42=H7135 43-50=H3117 61-68=H2558 74-79=H5427 97-104=H7891 105-110=H7892 117-122=H7451 123-128=H3820
+pro.25.21	If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink:	9-14=H8130 18-24=H7457 35-40=H3899 44-47=H0398 62-69=H6771 80-85=H4325 89-94=H8248
+pro.25.22	For thou shalt heap coals of fire upon his head, and the LORD shall reward thee.	15-19=H2846 29-33=H1513 43-47=H7218 57-61=H3068 68-74=H7999
+pro.25.23	The north wind driveth away rain: so [doth] an angry countenance a backbiting tongue.	4-9=H6828 10-14=H7307 23-27=H2342 28-32=H1653 47-52=H2194 53-64=H6440 67-77=H5643 78-84=H3956
+pro.25.24	[It is] better to dwell in the corner of the housetop, than with a brawling woman and in a wide house.	8-14=H2896 18-23=H3427 31-37=H6438 45-53=H1406 67-75=H4079 76-81=H0802 91-95=H2267 96-101=H1004
+pro.25.25	[As] cold waters to a thirsty soul, so [is] good news from a far country.	5-9=H7119 10-16=H4325 22-29=H5889 30-34=H5315 44-48=H2896 49-53=H8052 61-64=H4801 65-72=H0776
+pro.25.26	A righteous man falling down before the wicked [is as] a troubled fountain, and a corrupt spring.	2-11=H6662 24-28=H4131 29-35=H6440 40-46=H7563 57-65=H7515 66-74=H4599 82-89=H7843 90-96=H4726
+pro.25.27	[It is] not good to eat much honey: so [for men] to search their own glory [is not] glory.	12-16=H2896 20-23=H0398 24-28=H7235 29-34=H1706 52-58=H2714 69-74=H3519 84-89=H3519
+pro.25.28	He that [hath] no rule over his own spirit [is like] a city [that is] broken down, [and] without walls.	0-2=H0376 18-22=H4623 36-42=H7307 55-59=H5892 77-81=H6555 97-102=H2346

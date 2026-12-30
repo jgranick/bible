@@ -1,6 +1,6 @@
-id	text
-psa.127.1	A Song of degrees for Solomon. Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh [but] in vain.
-psa.127.2	[It is] vain for you to rise up early, to sit up late, to eat the bread of sorrows: [for] so he giveth his beloved sleep.
-psa.127.3	Lo, children [are] an heritage of the LORD: [and] the fruit of the womb [is his] reward.
-psa.127.4	As arrows [are] in the hand of a mighty man; so [are] children of the youth.
-psa.127.5	Happy [is] the man that hath his quiver full of them: they shall not be ashamed, but they shall speak with the enemies in the gate.
+id	text	strong
+psa.127.1	A Song of degrees for Solomon. Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh [but] in vain.	2-6=H7892 10-17=H4609 22-29=H8010 42-46=H3068 47-52=H1129 57-62=H1004 69-75=H5998 79-83=H7723 89-94=H1129 110-114=H3068 115-119=H8104 124-128=H5892 134-142=H8104 143-149=H8245 159-163=H7723
+psa.127.2	[It is] vain for you to rise up early, to sit up late, to eat the bread of sorrows: [for] so he giveth his beloved sleep.	8-12=H7723 29-31=H6965 32-37=H7925 46-48=H3427 49-53=H0309 58-61=H0398 66-71=H3899 75-82=H6089 96-102=H5414 107-114=H3039 115-120=H8142
+psa.127.3	Lo, children [are] an heritage of the LORD: [and] the fruit of the womb [is his] reward.	4-12=H1121 22-30=H5159 38-42=H3068 54-59=H6529 67-71=H0990 81-87=H7939
+psa.127.4	As arrows [are] in the hand of a mighty man; so [are] children of the youth.	3-9=H2671 23-27=H3027 40-43=H1368 54-62=H1121 70-75=H5271
+psa.127.5	Happy [is] the man that hath his quiver full of them: they shall not be ashamed, but they shall speak with the enemies in the gate.	0-5=H0835 15-18=H1397 33-39=H0827 40-44=H4390 72-79=H0954 96-101=H1696 111-118=H0341 126-130=H8179

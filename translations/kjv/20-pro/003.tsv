@@ -1,36 +1,36 @@
-id	text
-pro.3.1	My son, forget not my law; but let thine heart keep my commandments:
-pro.3.2	For length of days, and long life, and peace, shall they add to thee.
-pro.3.3	Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart:
-pro.3.4	So shalt thou find favour and good understanding in the sight of God and man.
-pro.3.5	¶ Trust in the LORD with all thine heart; and lean not unto thine own understanding.
-pro.3.6	In all thy ways acknowledge him, and he shall direct thy paths.
-pro.3.7	¶ Be not wise in thine own eyes: fear the LORD, and depart from evil.
-pro.3.8	It shall be health to thy navel, and marrow to thy bones.
-pro.3.9	Honour the LORD with thy substance, and with the firstfruits of all thine increase:
-pro.3.10	So shall thy barns be filled with plenty, and thy presses shall burst out with new wine.
-pro.3.11	¶ My son, despise not the chastening of the LORD; neither be weary of his correction:
-pro.3.12	For whom the LORD loveth he correcteth; even as a father the son [in whom] he delighteth.
-pro.3.13	¶ Happy [is] the man [that] findeth wisdom, and the man [that] getteth understanding.
-pro.3.14	For the merchandise of it [is] better than the merchandise of silver, and the gain thereof than fine gold.
-pro.3.15	She [is] more precious than rubies: and all the things thou canst desire are not to be compared unto her.
-pro.3.16	Length of days [is] in her right hand; [and] in her left hand riches and honour.
-pro.3.17	Her ways [are] ways of pleasantness, and all her paths [are] peace.
-pro.3.18	She [is] a tree of life to them that lay hold upon her: and happy [is every one] that retaineth her.
-pro.3.19	The LORD by wisdom hath founded the earth; by understanding hath he established the heavens.
-pro.3.20	By his knowledge the depths are broken up, and the clouds drop down the dew.
-pro.3.21	¶ My son, let not them depart from thine eyes: keep sound wisdom and discretion:
-pro.3.22	So shall they be life unto thy soul, and grace to thy neck.
-pro.3.23	Then shalt thou walk in thy way safely, and thy foot shall not stumble.
-pro.3.24	When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.
-pro.3.25	Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh.
-pro.3.26	For the LORD shall be thy confidence, and shall keep thy foot from being taken.
-pro.3.27	¶ Withhold not good from them to whom it is due, when it is in the power of thine hand to do [it].
-pro.3.28	Say not unto thy neighbour, Go, and come again, and to morrow I will give; when thou hast it by thee.
-pro.3.29	Devise not evil against thy neighbour, seeing he dwelleth securely by thee.
-pro.3.30	¶ Strive not with a man without cause, if he have done thee no harm.
-pro.3.31	¶ Envy thou not the oppressor, and choose none of his ways.
-pro.3.32	For the froward [is] abomination to the LORD: but his secret [is] with the righteous.
-pro.3.33	¶ The curse of the LORD [is] in the house of the wicked: but he blesseth the habitation of the just.
-pro.3.34	Surely he scorneth the scorners: but he giveth grace unto the lowly.
-pro.3.35	The wise shall inherit glory: but shame shall be the promotion of fools.
+id	text	strong
+pro.3.1	My son, forget not my law; but let thine heart keep my commandments:	3-6=H1121 8-14=H7911 22-25=H8451 41-46=H3820 47-51=H5341 55-67=H4687
+pro.3.2	For length of days, and long life, and peace, shall they add to thee.	4-10=H0753 14-18=H3117 24-28=H8141 29-33=H2416 39-44=H7965 57-60=H3254
+pro.3.3	Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart:	8-13=H2617 18-23=H0571 24-31=H5800 38-42=H7194 58-62=H1621 64-69=H3789 84-89=H3871 99-104=H3820
+pro.3.4	So shalt thou find favour and good understanding in the sight of God and man.	14-18=H4672 19-25=H2580 30-34=H2896 35-48=H7922 56-61=H5869 65-68=H0430 73-76=H0120
+pro.3.5	¶ Trust in the LORD with all thine heart; and lean not unto thine own understanding.	2-7=H0982 15-19=H3068 35-40=H3820 46-50=H8172 70-83=H0998
+pro.3.6	In all thy ways acknowledge him, and he shall direct thy paths.	11-15=H1870 16-27=H3045 46-52=H3474 57-62=H0734
+pro.3.7	¶ Be not wise in thine own eyes: fear the LORD, and depart from evil.	9-13=H2450 27-31=H5869 33-37=H3372 42-46=H3068 52-58=H5493 64-68=H7451
+pro.3.8	It shall be health to thy navel, and marrow to thy bones.	12-18=H7500 26-31=H8270 37-43=H8250 51-56=H6106
+pro.3.9	Honour the LORD with thy substance, and with the firstfruits of all thine increase:	0-6=H3513 11-15=H3068 25-34=H1952 49-60=H7225 74-82=H8393
+pro.3.10	So shall thy barns be filled with plenty, and thy presses shall burst out with new wine.	13-18=H0618 22-28=H4390 34-40=H7647 50-57=H3342 70-73=H6555 83-87=H8492
+pro.3.11	¶ My son, despise not the chastening of the LORD; neither be weary of his correction:	5-8=H1121 10-17=H3988 26-36=H4148 44-48=H3068 61-66=H6973 74-84=H8433
+pro.3.12	For whom the LORD loveth he correcteth; even as a father the son [in whom] he delighteth.	13-17=H3068 18-24=H0157 28-38=H3198 50-56=H0001 61-64=H1121 78-88=H7521
+pro.3.13	¶ Happy [is] the man [that] findeth wisdom, and the man [that] getteth understanding.	2-7=H0835 17-20=H0120 28-35=H4672 36-42=H2451 52-55=H0120 63-70=H6329 71-84=H8394
+pro.3.14	For the merchandise of it [is] better than the merchandise of silver, and the gain thereof than fine gold.	8-19=H5504 31-37=H2896 47-58=H5505 62-68=H3701 78-82=H8393 101-105=H2742
+pro.3.15	She [is] more precious than rubies: and all the things thou canst desire are not to be compared unto her.	14-22=H3368 28-34=H6443 66-72=H2656 87-95=H7737
+pro.3.16	Length of days [is] in her right hand; [and] in her left hand riches and honour.	0-6=H0753 10-14=H3117 33-37=H3225 57-61=H8040 62-68=H6239 73-79=H3519
+pro.3.17	Her ways [are] ways of pleasantness, and all her paths [are] peace.	4-8=H1870 15-19=H1870 23-35=H5278 49-54=H5410 61-66=H7965
+pro.3.18	She [is] a tree of life to them that lay hold upon her: and happy [is every one] that retaineth her.	11-15=H6086 19-23=H2416 41-45=H2388 60-65=H0833 86-95=H8551
+pro.3.19	The LORD by wisdom hath founded the earth; by understanding hath he established the heavens.	4-8=H3068 12-18=H2451 24-31=H3245 36-41=H0776 46-59=H8394 68-79=H3559 84-91=H8064
+pro.3.20	By his knowledge the depths are broken up, and the clouds drop down the dew.	7-16=H1847 21-27=H8415 39-41=H1234 51-57=H7834 63-67=H7491 72-75=H2919
+pro.3.21	¶ My son, let not them depart from thine eyes: keep sound wisdom and discretion:	5-8=H1121 23-29=H3868 41-45=H5869 47-51=H5341 58-64=H8454 69-79=H4209
+pro.3.22	So shall they be life unto thy soul, and grace to thy neck.	17-21=H2416 31-35=H5315 41-46=H2580 54-58=H1621
+pro.3.23	Then shalt thou walk in thy way safely, and thy foot shall not stumble.	16-20=H3212 28-31=H1870 32-38=H0983 48-52=H7272 63-70=H5062
+pro.3.24	When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.	16-20=H7901 40-46=H6342 68-72=H7901 82-87=H8142 97-102=H6149
+pro.3.25	Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh.	7-13=H3372 17-23=H6597 24-28=H6343 45-55=H7722 63-69=H7563 79-85=H0935
+pro.3.26	For the LORD shall be thy confidence, and shall keep thy foot from being taken.	8-12=H3068 26-36=H3689 48-52=H8104 57-61=H7272 73-78=H3921
+pro.3.27	¶ Withhold not good from them to whom it is due, when it is in the power of thine hand to do [it].	2-10=H4513 15-19=H2896 44-47=H1167 67-72=H0410 82-86=H3027 90-92=H6213
+pro.3.28	Say not unto thy neighbour, Go, and come again, and to morrow I will give; when thou hast it by thee.	0-3=H0559 17-26=H7453 28-30=H3212 41-46=H7725 55-61=H4279 69-73=H5414 85-89=H3426
+pro.3.29	Devise not evil against thy neighbour, seeing he dwelleth securely by thee.	0-6=H2790 11-15=H7451 28-37=H7453 49-57=H3427 58-66=H0983
+pro.3.30	¶ Strive not with a man without cause, if he have done thee no harm.	2-8=H7378 20-23=H0120 32-37=H2600 50-54=H1580 63-67=H7451
+pro.3.31	¶ Envy thou not the oppressor, and choose none of his ways.	2-6=H7065 20-29=H0376 35-41=H0977 54-58=H1870
+pro.3.32	For the froward [is] abomination to the LORD: but his secret [is] with the righteous.	8-15=H3868 21-32=H8441 40-44=H3068 54-60=H5475 75-84=H3477
+pro.3.33	¶ The curse of the LORD [is] in the house of the wicked: but he blesseth the habitation of the just.	6-11=H3994 19-23=H3068 36-41=H1004 49-55=H7563 64-72=H1288 77-87=H5116 95-99=H6662
+pro.3.34	Surely he scorneth the scorners: but he giveth grace unto the lowly.	10-18=H3887 23-31=H3887 40-46=H5414 47-52=H2580 62-67=H6035
+pro.3.35	The wise shall inherit glory: but shame shall be the promotion of fools.	4-8=H2450 15-22=H5157 23-28=H3519 34-39=H7036 53-62=H7311 66-71=H3684

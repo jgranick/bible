@@ -1,23 +1,23 @@
-id	text
-job.10.1	My soul is weary of my life; I will leave my complaint upon myself; I will speak in the bitterness of my soul.
-job.10.2	I will say unto God, Do not condemn me; shew me wherefore thou contendest with me.
-job.10.3	[Is it] good unto thee that thou shouldest oppress, that thou shouldest despise the work of thine hands, and shine upon the counsel of the wicked?
-job.10.4	Hast thou eyes of flesh? or seest thou as man seeth?
-job.10.5	[Are] thy days as the days of man? [are] thy years as man’s days,
-job.10.6	That thou enquirest after mine iniquity, and searchest after my sin?
-job.10.7	Thou knowest that I am not wicked; and [there is] none that can deliver out of thine hand.
-job.10.8	Thine hands have made me and fashioned me together round about; yet thou dost destroy me.
-job.10.9	Remember, I beseech thee, that thou hast made me as the clay; and wilt thou bring me into dust again?
-job.10.10	Hast thou not poured me out as milk, and curdled me like cheese?
-job.10.11	Thou hast clothed me with skin and flesh, and hast fenced me with bones and sinews.
-job.10.12	Thou hast granted me life and favour, and thy visitation hath preserved my spirit.
-job.10.13	And these [things] hast thou hid in thine heart: I know that this [is] with thee.
-job.10.14	If I sin, then thou markest me, and thou wilt not acquit me from mine iniquity.
-job.10.15	If I be wicked, woe unto me; and [if] I be righteous, [yet] will I not lift up my head. [I am] full of confusion; therefore see thou mine affliction;
-job.10.16	For it increaseth. Thou huntest me as a fierce lion: and again thou shewest thyself marvellous upon me.
-job.10.17	Thou renewest thy witnesses against me, and increasest thine indignation upon me; changes and war [are] against me.
-job.10.18	Wherefore then hast thou brought me forth out of the womb? Oh that I had given up the ghost, and no eye had seen me!
-job.10.19	I should have been as though I had not been; I should have been carried from the womb to the grave.
-job.10.20	[Are] not my days few? cease [then, and] let me alone, that I may take comfort a little,
-job.10.21	Before I go [whence] I shall not return, [even] to the land of darkness and the shadow of death;
-job.10.22	A land of darkness, as darkness [itself; and] of the shadow of death, without any order, and [where] the light [is] as darkness.
+id	text	strong
+job.10.1	My soul is weary of my life; I will leave my complaint upon myself; I will speak in the bitterness of my soul.	3-7=H5315 11-16=H5354 23-27=H2416 36-41=H5800 45-54=H7879 75-80=H1696 88-98=H4751 105-109=H5315
+job.10.2	I will say unto God, Do not condemn me; shew me wherefore thou contendest with me.	7-10=H0559 16-19=H0433 28-35=H7561 40-44=H3045 63-73=H7378
+job.10.3	[Is it] good unto thee that thou shouldest oppress, that thou shouldest despise the work of thine hands, and shine upon the counsel of the wicked?	8-12=H2895 43-50=H6231 72-79=H3988 84-88=H3018 98-103=H3709 109-114=H3313 124-131=H6098 139-145=H7563
+job.10.4	Hast thou eyes of flesh? or seest thou as man seeth?	10-14=H5869 18-23=H1320 28-33=H7200 42-45=H0582 46-51=H7200
+job.10.5	[Are] thy days as the days of man? [are] thy years as man’s days,	10-14=H3117 22-26=H3117 30-33=H0582 45-50=H8141 54-59=H1397 60-64=H3117
+job.10.6	That thou enquirest after mine iniquity, and searchest after my sin?	10-19=H1245 31-39=H5771 45-54=H1875 64-67=H2403
+job.10.7	Thou knowest that I am not wicked; and [there is] none that can deliver out of thine hand.	5-12=H1847 27-33=H7561 64-71=H5337 85-89=H3027
+job.10.8	Thine hands have made me and fashioned me together round about; yet thou dost destroy me.	6-11=H3027 17-21=H6087 29-38=H6213 42-50=H3162 57-62=H5439 78-85=H1104
+job.10.9	Remember, I beseech thee, that thou hast made me as the clay; and wilt thou bring me into dust again?	0-8=H2142 41-45=H6213 56-60=H2563 76-81=H7725 90-94=H6083 95-100=H7725
+job.10.10	Hast thou not poured me out as milk, and curdled me like cheese?	24-27=H5413 31-35=H2461 41-48=H7087 57-63=H1385
+job.10.11	Thou hast clothed me with skin and flesh, and hast fenced me with bones and sinews.	10-17=H3847 26-30=H5785 35-40=H1320 51-57=H7753 66-71=H6106 76-82=H1517
+job.10.12	Thou hast granted me life and favour, and thy visitation hath preserved my spirit.	10-17=H6213 21-25=H2416 30-36=H2617 46-56=H6486 62-71=H8104 75-81=H7307
+job.10.13	And these [things] hast thou hid in thine heart: I know that this [is] with thee.	29-32=H6845 42-47=H3824 51-55=H3045
+job.10.14	If I sin, then thou markest me, and thou wilt not acquit me from mine iniquity.	5-8=H2398 20-27=H8104 50-56=H5352 70-78=H5771
+job.10.15	If I be wicked, woe unto me; and [if] I be righteous, [yet] will I not lift up my head. [I am] full of confusion; therefore see thou mine affliction;	8-14=H7561 16-19=H0480 43-52=H6663 76-78=H5375 82-86=H7218 95-99=H7649 103-112=H7036 124-127=H7202 138-148=H6040
+job.10.16	For it increaseth. Thou huntest me as a fierce lion: and again thou shewest thyself marvellous upon me.	7-17=H1342 24-31=H6679 47-51=H7826 57-62=H7725 84-94=H6381
+job.10.17	Thou renewest thy witnesses against me, and increasest thine indignation upon me; changes and war [are] against me.	5-13=H2318 18-27=H5707 44-54=H7235 61-72=H3708 78-80=H5978 82-89=H2487 94-97=H6635
+job.10.18	Wherefore then hast thou brought me forth out of the womb? Oh that I had given up the ghost, and no eye had seen me!	36-41=H3318 53-57=H7358 86-91=H1478 100-103=H5869 108-112=H7200
+job.10.19	I should have been as though I had not been; I should have been carried from the womb to the grave.	64-71=H2986 81-85=H0990 93-98=H6913
+job.10.20	[Are] not my days few? cease [then, and] let me alone, that I may take comfort a little,	13-17=H3117 18-21=H4592 23-28=H2308 48-53=H7896 71-78=H1082 81-87=H4592
+job.10.21	Before I go [whence] I shall not return, [even] to the land of darkness and the shadow of death;	9-11=H3212 33-39=H7725 55-59=H0776 63-71=H2822 90-95=H6757
+job.10.22	A land of darkness, as darkness [itself; and] of the shadow of death, without any order, and [where] the light [is] as darkness.	2-6=H0776 10-18=H5890 23-31=H0652 63-68=H6757 82-87=H5468 105-110=H3313 119-127=H0652

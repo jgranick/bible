@@ -1,16 +1,16 @@
-id	text
-psa.17.1	A Prayer of David. Hear the right, O LORD, attend unto my cry, give ear unto my prayer, [that goeth] not out of feigned lips.
-psa.17.2	Let my sentence come forth from thy presence; let thine eyes behold the things that are equal.
-psa.17.3	Thou hast proved mine heart; thou hast visited [me] in the night; thou hast tried me, [and] shalt find nothing; I am purposed [that] my mouth shall not transgress.
-psa.17.4	Concerning the works of men, by the word of thy lips I have kept [me from] the paths of the destroyer.
-psa.17.5	Hold up my goings in thy paths, [that] my footsteps slip not.
-psa.17.6	I have called upon thee, for thou wilt hear me, O God: incline thine ear unto me, [ and hear] my speech.
-psa.17.7	Shew thy marvellous lovingkindness, O thou that savest by thy right hand them which put their trust [in thee] from those that rise up [against them].
-psa.17.8	Keep me as the apple of the eye, hide me under the shadow of thy wings,
-psa.17.9	From the wicked that oppress me, [from] my deadly enemies, [who] compass me about.
-psa.17.10	They are inclosed in their own fat: with their mouth they speak proudly.
-psa.17.11	They have now compassed us in our steps: they have set their eyes bowing down to the earth;
-psa.17.12	Like as a lion [that] is greedy of his prey, and as it were a young lion lurking in secret places.
-psa.17.13	Arise, O LORD, disappoint him, cast him down: deliver my soul from the wicked, [which is] thy sword:
-psa.17.14	From men [which are] thy hand, O LORD, from men of the world, [which have] their portion in [this] life, and whose belly thou fillest with thy hid [treasure:] they are full of children, and leave the rest of their [substance] to their babes.
-psa.17.15	As for me, I will behold thy face in righteousness: I shall be satisfied, when I awake, with thy likeness.
+id	text	strong
+psa.17.1	A Prayer of David. Hear the right, O LORD, attend unto my cry, give ear unto my prayer, [that goeth] not out of feigned lips.	2-8=H8605 12-17=H1732 19-23=H8085 28-33=H6664 37-41=H3068 43-49=H7181 58-61=H7440 68-71=H0238 80-86=H8605 101-104=H3808 112-119=H4820 120-124=H8193
+psa.17.2	Let my sentence come forth from thy presence; let thine eyes behold the things that are equal.	7-15=H4941 21-26=H3318 36-44=H6440 56-60=H5869 61-67=H2372 88-93=H4339
+psa.17.3	Thou hast proved mine heart; thou hast visited [me] in the night; thou hast tried me, [and] shalt find nothing; I am purposed [that] my mouth shall not transgress.	10-16=H0974 22-27=H3820 39-46=H6485 59-64=H3915 76-81=H6884 98-102=H4672 117-125=H2161 136-141=H6310 152-162=H5674
+psa.17.4	Concerning the works of men, by the word of thy lips I have kept [me from] the paths of the destroyer.	15-20=H6468 24-27=H0120 36-40=H1697 48-52=H8193 60-64=H8104 79-84=H0734 92-101=H6530
+psa.17.5	Hold up my goings in thy paths, [that] my footsteps slip not.	5-7=H8551 11-17=H0838 25-30=H4570 42-51=H6471 52-56=H4131
+psa.17.6	I have called upon thee, for thou wilt hear me, O God: incline thine ear unto me, [and hear] my speech.	7-13=H7121 39-43=H6030 50-53=H0410 55-62=H5186 69-72=H0241 83-91=H8085 96-102=H0565
+psa.17.7	Shew thy marvellous lovingkindness, O thou that savest by thy right hand them which put their trust [in thee] from those that rise up [against them].	9-19=H6395 20-34=H2617 48-54=H3467 68-72=H3225 94-99=H2620 131-133=H6965
+psa.17.8	Keep me as the apple of the eye, hide me under the shadow of thy wings,	0-4=H8104 15-20=H0380 28-31=H1323 33-37=H5641 51-57=H6738 65-70=H3671
+psa.17.9	From the wicked that oppress me, [from] my deadly enemies, [who] compass me about.	0-4=H6440 9-15=H7563 16-20=H2098 21-28=H7703 43-49=H5315 50-57=H0341 76-81=H5362
+psa.17.10	They are inclosed in their own fat: with their mouth they speak proudly.	9-17=H5462 31-34=H2459 47-52=H6310 58-63=H1696 64-71=H1348
+psa.17.11	They have now compassed us in our steps: they have set their eyes bowing down to the earth;	14-23=H5437 34-39=H0838 51-54=H7896 61-65=H5869 73-77=H5186 85-90=H0776
+psa.17.12	Like as a lion [that] is greedy of his prey, and as it were a young lion lurking in secret places.	0-4=H1825 10-14=H0738 25-31=H3700 39-43=H2963 68-72=H3715 73-80=H3427 91-97=H4565
+psa.17.13	Arise, O LORD, disappoint him, cast him down: deliver my soul from the wicked, [which is] thy sword:	0-5=H6965 9-13=H3068 15-25=H6923 26-29=H6440 40-44=H3766 46-53=H6403 57-61=H5315 71-77=H7563 94-99=H2719
+psa.17.14	From men [which are] thy hand, O LORD, from men of the world, [which have] their portion in [this] life, and whose belly thou fillest with thy hid [treasure:] they are full of children, and leave the rest of their [substance] to their babes.	5-8=H4962 25-29=H3027 33-37=H3068 44-47=H4962 55-60=H2465 81-88=H2506 99-103=H2416 115-120=H0990 126-133=H4390 143-146=H6840 168-172=H7646 176-184=H1121 190-195=H3240 200-204=H3499 235-240=H5768
+psa.17.15	As for me, I will behold thy face in righteousness: I shall be satisfied, when I awake, with thy likeness.	18-24=H2372 29-33=H6440 37-50=H6664 63-72=H7646 81-86=H6974 97-105=H8544

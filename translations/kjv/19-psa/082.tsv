@@ -1,9 +1,9 @@
-id	text
-psa.82.1	A Psalm of Asaph. God standeth in the congregation of the mighty; he judgeth among the gods.
-psa.82.2	How long will ye judge unjustly, and accept the persons of the wicked? Selah.
-psa.82.3	Defend the poor and fatherless: do justice to the afflicted and needy.
-psa.82.4	Deliver the poor and needy: rid [them] out of the hand of the wicked.
-psa.82.5	They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
-psa.82.6	I have said, Ye [are] gods; and all of you [are] children of the most High.
-psa.82.7	But ye shall die like men, and fall like one of the princes.
-psa.82.8	Arise, O God, judge the earth: for thou shalt inherit all nations.
+id	text	strong
+psa.82.1	A Psalm of Asaph. God standeth in the congregation of the mighty; he judgeth among the gods.	2-7=H4210 11-16=H0623 18-21=H0430 22-30=H5324 38-50=H5712 58-64=H0410 69-76=H8199 77-82=H7130 87-91=H0430
+psa.82.2	How long will ye judge unjustly, and accept the persons of the wicked? Selah.	17-22=H8199 23-31=H5766 37-43=H5375 48-55=H6440 63-69=H7563 71-76=H5542
+psa.82.3	Defend the poor and fatherless: do justice to the afflicted and needy.	0-6=H8199 11-15=H1800 20-30=H3490 35-42=H6663 50-59=H6041 64-69=H7326
+psa.82.4	Deliver the poor and needy: rid [them] out of the hand of the wicked.	0-7=H6403 12-16=H1800 21-26=H0034 28-31=H5337 50-54=H3027 62-68=H7563
+psa.82.5	They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.	5-9=H3045 33-43=H0995 50-54=H1980 61-69=H2825 79-90=H4144 98-103=H0776 115-121=H4131
+psa.82.6	I have said, Ye [are] gods; and all of you [are] children of the most High.	7-11=H0559 22-26=H0430 49-57=H1121 70-74=H5945
+psa.82.7	But ye shall die like men, and fall like one of the princes.	0-3=H0403 13-16=H4191 22-25=H0120 31-35=H5307 41-44=H0259 52-59=H8269
+psa.82.8	Arise, O God, judge the earth: for thou shalt inherit all nations.	0-5=H6965 9-12=H0430 14-19=H8199 24-29=H0776 46-53=H5157 58-65=H1471

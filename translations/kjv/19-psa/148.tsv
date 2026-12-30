@@ -1,15 +1,15 @@
-id	text
-psa.148.1	Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights.
-psa.148.2	Praise ye him, all his angels: praise ye him, all his hosts.
-psa.148.3	Praise ye him, sun and moon: praise him, all ye stars of light.
-psa.148.4	Praise him, ye heavens of heavens, and ye waters that [be] above the heavens.
-psa.148.5	Let them praise the name of the LORD: for he commanded, and they were created.
-psa.148.6	He hath also stablished them for ever and ever: he hath made a decree which shall not pass.
-psa.148.7	Praise the LORD from the earth, ye dragons, and all deeps:
-psa.148.8	Fire, and hail; snow, and vapour; stormy wind fulfilling his word:
-psa.148.9	Mountains, and all hills; fruitful trees, and all cedars:
-psa.148.10	Beasts, and all cattle; creeping things, and flying fowl:
-psa.148.11	Kings of the earth, and all people; princes, and all judges of the earth:
-psa.148.12	Both young men, and maidens; old men, and children:
-psa.148.13	Let them praise the name of the LORD: for his name alone is excellent; his glory [is] above the earth and heaven.
-psa.148.14	He also exalteth the horn of his people, the praise of all his saints; [even] of the children of Israel, a people near unto him. Praise ye the LORD.
+id	text	strong
+psa.148.1	Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights.	0-6=H1984 14-18=H3050 20-26=H1984 34-38=H3068 48-55=H8064 57-63=H1984 75-82=H4791
+psa.148.2	Praise ye him, all his angels: praise ye him, all his hosts.	0-6=H1984 23-29=H4397 31-37=H1984 54-59=H6635
+psa.148.3	Praise ye him, sun and moon: praise him, all ye stars of light.	0-6=H1984 15-18=H8121 23-27=H3394 29-35=H1984 48-53=H3556 57-62=H0216
+psa.148.4	Praise him, ye heavens of heavens, and ye waters that [be] above the heavens.	0-6=H1984 15-22=H8064 26-33=H8064 42-48=H4325 69-76=H8064
+psa.148.5	Let them praise the name of the LORD: for he commanded, and they were created.	9-15=H1984 20-24=H8034 32-36=H3068 45-54=H6680 70-77=H1254
+psa.148.6	He hath also stablished them for ever and ever: he hath made a decree which shall not pass.	13-23=H5975 33-37=H5703 42-46=H5769 56-60=H5414 63-69=H2706 86-90=H5674
+psa.148.7	Praise the LORD from the earth, ye dragons, and all deeps:	0-6=H1984 11-15=H3068 25-30=H0776 35-42=H8577 52-57=H8415
+psa.148.8	Fire, and hail; snow, and vapour; stormy wind fulfilling his word:	0-4=H0784 10-14=H1259 16-20=H7950 26-32=H7008 34-40=H5591 41-45=H7307 46-56=H6213 61-65=H1697
+psa.148.9	Mountains, and all hills; fruitful trees, and all cedars:	0-9=H2022 19-24=H1389 26-34=H6529 35-40=H6086 50-56=H0730
+psa.148.10	Beasts, and all cattle; creeping things, and flying fowl:	0-6=H2416 16-22=H0929 33-39=H7431 45-51=H3671 52-56=H6833
+psa.148.11	Kings of the earth, and all people; princes, and all judges of the earth:	0-5=H4428 13-18=H0776 28-34=H3816 36-43=H8269 53-59=H8199 67-72=H0776
+psa.148.12	Both young men, and maidens; old men, and children:	11-14=H0970 20-27=H1330 33-36=H2205 42-50=H5288
+psa.148.13	Let them praise the name of the LORD: for his name alone is excellent; his glory [is] above the earth and heaven.	9-15=H1984 20-24=H8034 32-36=H3068 46-50=H8034 60-69=H7682 75-80=H1935 96-101=H0776 106-112=H8064
+psa.148.14	He also exalteth the horn of his people, the praise of all his saints; [even] of the children of Israel, a people near unto him. Praise ye the LORD.	8-16=H7311 21-25=H7161 33-39=H5971 45-51=H8416 63-69=H2623 85-93=H1121 97-103=H3478 107-113=H5971 114-118=H7138 129-135=H1984 143-147=H3050

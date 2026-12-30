@@ -1,16 +1,16 @@
-id	text
-1ti.2.1	I exhort therefore, that, first of all, supplications, prayers, intercessions, [and] giving of thanks, be made for all men;
-1ti.2.2	For kings, and [for] all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.
-1ti.2.3	For this [is] good and acceptable in the sight of God our Saviour;
-1ti.2.4	Who will have all men to be saved, and to come unto the knowledge of the truth.
-1ti.2.5	For [there is] one God, and one mediator between God and men, the man Christ Jesus;
-1ti.2.6	Who gave himself a ransom for all, to be testified in due time.
-1ti.2.7	Where unto I am ordained a preacher, and an apostle, (I speak the truth in Christ, [and] lie not;) a teacher of the Gentiles in faith and verity.
-1ti.2.8	I will therefore that men pray every where, lifting up holy hands, without wrath and doubting.
-1ti.2.9	In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array;
-1ti.2.10	But (which becometh women professing godliness) with good works.
-1ti.2.11	Let the woman learn in silence with all subjection.
-1ti.2.12	But I suffer not a woman to teach, nor to usurp authority over the man, but to be in silence.
-1ti.2.13	For Adam was first formed, then Eve.
-1ti.2.14	And Adam was not deceived, but the woman being deceived was in the transgression.
-1ti.2.15	Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
+id	text	strong
+1ti.2.1	I exhort therefore, that, first of all, supplications, prayers, intercessions, [and] giving of thanks, be made for all men;	2-8=G3870 9-18=G3767 20-24=G4160 26-31=G4412 35-38=G3956 40-53=G1162 55-62=G4335 64-77=G1783 95-101=G2169 106-110=G4160 111-114=G5228 115-118=G3956 119-122=G0444
+1ti.2.2	For kings, and [for] all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.	0-3=G5228 4-9=G0935 11-14=G2532 21-24=G3956 30-33=G5607 34-36=G1722 37-46=G5247 48-52=G2443 60-64=G1236 67-72=G2263 73-76=G2532 77-86=G2272 87-91=G0979 92-94=G1722 95-98=G3956 99-108=G2150 109-112=G2532 113-120=G4587
+1ti.2.3	For this [is] good and acceptable in the sight of God our Saviour;	0-3=G1063 4-8=G5124 14-18=G2570 19-22=G2532 23-33=G0587 47-49=G1799 50-53=G2316 54-57=G2257 58-65=G4990
+1ti.2.4	Who will have all men to be saved, and to come unto the knowledge of the truth.	0-3=G3739 9-13=G2309 14-17=G3956 18-21=G0444 28-33=G4982 35-38=G2532 42-46=G2064 47-51=G1519 56-65=G1922 73-78=G0225
+1ti.2.5	For [there is] one God, and one mediator between God and men, the man Christ Jesus;	0-3=G1063 15-18=G1520 19-22=G2316 24-27=G2532 28-31=G1520 32-40=G3316 49-52=G2316 53-56=G2532 57-60=G0444 66-69=G0444 70-76=G5547 77-82=G2424
+1ti.2.6	Who gave himself a ransom for all, to be testified in due time.	4-8=G1325 9-16=G1438 19-25=G0487 26-29=G5228 30-33=G3956 41-50=G3142 54-57=G2398 58-62=G2540
+1ti.2.7	Where unto I am ordained a preacher, and an apostle, (I speak the truth in Christ, [and] lie not;) a teacher of the Gentiles in faith and verity.	0-5=G3739 6-10=G1519 11-12=G1473 16-24=G5087 27-35=G2783 37-40=G2532 44-51=G0652 56-61=G3004 66-71=G0225 72-74=G1722 75-81=G5547 89-92=G5574 93-96=G3756 101-108=G1320 116-124=G1484 125-127=G1722 128-133=G4102 134-137=G2532 138-144=G0225
+1ti.2.8	I will therefore that men pray every where, lifting up holy hands, without wrath and doubting.	2-6=G1014 7-16=G3767 17-21=G4336 22-25=G0435 26-30=G4336 31-36=G3956 37-42=G5117 52-54=G1869 55-59=G3741 60-65=G5495 67-74=G5565 75-80=G3709 81-84=G2532 85-93=G1261
+1ti.2.9	In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array;	8-14=G5615 15-19=G2532 21-25=G2885 26-31=G1135 32-37=G2885 38-48=G1438 49-51=G1722 52-58=G2887 59-66=G2689 68-72=G3326 73-87=G0127 88-91=G2532 92-100=G4997 102-105=G3361 106-110=G1722 119-123=G4117 125-127=G2228 128-132=G5557 134-136=G2228 137-143=G3135 145-147=G2228 148-154=G4185 155-160=G2441
+1ti.2.10	But (which becometh women professing godliness) with good works.	0-3=G0235 5-10=G3739 11-19=G4241 20-25=G1135 26-36=G1861 37-46=G2317 48-52=G1223 53-57=G0018 58-63=G2041
+1ti.2.11	Let the woman learn in silence with all subjection.	0-3=G3129 8-13=G1135 14-19=G3129 20-22=G1722 23-30=G2271 31-35=G1722 36-39=G3956 40-50=G5292
+1ti.2.12	But I suffer not a woman to teach, nor to usurp authority over the man, but to be in silence.	0-3=G1161 6-12=G2010 13-16=G3756 19-24=G1135 28-33=G1321 35-38=G3761 58-62=G0831 67-70=G0435 72-75=G0235 79-81=G1511 82-84=G1722 85-92=G2271
+1ti.2.13	For Adam was first formed, then Eve.	0-3=G1063 4-8=G0076 9-12=G4111 13-18=G4413 19-25=G4111 27-31=G1534 32-35=G2096
+1ti.2.14	And Adam was not deceived, but the woman being deceived was in the transgression.	0-3=G2532 4-8=G0076 9-12=G0538 13-16=G3756 17-25=G0538 27-30=G1161 35-40=G1135 47-55=G0538 56-59=G1096 60-62=G1722 67-80=G3847
+1ti.2.15	Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.	0-15=G1161 29-34=G4982 35-37=G1223 38-50=G5042 52-54=G1437 60-68=G3306 69-71=G1722 72-77=G4102 78-81=G2532 82-89=G0026 90-93=G2532 94-102=G0038 103-107=G3326 108-116=G4997

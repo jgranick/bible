@@ -1,14 +1,14 @@
-id	text
-psa.96.1	O sing unto the LORD a new song: sing unto the LORD, all the earth.
-psa.96.2	Sing unto the LORD, bless his name; shew forth his salvation from day to day.
-psa.96.3	Declare his glory among the heathen, his wonders among all people.
-psa.96.4	For the LORD [is] great, and greatly to be praised: he [is] to be feared above all gods.
-psa.96.5	For all the gods of the nations [are] idols: but the LORD made the heavens.
-psa.96.6	Honour and majesty [are] before him: strength and beauty [are] in his sanctuary.
-psa.96.7	Give unto the LORD, O ye kindreds of the people, give unto the LORD glory and strength.
-psa.96.8	Give unto the LORD the glory [due unto] his name: bring an offering, and come into his courts.
-psa.96.9	O worship the LORD in the beauty of holiness: fear before him, all the earth.
-psa.96.10	Say among the heathen [that] the LORD reigneth: the world also shall be established that it shall not be moved: he shall judge the people righteously.
-psa.96.11	Let the heavens rejoice, and let the earth be glad; let the sea roar, and the fulness thereof.
-psa.96.12	Let the field be joyful, and all that [is] therein: then shall all the trees of the wood rejoice
-psa.96.13	Before the LORD: for he cometh, for he cometh to judge the earth: he shall judge the world with righteousness, and the people with his truth.
+id	text	strong
+psa.96.1	O sing unto the LORD a new song: sing unto the LORD, all the earth.	2-6=H7891 16-20=H3068 23-26=H2319 27-31=H7892 33-37=H7891 47-51=H3068 61-66=H0776
+psa.96.2	Sing unto the LORD, bless his name; shew forth his salvation from day to day.	0-4=H7891 14-18=H3068 20-25=H1288 30-34=H8034 41-46=H1319 51-60=H3444 66-69=H3117 73-76=H3117
+psa.96.3	Declare his glory among the heathen, his wonders among all people.	0-7=H5608 12-17=H3519 28-35=H1471 41-48=H6381 59-65=H5971
+psa.96.4	For the LORD [is] great, and greatly to be praised: he [is] to be feared above all gods.	8-12=H3068 18-23=H1419 29-36=H3966 43-50=H1984 66-72=H3372 83-87=H0430
+psa.96.5	For all the gods of the nations [are] idols: but the LORD made the heavens.	12-16=H0430 24-31=H5971 38-43=H0457 53-57=H3068 58-62=H6213 67-74=H8064
+psa.96.6	Honour and majesty [are] before him: strength and beauty [are] in his sanctuary.	0-6=H1935 11-18=H1926 25-31=H6440 37-45=H5797 50-56=H8597 70-79=H4720
+psa.96.7	Give unto the LORD, O ye kindreds of the people, give unto the LORD glory and strength.	0-4=H3051 14-18=H3068 25-33=H4940 41-47=H5971 49-53=H3051 63-67=H3068 68-73=H3519 78-86=H5797
+psa.96.8	Give unto the LORD the glory [due unto] his name: bring an offering, and come into his courts.	0-4=H3051 14-18=H3068 23-28=H3519 44-48=H8034 50-55=H5375 59-67=H4503 73-77=H0935 87-93=H2691
+psa.96.9	O worship the LORD in the beauty of holiness: fear before him, all the earth.	2-9=H7812 14-18=H3068 26-32=H1927 36-44=H6944 46-50=H2342 51-57=H6440 71-76=H0776
+psa.96.10	Say among the heathen [that] the LORD reigneth: the world also shall be established that it shall not be moved: he shall judge the people righteously.	0-3=H0559 14-21=H1471 33-37=H3068 38-46=H4427 52-57=H8398 72-83=H3559 105-110=H4131 121-126=H1777 131-137=H5971 138-149=H4339
+psa.96.11	Let the heavens rejoice, and let the earth be glad; let the sea roar, and the fulness thereof.	8-15=H8064 16-23=H8055 37-42=H0776 46-50=H1523 60-63=H3220 64-68=H7481 78-85=H4393
+psa.96.12	Let the field be joyful, and all that [is] therein: then shall all the trees of the wood rejoice	8-13=H7704 17-23=H5937 71-76=H6086 84-88=H3293 89-96=H7442
+psa.96.13	Before the LORD: for he cometh, for he cometh to judge the earth: he shall judge the world with righteousness, and the people with his truth.	0-6=H6440 11-15=H3068 24-30=H0935 39-45=H0935 49-54=H8199 59-64=H0776 75-80=H8199 85-90=H8398 96-109=H6664 119-125=H5971 135-140=H0530
