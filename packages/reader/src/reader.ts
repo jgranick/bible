@@ -71,6 +71,12 @@ interface App {
   morphology: Readonly<Record<Language, Readonly<Record<string, string>>>> | null;
   /** Bumped on every navigation, so a slow load that finishes late is dropped. */
   generation: number;
+  /** Paged reading: the verse at the top of the page shown, and what watches the page's size. */
+  pageVerse: number;
+  pageWatch: ResizeObserver | null;
+  /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
+  landLast: boolean;
+  wheeled: number;
   readonly el: {
     place: HTMLButtonElement;
     views: HTMLElement;
@@ -128,6 +134,10 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     panel: null,
     lexicon: {},
     morphology: null,
+    pageVerse: 0,
+    pageWatch: null,
+    landLast: false,
+    wheeled: 0,
     generation: 0,
     el: buildShell(root),
   };
@@ -210,6 +220,8 @@ function wireShell(app: App): void {
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
     if (hit('[data-action="glosses"]')) return toggleGlosses(app);
+    const turn = hit('[data-turn]');
+    if (turn) return turnPage(app, turn.dataset['turn'] === '1' ? 1 : -1);
     const translation = hit('[data-translation]');
     if (translation) {
       app.settings.translation = translation.dataset['translation'] ?? '';
@@ -300,8 +312,103 @@ function handleKey(app: App, event: KeyboardEvent): void {
     app.el.search.focus();
   } else if (event.key === 'Escape') setPanel(app, null);
   else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') toggleGlosses(app);
-  else if (event.key === 'ArrowLeft') void stepBy(app, -1);
-  else if (event.key === 'ArrowRight') void stepBy(app, 1);
+  else if (event.key === 'ArrowLeft') turnPage(app, -1);
+  else if (event.key === 'ArrowRight') turnPage(app, 1);
+  else if (pagerOf(app) && ['PageDown', 'PageUp', ' '].includes(event.key)) {
+    event.preventDefault();
+    turnPage(app, event.key === 'PageUp' || (event.key === ' ' && event.shiftKey) ? -1 : 1);
+  }
+}
+
+/* ---------------------------------------------------------------- paged reading */
+
+/** The space between two pages, in pixels; the same as the column gap in the style sheet. */
+const PAGE_GAP = 48;
+
+function pagerOf(app: App): HTMLElement | null {
+  return app.route.kind === 'read' ? app.el.page.querySelector<HTMLElement>('.pager') : null;
+}
+
+function pageStep(pager: HTMLElement): number {
+  return pager.clientWidth + PAGE_GAP;
+}
+
+function pageCount(pager: HTMLElement): number {
+  return Math.max(1, Math.round((pager.scrollWidth + PAGE_GAP) / pageStep(pager)));
+}
+
+/** Where a verse begins, as a page number. */
+function pageOfVerse(pager: HTMLElement, verse: number): number {
+  const rect = pager.querySelector<HTMLElement>(`#v${verse}`)?.getClientRects()[0];
+  if (!rect) return 0;
+  // A verse's number hangs a little to the left of its page, into the gap before it.
+  return Math.max(0, Math.floor((rect.left - pager.getBoundingClientRect().left + pager.scrollLeft + PAGE_GAP - 8) / pageStep(pager)));
+}
+
+function showPage(app: App, pager: HTMLElement, page: number): void {
+  const count = pageCount(pager);
+  const at = Math.min(Math.max(page, 0), count - 1);
+  pager.scrollLeft = at * pageStep(pager);
+  const bar = app.el.page.querySelector('.pagebar .count');
+  if (bar) bar.textContent = `${at + 1} / ${count}`;
+  // The verse that begins on this page, or failing that the one before: kept so the same
+  // text stays in view when the page changes size or is drawn again.
+  const box = pager.getBoundingClientRect();
+  let kept = app.pageVerse;
+  for (const verse of pager.querySelectorAll<HTMLElement>('.verse')) {
+    const rect = verse.getClientRects()[0];
+    if (!rect || rect.left > box.right) break;
+    if (rect.left >= box.left - (PAGE_GAP - 8)) {
+      kept = Number(verse.id.slice(1));
+      break;
+    }
+    kept = Number(verse.id.slice(1));
+  }
+  app.pageVerse = kept;
+}
+
+/** The next or the previous page; past either end of the chapter, the next or previous chapter. */
+function turnPage(app: App, step: -1 | 1): void {
+  const pager = pagerOf(app);
+  if (!pager) return void stepBy(app, step);
+  const to = Math.round(pager.scrollLeft / pageStep(pager)) + step;
+  if (to >= 0 && to < pageCount(pager)) return showPage(app, pager, to);
+  app.landLast = step < 0;
+  void stepBy(app, step);
+}
+
+/** Sets a chapter that was just drawn into pages, and keeps it on its page as its size changes. */
+function setPages(app: App, pager: HTMLElement, verse: number): void {
+  app.pageWatch?.disconnect();
+  showPage(app, pager, verse > 0 ? pageOfVerse(pager, verse) : 0);
+  // Only a change of size: the first report, of the size it already has, must not move the page.
+  let size = `${pager.clientWidth}x${pager.clientHeight}`;
+  app.pageWatch = new ResizeObserver(() => {
+    const now = `${pager.clientWidth}x${pager.clientHeight}`;
+    if (now === size) return;
+    size = now;
+    showPage(app, pager, app.pageVerse > 0 ? pageOfVerse(pager, app.pageVerse) : 0);
+  });
+  app.pageWatch.observe(pager);
+  pager.addEventListener(
+    'wheel',
+    (event) => {
+      event.preventDefault();
+      const now = Date.now();
+      if (now - app.wheeled < 320 || Math.abs(event.deltaY) + Math.abs(event.deltaX) < 8) return;
+      app.wheeled = now;
+      turnPage(app, event.deltaY + event.deltaX > 0 ? 1 : -1);
+    },
+    { passive: false },
+  );
+  let from: { x: number; y: number } | null = null;
+  pager.addEventListener('pointerdown', (event) => (from = event.pointerType === 'mouse' ? null : { x: event.clientX, y: event.clientY }));
+  pager.addEventListener('pointerup', (event) => {
+    if (!from) return;
+    const dx = event.clientX - from.x;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > 2 * Math.abs(event.clientY - from.y)) turnPage(app, dx < 0 ? 1 : -1);
+    from = null;
+  });
 }
 
 function applyAppearance(app: App): void {
@@ -342,6 +449,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
   app.route = route;
   app.panel = null;
   renderPanel(app);
+  if (route.kind !== 'read') app.el.page.classList.remove('paged');
   app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === app.settings.view)));
   if (route.kind === 'read') {
     const book = app.books.find((b) => b.code === route.ref.book);
@@ -360,7 +468,15 @@ async function showRoute(app: App, route: Route): Promise<void> {
     renderChapter(app);
     void needLexicon(app, book.lang);
     const target = route.ref.verse > 0 ? app.el.page.querySelector<HTMLElement>(`#v${route.ref.verse}`) : null;
-    if (target) {
+    const pager = pagerOf(app);
+    if (pager) {
+      const last = app.landLast && !target;
+      app.landLast = false;
+      app.pageVerse = 0;
+      // Turning back into a chapter lands where its last verse begins, not on the credits after it.
+      showPage(app, pager, target ? pageOfVerse(pager, route.ref.verse) : last ? pageOfVerse(pager, app.chapter?.verses.at(-1)?.n ?? 0) : 0);
+      target?.classList.add('flash');
+    } else if (target) {
       target.scrollIntoView({ block: 'center' });
       target.classList.add('flash');
     } else if (!sameChapter) app.el.page.scrollTop = 0;
@@ -526,7 +642,12 @@ function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
 function renderChapter(app: App): void {
   const { page } = app.el;
   const chapter = app.chapter;
+  // Drawn again in place (a setting, a view), a paged chapter stays at the verse it showed.
+  const kept = page.querySelector('.pager') ? app.pageVerse : 0;
+  app.pageWatch?.disconnect();
+  app.pageWatch = null;
   clear(page);
+  page.classList.toggle('paged', app.settings.paging && !!chapter && app.route.kind === 'read');
   if (!chapter || app.route.kind !== 'read') {
     page.append(h('div', { class: 'notice' }, h('p', null, 'This chapter could not be loaded.')));
     return;
@@ -587,7 +708,12 @@ function renderChapter(app: App): void {
         ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
         : []), h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
-  page.append(article);
+  if (app.settings.paging) {
+    const pager = h('div', { class: 'pager' }, article);
+    const button = (turn: string, label: string, text: string): HTMLElement => h('button', { type: 'button', class: 'icon', dataset: { turn }, 'aria-label': label }, text);
+    page.append(pager, h('div', { class: 'pagebar' }, button('-1', 'Previous page', '‹'), h('span', { class: 'count' }), button('1', 'Next page', '›')));
+    setPages(app, pager, kept);
+  } else page.append(article);
   markSelection(app);
 }
 
@@ -1033,6 +1159,7 @@ function openSettings(app: App): void {
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
+      choice('Reading', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
       choice('Verses', settings.verses, [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses = v)),
       ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );

@@ -250,6 +250,55 @@
   opacity: 0.45;
 }
 
+/* Paged reading: the chapter is set in columns one page wide, and one is shown at a time. */
+.page.paged {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+}
+
+.pager {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: calc(38 * var(--reading-size));
+  margin: 0 auto;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.pager > .chapter {
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  column-count: 1;
+  column-gap: 48px;
+  column-fill: auto;
+}
+
+.pager .unit,
+.pager h1,
+.pager .head {
+  break-inside: avoid;
+}
+
+.pagebar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding-top: 8px;
+  font: 13px/1 var(--sans);
+  color: var(--dim);
+}
+
+.pagebar .count {
+  min-width: 5em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
 .chapter,
 .wordpage,
 .issue,

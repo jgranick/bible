@@ -17,6 +17,8 @@ export interface Settings {
   parallel: boolean;
   /** Draw in red the words an editor marks as words of Jesus. Off unless asked for. */
   redLetters: boolean;
+  /** Turn pages, as a book does, instead of scrolling a chapter. */
+  paging: boolean;
   /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
   glosses: boolean;
   /**
@@ -45,6 +47,7 @@ export function defaultSettings(): Settings {
     script: 'original',
     parallel: false,
     redLetters: false,
+    paging: false,
     glosses: true,
     hebrewOrder: 'ltr',
     verses: 'lines',
@@ -70,6 +73,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
   if (typeof saved.redLetters === 'boolean') settings.redLetters = saved.redLetters;
+  if (typeof saved.paging === 'boolean') settings.paging = saved.paging;
   if (saved.verses === 'lines' || saved.verses === 'inline' || saved.verses === 'none') settings.verses = saved.verses;
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;

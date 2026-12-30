@@ -514,6 +514,13 @@ What the reader does:
   King James source's, an editor's judgment, and the setting says so. Our own words take
   the marking of the King James words linked to them by Strong's number; a word with no
   link takes that of the linked word before it.
+- **Pages or scrolling.** With "Pages" chosen in the settings a chapter is set in pages
+  that turn with the arrow keys, Page Up and Page Down, the space bar, the wheel, a swipe
+  or the buttons under the page; past its last page comes the next chapter. The page
+  keeps its verse when the window changes size.
+- **The Hebrew text's paragraphs.** A verse that follows one of the text's own breaks (פ
+  open, ס closed) begins a paragraph, in lines and in running text. The Greek source
+  carries no paragraphs.
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
   "(he/she/it)-lifts", the choice is drawn small and dimmed without its brackets, with a dot between
   the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
