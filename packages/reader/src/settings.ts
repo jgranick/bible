@@ -11,6 +11,8 @@ export interface Settings {
   script: 'original' | 'translit';
   /** Show the translation under each verse of the reading and plain views. */
   parallel: boolean;
+  /** How verses are set: one per line with its number, running text with small numbers, or running text with none. */
+  verses: 'lines' | 'inline' | 'none';
   theme: 'auto' | 'light' | 'dark';
   /** Reading text size in pixels. */
   size: number;
@@ -26,6 +28,7 @@ export function defaultSettings(): Settings {
     originals: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
+    verses: 'lines',
     theme: 'auto',
     size: 19,
     last: 'jhn.1',
@@ -42,6 +45,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
+  if (saved.verses === 'lines' || saved.verses === 'inline' || saved.verses === 'none') settings.verses = saved.verses;
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;
   for (const lang of ['grc', 'hbo'] as const) {

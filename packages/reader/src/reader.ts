@@ -433,22 +433,31 @@ function renderChapter(app: App): void {
   const book = app.books.find((b) => b.code === chapter.book);
   const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` });
   article.append(h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter))));
-  if (view === 'original') {
-    article.append(h('p', { class: 'legend' }, chapter.lang === 'grc' ? 'SBL Greek New Testament. Select a word for its gloss and form.' : 'Westminster Leningrad Codex, without the chanting accents. Select a word, or a part of one, for its gloss and form.'));
-  } else if (view !== 'translation') {
-    article.append(h('p', { class: 'legend' }, view === 'reading' ? 'A mechanical rendering: one English word for each original word, in English order. Select a word for its original.' : 'A mechanical rendering in the original word order. Hyphens join what the original writes as one word.'));
-  } else {
-    article.append(h('p', { class: 'legend' }, 'Berean Standard Bible.'));
-  }
-  for (const verse of chapter.verses) {
-    const row = h('div', { class: 'verse', id: 'v' + verse.n });
-    row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
-    const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
-    if (app.settings.parallel && view !== 'translation' && view !== 'original') {
-      text.append(h('p', { class: 'line parallel' }, ...translationNodes(verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
+  const verses = app.settings.verses;
+  if (verses === 'lines') {
+    for (const verse of chapter.verses) {
+      const row = h('div', { class: 'verse', id: 'v' + verse.n });
+      row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
+      const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
+      if (app.settings.parallel && view !== 'translation' && view !== 'original') {
+        text.append(h('p', { class: 'line parallel' }, ...translationNodes(verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
+      }
+      row.append(text);
+      article.append(row);
     }
-    row.append(text);
-    article.append(row);
+  } else {
+    // Running text, as the original is written: the verses follow one another in a paragraph,
+    // with small numbers or with none.
+    const flow = h('p', { class: 'flow', dir: view === 'original' && chapter.lang === 'hbo' ? 'rtl' : null });
+    for (const verse of chapter.verses) {
+      const span = h('span', { class: 'verse', id: 'v' + verse.n });
+      if (verses === 'inline') {
+        span.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');
+      }
+      span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
+      flow.append(span);
+    }
+    article.append(flow);
   }
   const prev = stepChapter(app.route.ref, -1, app.books);
   const next = stepChapter(app.route.ref, 1, app.books);
@@ -507,7 +516,8 @@ function renderPanel(app: App): void {
   if (panel.kind === 'verse') {
     el.append(h('div', { class: 'panel-head' }, h('h2', null, formatReference(ref, app.books)), close), versePanel(app, chapter, verse, ref));
   } else {
-    el.append(h('div', { class: 'panel-head' }, h('p', { class: 'eyebrow' }, formatReference(ref, app.books)), close), wordPanel(app, chapter, verse, panel.token));
+    // The reference opens the whole verse, which is also the way to it when verse numbers are hidden.
+    el.append(h('div', { class: 'panel-head' }, h('button', { class: 'eyebrow', type: 'button', title: 'Every view of this verse', onclick: () => setPanel(app, { kind: 'verse', verse: verse.n }) }, formatReference(ref, app.books)), close), wordPanel(app, chapter, verse, panel.token));
   }
 }
 
@@ -606,14 +616,15 @@ function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>
 
 /** The verse as written, its joined parts put back together. */
 function sourceText(verse: Readonly<Verse>): string {
-  return verse.tokens.map((t) => tidyOriginal(t[0]) + t[4]).join('').trim();
+  return verse.tokens.map((t) => tidyOriginal(t[0]) + (t[4] ?? ' ')).join('').trim();
 }
 
 /** The verse in its own language, each token a word that can be selected. Hebrew runs right to left. */
 function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null): HTMLElement {
   const line = h('span', { class: 'source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null });
   verse.tokens.forEach(([text, key, , , after], index) => {
-    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after);
+    // `after` is absent from a chapter file exported before the field was added.
+    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
   });
   return line;
 }
@@ -817,7 +828,8 @@ function openSettings(app: App): void {
         settings.script = v;
         if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
       }),
-      choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on')),
+      choice('Verses', settings.verses, [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses = v)),
+      ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => settings.originals[lang].map((key) => ({ lang, key })));

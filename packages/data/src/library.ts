@@ -6,11 +6,16 @@ export interface DataSource {
   text(path: string): Promise<string>;
 }
 
-/** Reads build/app/ over HTTP from a base URL ("./data/"). */
-export function createFetchDataSource(baseUrl: string): DataSource {
+/**
+ * Reads build/app/ over HTTP from a base URL ("./data/"). `version` names the build the data
+ * belongs to and is sent with every request, so that an app never reads a file its browser kept
+ * from an earlier build, whose shape may differ.
+ */
+export function createFetchDataSource(baseUrl: string, version = ''): DataSource {
   const base = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
+  const query = version ? '?v=' + encodeURIComponent(version) : '';
   async function get(path: string): Promise<Response> {
-    const response = await fetch(base + path);
+    const response = await fetch(base + path + query);
     if (!response.ok) throw new Error(`${path}: ${response.status}`);
     return response;
   }

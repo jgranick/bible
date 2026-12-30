@@ -417,6 +417,9 @@ What the reader does:
 - **Reading, plain, original and translation views** of a chapter, switched from the bar,
   and the translation under each verse if wanted (Settings). The original view is the
   Greek or Hebrew text itself, every word still selectable.
+- **Verses three ways** (Settings): one per line with its number, running text with small
+  numbers, or running text with no numbers, as the original is written. A selected word's
+  reference still opens its verse.
 - **Any word in its original.** Select a word, then "Show in Greek everywhere" (or Hebrew):
   every place that word stands shows it as written, or in Latin letters ("Logos"), in
   both mechanical views. The choice is kept per word.

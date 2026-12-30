@@ -274,11 +274,37 @@
   color: var(--accent);
 }
 
-.legend,
 .crumb {
   font: 13px/1.45 var(--sans);
   color: var(--dim);
   margin: 0 0 22px;
+}
+
+.chapter h1 {
+  margin-bottom: 18px;
+}
+
+/* Running text: the verses in one paragraph, their numbers small or absent. */
+.flow {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.flow .verse {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.flow .source {
+  display: inline;
+}
+
+.reader .flow button.vn {
+  flex: none;
+  font-size: 0.56em;
+  vertical-align: 0.5em;
+  padding: 0 1px;
 }
 
 .verse {
@@ -450,6 +476,16 @@
 .panel h2.gloss {
   font-size: 26px;
   margin-top: 2px;
+}
+
+.reader button.eyebrow {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+.reader button.eyebrow:hover {
+  color: var(--accent);
 }
 
 .eyebrow {

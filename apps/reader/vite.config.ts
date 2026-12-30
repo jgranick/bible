@@ -41,6 +41,8 @@ export default defineConfig({
   // Relative paths, so the same build opens from a web server, a Tauri bundle or a Capacitor app.
   base: './',
   plugins: [compiledData()],
+  // Sent with every data request, so a new build never reads an older build's cached files.
+  define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
   build: { target: 'es2022' },
   server: { port: 5173, strictPort: false },
   clearScreen: false,

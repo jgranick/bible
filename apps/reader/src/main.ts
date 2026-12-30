@@ -4,6 +4,9 @@ import { createFetchDataSource } from '@bible/data';
 import { mountReader } from '@bible/reader';
 import type { ReaderHost } from '@bible/reader';
 
+/** Set by vite.config.ts: a new value for every build. */
+declare const __BUILD_ID__: string;
+
 type HostName = 'capacitor' | 'tauri' | 'web';
 
 /**
@@ -25,5 +28,5 @@ async function createReaderHost(name: HostName): Promise<ReaderHost> {
 const root = document.getElementById('app');
 if (root) {
   const host = await createReaderHost(resolveHostName());
-  await mountReader(root, host, createFetchDataSource(new URL('data/', document.baseURI).href));
+  await mountReader(root, host, createFetchDataSource(new URL('data/', document.baseURI).href, __BUILD_ID__));
 }
