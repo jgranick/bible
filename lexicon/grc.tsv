@@ -313,7 +313,7 @@ lemma	translit	render	gloss
 Σουσάννα	sousanna	gloss	Susanna
 Σπανία	spania	gloss	Spain
 Στάχυς	stachus	gloss	stachys
-Στέφανος	stephanos	gloss	stephen
+Στέφανος	stephanos	gloss	Stephen
 Στεφανᾶς	stephanas	gloss	Stephanas
 Στοά	stoa	gloss	portico
 Στοϊκός	stoikos	gloss	stoic
@@ -1049,7 +1049,7 @@ lemma	translit	render	gloss
 ζήτησις	zētēsis	gloss	debate
 ζεστός	zestos	gloss	hot
 ζευκτηρία	zeuktēria	gloss	rope
-ζεῦγος	zeugos	gloss	a pair
+ζεῦγος	zeugos	gloss	pair
 ζηλεύω	zēleuō	gloss	zealous
 ζηλωτής	zēlōtēs	gloss	zealous
 ζηλόω	zēloō	gloss	jealous
@@ -1091,7 +1091,7 @@ lemma	translit	render	gloss
 θαρρέω	tharreō	gloss	take courage
 θαρσέω	tharseō	gloss	take heart
 θαυμάζω	thaumazō	gloss	marvel
-θαυμάσιος	thaumasios	gloss	wonderful things
+θαυμάσιος	thaumasios	gloss	wonderful
 θαυμαστός	thaumastos	gloss	marvelous
 θαῦμα	thauma	gloss	wonder
 θεά	thea	gloss	goddess
@@ -1326,7 +1326,7 @@ lemma	translit	render	gloss
 κατανύσσομαι	katanussomai	gloss	cut
 καταξιόω	kataxioō	gloss	consider worthy
 καταπέτασμα	katapetasma	gloss	curtain
-καταπίνω	katapinō	gloss	swallow up
+καταπίνω	katapinō	gloss	swallow-up
 καταπίπτω	katapiptō	gloss	fall
 καταπατέω	katapateō	gloss	trample under foot
 καταπαύω	katapauō	gloss	settle-to-rest
@@ -1412,7 +1412,7 @@ lemma	translit	render	gloss
 κεράννυμι	kerannumi	gloss	pour
 κεράτιον	keration	gloss	pod
 κεραία	keraia	gloss	stroke of a letter
-κεραμεύς	kerameus	gloss	potter’s
+κεραμεύς	kerameus	gloss	potter
 κεραμικός	keramikos	gloss	clay
 κερδαίνω	kerdainō	gloss	gain
 κερματιστής	kermatistēs	gloss	money changer
@@ -1734,7 +1734,7 @@ lemma	translit	render	gloss
 μίγμα	migma	gloss	mixture
 μίγνυμι	mignumi	gloss	mix
 μίλιον	milion	gloss	mile
-μίσθιος	misthios	gloss	hired worker
+μίσθιος	misthios	gloss	hired-worker
 μίσθωμα	misthōma	gloss	rented house
 μαίνομαι	mainomai	gloss	out of ~ mind
 μαγεία	mageia	gloss	magic
@@ -1858,7 +1858,7 @@ lemma	translit	render	gloss
 μισέω	miseō	gloss	hate
 μισθαποδοσία	misthapodosia	gloss	wage-payment
 μισθαποδότης	misthapodotēs	gloss	wage-payer
-μισθωτός	misthōtos	gloss	hired hand
+μισθωτός	misthōtos	gloss	hired-worker
 μισθόομαι	misthoomai	gloss	hire
 μισθός	misthos	gloss	wages
 μνήμη	mnēmē	gloss	reminder
@@ -1892,7 +1892,7 @@ lemma	translit	render	gloss
 μυκτηρίζω	muktērizō	gloss	mock
 μυλικός	mulikos	gloss	*
 μυρίζω	murizō	gloss	anoint
-μυριάς	murias	gloss	ten thousand
+μυριάς	murias	gloss	ten-thousand
 μυστήριον	mustērion	gloss	mystery
 μυωπάζω	muōpazō	gloss	nearsighted
 μωμάομαι	mōmaomai	gloss	blame
@@ -1910,7 +1910,7 @@ lemma	translit	render	gloss
 μόχθος	mochthos	gloss	hardship
 μύλινος	mulinos	gloss	millstone
 μύλος	mulos	gloss	millstone
-μύριοι	murioi	gloss	ten thousand
+μύριοι	murioi	gloss	ten-thousand
 μύρον	muron	gloss	perfume
 μώλωψ	mōlōps	gloss	wound
 μᾶλλον	mallon	gloss	more
@@ -2210,7 +2210,7 @@ lemma	translit	render	gloss
 παρθένος	parthenos	gloss	virgin
 παρθενία	parthenia	gloss	marriage
 παροίχομαι	paroichomai	gloss	past
-παροικέω	paroikeō	gloss	visitor
+παροικέω	paroikeō	gloss	sojourn
 παροικία	paroikia	gloss	stay
 παροιμία	paroimia	gloss	figure of speech
 παρομοιάζω	paromoiazō	gloss	like
@@ -2881,7 +2881,7 @@ lemma	translit	render	gloss
 συγκακοπαθέω	sugkakopatheō	gloss	join ~ insuffering
 συγκακουχέομαι	sugkakoucheomai	gloss	mistreat with
 συγκαλέω	sugkaleō	gloss	call-together
-συγκαλύπτω	sugkaluptō	gloss	cover up
+συγκαλύπτω	sugkaluptō	gloss	cover-up
 συγκατάθεσις	sugkatathesis	gloss	agreement
 συγκαταβαίνω	sugkatabainō	gloss	descend-together
 συγκατατίθεμαι	sugkatatithemai	gloss	consent
@@ -3102,7 +3102,7 @@ lemma	translit	render	gloss
 τάχος	tachos	gloss	quickly
 τέ	te	gloss	and-too
 τέκνον	teknon	gloss	child
-τέκτων	tektōn	gloss	carpenter’s
+τέκτων	tektōn	gloss	carpenter
 τέλειος	teleios	gloss	perfect
 τέλος	telos	gloss	end
 τέρας	teras	gloss	portent
@@ -3510,7 +3510,7 @@ lemma	translit	render	gloss
 ἀγαθωσύνη	agathōsunē	gloss	goodness
 ἀγαθός	agathos	gloss	good
 ἀγαλλίασις	agalliasis	gloss	gladness
-ἀγαλλιάω	agalliaō	gloss	glad
+ἀγαλλιάω	agalliaō	gloss	exult
 ἀγανάκτησις	aganaktēsis	gloss	indignation
 ἀγανακτέω	aganakteō	gloss	indignant
 ἀγαπάω	agapaō	gloss	love
@@ -3812,7 +3812,7 @@ lemma	translit	render	gloss
 ἀνταναπληρόω	antanaplēroō	gloss	fill up
 ἀνταποδίδωμι	antapodidōmi	gloss	give-back-in-return
 ἀνταποκρίνομαι	antapokrinomai	gloss	reply
-ἀνταπόδομα	antapodoma	gloss	repaid
+ἀνταπόδομα	antapodoma	gloss	repayment
 ἀνταπόδοσις	antapodosis	gloss	reward
 ἀντιβάλλω	antiballō	gloss	discuss
 ἀντιδιατίθεμαι	antidiatithemai	gloss	opponent
@@ -4067,7 +4067,7 @@ lemma	translit	render	gloss
 ἀφαιρέω	aphaireō	gloss	take away
 ἀφανής	aphanēs	gloss	hidden
 ἀφανίζω	aphanizō	gloss	disfigure
-ἀφανισμός	aphanismos	gloss	disappear
+ἀφανισμός	aphanismos	gloss	disappearance
 ἀφεδρών	aphedrōn	gloss	sewer
 ἀφειδία	apheidia	gloss	severe treatment
 ἀφελότης	aphelotēs	gloss	simplicity
@@ -4189,7 +4189,7 @@ lemma	translit	render	gloss
 ἄραφος	araphos	gloss	seamless
 ἄργυρος	arguros	gloss	silver
 ἄριστον	ariston	gloss	dinner
-ἄρκος	arkos	gloss	bear’s
+ἄρκος	arkos	gloss	bear
 ἄροτρον	arotron	gloss	plow
 ἄρρητος	arrētos	gloss	inexpressible
 ἄρρωστος	arrōstos	gloss	ailing
@@ -4554,7 +4554,7 @@ lemma	translit	render	gloss
 ἐξαιρέω	exaireō	gloss	pluck-out
 ἐξαιτέομαι	exaiteomai	gloss	demand
 ἐξακολουθέω	exakoloutheō	gloss	follow
-ἐξαλείφω	exaleiphō	gloss	wipe away
+ἐξαλείφω	exaleiphō	gloss	wipe-away
 ἐξανάστασις	exanastasis	gloss	resurrection
 ἐξανίστημι	exanistēmi	gloss	raise up
 ἐξανατέλλω	exanatellō	gloss	spring up
@@ -4785,7 +4785,7 @@ lemma	translit	render	gloss
 ἑκατοντάρχης	hekatontarchēs	gloss	centurion
 ἑκατονταετής	hekatontaetēs	gloss	a hundred years
 ἑκατονταπλασίων	hekatontaplasiōn	gloss	a hundredfold
-ἑκατόν	hekaton	gloss	a hundred
+ἑκατόν	hekaton	gloss	hundred
 ἑκατόνταρχος	hekatontarchos	gloss	centurion
 ἑκουσίως	hekousiōs	gloss	deliberately
 ἑκούσιος	hekousios	gloss	free will
@@ -5006,7 +5006,7 @@ lemma	translit	render	gloss
 ἱδρώς	hidrōs	gloss	sweat
 ἱεράτευμα	hierateuma	gloss	priesthood
 ἱερατεία	hierateia	gloss	priesthood
-ἱερατεύω	hierateuō	gloss	serve as priest
+ἱερατεύω	hierateuō	gloss	serve-as-priest
 ἱερεύς	hiereus	gloss	priest
 ἱεροπρεπής	hieroprepēs	gloss	reverent
 ἱεροσυλέω	hierosuleō	gloss	rob temples
@@ -5149,8 +5149,8 @@ lemma	translit	render	gloss
 ὀρεινός	oreinos	gloss	hill country
 ὀρθοποδέω	orthopodeō	gloss	straightforward
 ὀρθοτομέω	orthotomeō	gloss	rightly explaining
-ὀρθρίζω	orthrizō	gloss	get up early in the morning
-ὀρθρινός	orthrinos	gloss	early in the morning
+ὀρθρίζω	orthrizō	gloss	rise-at-daybreak
+ὀρθρινός	orthrinos	gloss	at-daybreak
 ὀρθός	orthos	gloss	upright
 ὀρθῶς	orthōs	gloss	correctly
 ὀρφανός	orphanos	gloss	orphan
@@ -5232,7 +5232,7 @@ lemma	translit	render	gloss
 ὄξος	oxos	gloss	sour wine
 ὄπισθεν	opisthen	gloss	behind
 ὄρεξις	orexis	gloss	lust
-ὄρθρος	orthros	gloss	very early in the morning
+ὄρθρος	orthros	gloss	daybreak
 ὄρνεον	orneon	gloss	bird
 ὄρνις	ornis	gloss	hen
 ὄρος	oros	gloss	mountain
@@ -5276,7 +5276,7 @@ lemma	translit	render	gloss
 ὑγιής	hugiēs	gloss	in-health
 ὑγιαίνω	hugiainō	gloss	sound
 ὑγρός	hugros	gloss	green
-ὑδρία	hudria	gloss	water jar
+ὑδρία	hudria	gloss	water-jar
 ὑδροποτέω	hudropoteō	gloss	drink ~ water
 ὑδρωπικός	hudrōpikos	gloss	had dropsy
 ὑετός	huetos	gloss	rain
