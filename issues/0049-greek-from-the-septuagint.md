@@ -212,6 +212,55 @@ Still waiting:
   (Matthew 18:12). The form is middle or passive alike.
 - Names: see issue 0050.
 
+## Third survey: looser thresholds (2026-12-29)
+
+The survey was run again with pairs counted as steady at 50% and 40% and six or more
+links (225 pairs with different glosses). Changed only where the Hebrew word's gloss,
+or the Greek word's own root, is true of every New Testament use and the old gloss
+was not. Applied by the assistant at the owner's request for another pass; each can
+be reverted by its one line.
+
+| Greek | Was | Now | Why |
+|---|---|---|---|
+| ἀποκαλύπτω, ἀποκάλυψις | reveal, revelation | uncover, uncovering | גָּלָה "uncover" (52% / 86%); built on καλύπτω "cover", so the root shows. Against: the book title "Revelation" is no longer heard in Revelation 1:1 |
+| ἀνάθεμα | accursed | devoted-thing | חֵרֶם "devoted-thing" (65% / 73%, 11 links); the seed was an adjective for a noun. Romans 9:3, Galatians 1:8 and 1 Corinthians 12:3 now show the link to Joshua 6 to 7. Against: only 11 links, and in Greek use outside the Bible the word had come to mean a curse. The verb ἀναθεματίζω is still "curse": "devote" is held by προσκαρτερέω. Open |
+| παιδεία, παιδεύω, παιδευτής, ἀπαίδευτος | child-training, child-train, child-trainer, ignorant | discipline, discipline, discipliner, undisciplined | מוּסָר "discipline" (90% / 85%); Hebrews 12:5 quotes Proverbs 3:11. "child-train" was false of Luke 23:16 (Pilate) and 1 Timothy 1:20 |
+| βδέλυγμα, βδελυκτός | abomination, detestable | abhorrence, abhorrent | תּוֹעֵבַה "abhorrence" (74% / 60%); the verb βδελύσσομαι was already "abhor" |
+| ἑρπετόν | reptile | creeping-thing | רֶמֶשׂ "creeping-thing" (100% / 53%); from ἕρπω "creep". "reptile" is a modern class |
+| κολλάομαι | join | cling | דָּבַק "cling" (59% / 100%); Matthew 19:5 quotes Genesis 2:24; true of the dust in Luke 10:11 |
+| κοιλία | womb | belly | "womb" was false of Matthew 15:17 and Philippians 3:19. Shares "belly" with γαστήρ: the honest word for both. μήτρα keeps "womb" |
+| ἁρπάζω, ἁρπαγμός, ἁρπαγή, ἅρπαξ | catch up, something to be exploited, greed, swindler | snatch, snatching, plunder, snatcher | one root. "catch up" was false of the wolf in John 10:12, "greed" of Hebrews 10:34, "swindler" of the wolves in Matthew 7:15. In Philippians 2:6 "something to be exploited" chose one reading of a disputed word; "snatching" leaves open whether it is a thing held or a thing reached for |
+| βρέχω | wet | rain | "wet" was false of Luke 17:29 (fire and sulfur). In Luke 7:38 her tears now "rain" his feet |
+| ξηρός | withered | dry | "withered" was false of the dry land of Hebrews 11:29 and Matthew 23:15 |
+| λαμπάς | lamp | torch | λύχνος is "lamp"; a different word and a different thing (John 18:3) |
+| ἄστρον | heavenly-body | star | same root as ἀστήρ "star"; the distinct word was a stretch |
+| φωστήρ | star | luminary | מָאוֹר "luminary"; not the star root |
+| ἔριφος, ἐρίφιον | goat | young-goat | גְּדִי "young-goat"; τράγος keeps "goat" |
+| πένης, πενιχρός | poor | needy | אֶבְיוֹן "needy"; 2 Corinthians 9:9 quotes Psalm 112:9. πτωχός keeps "poor". ἐνδεής moved to "in-need" |
+| ἀργύριον | silver-coin | silver | "coin" was false of Acts 3:6 and 1 Peter 1:18. Like כֶּסֶף, it prints "thirty silvers" for coins |
+| σύντριμμα | ruin | shattering | from συντρίβω "shatter" |
+| ἀγαλλιάω, ἀγαλλίασις | glad, gladness | exult, exultation | גִּיל "exult"; "gladness" belongs to εὐφροσύνη |
+| σαλπίζω, γογγυσμός, διαγογγύζω | blow ~ trumpet, complaining, complain | trumpet, grumbling, grumble | each takes the word of its own root |
+
+Shared and left shared: "rain" for βρέχω/βροχή and ὑετός; "belly"; "silver"; "star".
+
+### Waiting for the owner from this survey
+
+- ἱλαστήριον "mercy seat": the Septuagint's word for כַּפֹּרֶת "coating-lid" every
+  time (100% / 77%), used in Romans 3:25 and Hebrews 9:5. The Greek word is built on
+  ἱλάσκομαι (now "be-merciful"), not on "coat", so the Hebrew gloss is not what the
+  Greek word says; "mercy seat" is Tyndale's phrase.
+- The λύτρον family is not one family in English: λύτρον and ἀντίλυτρον "ransom",
+  λυτρόομαι "redeem", λύτρωσις and ἀπολύτρωσις "redemption", λυτρωτής "deliverer".
+- κόπτω "mourn" is false of Matthew 21:8 (branches cut from trees); the word is
+  "cut", and in the middle voice to beat oneself in grief.
+- κοιμάομαι "fall-asleep" is false of people found sleeping (Luke 22:45, Acts 12:6);
+  "sleep" is held by καθεύδω.
+- πλοῖον "boat" (the grain ship of Acts 27), παραβολή "parable" (a proverb in Luke
+  4:23; מָשָׁל is "proverb"), στρατηγός "magistrate" (the temple captain of Acts 4:1),
+  ἄβυσσος "abyss" (תְּהוֹם "deep", 89% / 89%; Romans 10:7), ἄρκος "bear" (the same
+  English word as γεννάω "bear").
+
 ## Kept as the owner said
 
 συναγωγή "synagogue" and ᾅδης "hades" stay as the Greek words.
