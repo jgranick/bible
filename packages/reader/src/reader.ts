@@ -564,7 +564,10 @@ function renderChapter(app: App): void {
       prev ? h('a', { href: '#/' + formatVerseId(prev).replace(/\./g, '/') }, '← ' + formatReference(prev, app.books)) : h('span', null),
       next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null),
     ),
-    h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `, h('a', { href: '#/sources' }, 'Sources and licenses')),
+    h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `,
+      ...(chapter.verses.some((verse) => verse.tokens.some((token) => token[5]))
+        ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
+        : []), h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
   page.append(article);
   markSelection(app);
@@ -781,7 +784,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
     if (!top || !bottom) {
       top = h('span', { class: 'i-top', lang: lang === 'grc' ? 'grc' : 'he' });
       bottom = h('span', { class: 'i-gloss', dir: 'ltr' });
-      line.append(h('span', { class: 'unit' }, top, bottom));
+      line.append(h('span', { class: 'unit' + (verse.tokens[index]?.[5] ? ' added' : '') }, top, bottom));
     }
     const data = { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) };
     const cls = 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '');
