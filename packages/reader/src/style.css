@@ -515,7 +515,7 @@
 }
 
 /* A run of Textus Receptus words opens and closes with the marks the printed views use,
-   so it cannot be taken for a pronoun the build supplied (which is slanted). */
+   so it cannot be taken for a pronoun the build supplied (which is small). */
 .w.added:not(.unit .w):not(.w.added + .w.added)::before,
 .unit.added:not(.unit.added + .unit.added) .i-top::before {
   content: '⟦';
@@ -707,7 +707,9 @@
 }
 
 .supplied {
-  opacity: 0.55;
+  opacity: 0.5;
+  font-size: 0.82em;
+  font-style: normal;
 }
 
 /* Words an editor marks as words of Jesus, when the reader asks for them. */

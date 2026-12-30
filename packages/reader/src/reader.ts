@@ -734,11 +734,13 @@ function markedNodes(text: string): (Node | string)[] {
 
 /**
  * A gloss as nodes. Where the form leaves the reader a choice of pronoun, "(he/she/it)-",
- * the choice is set dimmed and slanted without its brackets, so it reads as supplied and
- * the word itself stands out. The data keeps the brackets; only the drawing changes.
+ * the choice is set small and dimmed without its brackets, a dot between its pronouns, so
+ * the word itself stands out. It is upright: the verb's ending marks the person, so the
+ * pronoun is not a supplied word as King James italics are. The data keeps the brackets
+ * and slashes; only the drawing changes.
  */
 function glossNodes(gloss: string): (Node | string)[] {
-  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/).map((piece, index) => (index % 2 ? h('i', { class: 'supplied' }, piece.replace(/[()]/g, '')) : piece));
+  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/).map((piece, index) => (index % 2 ? h('span', { class: 'supplied' }, piece.replace(/[()]/g, '').replace(/\//g, '·')) : piece));
 }
 
 function issueList(app: App, files: readonly string[]): HTMLElement {

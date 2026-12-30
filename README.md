@@ -515,8 +515,9 @@ What the reader does:
   the marking of the King James words linked to them by Strong's number; a word with no
   link takes that of the linked word before it.
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
-  "(he/she/it)-lifts", the choice is drawn dimmed and slanted without its brackets. The
-  data and copied text keep the brackets.
+  "(he/she/it)-lifts", the choice is drawn small and dimmed without its brackets, with a dot between
+  the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
+  The data keeps the brackets and slashes.
 - **Every place a word stands** (the concordance), by book, each verse shown in the
   current view with the word marked.
 - **A verse's detail** (select its number): all three views, the original, and each
