@@ -1,0 +1,10 @@
+id	at	text	after	lemma	strong	morph
+php.4.13.t1	php.4.13.6	Χριστῷ	.	Χριστός	G5547	N-DSM
+php.4.23.t1	php.4.23.10	ἀμήν	.	ἀμήν	G0281	INJ
+php.4.23.t2	php.4.23.10	πρός		πρός	G4314	PREP
+php.4.23.t3	php.4.23.10	Φιλιππησίους		Φιλιππήσιος	G5374	N-APM
+php.4.23.t4	php.4.23.10	ἐγράφη		γράφω	G1125	V-2API-3S
+php.4.23.t5	php.4.23.10	ἀπό		ἀπό	G0575	PREP
+php.4.23.t6	php.4.23.10	Ῥώμης		Ῥώμη	G4516	N-GSF
+php.4.23.t7	php.4.23.10	δι᾽		διά	G1223	PREP
+php.4.23.t8	php.4.23.10	Ἐπαφροδίτου	.	Ἐπαφρόδιτος	G1891	N-GSM

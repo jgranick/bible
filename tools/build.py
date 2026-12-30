@@ -44,6 +44,42 @@ def lex_key(lang, token):
     return unicodedata.normalize("NFC", token["lemma"]) if lang == "grc" else token["strong"]
 
 
+ADDED = ("\u27e6", "\u27e7")     # ⟦ ⟧ around a word our text lacks and another edition has
+
+
+def read_tokens(lang, path):
+    """A chapter's tokens, with the words the Textus Receptus adds (variants/tr) set in at
+    their places. An added token carries edition "tr"; every view prints it by the same
+    rules as any other word and marks it, so it is seen for what it is."""
+    tokens = list(read_tsv(path))
+    vpath = ROOT / "variants" / "tr" / path.parent.name / path.name
+    if lang != "grc" or not vpath.exists():
+        return tokens
+    verse_of = lambda t: ".".join(t["id"].split(".")[:3])
+    tail = {}        # an anchor -> the last word set in after it, so a run keeps its order
+    for row in read_tsv(vpath):
+        token = dict(row, edition="tr")
+        verse = verse_of(token)
+        anchor = row["at"] or verse
+        ids = [t["id"] for t in tokens]
+        if anchor in tail:
+            place = ids.index(tail[anchor]) + 1
+        elif row["at"]:
+            place = ids.index(row["at"]) + 1
+        else:
+            # The start of the verse, or where the verse would stand if our text lacks it.
+            number = int(verse.split(".")[2])
+            place = next((i for i, t in enumerate(tokens)
+                          if int(verse_of(t).split(".")[2]) >= number), len(tokens))
+        tokens.insert(place, token)
+        tail[anchor] = token["id"]
+    return tokens
+
+
+def mark_added(token, gloss):
+    return ADDED[0] + gloss + ADDED[1] if token is not None and token.get("edition") else gloss
+
+
 def chapter_files():
     for path in sorted((ROOT / "text").glob("*/*/*.tsv")):
         yield path.parts[-3], path
@@ -504,7 +540,19 @@ def gloss_of(token, lang, lexicon, overrides, forms=None, view="full", case_glos
 
 
 def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
-    """Yield (token, gloss) for a chapter, resolving glosses that depend on form."""
+    """Yield (token, gloss) for a chapter, resolving glosses that depend on form. A word
+    another edition adds is glossed among its neighbours, but never changes theirs: the
+    words of our text are glossed as if it were not there."""
+    if any(t.get("edition") for t in tokens):
+        own = [t for t in tokens if not t.get("edition")]
+        base = {t["id"]: g for t, g in _glossed(own, lang, lexicon, overrides, forms, view, byform)}
+        for t, gloss in _glossed(tokens, lang, lexicon, overrides, forms, view, byform):
+            yield t, base.get(t["id"], gloss)
+        return
+    yield from _glossed(tokens, lang, lexicon, overrides, forms, view, byform)
+
+
+def _glossed(tokens, lang, lexicon, overrides, forms, view, byform):
     for i, t in enumerate(tokens):
         fg = base = None
         lines = byform.get(lex_key(lang, t)) if byform else None
@@ -540,7 +588,7 @@ def literal_verses(lang, path, lexicon, view="full"):
     overrides = load_overrides(lang, path)
     forms = load_forms(lang)
     verses = collections.OrderedDict()
-    tokens = list(read_tsv(path))
+    tokens = read_tokens(lang, path)
     pairs = glossed(tokens, lang, lexicon, overrides, forms, view, load_form_glosses(lang))
     for (t, gloss), nxt in zip(pairs, tokens[1:] + [None]):
         verse = ".".join(t["id"].split(".")[:3])
@@ -557,7 +605,7 @@ def literal_verses(lang, path, lexicon, view="full"):
             elif punct and out and out[-1].endswith(" "):
                 out[-1] = out[-1][:-1] + punct + " "
             continue
-        out.append(gloss)
+        out.append(mark_added(t, gloss))
         # The source marks about 830 word boundaries as joined (no space, no maqqef).
         # The data keeps that as given; here a new word still starts after a space.
         new_word = nxt is not None and t["id"].split(".")[:4] != nxt["id"].split(".")[:4]
@@ -593,7 +641,7 @@ def show(verse):
         overrides = load_overrides(lang, path)
         forms = load_forms(lang)
         print(f"{'id':<16}{'morph':<12}{'gloss':<26}{'lemma':<14}text")
-        tokens = list(read_tsv(path))
+        tokens = read_tokens(lang, path)
         for t, gloss in glossed(tokens, lang, lexicon, overrides, forms, "full",
                                 load_form_glosses(lang)):
             if t["id"].startswith(verse + "."):
@@ -618,7 +666,7 @@ def show(verse):
 def where(key):
     key = unicodedata.normalize("NFC", key)
     for lang, path in chapter_files():
-        for t in read_tsv(path):
+        for t in read_tokens(lang, path):
             if key in (t["strong"], unicodedata.normalize("NFC", t["lemma"]), t.get("lxx_strong")):
                 print(f"{t['id']:<16}{t['lemma']:<14}{t['text']:<14}{t.get('lxx', '')}")
 

@@ -1,0 +1,13 @@
+id	at	text	after	lemma	strong	morph
+luk.6.1.t1	luk.6.1.4	δευτεροπρώτῳ		δευτερόπρωτος	G1207	A-DSN
+luk.6.7.t1	luk.6.7.2	αὐτὸν		αὐτός	G0846	P-ASM
+luk.6.10.t1	luk.6.10.18	ὑγιὴς		ὑγιής	G5199	A-NSF
+luk.6.10.t2	luk.6.10.18	ὡς		ὡς	G5613	PRT
+luk.6.10.t3	luk.6.10.18	ἡ		ὁ	G3588	T-NSF
+luk.6.10.t4	luk.6.10.18	ἄλλη	.	ἄλλος	G0243	A-NSF
+luk.6.36.t1	luk.6.36.1	οὖν		οὖν	G3767	CONJ
+luk.6.36.t2	luk.6.36.3	καὶ		καί	G2532	CONJ
+luk.6.45.t1	luk.6.45.19	θησαυροῦ		θησαυρός	G2344	N-GSM
+luk.6.45.t2	luk.6.45.19	τῆς		ὁ	G3588	T-GSF
+luk.6.45.t3	luk.6.45.19	καρδίας		καρδία	G2588	N-GSF
+luk.6.45.t4	luk.6.45.19	αὑτοῦ		ἑαυτοῦ	G1438	F-3GSM

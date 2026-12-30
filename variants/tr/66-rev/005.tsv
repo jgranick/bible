@@ -1,0 +1,15 @@
+id	at	text	after	lemma	strong	morph
+rev.5.4.t1	rev.5.4.9	καὶ		καί	G2532	CONJ
+rev.5.4.t2	rev.5.4.9	ἀναγνῶναι		ἀναγινώσκω	G0314	V-2AAN
+rev.5.5.t1	rev.5.5.25	λῦσαι		λύω	G3089	V-AAN
+rev.5.6.t1	rev.5.6.2	καὶ		καί	G2532	CONJ
+rev.5.6.t2	rev.5.6.2	ἰδού	,	ἰδού	G2400	INJ
+rev.5.7.t1	rev.5.7.4	βιβλίον		βιβλίον	G0975	N-ASN
+rev.5.9.t1	rev.5.9.21	ἡμᾶς		ἐγώ	G3165	P-1AP
+rev.5.14.t1	rev.5.14.8	εἴκοσιτέσσαρες		εἴκοσι(ν)	G1501	A-NUI
+rev.5.14.t2	rev.5.14.12	ζῶντι		ζάω	G2198	V-PAP-DSM
+rev.5.14.t3	rev.5.14.12	εἰς		εἰς	G1519	PREP
+rev.5.14.t4	rev.5.14.12	τοὺς		ὁ	G3588	T-APM
+rev.5.14.t5	rev.5.14.12	αἰωνας		αἰών	G0165	N-APM
+rev.5.14.t6	rev.5.14.12	τῶν		ὁ	G3588	T-GPM
+rev.5.14.t7	rev.5.14.12	αἰώνων	.	αἰών	G0165	N-GPM

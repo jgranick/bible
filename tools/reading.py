@@ -614,7 +614,8 @@ def hebrew_verses(path, lexicon, persons):
 def text_of(items):
     """The line the reading view prints, from its (gloss, token, joined) items."""
     out = ""
-    for gloss, _, joined in items:
+    for gloss, token, joined in items:
+        gloss = build.mark_added(token, gloss)
         out += gloss if joined or not out else " " + gloss
     return out.strip()
 
@@ -670,14 +671,27 @@ def greek_items(path, lexicon, names):
     with no token, joined to the word before it."""
     overrides = build.load_overrides(LANG, path)
     forms = build.load_forms(LANG)
-    tokens = list(build.read_tsv(path))
+    tokens = build.read_tokens(LANG, path)
     pairs = build.glossed(tokens, LANG, lexicon, overrides, forms, "plain",
                           build.load_form_glosses(LANG))
     verses = collections.OrderedDict()
+    pairs = list(pairs)
+    # A verse of our text is ordered from its own words alone. The words another edition
+    # adds are set in afterwards, each after the word of ours it followed, so they never
+    # change the order, the articles or the punctuation of what our text says. A verse
+    # that only the other edition has is ordered by the same rules as any other.
+    mixed = {".".join(t["id"].split(".")[:3]) for t, _ in pairs if not t.get("edition")}
+    extras = collections.defaultdict(list)       # verse -> (our token before it, word, punctuation)
+    before = {}
     for t, gloss in pairs:
         verse = ".".join(t["id"].split(".")[:3])
         segments = verses.setdefault(verse, [[[], ""]])
         punct = "".join(build.PUNCT.get(c, c) for c in t["after"] if c not in build.DROP)
+        if t.get("edition") and verse in mixed:
+            if not gloss.startswith(build.HIDDEN):
+                extras[verse].append((list(before.get(verse, [])), t, gloss, punct))
+            continue
+        before.setdefault(verse, []).append(t)
         if not gloss.startswith(build.HIDDEN):
             segments[-1][0].append(Word(t, gloss))
         if punct:
@@ -701,6 +715,22 @@ def greek_items(path, lexicon, names):
             items += [(w.gloss, w.token, False) for w in seg]
             if punct:
                 items.append((punct, None, bool(seg)))
+        tail = {}
+        for earlier, token, gloss, punct in extras.get(verse, []):
+            # After the last, in the order now printed, of the words of ours that came
+            # before it, and after any added word already set there; at the start if none.
+            shown = [id(tok) for _, tok, _ in items]
+            kept = [id(t) for t in earlier if id(t) in shown]
+            anchor = max(kept, key=shown.index) if kept else None
+            place = shown.index(tail.get(anchor, anchor)) + 1 if tail.get(anchor, anchor) in shown else 0
+            if anchor is None and None in tail:
+                place = shown.index(tail[None]) + 1
+            # Our word's own punctuation stays with it: the added word goes after it.
+            while anchor is not None and place < len(items) and items[place][1] is None and tail.get(anchor) is None:
+                place += 1
+            new = [(gloss, token, False)] + ([(punct, None, True)] if punct else [])
+            items[place:place] = new
+            tail[anchor] = id(token)
         out[verse] = items
     return out
 

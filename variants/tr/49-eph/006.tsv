@@ -1,0 +1,15 @@
+id	at	text	after	lemma	strong	morph
+eph.6.8.t1	eph.6.8.4	ἐάν		ἐάν	G1437	COND
+eph.6.8.t2	eph.6.8.4	τι		τις	G5100	X-ASN
+eph.6.10.t1	eph.6.10.2	ἀδελφοί		ἀδελφός	G0080	N-VPM
+eph.6.10.t2	eph.6.10.2	μου	,	ἐγώ	G3165	P-1GS
+eph.6.12.t1	eph.6.12.22	αἰῶνος		αἰών	G0165	N-GSM
+eph.6.16.t1	eph.6.16.15	τὰ		ὁ	G3588	T-APN
+eph.6.24.t1	eph.6.24.13	ἀμήν		ἀμήν	G0281	INJ
+eph.6.24.t2	eph.6.24.13	πρός		πρός	G4314	PREP
+eph.6.24.t3	eph.6.24.13	Εφέσιους		Ἐφέσιος	G2180	A-APM
+eph.6.24.t4	eph.6.24.13	ἐγράφη		γράφω	G1125	V-2API-3S
+eph.6.24.t5	eph.6.24.13	ἀπό		ἀπό	G0575	PREP
+eph.6.24.t6	eph.6.24.13	Ῥώμης		Ῥώμη	G4516	N-GSF
+eph.6.24.t7	eph.6.24.13	διά		διά	G1223	PREP
+eph.6.24.t8	eph.6.24.13	τυχικοῦ	.	Τυχικός	G5190	N-GSM

@@ -1,0 +1,31 @@
+id	at	text	after	lemma	strong	morph
+jhn.6.11.t1	jhn.6.11.9	τοῖς		ὁ	G3588	T-DPM
+jhn.6.11.t2	jhn.6.11.9	μαθηταῖς		μαθητής	G3101	N-DPM
+jhn.6.11.t3	jhn.6.11.9	οἱ		ὁ	G3588	T-NPM
+jhn.6.11.t4	jhn.6.11.9	δὲ		δέ	G1161	CONJ
+jhn.6.11.t5	jhn.6.11.9	μαθηταὶ		μαθητής	G3101	N-NPM
+jhn.6.22.t1	jhn.6.22.19	ἐκεῖνο		ἐκεῖνος	G1565	D-NSN
+jhn.6.22.t2	jhn.6.22.19	εἰς		εἰς	G1519	PREP
+jhn.6.22.t3	jhn.6.22.19	ὃ		ὅς	G3739	R-ASN
+jhn.6.22.t4	jhn.6.22.19	ἐνέβησαν		ἐμβαίνω	G1684	V-2AAI-3P
+jhn.6.22.t5	jhn.6.22.19	οἱ		ὁ	G3588	T-NPM
+jhn.6.22.t6	jhn.6.22.19	μαθηταὶ		μαθητής	G3101	N-NPM
+jhn.6.22.t7	jhn.6.22.19	αὐτοῦ	,	αὐτός	G0846	P-GSM
+jhn.6.23.t1		ἄλλα		ἄλλος	G0243	A-NPN
+jhn.6.35.t1	jhn.6.35.1	δὲ		δέ	G1161	CONJ
+jhn.6.39.t1	jhn.6.39.8	πατρός	,	πατήρ	G3962	N-GSM
+jhn.6.39.t2	jhn.6.39.20	ἐν		ἐν	G1722	PREP
+jhn.6.43.t1	jhn.6.43.1	οὖν		οὖν	G3767	CONJ
+jhn.6.45.t1	jhn.6.45.11	οὖν		οὖν	G3767	CONJ
+jhn.6.47.t1	jhn.6.47.6	εἰς		εἰς	G1519	PREP
+jhn.6.47.t2	jhn.6.47.6	ἐμέ		ἐγώ	G1473	P-1AS
+jhn.6.51.t1	jhn.6.51.33	ἣν		ὅς	G3739	R-ASF
+jhn.6.51.t2	jhn.6.51.33	ἐγὼ		ἐγώ	G1473	P-1NS
+jhn.6.51.t3	jhn.6.51.33	δώσω		δίδωμι	G1325	V-FAI-1S
+jhn.6.58.t1	jhn.6.58.13	ὑμῶν		σύ	G4771	P-2GP
+jhn.6.58.t2	jhn.6.58.13	μάννα		μάννα	G3131	N-ASN
+jhn.6.68.t1	jhn.6.68.1	οὖν		οὖν	G3767	CONJ
+jhn.6.69.t1	jhn.6.69.8	ὁ		ὁ	G3588	T-NSM
+jhn.6.69.t2	jhn.6.69.8	χριστὸς		Χριστός	G5547	N-NSM
+jhn.6.69.t3	jhn.6.69.12	τοῦ		ὁ	G3588	T-GSM
+jhn.6.69.t4	jhn.6.69.12	ζῶντος	.	ζάω	G2198	V-PAP-GSM

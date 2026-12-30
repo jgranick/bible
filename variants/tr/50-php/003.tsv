@@ -1,0 +1,12 @@
+id	at	text	after	lemma	strong	morph
+php.3.10.t1	php.3.10.10	τὴν		ὁ	G3588	T-ASF
+php.3.10.t2	php.3.10.11	τῶν		ὁ	G3588	T-GPN
+php.3.12.t1	php.3.12.18	Ἰησοῦ	.	Ἰησοῦς	G2424	N-GSM
+php.3.16.t1	php.3.16.7	κανόνι	,	κανών	G2583	N-DSM
+php.3.16.t2	php.3.16.7	τὸ		ὁ	G3588	T-ASN
+php.3.16.t3	php.3.16.7	αὐτὸ		αὐτός	G0846	P-ASN
+php.3.16.t4	php.3.16.7	φρονεῖν	.	φρονέω	G5426	V-PAN
+php.3.21.t1	php.3.21.7	εἰς		εἰς	G1519	PREP
+php.3.21.t2	php.3.21.7	τὸ		ὁ	G3588	T-ASN
+php.3.21.t3	php.3.21.7	γενέσθαι		γίνομαι	G1096	V-2ADN
+php.3.21.t4	php.3.21.7	αὐτὸ		αὐτός	G0846	P-ASN

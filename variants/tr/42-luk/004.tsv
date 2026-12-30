@@ -1,0 +1,23 @@
+id	at	text	after	lemma	strong	morph
+luk.4.2.t1	luk.4.2.17	ὕστερον		ὕστερος	G5306	A-ASN-C
+luk.4.4.t1	luk.4.4.15	ἀλλ᾽		ἀλλά	G0235	CONJ
+luk.4.4.t2	luk.4.4.15	ἐπὶ		ἐπί	G1909	PREP
+luk.4.4.t3	luk.4.4.15	παντὶ		πᾶς	G3956	A-DSN
+luk.4.4.t4	luk.4.4.15	ῥήματι		ῥῆμα	G4487	N-DSN
+luk.4.4.t5	luk.4.4.15	θεοῦ	.	θεός	G2316	N-GSM
+luk.4.5.t1	luk.4.5.3	διάβολος		διάβολος	G1228	A-NSM
+luk.4.5.t2	luk.4.5.3	εἰς		εἰς	G1519	PREP
+luk.4.5.t3	luk.4.5.3	ὄρος		ὄρος	G3735	N-ASN
+luk.4.5.t4	luk.4.5.3	ὑψηλὸν		ὑψηλός	G5308	A-ASN
+luk.4.6.t1	luk.4.6.20	ἐὰν		ἐάν	G1437	COND
+luk.4.8.t1	luk.4.8.6	ὕπαγε		ὑπάγω	G5217	V-PAM-2S
+luk.4.8.t2	luk.4.8.6	ὀπίσω		ὀπίσω	G3694	PREP
+luk.4.8.t3	luk.4.8.6	μου		ἐγώ	G3165	P-1GS
+luk.4.8.t4	luk.4.8.6	Σατανᾶ·		Σατανᾶς	G4567	N-VSM
+luk.4.18.t1	luk.4.18.12	ἰὰσασθαι		ἰάομαι	G2390	V-ADN
+luk.4.18.t2	luk.4.18.12	τοὺς		ὁ	G3588	T-APM
+luk.4.18.t3	luk.4.18.12	συντετριμμένους		συντρίβω	G4937	V-RPP-APM
+luk.4.18.t4	luk.4.18.12	τὴν		ὁ	G3588	T-ASF
+luk.4.18.t5	luk.4.18.12	καρδίαν		καρδία	G2588	N-ASF
+luk.4.41.t1	luk.4.41.12	ὁ		ὁ	G3588	T-NSM
+luk.4.41.t2	luk.4.41.12	χριστὸς		Χριστός	G5547	N-NSM

@@ -1,0 +1,52 @@
+id	at	text	after	lemma	strong	morph
+mrk.9.2.t1	mrk.9.2.13	τὸν		ὁ	G3588	T-ASM
+mrk.9.3.t1	mrk.9.3.8	ὡς		ὡς	G5613	PRT
+mrk.9.3.t2	mrk.9.3.8	χιών	,	χιών	G5510	N-NSF
+mrk.9.16.t1	mrk.9.16.3	γραμματεῖς·		γραμματεύς	G1122	N-APM
+mrk.9.16.t2	mrk.9.16.6	αὐτούς;		αὐτός	G0846	P-APM
+mrk.9.23.t1	mrk.9.23.8	πιστεῦσαι	,	πιστεύω	G4100	V-AAN
+mrk.9.24.t1	mrk.9.24.6	μετὰ		μετά	G3326	PREP
+mrk.9.24.t2	mrk.9.24.6	δακρύων		δάκρυον	G1144	N-GPN
+mrk.9.24.t3	mrk.9.24.8	κύριε·		κύριος	G2962	N-VSM
+mrk.9.29.t1	mrk.9.29.14	καὶ		καί	G2532	CONJ
+mrk.9.29.t2	mrk.9.29.14	νηστείᾳ	.	νηστεία	G3521	N-DSF
+mrk.9.33.t1	mrk.9.33.15	πρὸς		πρός	G4314	PREP
+mrk.9.33.t2	mrk.9.33.15	ἑαυτοὺς		ἑαυτοῦ	G1438	F-2APM
+mrk.9.38.t1	mrk.9.38.13	ὃς		ὅς	G3739	R-NSM
+mrk.9.38.t2	mrk.9.38.13	οὐκ		οὐ	G3756	PRT-N
+mrk.9.38.t3	mrk.9.38.13	ἀκολουθεῖ		ἀκολουθέω	G0190	V-PAI-3S
+mrk.9.38.t4	mrk.9.38.13	ἡμῖν		ἐγώ	G3165	P-1DP
+mrk.9.44.t1		ὅπου		ὅπου	G3699	CONJ
+mrk.9.44.t2		ὁ		ὁ	G3588	T-NSM
+mrk.9.44.t3		σκώληξ		σκώληξ	G4663	N-NSM
+mrk.9.44.t4		αὐτῶν		αὐτός	G0846	P-GPM
+mrk.9.44.t5		οὐ		οὐ	G3756	PRT-N
+mrk.9.44.t6		τελευτᾷ		τελευτάω	G5053	V-PAI-3S
+mrk.9.44.t7		καὶ		καί	G2532	CONJ
+mrk.9.44.t8		τὸ		ὁ	G3588	T-ASN
+mrk.9.44.t9		πῦρ		πῦρ	G4442	N-ASN
+mrk.9.44.t10		οὐ		οὐ	G3756	PRT-N
+mrk.9.44.t11		σβέννυται		σβέννυμι	G4570	V-PPI-3S
+mrk.9.45.t1	mrk.9.45.26	εἰς		εἰς	G1519	PREP
+mrk.9.45.t2	mrk.9.45.26	τὸ		ὁ	G3588	T-ASN
+mrk.9.45.t3	mrk.9.45.26	πῦρ		πῦρ	G4442	N-ASN
+mrk.9.45.t4	mrk.9.45.26	τὸ		ὁ	G3588	T-ASN
+mrk.9.45.t5	mrk.9.45.26	ἄσβεστον	.	ἄσβεστος	G0762	A-ASN
+mrk.9.46.t1		ὅπου		ὅπου	G3699	CONJ
+mrk.9.46.t2		ὁ		ὁ	G3588	T-NSM
+mrk.9.46.t3		σκώληξ		σκώληξ	G4663	N-NSM
+mrk.9.46.t4		αὐτῶν		αὐτός	G0846	P-GPM
+mrk.9.46.t5		οὐ		οὐ	G3756	PRT-N
+mrk.9.46.t6		τελευτᾷ		τελευτάω	G5053	V-PAI-3S
+mrk.9.46.t7		καὶ		καί	G2532	CONJ
+mrk.9.46.t8		τὸ		ὁ	G3588	T-NSN
+mrk.9.46.t9		πῦρ		πῦρ	G4442	N-NSN
+mrk.9.46.t10		οὐ		οὐ	G3756	PRT-N
+mrk.9.46.t11		σβέννυται	.	σβέννυμι	G4570	V-PPI-3S
+mrk.9.47.t1	mrk.9.47.27	τοῦ		ὁ	G3588	T-GSN
+mrk.9.47.t2	mrk.9.47.27	πυρός		πῦρ	G4442	N-GSN
+mrk.9.49.t1	mrk.9.49.4	καὶ		καί	G2532	CONJ
+mrk.9.49.t2	mrk.9.49.4	πᾶσα		πᾶς	G3956	A-NSF
+mrk.9.49.t3	mrk.9.49.4	θυσία		θυσία	G2378	N-NSF
+mrk.9.49.t4	mrk.9.49.4	ἁλὶ		ἅλα	G0251	N-DSM
+mrk.9.49.t5	mrk.9.49.4	ἁλισθήσεται	.	ἁλίζω	G0233	V-FPI-3S

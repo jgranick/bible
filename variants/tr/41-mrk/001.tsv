@@ -1,0 +1,17 @@
+id	at	text	after	lemma	strong	morph
+mrk.1.1.t1	mrk.1.1.5	υἱοῦ		υἱός	G5207	N-GSM
+mrk.1.1.t2	mrk.1.1.5	θεοῦ·		θεός	G2316	N-GSM
+mrk.1.2.t1	mrk.1.2.8	ἐγὼ		ἐγώ	G1473	P-1NS
+mrk.1.2.t2	mrk.1.2.20	ἔμπροσθέν		ἔμπροσθεν	G1715	PREP
+mrk.1.2.t3	mrk.1.2.20	σου	.	σύ	G4771	P-2GS
+mrk.1.4.t1	mrk.1.4.7	καὶ		καί	G2532	CONJ
+mrk.1.14.t1	mrk.1.14.2	δὲ		δέ	G1161	CONJ
+mrk.1.14.t2	mrk.1.14.15	τῆς		ὁ	G3588	T-GSF
+mrk.1.14.t3	mrk.1.14.15	βασιλείας		βασιλεία	G0932	N-GSF
+mrk.1.21.t1	mrk.1.21.8	εἰσελθὼν		εἰσέρχομαι	G1525	V-2AAP-NSM
+mrk.1.24.t1	mrk.1.24.1	ἔα		ἔα	G1436	INJ
+mrk.1.31.t1	mrk.1.31.12	εὐθέως	,	εὐθέως	G2112	ADV
+mrk.1.40.t1	mrk.1.40.9	καὶ		καί	G2532	CONJ
+mrk.1.41.t1	mrk.1.41.1	σπλαγχνισθεὶς		σπλαγχνίζομαι	G4697	V-AOP-NSM
+mrk.1.42.t1	mrk.1.42.1	εἰπόντος		λέγω	G2036	V-2AAP-GSM
+mrk.1.42.t2	mrk.1.42.1	αὐτοῦ		αὐτός	G0846	P-GSM

@@ -1,0 +1,15 @@
+id	at	text	after	lemma	strong	morph
+mrk.8.9.t1	mrk.8.9.2	οἱ		ὁ	G3588	T-NPM
+mrk.8.9.t2	mrk.8.9.2	φαγόντες		ἐσθίω	G5315	V-2AAP-NPM
+mrk.8.13.t1	mrk.8.13.5	πλοῖον		πλοῖον	G4143	N-ASN
+mrk.8.17.t1	mrk.8.17.2	Ἰησοῦς		Ἰησοῦς	G2424	N-NSM
+mrk.8.17.t2	mrk.8.17.14	ἔτι		ἔτι	G2089	ADV
+mrk.8.21.t1	mrk.8.21.4	πῶς		πῶς	G4459	PRT-I
+mrk.8.25.t1	mrk.8.25.10	ἐποίησεν		ποιέω	G4160	V-AAI-3S
+mrk.8.25.t2	mrk.8.25.10	αὐτὸν		αὐτός	G0846	P-ASM
+mrk.8.26.t1	mrk.8.26.12	μηδὲ		μηδέ	G3366	CONJ-N
+mrk.8.26.t2	mrk.8.26.12	εἴπῃς		λέγω	G2036	V-2AAS-2S
+mrk.8.26.t3	mrk.8.26.12	τινὶ		τις	G5100	X-DSM
+mrk.8.26.t4	mrk.8.26.12	ἐν		ἐν	G1722	PREP
+mrk.8.26.t5	mrk.8.26.12	τῇ		ὁ	G3588	T-DSF
+mrk.8.26.t6	mrk.8.26.12	κώμῃ	.	κώμη	G2968	N-DSF

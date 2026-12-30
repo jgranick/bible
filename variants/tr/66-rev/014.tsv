@@ -1,0 +1,11 @@
+id	at	text	after	lemma	strong	morph
+rev.14.5.t1	rev.14.5.10	ἐνώπιον		ἐνώπιον	G1799	PREP
+rev.14.5.t2	rev.14.5.10	τοῦ		ὁ	G3588	T-GSM
+rev.14.5.t3	rev.14.5.10	θρόνου		θρόνος	G2362	N-GSM
+rev.14.5.t4	rev.14.5.10	τοῦ		ὁ	G3588	T-GSM
+rev.14.5.t5	rev.14.5.10	θεοῦ	.	θεός	G2316	N-GSM
+rev.14.8.t1	rev.14.8.9	ἡ		ὁ	G3588	T-NSF
+rev.14.8.t2	rev.14.8.9	πόλις		πόλις	G4172	N-NSF
+rev.14.13.t1	rev.14.13.7	μοι·		ἐγώ	G3165	P-1DS
+rev.14.15.t1	rev.14.15.24	σοι		σύ	G4771	P-2DS
+rev.14.18.t1	rev.14.18.3	ἐξῆλθεν		ἐξέρχομαι	G1831	V-2AAI-3S

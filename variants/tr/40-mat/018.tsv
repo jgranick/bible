@@ -1,0 +1,18 @@
+id	at	text	after	lemma	strong	morph
+mat.18.11.t1		ἦλθεν		ἔρχομαι	G2064	V-2AAI-3S
+mat.18.11.t2		γὰρ		γάρ	G1063	CONJ
+mat.18.11.t3		ὁ		ὁ	G3588	T-NSM
+mat.18.11.t4		υἱὸς		υἱός	G5207	N-NSM
+mat.18.11.t5		τοῦ		ὁ	G3588	T-GSM
+mat.18.11.t6		ἀνθρώπου		ἄνθρωπος	G0444	N-GSM
+mat.18.11.t7		σῶσαι		σῴζω	G4982	V-AAN
+mat.18.11.t8		τὸ		ὁ	G3588	T-ASN
+mat.18.11.t9		ἀπολωλός	.	ἀπόλλυμι	G0622	V-2RAP-ASN
+mat.18.29.t1	mat.18.29.5	εἰς		εἰς	G1519	PREP
+mat.18.29.t2	mat.18.29.5	τοὺς		ὁ	G3588	T-APM
+mat.18.29.t3	mat.18.29.5	πόδας		πούς	G4228	N-APM
+mat.18.29.t4	mat.18.29.5	αὐτοῦ		αὐτός	G0846	P-GSM
+mat.18.29.t5	mat.18.29.12	πάντα		πᾶς	G3956	A-APN
+mat.18.35.t1	mat.18.35.20	τὰ		ὁ	G3588	T-APN
+mat.18.35.t2	mat.18.35.20	παραπτώματα		παράπτωμα	G3900	N-APN
+mat.18.35.t3	mat.18.35.20	αὐτῶν	.	αὐτός	G0846	P-GPM

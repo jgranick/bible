@@ -12,6 +12,7 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 | Layer | Path | One line is | Edited by |
 |---|---|---|---|
 | Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme, as the source gives it plus patches | the importer only |
+| Added words | `variants/tr/<book>/<chapter>.tsv` | one word the Textus Receptus has and our Greek text lacks | `tools/textus.py` only |
 | Patches | `patches/<lang>.tsv` | one correction to the source edition | you |
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
@@ -46,6 +47,32 @@ jhn.1.1.5   λόγος   ,      λόγος   G3056   N-NSM
   joined to it, otherwise the punctuation.
 - Hebrew rows also carry `lxx` and `lxx_strong`: the Septuagint word that translates
   this Hebrew word, with its Greek Strong's number.
+
+### Words another edition adds
+
+Our Greek text is the SBL edition. The King James Version was made from the Textus
+Receptus, which has words, sentences and fifteen whole verses the SBL edition leaves out
+(Matthew 17:21, Acts 8:37, the sentence of the three in heaven in 1 John 5:7). They are in
+`variants/tr/`, one word per line:
+
+```
+id            at            text      after  lemma     strong  morph
+1jn.5.7.t1    1jn.5.7.5     ἕν               ἐν        G1722   PREP
+mat.17.21.t1                Τοῦτο            οὗτος     G3778   D-NSN
+```
+
+`at` is the token of ours the word follows; blank is the start of the verse, or a verse
+our text does not have. The build sets these words in at their places and glosses them from
+the same lexicon and forms. Every printed view marks them, `⟦in⟧ ⟦the⟧ ⟦heaven⟧`, and the
+reader draws them faded. They never change our text: its words are glossed, ordered and
+punctuated as if the added words were absent, and `tools/check.py` still compares `text/`
+alone with its source.
+
+What is taken is narrow on purpose: a word Scrivener's Textus Receptus has, the SBL
+edition lacks, and the source counts as changing a translation. Not taken: differences of
+spelling or word order, a word the Textus Receptus has in place of another, what the SBL
+edition has and the Textus Receptus lacks, and 108 words in verses the two number
+differently (the doxology of Romans among them).
 
 ### Patches
 
@@ -409,6 +436,7 @@ tools/build.py where G0026      # every token matching a lemma, Strong's number,
                                 # or Septuagint equivalent
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
                                 # confirm every translation verse maps onto the original
+tools/textus.py                 # re-import variants/tr from raw/ (only when the source changes)
 tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 ```
@@ -471,6 +499,9 @@ What the reader does:
   up by Strong's number: where a dictionary splits a number our text does not ("son",
   H1121a and H1121b), every part is shown, and the Brown-Driver-Briggs transcription is
   unfinished at its source, so some entries are brief.
+- **Words only the Textus Receptus has** are drawn faded in every view, and a verse made
+  of them is a faded line. A word's detail names the edition. King James words that had
+  no counterpart in our text link to them.
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
   "(he/she/it)-lifts", the choice is drawn dimmed and slanted without its brackets. The
   data and copied text keep the brackets.
@@ -497,7 +528,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | File | Contents |
 |---|---|
 | `books.json` | The books, their language, and the verses in each chapter. |
-| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]`, the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them. |
+| `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |

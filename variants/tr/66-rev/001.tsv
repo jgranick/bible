@@ -1,0 +1,28 @@
+id	at	text	after	lemma	strong	morph
+rev.1.4.t1	rev.1.4.13	τοῦ		ὁ	G3588	T-GSM
+rev.1.6.t1	rev.1.6.4	καὶ		καί	G2532	CONJ
+rev.1.8.t1	rev.1.8.7	ἀρχὴ		ἀρχή	G0746	N-NSF
+rev.1.8.t2	rev.1.8.7	καὶ		καί	G2532	CONJ
+rev.1.8.t3	rev.1.8.7	τέλος	,	τέλος	G5056	N-NSN
+rev.1.9.t1	rev.1.9.16	Χριστῷ	,	Χριστός	G5547	N-DSM
+rev.1.9.t2	rev.1.9.32	Χριστοῦ	.	Χριστός	G5547	N-GSM
+rev.1.11.t1	rev.1.11.1	ἐγώ		ἐγώ	G1473	P-1NS
+rev.1.11.t2	rev.1.11.1	ἐιμι		εἰμί	G1510	V-PAI-1S
+rev.1.11.t3	rev.1.11.1	τὸ		ὁ	G3588	T-NSN
+rev.1.11.t4	rev.1.11.1	Α		Ἄλφα	G0001	N-NSN
+rev.1.11.t5	rev.1.11.1	καὶ		καί	G2532	CONJ
+rev.1.11.t6	rev.1.11.1	τὸ		ὁ	G3588	T-NSN
+rev.1.11.t7	rev.1.11.1	Ω	,	Ὦ	G5598	N-NSN
+rev.1.11.t8	rev.1.11.1	ὃ		ὁ	G3588	T-NSM
+rev.1.11.t9	rev.1.11.1	πρῶτος		πρῶτος	G4413	A-NSM-S
+rev.1.11.t10	rev.1.11.1	καὶ		καί	G2532	CONJ
+rev.1.11.t11	rev.1.11.1	ὁ		ὁ	G3588	T-NSM
+rev.1.11.t12	rev.1.11.1	ἔσχατος·		ἔσχατος	G2078	A-NSM-S
+rev.1.11.t13	rev.1.11.1	καὶ		καί	G2532	CONJ
+rev.1.11.t14	rev.1.11.11	ταῖς		ὁ	G3588	T-DPF
+rev.1.11.t15	rev.1.11.11	ἐν		ἐν	G1722	PREP
+rev.1.11.t16	rev.1.11.11	Ἀσίᾳ·		Ἀσία	G0773	N-DSF
+rev.1.13.t1	rev.1.13.4	ἑπτὰ		ἑπτά	G2033	A-NUI
+rev.1.17.t1	rev.1.17.16	χεῖρα		χείρ	G5495	N-ASF
+rev.1.18.t1	rev.1.18.15	ἀμήν		ἀμήν	G0281	INJ
+rev.1.20.t1	rev.1.20.29	εἶδες		οἶδα	G1492	V-2AAI-2S

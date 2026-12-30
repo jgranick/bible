@@ -1,0 +1,9 @@
+id	at	text	after	lemma	strong	morph
+rev.22.1.t1	rev.22.1.4	καθαρὸν		καθαρός	G2513	A-ASN
+rev.22.2.t1	rev.22.2.18	ἕνα		εἷς	G1520	A-ASM
+rev.22.5.t1	rev.22.5.12	φωτὸς		φῶς	G5457	N-GSN
+rev.22.20.t1	rev.22.20.8	ναί		ναί	G3483	PRT
+rev.22.21.t1	rev.22.21.4	ημῶν		ἐγώ	G3165	P-1GP
+rev.22.21.t2	rev.22.21.5	Χριστοῦ		Χριστός	G5547	N-GSM
+rev.22.21.t3	rev.22.21.7	ὑμῶν	.	σύ	G4771	P-2GP
+rev.22.21.t4	rev.22.21.7	ἀμήν	.	ἀμήν	G0281	INJ

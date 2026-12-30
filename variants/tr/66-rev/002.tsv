@@ -1,0 +1,16 @@
+id	at	text	after	lemma	strong	morph
+rev.2.3.t1	rev.2.3.9	κεκοπίακας		κοπιάω	G2872	V-RAI-2S
+rev.2.3.t2	rev.2.3.11	κέκμηκας	.	κάμνω	G2577	V-RAI-2S
+rev.2.5.t1	rev.2.5.16	τάχει		τάχος	G5034	N-DSN
+rev.2.7.t1	rev.2.7.23	μέσῶ		μέσος	G3319	A-DSN
+rev.2.9.t1	rev.2.9.2	τὰ		ὁ	G3588	T-APN
+rev.2.9.t2	rev.2.9.2	ἔργα		ἔργον	G2041	N-APN
+rev.2.9.t3	rev.2.9.2	καὶ		καί	G2532	CONJ
+rev.2.13.t1	rev.2.13.1	τὰ		ὁ	G3588	T-APN
+rev.2.13.t2	rev.2.13.1	ἔργα		ἔργον	G2041	N-APN
+rev.2.13.t3	rev.2.13.1	σου	,	σύ	G4771	P-2GS
+rev.2.13.t4	rev.2.13.1	καὶ		καί	G2532	CONJ
+rev.2.15.t1	rev.2.15.7	τῶν		ὁ	G3588	T-GPM
+rev.2.17.t1	rev.2.17.14	φαγεῖν		ἐσθίω	G5315	V-2AAN
+rev.2.17.t2	rev.2.17.14	ἀπὸ		ἀπό	G0575	PREP
+rev.2.20.t1	rev.2.20.4	ὀλίγα		ὀλίγος	G3641	A-APN

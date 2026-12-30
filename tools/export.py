@@ -173,7 +173,7 @@ def reading_items(items):
 
 
 def line(items):
-    return "".join(g + trail for g, _, trail in items).strip()
+    return "".join(build.mark_added(t, g) + trail for g, t, trail in items).strip()
 
 
 # Names of grammar, for describing a code in words. These are the terms of the source's
@@ -290,7 +290,7 @@ def main():
         meanings = {(r["slot"], r["code"]): r["meaning"]
                     for r in build.read_tsv(build.ROOT / "forms" / f"{lang}.tsv")}
         byform = build.load_form_glosses(lang)
-        tokens = list(build.read_tsv(path))
+        tokens = build.read_tokens(lang, path)
         full = {t["id"]: g for t, g in build.glossed(tokens, lang, lexicon, overrides, forms,
                                                      "full", byform)}
         plain = plain_items(lang, tokens, list(build.glossed(
@@ -323,7 +323,8 @@ def main():
                     after = " " if lang == "hbo" and new_word else ""
                 elif after != "\u05be":
                     after = "".join(c for c in after if c not in ("\u05e4", "\u05e1")).strip() + " "
-                rows.append([t["text"], key, t["morph"], full[t["id"]], after])
+                rows.append([t["text"], key, t["morph"], full[t["id"]], after]
+                            + ([t["edition"]] if t.get("edition") else []))
             by_number = collections.defaultdict(list)
             for i, t in enumerate(vtokens):
                 for number in re.findall(r"[GH]\d{4}", t.get("strong", "")):
@@ -333,7 +334,10 @@ def main():
             ritems = reading_items(read.get(verse, []))
             link = lambda items: [[g, at[t["id"]] if t else -1, trail] for g, t, trail in items]
             eng = {name: [] for name in TRANSLATIONS}
-            for e in versemap.to_eng(verse):
+            # A verse only another edition has is one the verse map says our text lacks;
+            # the translations number it as that edition does.
+            added = all(t.get("edition") for t in vtokens)
+            for e in ([verse] if added else versemap.to_eng(verse)):
                 for name in TRANSLATIONS:
                     found = translation(name, bdir, int(e.split(".")[1])).get(e)
                     if found is None:

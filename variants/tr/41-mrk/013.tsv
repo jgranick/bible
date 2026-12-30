@@ -1,0 +1,24 @@
+id	at	text	after	lemma	strong	morph
+mrk.13.8.t1	mrk.13.8.15	καὶ		καί	G2532	CONJ
+mrk.13.8.t2	mrk.13.8.15	ταραχαί·		ταραχή	G5016	N-NPF
+mrk.13.11.t1	mrk.13.11.9	μηδὲ		μηδέ	G3366	CONJ-N
+mrk.13.11.t2	mrk.13.11.9	μελετᾶτε·		μελετάω	G3191	V-PAM-2P
+mrk.13.14.t1	mrk.13.14.7	τὸ		ὁ	G3588	T-ASN
+mrk.13.14.t2	mrk.13.14.7	ῥηθὲν		λέγω	G2046	V-APP-ASN
+mrk.13.14.t3	mrk.13.14.7	ὑπὸ		ὑπό	G5259	PREP
+mrk.13.14.t4	mrk.13.14.7	Δανιὴλ		Δανιήλ	G1158	N-GSM
+mrk.13.14.t5	mrk.13.14.7	τοῦ		ὁ	G3588	T-GSM
+mrk.13.14.t6	mrk.13.14.7	προφήτου		προφήτης	G4396	N-GSM
+mrk.13.15.t1	mrk.13.15.1	δὲ		δέ	G1161	CONJ
+mrk.13.15.t2	mrk.13.15.6	εἰς		εἰς	G1519	PREP
+mrk.13.15.t3	mrk.13.15.6	τὴν		ὁ	G3588	T-ASF
+mrk.13.15.t4	mrk.13.15.6	οἰκίαν		οἰκία	G3614	N-ASF
+mrk.13.18.t1	mrk.13.18.5	ἡ		ὁ	G3588	T-NSF
+mrk.13.18.t2	mrk.13.18.5	φυγὴ		φυγή	G5437	N-NSF
+mrk.13.18.t3	mrk.13.18.5	ὑμῶν		σύ	G4771	P-2GP
+mrk.13.21.t1	mrk.13.21.10	ἢ	,	ἤ	G2228	CONJ
+mrk.13.23.t1	mrk.13.23.3	ἰδού		ἰδού	G2400	INJ
+mrk.13.27.t1	mrk.13.27.5	αὐτοῦ		αὐτός	G0846	P-GSM
+mrk.13.27.t2	mrk.13.27.9	αὐτοῦ		αὐτός	G0846	P-GSM
+mrk.13.33.t1	mrk.13.33.2	καὶ		καί	G2532	CONJ
+mrk.13.33.t2	mrk.13.33.2	προσεύχεσθε·		προσεύχομαι	G4336	V-PNM-2P

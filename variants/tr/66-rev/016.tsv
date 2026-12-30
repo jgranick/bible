@@ -1,0 +1,15 @@
+id	at	text	after	lemma	strong	morph
+rev.16.3.t1	rev.16.3.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.4.t1	rev.16.4.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.5.t1	rev.16.5.8	κύριε		κύριος	G2962	N-VSM
+rev.16.7.t1	rev.16.7.2	ἄλλου		ἄλλος	G0243	A-GSM
+rev.16.7.t2	rev.16.7.2	ἐκ		ἐκ	G1537	PREP
+rev.16.8.t1	rev.16.8.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.10.t1	rev.16.10.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.12.t1	rev.16.12.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.14.t1	rev.16.14.11	τῆς		ὁ	G3588	T-GSF
+rev.16.14.t2	rev.16.14.11	γῆς		γῆ	G1093	N-GSF
+rev.16.14.t3	rev.16.14.11	καὶ		καί	G2532	CONJ
+rev.16.17.t1	rev.16.17.3	ἄγγελος		ἄγγελος	G0032	N-NSM
+rev.16.17.t2	rev.16.17.17	τοῦ		ὁ	G3588	T-GSM
+rev.16.17.t3	rev.16.17.17	οὐρανοῦ		οὐρανός	G3772	N-GSM

@@ -1,0 +1,31 @@
+id	at	text	after	lemma	strong	morph
+mrk.11.8.t1	mrk.11.8.16	καὶ		καί	G2532	CONJ
+mrk.11.8.t2	mrk.11.8.16	ἐστρώννυον		στρώννυμι	G4766	V-IAI-3P
+mrk.11.8.t3	mrk.11.8.16	εἰς		εἰς	G1519	PREP
+mrk.11.8.t4	mrk.11.8.16	τὴν		ὁ	G3588	T-ASF
+mrk.11.8.t5	mrk.11.8.16	ὁδόν	.	ὁδός	G3598	N-ASF
+mrk.11.10.t1	mrk.11.10.4	ἐν		ἐν	G1722	PREP
+mrk.11.10.t2	mrk.11.10.4	ὀνόματι		ὄνομα	G3686	N-DSN
+mrk.11.10.t3	mrk.11.10.4	κυρίου		κύριος	G2962	N-GSM
+mrk.11.11.t1	mrk.11.11.10	ὀψίας		ὀψία	G3798	A-GSF
+mrk.11.23.t1	mrk.11.23.31	ὃ		ὅς	G3739	R-ASN
+mrk.11.23.t2	mrk.11.23.31	ἐὰν		ἐάν	G1437	COND
+mrk.11.23.t3	mrk.11.23.31	εἴπῃ	.	λέγω	G2036	V-2AAS-3S
+mrk.11.26.t1		εἰ		εἰ	G1487	COND
+mrk.11.26.t2		δὲ		δέ	G1161	CONJ
+mrk.11.26.t3		ὑμεῖς		σύ	G4771	P-2NP
+mrk.11.26.t4		οὖκ		οὐ	G3756	PRT-N
+mrk.11.26.t5		ἀφίετε	,	ἀφίημι	G0863	V-PAI-2P
+mrk.11.26.t6		οὐδὲ		οὐδέ	G3761	CONJ-N
+mrk.11.26.t7		ὁ		ὁ	G3588	T-NSM
+mrk.11.26.t8		πατὴρ		πατήρ	G3962	N-NSM
+mrk.11.26.t9		ὑμῶν		σύ	G4771	P-2GP
+mrk.11.26.t10		ὁ		ὁ	G3588	T-NSM
+mrk.11.26.t11		ἐν		ἐν	G1722	PREP
+mrk.11.26.t12		τοῖς		ὁ	G3588	T-DPM
+mrk.11.26.t13		οὐρανοῖς		οὐρανός	G3772	N-DPM
+mrk.11.26.t14		ἀφήσει		ἀφίημι	G0863	V-FAI-3S
+mrk.11.26.t15		τὰ		ὁ	G3588	T-APN
+mrk.11.26.t16		παραπτώματα		παράπτωμα	G3900	N-APN
+mrk.11.26.t17		ὑμῶν	.	σύ	G4771	P-2GP
+mrk.11.29.t1	mrk.11.29.7	κἀγὼ		ἐγώ	G1473	P-1NS

@@ -1,0 +1,31 @@
+id	at	text	after	lemma	strong	morph
+mat.6.4.t1	mat.6.4.19	ἐν		ἐν	G1722	PREP
+mat.6.4.t2	mat.6.4.19	τῷ		ὁ	G3588	T-DSN
+mat.6.4.t3	mat.6.4.19	φανερῷ	.	φανερός	G5318	A-DSN
+mat.6.6.t1	mat.6.6.33	ἐν		ἐν	G1722	PREP
+mat.6.6.t2	mat.6.6.33	τῷ		ὁ	G3588	T-DSN
+mat.6.6.t3	mat.6.6.33	φανερῷ	.	φανερός	G5318	A-DSN
+mat.6.13.t1	mat.6.13.12	ὅτι		ὅτι	G3754	CONJ
+mat.6.13.t2	mat.6.13.12	σοῦ		σύ	G4771	P-2GS
+mat.6.13.t3	mat.6.13.12	ἐστιν		εἰμί	G1510	V-PAI-3S
+mat.6.13.t4	mat.6.13.12	ἡ		ὁ	G3588	T-NSF
+mat.6.13.t5	mat.6.13.12	βασιλεία		βασιλεία	G0932	N-NSF
+mat.6.13.t6	mat.6.13.12	καὶ		καί	G2532	CONJ
+mat.6.13.t7	mat.6.13.12	ἡ		ὁ	G3588	T-NSF
+mat.6.13.t8	mat.6.13.12	δύναμις		δύναμις	G1411	N-NSF
+mat.6.13.t9	mat.6.13.12	καὶ		καί	G2532	CONJ
+mat.6.13.t10	mat.6.13.12	ἡ		ὁ	G3588	T-NSF
+mat.6.13.t11	mat.6.13.12	δόξα		δόξα	G1391	N-NSF
+mat.6.13.t12	mat.6.13.12	εἰς		εἰς	G1519	PREP
+mat.6.13.t13	mat.6.13.12	τοῦς		ὁ	G3588	T-APM
+mat.6.13.t14	mat.6.13.12	αἰῶνας		αἰών	G0165	N-APM
+mat.6.13.t15	mat.6.13.12	ἀμήν	.	ἀμήν	G0281	INJ
+mat.6.15.t1	mat.6.15.6	παραπτώματα		παράπτωμα	G3900	N-APN
+mat.6.15.t2	mat.6.15.6	αὐτῶν	,	αὐτός	G0846	P-GPM
+mat.6.18.t1	mat.6.18.25	ἐν		ἐν	G1722	PREP
+mat.6.18.t2	mat.6.18.25	τῷ		ὁ	G3588	T-DSN
+mat.6.18.t3	mat.6.18.25	φανερῷ	.	φανερός	G5318	A-DSN
+mat.6.25.t1	mat.6.25.11	τί		τίς	G5101	I-ASN
+mat.6.25.t2	mat.6.25.11	πίητε	,	πίνω	G4095	V-2AAS-2P
+mat.6.33.t1	mat.6.33.5	τοῦ		ὁ	G3588	T-GSM
+mat.6.33.t2	mat.6.33.5	θεοῦ		θεός	G2316	N-GSM

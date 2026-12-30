@@ -1,0 +1,23 @@
+id	at	text	after	lemma	strong	morph
+rev.21.2.t1	rev.21.2.1	ἐγὼ		ἐγώ	G1473	P-1NS
+rev.21.2.t2	rev.21.2.1	Ἰωάννης		Ἰωάννης	G2491	N-NSM
+rev.21.3.t1	rev.21.3.32	αὐτῶν		αὐτός	G0846	P-GPM
+rev.21.3.t2	rev.21.3.32	θεός	.	θεός	G2316	N-NSM
+rev.21.4.t1	rev.21.4.2	ὁ		ὁ	G3588	T-NSM
+rev.21.4.t2	rev.21.4.2	θεὸς		θεός	G2316	N-NSM
+rev.21.4.t3	rev.21.4.23	ὅτι		ὅτι	G3754	CONJ
+rev.21.5.t1	rev.21.5.13	μοι·		ἐγώ	G3165	P-1DS
+rev.21.6.t1	rev.21.6.5	εἰμι		εἰμί	G1510	V-PAI-1S
+rev.21.9.t1	rev.21.9.2	πρὸς		πρός	G4314	PREP
+rev.21.9.t2	rev.21.9.2	με		ἐγώ	G3165	P-1AS
+rev.21.10.t1	rev.21.10.15	τὴν		ὁ	G3588	T-ASF
+rev.21.10.t2	rev.21.10.15	μεγάλην		μέγας	G3173	A-ASF
+rev.21.16.t1	rev.21.16.9	τοσοῦτόν		τοσοῦτος	G5118	K-NSN
+rev.21.16.t2	rev.21.16.9	ἐστίν		εἰμί	G1510	V-PAI-3S
+rev.21.16.t3	rev.21.16.10	καὶ		καί	G2532	CONJ
+rev.21.16.t4	rev.21.16.19	σταδίων		στάδιος	G4712	N-GPM
+rev.21.24.t1	rev.21.24.4	τῶν		ὁ	G3588	T-GPM
+rev.21.24.t2	rev.21.24.4	σωζομένων		σῴζω	G4982	V-PPP-GPM
+rev.21.24.t3	rev.21.24.16	καὶ		καί	G2532	CONJ
+rev.21.24.t4	rev.21.24.16	τὴν		ὁ	G3588	T-ASF
+rev.21.24.t5	rev.21.24.16	τιμὴν		τιμή	G5092	N-ASF
