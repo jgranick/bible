@@ -43,6 +43,9 @@ OUT = build.ROOT / "variants" / "tr"
 FILES = ("TAGNT-Mat-Jhn.txt", "TAGNT-Act-Rev.txt")
 
 
+# Numbers the source gives a word that our text has under another number.
+SAME_WORD = {"G6063": "G1492"}     # οἶδα, which the source splits from "see"
+
 def fold(word):
     """A word with its accents, breathings, case and punctuation removed, for lining up."""
     plain = unicodedata.normalize("NFD", word)
@@ -111,6 +114,7 @@ def main():
             text, after = m.group(1), m.group(2)
             number, _, morph = cells[3].partition("=")
             strong = re.sub(r"[A-Z]$", "", number.strip())
+            strong = SAME_WORD.get(strong, strong)
             morph = morph.split(" + ")[0].strip()
             while morph not in morphs and "-" in morph:      # "N-NSM-T": a title, a place
                 morph = morph.rsplit("-", 1)[0]
