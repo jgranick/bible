@@ -728,6 +728,9 @@ def greek_items(path, lexicon, names):
             # Our word's own punctuation stays with it: the added word goes after it.
             while anchor is not None and place < len(items) and items[place][1] is None and tail.get(anchor) is None:
                 place += 1
+            # So does an added word's: the next added word goes after its punctuation.
+            while tail.get(anchor) is not None and place < len(items) and items[place][1] is None:
+                place += 1
             new = [(gloss, token, False)] + ([(punct, None, True)] if punct else [])
             items[place:place] = new
             tail[anchor] = id(token)
