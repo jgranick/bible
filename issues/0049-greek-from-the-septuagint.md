@@ -224,7 +224,6 @@ be reverted by its one line.
 |---|---|---|---|
 | ἀποκαλύπτω, ἀποκάλυψις | reveal, revelation | uncover, uncovering | גָּלָה "uncover" (52% / 86%); built on καλύπτω "cover", so the root shows. Against: the book title "Revelation" is no longer heard in Revelation 1:1 |
 | ἀνάθεμα | accursed | devoted-thing | חֵרֶם "devoted-thing" (65% / 73%, 11 links); the seed was an adjective for a noun. Romans 9:3, Galatians 1:8 and 1 Corinthians 12:3 now show the link to Joshua 6 to 7. Against: only 11 links, and in Greek use outside the Bible the word had come to mean a curse. The verb ἀναθεματίζω is still "curse": "devote" is held by προσκαρτερέω. Open |
-| παιδεία, παιδεύω, παιδευτής, ἀπαίδευτος | child-training, child-train, child-trainer, ignorant | discipline, discipline, discipliner, undisciplined | מוּסָר "discipline" (90% / 85%); Hebrews 12:5 quotes Proverbs 3:11. "child-train" was false of Luke 23:16 (Pilate) and 1 Timothy 1:20 |
 | βδέλυγμα, βδελυκτός | abomination, detestable | abhorrence, abhorrent | תּוֹעֵבַה "abhorrence" (74% / 60%); the verb βδελύσσομαι was already "abhor" |
 | ἑρπετόν | reptile | creeping-thing | רֶמֶשׂ "creeping-thing" (100% / 53%); from ἕρπω "creep". "reptile" is a modern class |
 | κολλάομαι | join | cling | דָּבַק "cling" (59% / 100%); Matthew 19:5 quotes Genesis 2:24; true of the dust in Luke 10:11 |
@@ -241,6 +240,12 @@ be reverted by its one line.
 | σύντριμμα | ruin | shattering | from συντρίβω "shatter" |
 | ἀγαλλιάω, ἀγαλλίασις | glad, gladness | exult, exultation | גִּיל "exult"; "gladness" belongs to εὐφροσύνη |
 | σαλπίζω, γογγυσμός, διαγογγύζω | blow ~ trumpet, complaining, complain | trumpet, grumbling, grumble | each takes the word of its own root |
+
+Withdrawn the same day: παιδεία, παιδεύω and παιδευτής were changed to "discipline"
+in this survey (מוּסָר "discipline", 90% / 85%) and put back to "child-training",
+"child-train" and "child-trainer". Issue 0005 had already decided them, on the word's
+own root (παῖς), and the owner finds that clearer; a Septuagint link does not outweigh
+a decision already made. ἀπαίδευτος is "untrained" (was the seed "ignorant").
 
 Shared and left shared: "rain" for βρέχω/βροχή and ὑετός; "belly"; "silver"; "star".
 

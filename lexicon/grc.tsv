@@ -2100,9 +2100,9 @@ lemma	translit	render	gloss
 παιδίον	paidion	gloss	little-child
 παιδίσκη	paidiskē	gloss	servant-girl
 παιδαγωγός	paidagōgos	gloss	guardian
-παιδεία	paideia	gloss	discipline
-παιδευτής	paideutēs	gloss	discipliner
-παιδεύω	paideuō	gloss	discipline
+παιδεία	paideia	gloss	child-training
+παιδευτής	paideutēs	gloss	child-trainer
+παιδεύω	paideuō	gloss	child-train
 παιδιόθεν	paidiothen	gloss	childhood
 παλαιός	palaios	gloss	old
 παλαιότης	palaiotēs	gloss	old
@@ -3853,7 +3853,7 @@ lemma	translit	render	gloss
 ἀπέραντος	aperantos	gloss	endless
 ἀπέρχομαι	aperchomai	gloss	go-away
 ἀπέχω	apechō	gloss	have-from
-ἀπαίδευτος	apaideutos	gloss	undisciplined
+ἀπαίδευτος	apaideutos	gloss	untrained
 ἀπαίρω	apairō	gloss	take-away
 ἀπαγγέλλω	apaggellō	gloss	report
 ἀπαιτέω	apaiteō	gloss	demand ~ back
