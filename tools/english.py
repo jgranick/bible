@@ -104,6 +104,10 @@ def _ing_word(w):
     form = _irregular("ing", w)
     if form:
         return form
+    # A gloss that is already an "-ing" word ("suckling", "growing") stays as it is. A verb
+    # whose own stem ends so has no vowel before it ("bring", "sing", "sling").
+    if re.search(r"[aeiouy].*ing$", w):
+        return w
     if w.endswith("ie"):
         return w[:-2] + "ying"
     if w.endswith("e") and not re.search(r"(ee|oe|ye)$", w) and w != "be":
