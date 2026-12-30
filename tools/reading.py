@@ -20,6 +20,7 @@ everywhere else:
     adjective, no article   "fruit more"              -> "more fruit"
     article and participle  "the me hating"           -> "the hating me"
     object before its verb  "my father hates"         -> "hates my father"
+    phrase before its verb  "not in me abide"         -> "not abide in me"
     subject after its verb  "says him Yeshua"         -> "Yeshua says him"
     "be" after its predicate "my father the farmer is" -> "my father is the farmer"
 
@@ -31,6 +32,7 @@ and then applies the Hebrew rules:
     adjective after noun    "the luminary the great"  -> "the great luminary"
     "this" after noun       "the day the this"        -> "this day"
     subject after its verb  "and say God"             -> "and God say"
+    name after other verbs  "create God"              -> "God create"
     Aramaic attached "the"  "king the"                -> "the king"
 
 The Hebrew text has no punctuation. Its accents mark where the reading tradition
@@ -269,6 +271,31 @@ def objects(seg):
         seg[at:at] = phrase
 
 
+def preposition_phrases(seg):
+    """A preposition's phrase straight before the verb that ends its clause moves after
+    it: "not in me abide" -> "not abide in me". Only in a clause with one verb, where
+    every word between the preposition and the verb is a noun, article, adjective or
+    pronoun, so the words keep their order and only the verb moves."""
+    edges = [-1] + [i for i, w in enumerate(seg) if w.cls in ("CONJ", "COND", "R")] + [len(seg)]
+    for n, (lo, hi) in enumerate(zip(edges, edges[1:])):
+        lo += 1
+        verbs = [i for i in range(lo, hi) if seg[i].cls == "V"]
+        if len(verbs) != 1 or verbs[0] != hi - 1 or not seg[verbs[0]].finite():
+            continue
+        v = verbs[0]
+        s = v
+        while s > lo and seg[s - 1].cls in ("T", "N", "A", "P", "D", "S", "F") \
+                and seg[s - 1].case in ("G", "D", "A"):
+            s -= 1
+        if s == v or s == lo or seg[s - 1].cls != "PREP":
+            continue
+        s -= 1
+        if s == lo and lo > 0 and seg[lo - 1].cls == "CONJ" and not any(
+                w.cls == "V" for w in seg[edges[n - 1] + 1 if n else 0:lo - 1]):
+            continue                              # "through X and through Y": "and" joins phrases
+        seg.insert(s, seg.pop(v))
+
+
 def phrase_end(seg, s):
     """Index of the last word of the nominative phrase that starts at s, or None: a
     pronoun; a name or bare noun; or an article with its adjectives and noun (or, with
@@ -291,8 +318,8 @@ def phrase_end(seg, s):
 def subjects(seg):
     """A stated subject after its verb moves before it: "says him Yeshua" -> "Yeshua says
     him". A clause here is the words between two conjunctions or relative words. Only
-    where the clause has one finite verb, in the third person, and every nominative
-    word in it belongs to one phrase that follows the verb and agrees with it in
+    for its last finite verb, in the third person, where every nominative word in
+    the clause belongs to one phrase that follows that verb and agrees with it in
     number. Not for "be" and "become", where a nominative may be the predicate."""
     edges = [-1] + [i for i, w in enumerate(seg) if w.cls in ("CONJ", "COND", "R")] + [len(seg)]
     for lo, hi in zip(edges, edges[1:]):          # a move stays inside its clause
@@ -301,9 +328,9 @@ def subjects(seg):
 
 def subject_of(seg, lo, hi):
     verbs = [i for i in range(lo, hi) if seg[i].finite()]
-    if len(verbs) != 1:
+    if not verbs:
         return
-    v = verbs[0]
+    v = verbs[-1]                                 # "when they-dined says Yeshua": the last
     verb = seg[v]
     if verb.finite()[0] != "3" or verb.lemma in LINKING:
         return
@@ -357,6 +384,9 @@ def copulas(seg):
 
 HEBREW = "hbo"
 FROM = {"H4480", "H4480a", "H4480b"}        # "from" after an adjective compares: "good from gold"
+YHWH = "H3068"
+HOSTS = "H6635"                             # "YHWH hosts": the two stay together
+NOT = {"H3808", "H0408"}
 PAUSE = {"\u0591", "\u05ab"}                # atnah, and ole (the larger pause in Psalms, Job, Proverbs)
 
 
@@ -432,7 +462,8 @@ def noun_phrase(seg, i, forms, persons):
         rest = noun_phrase(seg, i + 1, forms, persons | {seg[i + 1].strong}
                            if i + 1 < len(seg) else persons)
         return (rest[0], w) if rest else None
-    elif w.m[:2] == "Nc" and ("definite-alone", w.strong) in forms:
+    elif w.m[:2] == "Nc" and ("definite-alone", w.strong) in forms and not (
+            i + 1 < len(seg) and seg[i + 1].word == w.word):
         return i + 1, w
     else:
         return None
@@ -445,10 +476,13 @@ def noun_phrase(seg, i, forms, persons):
 
 def hebrew_subjects(seg, tokens, index, forms, persons):
     """The subject of a narrative verb stands after it: "and say God" -> "and God say".
-    Only for the verb form that continues a story, in the third person, where the next
+    For the verb form that continues a story, in the third person, where the next
     words are a definite noun phrase with no preposition or object marker, agreeing
     with the verb in gender and number. In narrative a definite object has the object
-    marker, so such a phrase is the subject. Left alone where "and" and another noun
+    marker, so such a phrase is the subject. For the other finite forms, which poetry
+    uses and where the marker is often left off, only a name or "God" moves, or any
+    definite phrase after a passive stem (which has no object), and only where no
+    second such phrase follows it. Left alone where "and" and another noun
     follow, or a noun with an attached pronoun ("Sarai his wife" or "Jonah his
     wages"), since the forms do not say where the subject ends."""
     v = 0
@@ -456,9 +490,10 @@ def hebrew_subjects(seg, tokens, index, forms, persons):
         verb = seg[v]
         v += 1
         m = verb.m
-        if not (verb.hebrew and m[:1] == "V" and m[2:3] == "w" and m[3:4] == "3"
-                and build.hebrew_stated(tokens, index[id(verb.token)])):
+        if not (verb.hebrew and m[:1] == "V" and m[2:3] in ("w", "p", "i", "q", "j")
+                and m[3:4] == "3" and build.hebrew_stated(tokens, index[id(verb.token)])):
             continue
+        narrative = m[2:3] == "w"
         j = v
         while j < len(seg) and seg[j].word == verb.word:      # a pronoun on the verb
             j += 1
@@ -466,6 +501,9 @@ def hebrew_subjects(seg, tokens, index, forms, persons):
         if not found:
             continue
         e, head = found
+        named = head.m[:2] == "Np" or ("definite-alone", head.strong) in forms
+        if not narrative and not named and m[1:2] not in "NPH":
+            continue                              # "stir-up the sea": may be the object
         if head.m[:2] == "Nc":
             singular = (head.m[3:4] == "s" or ("plural-as-singular", head.strong) in forms)
             if (m[5:6] == "s") != singular or not (
@@ -473,11 +511,28 @@ def hebrew_subjects(seg, tokens, index, forms, persons):
                 continue
         elif m[5:6] != "s":
             continue
+        blocked = False
         while True:                                            # "YHWH God", "David the king"
+            suffixed = e + 1 < len(seg) and seg[e + 1].m[:2] == "Sp" \
+                and seg[e + 1].word == seg[e].word
+            if (head.strong == YHWH and e < len(seg) and seg[e].m[:2] == "Nc"
+                    and (seg[e].m[4:5] != "c" or suffixed)
+                    and (("definite-alone", seg[e].strong) in forms
+                         or (seg[e].strong == HOSTS and not suffixed))):
+                e += 1                            # "YHWH God", "YHWH God-your", "YHWH hosts"
+                while e < len(seg) and seg[e].m[:2] == "Sp" and seg[e].word == seg[e - 1].word:
+                    e += 1
+                continue
             more = noun_phrase(seg, e, forms, persons)
             if not more:
                 break
+            if not narrative and not (
+                    head.strong == YHWH and ("definite-alone", more[1].strong) in forms):
+                blocked = True                    # "fear Job God": the second may be the object
+                break
             e = more[0]
+        if blocked:
+            continue
         if e < len(seg) and seg[e].m[:1] == "C" and e + 1 < len(seg) \
                 and seg[e + 1].m[:1] in ("N", "T", "P"):
             continue
@@ -487,6 +542,8 @@ def hebrew_subjects(seg, tokens, index, forms, persons):
         phrase = seg[j:e]
         del seg[j:e]
         at = v - 1
+        if at > 0 and seg[at - 1].strong in NOT and seg[at - 1].word != verb.word:
+            at -= 1                               # "not reckon YHWH" -> "YHWH not reckon"
         seg[at:at] = phrase
         v = at + len(phrase) + 1
 
@@ -616,6 +673,7 @@ def reading_verses(path, lexicon, names):
             bare_adjectives(seg)
             bracketed_participles(seg)
             subjects(seg)
+            preposition_phrases(seg)
             objects(seg)
             copulas(seg)
             text = " ".join(w.gloss for w in seg)

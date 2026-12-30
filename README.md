@@ -285,6 +285,7 @@ everywhere else. Greek:
 | A noun that does not agree with the article, between it and its participle | the fruit bringing | the bringing fruit |
 | A stated subject after its verb | says him Yeshua | Yeshua says him |
 | An object straight before its verb | my father hates | hates my father |
+| A preposition's phrase straight before the verb that ends its clause | not in me abide | not abide in me |
 | "Be" after its predicate | my father the farmer is | my father is the farmer |
 
 Hebrew joins small words onto the next one, and the plain view shows each join with a
@@ -302,6 +303,7 @@ reading  and YHWH God form the human dust from the ground and blow in (his/its) 
 | An adjective after its noun, agreeing in gender, number and definiteness | the-luminary the-great | the great luminary |
 | "This" with the article after its noun | the-day the-this | this day |
 | The subject after a narrative verb (wayyiqtol) | and-say God | and God say |
+| A name or "God" as subject after another finite verb | create God | God create |
 | Aramaic "the", attached after its noun | king-the | the king |
 | The main pause of the verse (the accent atnah; in Psalms, Job and Proverbs also ole) | | / |
 
@@ -319,8 +321,8 @@ Known limits:
 - A name is a capitalized noun that is never plural in the text. A title that fits
   that test keeps its article by a line in `forms/grc.tsv` (`article-kept`).
 - The possessive forms ("my", "you-all's") are `possessive` lines in `forms/eng.tsv`.
-- A subject moves only in a clause with one finite verb whose every nominative word
-  is in the one phrase, and never around "be" or "become", where a nominative may be
+- A subject moves only to the last finite verb of its clause ("when they-dined says
+  Yeshua"), where every nominative word in the clause is in the one phrase after it, and never around "be" or "become", where a nominative may be
   the predicate ("God was the account" stays as it stands).
 - A nominative phrase after "as" or "just-as" is not moved as the subject ("was-thrown
   outside as the branch").
@@ -328,6 +330,10 @@ Known limits:
   (where it may be what is said of the noun), and not where it has words of its own
   after it ("full of-trust") or is "all", "whole" or "alone". Where the noun carried
   "of-", the adjective now carries it ("of-many waters").
+- A preposition's phrase moves only where the clause has one verb, the verb ends it,
+  and nothing but nouns, articles, adjectives and pronouns stand between. Not where
+  "and" joins it to another phrase ("through the endurance and through the
+  encouragement ... we-have").
 - Still in the plain order: an object before an infinitive ("not can fruit bring"),
   since an accusative there may be the infinitive's subject; a genitive pronoun before
   its noun ("abide of-him in the love"), since some verbs take a genitive object; and
@@ -339,7 +345,13 @@ Known limits:
   where a definite phrase with no preposition or object marker follows and agrees
   with the verb. In narrative a definite object has the object marker, so the phrase
   is the subject; a definite object written without the marker would be moved by
-  mistake. Poetry, and the other verb forms, keep the plain order.
+  mistake.
+- Hebrew: after the other finite verb forms, which poetry uses and where the object
+  marker is often left off ("stir-up the sea" is not the sea stirring), only a name
+  or "God" moves, or any definite phrase after a passive stem, which has no object.
+  Not where a second name follows ("fear Job God"). "YHWH God", "YHWH your God",
+  "YHWH hosts" and "YHWH God-of Israel" move whole. The subject goes before "not".
+  A name that is an unmarked object after such a verb would be moved by mistake.
 - Hebrew: a name has no gender or kind in the data, and a place after a verb is where
   one goes ("and descend Joppa"). A name moves as a subject only where the text shows
   a person: it never takes "-ward", and it stands before "son-of" somewhere or
