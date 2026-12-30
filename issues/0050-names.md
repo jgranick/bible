@@ -53,6 +53,21 @@ short form share "Yeshua".
   considered and not done: most names hide nothing, so it would add noise without
   showing a link.
 
+## Shown in the original
+
+The owner decided on 2026-12-30 that the reader shows two names as written, in their own
+letters, unless a reader turns that off: Ἰησοῦς, and יְהוָה (with יְהֹוִה, the same name
+pointed to be read "God"). The lexicon marks them `original`; their glosses "Yeshua" and
+"YHWH" stay and are what the printed views print.
+
+For: it prints what the text has instead of choosing among Jesus, Joshua and Yeshua, and
+the word, drawn in the accent colour, marks on the page where he is named, which is a
+fact of the text and not a judgment about who is speaking. Against, and accepted: a
+reader without Greek or Hebrew letters meets them at the most frequent name; the Greek
+changes with its case (Ἰησοῦς, Ἰησοῦ, Ἰησοῦν); and shown in Greek, the name no longer
+visibly matches the Hebrew name behind it, which the shared gloss "Yeshua" was chosen to
+show. Latin letters ("Iēsous") were offered and not chosen.
+
 ## Open
 
 - The other Hebrew names still have their English spellings (Judah, not Yehudah;
