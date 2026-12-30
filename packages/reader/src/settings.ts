@@ -13,6 +13,12 @@ export interface Settings {
   parallel: boolean;
   /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
   glosses: boolean;
+  /**
+   * Which way the Hebrew words run while their glosses are shown: left to right, so the
+   * glosses read as English does, or right to left as Hebrew is written. Each word's own
+   * letters always run right to left, and so does the text with the glosses hidden.
+   */
+  hebrewOrder: 'ltr' | 'rtl';
   /** How verses are set: one per line with its number, running text with small numbers, or running text with none. */
   verses: 'lines' | 'inline' | 'none';
   theme: 'auto' | 'light' | 'dark';
@@ -31,6 +37,7 @@ export function defaultSettings(): Settings {
     script: 'original',
     parallel: false,
     glosses: true,
+    hebrewOrder: 'ltr',
     verses: 'lines',
     theme: 'auto',
     size: 19,
@@ -48,6 +55,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   // The plain and original views became the one interlinear view.
   else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
   if (typeof saved.glosses === 'boolean') settings.glosses = saved.glosses;
+  if (saved.hebrewOrder === 'ltr' || saved.hebrewOrder === 'rtl') settings.hebrewOrder = saved.hebrewOrder;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;

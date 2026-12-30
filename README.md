@@ -416,8 +416,11 @@ What the reader does:
 
 - **Reading, interlinear and translation views** of a chapter, switched from the bar.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
-  word; Settings can hide the glosses to leave the original alone, or put the
-  translation under each verse.
+  word. A Glosses switch beside the chapter heading (or the G key) hides them to leave the
+  original alone. While the glosses show, Hebrew words run left to right so the glosses
+  read as English does (Settings can set them right to left); each word's letters, and
+  the text with the glosses hidden, run right to left as written. Settings can also put
+  the translation under each verse.
 - **Verses three ways** (Settings): one per line with its number, running text with small
   numbers, or running text with no numbers, as the original is written. A selected word's
   reference still opens its verse.

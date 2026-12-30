@@ -197,6 +197,7 @@ function wireShell(app: App): void {
     const view = hit('[data-view]');
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
+    if (hit('[data-action="glosses"]')) return toggleGlosses(app);
     if (hit('[data-action="close-panel"]')) return setPanel(app, null);
     const issue = hit('[data-issue]');
     if (issue) {
@@ -268,6 +269,7 @@ function handleKey(app: App, event: KeyboardEvent): void {
     event.preventDefault();
     app.el.search.focus();
   } else if (event.key === 'Escape') setPanel(app, null);
+  else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') toggleGlosses(app);
   else if (event.key === 'ArrowLeft') void stepBy(app, -1);
   else if (event.key === 'ArrowRight') void stepBy(app, 1);
 }
@@ -354,6 +356,22 @@ async function stepBy(app: App, step: -1 | 1): Promise<void> {
   if (next) location.hash = '#/' + formatVerseId(next).replace(/\./g, '/');
 }
 
+/** Show or hide the glosses of the interlinear view, keeping the verse at the top of the page in place. */
+function toggleGlosses(app: App): void {
+  app.settings.glosses = !app.settings.glosses;
+  saveSettings(app.host, app.settings);
+  if (app.route.kind !== 'read') return;
+  const top = app.el.page.getBoundingClientRect().top;
+  const at = [...app.el.page.querySelectorAll<HTMLElement>('div.verse')].find((v) => v.getBoundingClientRect().bottom > top);
+  renderChapter(app);
+  if (at && app.el.page.scrollTop > 0) document.getElementById(at.id)?.scrollIntoView({ block: 'start' });
+}
+
+/** Whether the interlinear sets Hebrew right to left: always when it stands alone, by the setting under glosses. */
+function hebrewRunsRight(app: App): boolean {
+  return !app.settings.glosses || app.settings.hebrewOrder === 'rtl';
+}
+
 function setView(app: App, view: ViewName): void {
   app.settings.view = view;
   saveSettings(app.host, app.settings);
@@ -424,7 +442,7 @@ function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
   if (view === 'translation') return translationNodes(verse, id);
   if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark)];
-  if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark)];
+  if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark, chapter.lang === 'hbo' && hebrewRunsRight(app))];
   return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
 }
 
@@ -438,8 +456,13 @@ function renderChapter(app: App): void {
   }
   const view = app.settings.view;
   const book = app.books.find((b) => b.code === chapter.book);
-  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses ? '' : ' no-glosses') });
-  article.append(h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter))));
+  const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
+  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses ? '' : ' no-glosses') + (rtl ? ' rtl' : '') });
+  const heading = h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter)));
+  if (view === 'interlinear') {
+    const title = app.settings.glosses ? 'Hide the glosses and read the original alone' : 'Show the plain gloss under each word';
+    article.append(h('div', { class: 'head' }, heading, h('button', { class: 'toggle', type: 'button', dataset: { action: 'glosses' }, 'aria-pressed': String(app.settings.glosses), title }, 'Glosses')));
+  } else article.append(heading);
   const verses = app.settings.verses;
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
@@ -455,7 +478,7 @@ function renderChapter(app: App): void {
   } else {
     // Running text, as the original is written: the verses follow one another in a paragraph,
     // with small numbers or with none.
-    const flow = h('p', { class: 'flow', dir: view === 'interlinear' && chapter.lang === 'hbo' ? 'rtl' : null });
+    const flow = h('p', { class: 'flow', dir: rtl ? 'rtl' : null });
     for (const verse of chapter.verses) {
       const span = h('span', { class: 'verse', id: 'v' + verse.n });
       if (verses === 'inline') {
@@ -632,8 +655,8 @@ function sourceText(verse: Readonly<Verse>): string {
  * and their glosses together below, joined by hyphens as in the plain view. A token the plain
  * view leaves out (the object marker) shows its tag, dimmed.
  */
-function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null): HTMLElement {
-  const line = h('span', { class: 'inter', dir: lang === 'hbo' ? 'rtl' : null });
+function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null, rtl: boolean): HTMLElement {
+  const line = h('span', { class: 'inter', dir: rtl ? 'rtl' : null });
   const glosses = new Map(verse.plain.map((w) => [w[1], w[0]] as const));
   let top: HTMLElement | null = null;
   let bottom: HTMLElement | null = null;
@@ -646,6 +669,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
     const data = { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) };
     const cls = 'w' + (mark === key ? ' hit' : '');
     const gloss = glosses.get(index);
+    if (!top.childNodes.length && lang === 'hbo') top.dir = 'rtl';
     top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), (after ?? ' ').trim());
     if (bottom.childElementCount) bottom.append('-');
     bottom.append(h('span', { class: cls + (gloss === undefined ? ' unsaid' : ''), dataset: data }, gloss ?? full.replace(/^\*/, '')));
@@ -865,6 +889,7 @@ function openSettings(app: App): void {
         if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
       }),
       choice('Glosses in the interlinear', settings.glosses ? 'on' : 'off', [['on', 'Shown'], ['off', 'Hidden']], (v) => (settings.glosses = v === 'on')),
+      choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Verses', settings.verses, [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses = v)),
       ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );

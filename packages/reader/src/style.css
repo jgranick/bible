@@ -386,12 +386,35 @@
 }
 
 /* Hebrew begins at the right, so its verse numbers stand there too. */
-.view-interlinear.lang-hbo div.verse {
+.view-interlinear.rtl div.verse {
   flex-direction: row-reverse;
 }
 
-.view-interlinear.lang-hbo div.verse button.vn {
+.view-interlinear.rtl div.verse button.vn {
   text-align: left;
+}
+
+/* The chapter heading with the interlinear's gloss switch beside it. */
+.chapter .head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.reader button.toggle {
+  font: 13px var(--sans);
+  padding: 4px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  background: var(--raised);
+  color: var(--dim);
+}
+
+.reader button.toggle[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-weight: 600;
 }
 
 /* Interlinear: each word of the original with its gloss beneath, wrapping like text. */
