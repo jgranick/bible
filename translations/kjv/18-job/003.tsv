@@ -1,27 +1,27 @@
-id	text	strong
-job.3.1	After this opened Job his mouth, and cursed his day.	0-5=H0310 11-17=H6605 18-21=H0347 26-31=H6310 37-43=H7043 48-51=H3117
-job.3.2	And Job spake, and said,	4-7=H0347 8-13=H6030 19-23=H0559
-job.3.3	Let the day perish wherein I was born, and the night [in which] it was said, There is a man child conceived.	8-11=H3117 12-18=H0006 33-37=H3205 47-52=H3915 71-75=H0559 92-97=H1397 98-107=H2029
-job.3.4	Let that day be darkness; let not God regard it from above, neither let the light shine upon it.	9-12=H3117 16-24=H2822 34-37=H0433 38-44=H1875 53-58=H4605 76-81=H5105 82-87=H3313
-job.3.5	Let darkness and the shadow of death stain it; let a cloud dwell upon it; let the blackness of the day terrify it.	4-12=H2822 31-36=H6757 37-42=H1350 53-58=H6053 59-64=H7931 82-91=H3650 99-102=H3117 103-110=H1204
-job.3.6	As [for] that night, let darkness seize upon it; let it not be joined unto the days of the year, let it not come into the number of the months.	14-19=H3915 25-33=H0652 34-39=H3947 63-69=H2302 79-83=H3117 91-95=H8141 108-112=H0935 122-128=H4557 136-142=H3391
-job.3.7	Lo, let that night be solitary, let no joyful voice come therein.	13-18=H3915 22-30=H1565 46-51=H7445 52-56=H0935
-job.3.8	Let them curse it that curse the day, who are ready to raise up their mourning.	9-14=H5344 23-28=H0779 33-36=H3117 46-51=H6264 61-63=H5782 70-78=H3882
-job.3.9	Let the stars of the twilight thereof be dark; let it look for light, but [have] none; neither let it see the dawning of the day:	8-13=H3556 21-29=H5399 41-45=H2821 54-58=H6960 63-68=H0216 102-105=H7200 110-117=H6079 125-128=H7837
-job.3.10	Because it shut not up the doors of my [mother’s] womb, nor hid sorrow from mine eyes.	20-22=H5462 27-32=H1817 50-54=H0990 60-63=H5641 64-70=H5999 81-85=H5869
-job.3.11	Why died I not from the womb? [why] did I [not] give up the ghost when I came out of the belly?	4-8=H4191 24-28=H7358 60-65=H1478 78-81=H3318 89-94=H0990
-job.3.12	Why did the knees prevent me? or why the breasts that I should suck?	12-17=H1290 18-25=H6923 41-48=H7699 63-67=H3243
-job.3.13	For now should I have lain still and been quiet, I should have slept: then had I been at rest,	27-32=H7901 42-47=H8252 63-68=H3462 89-93=H5117
-job.3.14	With kings and counsellors of the earth, which built desolate places for themselves;	5-10=H4428 15-26=H3289 34-39=H0776 47-52=H1129 62-68=H2723
-job.3.15	Or with princes that had gold, who filled their houses with silver:	8-15=H8269 25-29=H2091 35-41=H4390 48-54=H1004 60-66=H3701
-job.3.16	Or as an hidden untimely birth I had not been; as infants [which] never saw light.	9-15=H2934 25-30=H5309 50-57=H5768 72-75=H7200 76-81=H0216
-job.3.17	There the wicked cease [from] troubling; and there the weary be at rest.	10-16=H7563 17-22=H2308 30-39=H7267 55-60=H3019 67-71=H5117
-job.3.18	[There] the prisoners rest together; they hear not the voice of the oppressor.	12-21=H0615 22-26=H7599 27-35=H3162 42-46=H8085 55-60=H6963 68-77=H5065
-job.3.19	The small and great are there; and the servant [is] free from his master.	4-9=H6996 14-19=H1419 39-46=H5650 52-56=H2670 66-72=H0113
-job.3.20	Wherefore is light given to him that is in misery, and life unto the bitter [in] soul;	13-18=H0216 19-24=H5414 43-49=H6001 55-59=H2416 69-75=H4751 81-85=H5315
-job.3.21	Which long for death, but it [cometh] not; and dig for it more than for hid treasures;	6-10=H2442 15-20=H4194 47-50=H2658 76-85=H4301
-job.3.22	Which rejoice exceedingly, [and] are glad, when they can find the grave?	6-13=H8056 14-25=H1524 37-41=H7797 57-61=H4672 66-71=H6913
-job.3.23	[Why is light given] to a man whose way is hid, and whom God hath hedged in?	26-29=H1397 36-39=H1870 43-46=H5641 57-60=H0433 73-75=H5526
-job.3.24	For my sighing cometh before I eat, and my roarings are poured out like the waters.	7-14=H0585 15-21=H0935 22-28=H6440 31-34=H3899 43-51=H7581 63-66=H5413 76-82=H4325
-job.3.25	For the thing which I greatly feared is come upon me, and that which I was afraid of is come unto me.	22-29=H6343 30-36=H6342 40-44=H0857 75-81=H3025 88-92=H0935
-job.3.26	I was not in safety, neither had I rest, neither was I quiet; yet trouble came.	13-19=H7951 35-39=H8252 55-60=H5117 66-73=H7267 74-78=H0935
+id	text	strong	wj
+job.3.1	After this opened Job his mouth, and cursed his day.	0-5=H0310 11-17=H6605 18-21=H0347 26-31=H6310 37-43=H7043 48-51=H3117	
+job.3.2	And Job spake, and said,	4-7=H0347 8-13=H6030 19-23=H0559	
+job.3.3	Let the day perish wherein I was born, and the night [in which] it was said, There is a man child conceived.	8-11=H3117 12-18=H0006 33-37=H3205 47-52=H3915 71-75=H0559 92-97=H1397 98-107=H2029	
+job.3.4	Let that day be darkness; let not God regard it from above, neither let the light shine upon it.	9-12=H3117 16-24=H2822 34-37=H0433 38-44=H1875 53-58=H4605 76-81=H5105 82-87=H3313	
+job.3.5	Let darkness and the shadow of death stain it; let a cloud dwell upon it; let the blackness of the day terrify it.	4-12=H2822 31-36=H6757 37-42=H1350 53-58=H6053 59-64=H7931 82-91=H3650 99-102=H3117 103-110=H1204	
+job.3.6	As [for] that night, let darkness seize upon it; let it not be joined unto the days of the year, let it not come into the number of the months.	14-19=H3915 25-33=H0652 34-39=H3947 63-69=H2302 79-83=H3117 91-95=H8141 108-112=H0935 122-128=H4557 136-142=H3391	
+job.3.7	Lo, let that night be solitary, let no joyful voice come therein.	13-18=H3915 22-30=H1565 46-51=H7445 52-56=H0935	
+job.3.8	Let them curse it that curse the day, who are ready to raise up their mourning.	9-14=H5344 23-28=H0779 33-36=H3117 46-51=H6264 61-63=H5782 70-78=H3882	
+job.3.9	Let the stars of the twilight thereof be dark; let it look for light, but [have] none; neither let it see the dawning of the day:	8-13=H3556 21-29=H5399 41-45=H2821 54-58=H6960 63-68=H0216 102-105=H7200 110-117=H6079 125-128=H7837	
+job.3.10	Because it shut not up the doors of my [mother’s] womb, nor hid sorrow from mine eyes.	20-22=H5462 27-32=H1817 50-54=H0990 60-63=H5641 64-70=H5999 81-85=H5869	
+job.3.11	Why died I not from the womb? [why] did I [not] give up the ghost when I came out of the belly?	4-8=H4191 24-28=H7358 60-65=H1478 78-81=H3318 89-94=H0990	
+job.3.12	Why did the knees prevent me? or why the breasts that I should suck?	12-17=H1290 18-25=H6923 41-48=H7699 63-67=H3243	
+job.3.13	For now should I have lain still and been quiet, I should have slept: then had I been at rest,	27-32=H7901 42-47=H8252 63-68=H3462 89-93=H5117	
+job.3.14	With kings and counsellors of the earth, which built desolate places for themselves;	5-10=H4428 15-26=H3289 34-39=H0776 47-52=H1129 62-68=H2723	
+job.3.15	Or with princes that had gold, who filled their houses with silver:	8-15=H8269 25-29=H2091 35-41=H4390 48-54=H1004 60-66=H3701	
+job.3.16	Or as an hidden untimely birth I had not been; as infants [which] never saw light.	9-15=H2934 25-30=H5309 50-57=H5768 72-75=H7200 76-81=H0216	
+job.3.17	There the wicked cease [from] troubling; and there the weary be at rest.	10-16=H7563 17-22=H2308 30-39=H7267 55-60=H3019 67-71=H5117	
+job.3.18	[There] the prisoners rest together; they hear not the voice of the oppressor.	12-21=H0615 22-26=H7599 27-35=H3162 42-46=H8085 55-60=H6963 68-77=H5065	
+job.3.19	The small and great are there; and the servant [is] free from his master.	4-9=H6996 14-19=H1419 39-46=H5650 52-56=H2670 66-72=H0113	
+job.3.20	Wherefore is light given to him that is in misery, and life unto the bitter [in] soul;	13-18=H0216 19-24=H5414 43-49=H6001 55-59=H2416 69-75=H4751 81-85=H5315	
+job.3.21	Which long for death, but it [cometh] not; and dig for it more than for hid treasures;	6-10=H2442 15-20=H4194 47-50=H2658 76-85=H4301	
+job.3.22	Which rejoice exceedingly, [and] are glad, when they can find the grave?	6-13=H8056 14-25=H1524 37-41=H7797 57-61=H4672 66-71=H6913	
+job.3.23	[Why is light given] to a man whose way is hid, and whom God hath hedged in?	26-29=H1397 36-39=H1870 43-46=H5641 57-60=H0433 73-75=H5526	
+job.3.24	For my sighing cometh before I eat, and my roarings are poured out like the waters.	7-14=H0585 15-21=H0935 22-28=H6440 31-34=H3899 43-51=H7581 63-66=H5413 76-82=H4325	
+job.3.25	For the thing which I greatly feared is come upon me, and that which I was afraid of is come unto me.	22-29=H6343 30-36=H6342 40-44=H0857 75-81=H3025 88-92=H0935	
+job.3.26	I was not in safety, neither had I rest, neither was I quiet; yet trouble came.	13-19=H7951 35-39=H8252 55-60=H5117 66-73=H7267 74-78=H0935	

@@ -200,7 +200,9 @@ def import_kjv(raw, selection):
     marks a word the translators supplied (its italics) and a pilcrow the start of one of
     its paragraphs; a psalm's title stands at the head of its first verse. The `strong`
     column lists the words the files tag with a Strong's number, as start-end=number over
-    the characters of `text`. The tagging is the files' own and is not complete."""
+    the characters of `text`. The tagging is the files' own and is not complete. The `wj`
+    column lists, as start-end over the same characters, what the files mark as words of
+    Jesus: their editors' judgment of who is speaking, which no manuscript marks."""
     folder = raw / "kjv" / "usfm"
     chapters = collections.defaultdict(list)
     for path in sorted(folder.glob("*.usfm")):
@@ -232,7 +234,9 @@ def import_kjv(raw, selection):
             raw_text = re.sub(r"\\f .*?\\f\*", "", raw_text)
             raw_text = re.sub(r"\\\+?add\*", "]", raw_text)
             raw_text = re.sub(r"\\\+?add ?", "[", raw_text)
-            raw_text = re.sub(r"\\\+?(?:nd|wj|tl)(?:\*| )", "", raw_text)
+            raw_text = re.sub(r"\s*\\\+?wj\*", "\x02", raw_text)
+            raw_text = re.sub(r"\\\+?wj\s*", "\x01", raw_text)
+            raw_text = re.sub(r"\\\+?(?:nd|tl)(?:\*| )", "", raw_text)
             text, spans, pos = "", [], 0
             for m in re.finditer(r'\\\+?w (.*?)\|strong="([GH]\d+)"\\\+?w\*', raw_text):
                 text = re.sub(r"\s+", " ", text + raw_text[pos:m.start()]).lstrip()
@@ -243,10 +247,28 @@ def import_kjv(raw, selection):
                 pos = m.end()
             tail = re.sub(r"\s+", " ", raw_text[pos:]).rstrip()
             text += tail
-            chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", text, " ".join(spans)])
+            # Take the speech marks out again, keeping where they stood.
+            clean, moved, said, open_at = "", [], [], None
+            for c in text:
+                moved.append(len(clean))
+                if c == "\x01":
+                    open_at = len(clean) if open_at is None else open_at
+                elif c == "\x02":
+                    if open_at is not None and len(clean) > open_at:
+                        said.append(f"{open_at}-{len(clean)}")
+                    open_at = None
+                else:
+                    clean += c
+            moved.append(len(clean))
+            if open_at is not None and len(clean) > open_at:
+                said.append(f"{open_at}-{len(clean)}")
+            spans = [f"{moved[int(a)]}-{moved[int(b)]}={n}" for a, b, n in
+                     (re.match(r"(\d+)-(\d+)=(.*)", s).groups() for s in spans)]
+            chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", clean, " ".join(spans),
+                                       " ".join(said)])
     for (book, ch), lines in chapters.items():
         write_tsv(ROOT / "translations" / "kjv" / book_dir(book) / f"{ch:03d}.tsv",
-                  ["id", "text", "strong"], lines)
+                  ["id", "text", "strong", "wj"], lines)
     return len(chapters)
 
 def main():

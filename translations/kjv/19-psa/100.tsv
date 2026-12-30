@@ -1,6 +1,6 @@
-id	text	strong
-psa.100.1	A Psalm of praise. Make a joyful noise unto the LORD, all ye lands.	2-7=H4210 11-17=H8426 33-38=H7321 48-52=H3068 61-66=H0776
-psa.100.2	Serve the LORD with gladness: come before his presence with singing.	0-5=H5647 10-14=H3068 20-28=H8057 30-34=H0935 46-54=H6440 60-67=H7445
-psa.100.3	Know ye that the LORD he [is] God: [it is] he [that] hath made us, and not we ourselves; [we are] his people, and the sheep of his pasture.	0-4=H3045 17-21=H3068 30-33=H0430 58-62=H6213 102-108=H5971 118-123=H6629 131-138=H4830
-psa.100.4	Enter into his gates with thanksgiving, [and] into his courts with praise: be thankful unto him, [and] bless his name.	0-5=H0935 15-20=H8179 26-38=H8426 55-61=H2691 67-73=H8416 78-86=H3034 103-108=H1288 113-117=H8034
-psa.100.5	For the LORD [is] good; his mercy [is] everlasting; and his truth [endureth] to all generations.	8-12=H3068 18-22=H2896 28-33=H2617 39-50=H5769 60-65=H0530 80-83=H1755 84-95=H1755
+id	text	strong	wj
+psa.100.1	A Psalm of praise. Make a joyful noise unto the LORD, all ye lands.	2-7=H4210 11-17=H8426 33-38=H7321 48-52=H3068 61-66=H0776	
+psa.100.2	Serve the LORD with gladness: come before his presence with singing.	0-5=H5647 10-14=H3068 20-28=H8057 30-34=H0935 46-54=H6440 60-67=H7445	
+psa.100.3	Know ye that the LORD he [is] God: [it is] he [that] hath made us, and not we ourselves; [we are] his people, and the sheep of his pasture.	0-4=H3045 17-21=H3068 30-33=H0430 58-62=H6213 102-108=H5971 118-123=H6629 131-138=H4830	
+psa.100.4	Enter into his gates with thanksgiving, [and] into his courts with praise: be thankful unto him, [and] bless his name.	0-5=H0935 15-20=H8179 26-38=H8426 55-61=H2691 67-73=H8416 78-86=H3034 103-108=H1288 113-117=H8034	
+psa.100.5	For the LORD [is] good; his mercy [is] everlasting; and his truth [endureth] to all generations.	8-12=H3068 18-22=H2896 28-33=H2617 39-50=H5769 60-65=H0530 80-83=H1755 84-95=H1755	

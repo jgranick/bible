@@ -1,23 +1,23 @@
-id	text	strong
-job.16.1	Then Job answered and said,	5-8=H0347 9-17=H6030 22-26=H0559
-job.16.2	I have heard many such things: miserable comforters [are] ye all.	7-12=H8085 23-29=H7227 31-40=H5999 41-51=H5162
-job.16.3	Shall vain words have an end? or what emboldeneth thee that thou answerest?	6-10=H7307 11-16=H1697 25-28=H7093 38-49=H4834 65-74=H6030
-job.16.4	I also could speak as ye [do:] if your soul were in my soul’s stead, I could heap up words against you, and shake mine head at you.	13-18=H1696 31-33=H3863 39-43=H5315 44-48=H3426 55-61=H5315 82-84=H2266 85-90=H4405 108-113=H5128 119-123=H7218 124-126=H1119
-job.16.5	[But] I would strengthen you with my mouth, and the moving of my lips should asswage [your grief].	14-24=H0553 29-33=H1119 37-42=H6310 52-58=H5205 65-69=H8193 77-84=H2820
-job.16.6	Though I speak, my grief is not asswaged: and [though] I forbear, what am I eased?	9-14=H1696 19-24=H3511 32-40=H2820 57-64=H2308 76-81=H1980
-job.16.7	But now he hath made me weary: thou hast made desolate all my company.	24-29=H3811 46-54=H8074 62-69=H5712
-job.16.8	And thou hast filled me with wrinkles, [which] is a witness [against me:] and my leanness rising up in me beareth witness to my face.	29-37=H7059 52-59=H5707 81-89=H3585 97-99=H6965 114-121=H6030 128-132=H6440
-job.16.9	He teareth [me] in his wrath, who hateth me: he gnasheth upon me with his teeth; mine enemy sharpeneth his eyes upon me.	3-10=H2963 23-28=H0639 34-40=H7852 48-56=H2786 74-79=H8127 86-91=H6862 92-102=H3913 107-111=H5869
-job.16.10	They have gaped upon me with their mouth; they have smitten me upon the cheek reproachfully; they have gathered themselves together against me.	10-15=H6473 35-40=H6310 52-59=H5221 72-77=H3895 78-91=H2781 103-111=H4390 123-131=H3162
-job.16.11	God hath delivered me to the ungodly, and turned me over into the hands of the wicked.	0-3=H0410 9-18=H5462 29-36=H5760 52-56=H3399 66-71=H3027 79-85=H7563
-job.16.12	I was at ease, but he hath broken me asunder: he hath also taken [me] by my neck, and shaken me to pieces, and set me up for his mark.	9-13=H7961 37-44=H6565 59-64=H0270 76-80=H6203 99-105=H6327 118-120=H6965 129-133=H4307
-job.16.13	His archers compass me round about, he cleaveth my reins asunder, and doth not spare; he poureth out my gall upon the ground.	4-11=H7228 29-34=H5437 39-47=H6398 51-56=H3629 57-64=H6398 79-84=H2550 97-100=H8210 104-108=H4845 118-124=H0776
-job.16.14	He breaketh me with breach upon breach, he runneth upon me like a giant.	3-11=H6555 20-26=H6556 27-31=H6440 32-38=H6556 43-50=H7323 66-71=H1368
-job.16.15	I have sewed sackcloth upon my skin, and defiled my horn in the dust.	7-12=H8609 13-22=H8242 31-35=H1539 41-48=H5953 52-56=H7161 64-68=H6083
-job.16.16	My face is foul with weeping, and on my eyelids [is] the shadow of death;	3-7=H6440 11-15=H2560 21-28=H1065 40-47=H6079 67-72=H6757
-job.16.17	Not for [any] injustice in mine hands: also my prayer [is] pure.	14-23=H2555 32-37=H3709 47-53=H8605 59-63=H2134
-job.16.18	O earth, cover not thou my blood, and let my cry have no place.	2-7=H0776 9-14=H3680 27-32=H1818 45-48=H2201 57-62=H4725
-job.16.19	Also now, behold, my witness [is] in heaven, and my record [is] on high.	21-28=H5707 37-43=H8064 52-58=H7717 67-71=H4791
-job.16.20	My friends scorn me: [but] mine eye poureth out [tears] unto God.	3-10=H7453 11-16=H3887 32-35=H5869 44-47=H1811 61-64=H0433
-job.16.21	O that one might plead for a man with God, as a man [pleadeth] for his neighbour!	17-22=H3198 29-32=H1397 38-41=H0433 48-51=H0120 71-80=H1121
-job.16.22	When a few years are come, then I shall go the way [whence] I shall not return.	7-10=H4557 11-16=H8141 21-25=H0857 40-42=H1980 47-50=H0734 72-78=H7725
+id	text	strong	wj
+job.16.1	Then Job answered and said,	5-8=H0347 9-17=H6030 22-26=H0559	
+job.16.2	I have heard many such things: miserable comforters [are] ye all.	7-12=H8085 23-29=H7227 31-40=H5999 41-51=H5162	
+job.16.3	Shall vain words have an end? or what emboldeneth thee that thou answerest?	6-10=H7307 11-16=H1697 25-28=H7093 38-49=H4834 65-74=H6030	
+job.16.4	I also could speak as ye [do:] if your soul were in my soul’s stead, I could heap up words against you, and shake mine head at you.	13-18=H1696 31-33=H3863 39-43=H5315 44-48=H3426 55-61=H5315 82-84=H2266 85-90=H4405 108-113=H5128 119-123=H7218 124-126=H1119	
+job.16.5	[But] I would strengthen you with my mouth, and the moving of my lips should asswage [your grief].	14-24=H0553 29-33=H1119 37-42=H6310 52-58=H5205 65-69=H8193 77-84=H2820	
+job.16.6	Though I speak, my grief is not asswaged: and [though] I forbear, what am I eased?	9-14=H1696 19-24=H3511 32-40=H2820 57-64=H2308 76-81=H1980	
+job.16.7	But now he hath made me weary: thou hast made desolate all my company.	24-29=H3811 46-54=H8074 62-69=H5712	
+job.16.8	And thou hast filled me with wrinkles, [which] is a witness [against me:] and my leanness rising up in me beareth witness to my face.	29-37=H7059 52-59=H5707 81-89=H3585 97-99=H6965 114-121=H6030 128-132=H6440	
+job.16.9	He teareth [me] in his wrath, who hateth me: he gnasheth upon me with his teeth; mine enemy sharpeneth his eyes upon me.	3-10=H2963 23-28=H0639 34-40=H7852 48-56=H2786 74-79=H8127 86-91=H6862 92-102=H3913 107-111=H5869	
+job.16.10	They have gaped upon me with their mouth; they have smitten me upon the cheek reproachfully; they have gathered themselves together against me.	10-15=H6473 35-40=H6310 52-59=H5221 72-77=H3895 78-91=H2781 103-111=H4390 123-131=H3162	
+job.16.11	God hath delivered me to the ungodly, and turned me over into the hands of the wicked.	0-3=H0410 9-18=H5462 29-36=H5760 52-56=H3399 66-71=H3027 79-85=H7563	
+job.16.12	I was at ease, but he hath broken me asunder: he hath also taken [me] by my neck, and shaken me to pieces, and set me up for his mark.	9-13=H7961 37-44=H6565 59-64=H0270 76-80=H6203 99-105=H6327 118-120=H6965 129-133=H4307	
+job.16.13	His archers compass me round about, he cleaveth my reins asunder, and doth not spare; he poureth out my gall upon the ground.	4-11=H7228 29-34=H5437 39-47=H6398 51-56=H3629 57-64=H6398 79-84=H2550 97-100=H8210 104-108=H4845 118-124=H0776	
+job.16.14	He breaketh me with breach upon breach, he runneth upon me like a giant.	3-11=H6555 20-26=H6556 27-31=H6440 32-38=H6556 43-50=H7323 66-71=H1368	
+job.16.15	I have sewed sackcloth upon my skin, and defiled my horn in the dust.	7-12=H8609 13-22=H8242 31-35=H1539 41-48=H5953 52-56=H7161 64-68=H6083	
+job.16.16	My face is foul with weeping, and on my eyelids [is] the shadow of death;	3-7=H6440 11-15=H2560 21-28=H1065 40-47=H6079 67-72=H6757	
+job.16.17	Not for [any] injustice in mine hands: also my prayer [is] pure.	14-23=H2555 32-37=H3709 47-53=H8605 59-63=H2134	
+job.16.18	O earth, cover not thou my blood, and let my cry have no place.	2-7=H0776 9-14=H3680 27-32=H1818 45-48=H2201 57-62=H4725	
+job.16.19	Also now, behold, my witness [is] in heaven, and my record [is] on high.	21-28=H5707 37-43=H8064 52-58=H7717 67-71=H4791	
+job.16.20	My friends scorn me: [but] mine eye poureth out [tears] unto God.	3-10=H7453 11-16=H3887 32-35=H5869 44-47=H1811 61-64=H0433	
+job.16.21	O that one might plead for a man with God, as a man [pleadeth] for his neighbour!	17-22=H3198 29-32=H1397 38-41=H0433 48-51=H0120 71-80=H1121	
+job.16.22	When a few years are come, then I shall go the way [whence] I shall not return.	7-10=H4557 11-16=H8141 21-25=H0857 40-42=H1980 47-50=H0734 72-78=H7725	

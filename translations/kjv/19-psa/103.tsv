@@ -1,23 +1,23 @@
-id	text	strong
-psa.103.1	[A Psalm] of David. Bless the LORD, O my soul: and all that is within me, [bless] his holy name.	13-18=H1732 20-25=H1288 30-34=H3068 41-45=H5315 63-69=H7130 86-90=H6944 91-95=H8034
-psa.103.2	Bless the LORD, O my soul, and forget not all his benefits:	0-5=H1288 10-14=H3068 21-25=H5315 31-37=H7911 50-58=H1576
-psa.103.3	Who forgiveth all thine iniquities; who healeth all thy diseases;	4-13=H5545 24-34=H5771 40-47=H7495 56-64=H8463
-psa.103.4	Who redeemeth thy life from destruction; who crowneth thee with lovingkindness and tender mercies;	4-13=H1350 18-22=H2416 28-39=H7845 45-53=H5849 64-78=H2617 90-97=H7356
-psa.103.5	Who satisfieth thy mouth with good [things; so that] thy youth is renewed like the eagle’s.	4-14=H7646 19-24=H5716 30-34=H2896 57-62=H5271 66-73=H2318 83-90=H5404
-psa.103.6	The LORD executeth righteousness and judgment for all that are oppressed.	4-8=H3068 9-18=H6213 19-32=H6666 37-45=H4941 63-72=H6231
-psa.103.7	He made known his ways unto Moses, his acts unto the children of Israel.	8-13=H3045 18-22=H1870 28-33=H4872 39-43=H5949 53-61=H1121 65-71=H3478
-psa.103.8	The LORD [is] merciful and gracious, slow to anger, and plenteous in mercy.	4-8=H3068 14-22=H7349 27-35=H2587 37-41=H0750 45-50=H0639 56-65=H7227 69-74=H2617
-psa.103.9	He will not always chide: neither will he keep [his anger] for ever.	12-18=H5331 19-24=H7378 42-46=H5201 63-67=H5769
-psa.103.10	He hath not dealt with us after our sins; nor rewarded us according to our iniquities.	12-17=H6213 36-40=H2399 46-54=H1580 75-85=H5771
-psa.103.11	For as the heaven is high above the earth, [so] great is his mercy toward them that fear him.	11-17=H8064 26-31=H1361 36-41=H0776 48-53=H1396 61-66=H2617 84-88=H3373
-psa.103.12	As far as the east is from the west, [so] far hath he removed our transgressions from us.	7-9=H7368 14-18=H4217 31-35=H4628 54-61=H7368 66-80=H6588
-psa.103.13	Like as a father pitieth [his] children, [so] the LORD pitieth them that fear him.	10-16=H0001 17-24=H7355 31-39=H1121 50-54=H3068 55-62=H7355 73-77=H3373
-psa.103.14	For he knoweth our frame; he remembereth that we [are] dust.	7-14=H3045 19-24=H3336 29-40=H2142 55-59=H6083
-psa.103.15	[As for] man, his days [are] as grass: as a flower of the field, so he flourisheth.	9-12=H0582 18-22=H3117 32-37=H2682 44-50=H6731 58-63=H7704 71-82=H6692
-psa.103.16	For the wind passeth over it, and it is gone; and the place thereof shall know it no more.	8-12=H7307 21-25=H5674 54-59=H4725 74-78=H5234
-psa.103.17	But the mercy of the LORD [is] from everlasting to everlasting upon them that fear him, and his righteousness unto children’s children;	8-13=H2617 21-25=H3068 36-47=H5769 48-50=H5704 51-62=H5769 78-82=H3373 96-109=H6666 115-125=H1121 126-134=H1121
-psa.103.18	To such as keep his covenant, and to those that remember his commandments to do them.	11-15=H8104 20-28=H1285 48-56=H2142 61-73=H6490 77-79=H6213
-psa.103.19	The LORD hath prepared his throne in the heavens; and his kingdom ruleth over all.	4-8=H3068 14-22=H3559 27-33=H3678 41-48=H8064 58-65=H4438 66-72=H4910
-psa.103.20	Bless the LORD, ye his angels, that excel in strength, that do his commandments, hearkening unto the voice of his word.	0-5=H1288 10-14=H3068 23-29=H4397 36-41=H1368 45-53=H3581 60-62=H6213 67-79=H1697 81-91=H8085 101-106=H6963 114-118=H1697
-psa.103.21	Bless ye the LORD, all [ye] his hosts; [ye] ministers of his, that do his pleasure.	0-5=H1288 13-17=H3068 32-37=H6635 44-53=H8334 67-69=H6213 74-82=H7522
-psa.103.22	Bless the LORD, all his works in all places of his dominion: bless the LORD, O my soul.	0-5=H1288 10-14=H3068 24-29=H4639 37-43=H4725 51-59=H4475 61-66=H1288 71-75=H3068 82-86=H5315
+id	text	strong	wj
+psa.103.1	[A Psalm] of David. Bless the LORD, O my soul: and all that is within me, [bless] his holy name.	13-18=H1732 20-25=H1288 30-34=H3068 41-45=H5315 63-69=H7130 86-90=H6944 91-95=H8034	
+psa.103.2	Bless the LORD, O my soul, and forget not all his benefits:	0-5=H1288 10-14=H3068 21-25=H5315 31-37=H7911 50-58=H1576	
+psa.103.3	Who forgiveth all thine iniquities; who healeth all thy diseases;	4-13=H5545 24-34=H5771 40-47=H7495 56-64=H8463	
+psa.103.4	Who redeemeth thy life from destruction; who crowneth thee with lovingkindness and tender mercies;	4-13=H1350 18-22=H2416 28-39=H7845 45-53=H5849 64-78=H2617 90-97=H7356	
+psa.103.5	Who satisfieth thy mouth with good [things; so that] thy youth is renewed like the eagle’s.	4-14=H7646 19-24=H5716 30-34=H2896 57-62=H5271 66-73=H2318 83-90=H5404	
+psa.103.6	The LORD executeth righteousness and judgment for all that are oppressed.	4-8=H3068 9-18=H6213 19-32=H6666 37-45=H4941 63-72=H6231	
+psa.103.7	He made known his ways unto Moses, his acts unto the children of Israel.	8-13=H3045 18-22=H1870 28-33=H4872 39-43=H5949 53-61=H1121 65-71=H3478	
+psa.103.8	The LORD [is] merciful and gracious, slow to anger, and plenteous in mercy.	4-8=H3068 14-22=H7349 27-35=H2587 37-41=H0750 45-50=H0639 56-65=H7227 69-74=H2617	
+psa.103.9	He will not always chide: neither will he keep [his anger] for ever.	12-18=H5331 19-24=H7378 42-46=H5201 63-67=H5769	
+psa.103.10	He hath not dealt with us after our sins; nor rewarded us according to our iniquities.	12-17=H6213 36-40=H2399 46-54=H1580 75-85=H5771	
+psa.103.11	For as the heaven is high above the earth, [so] great is his mercy toward them that fear him.	11-17=H8064 26-31=H1361 36-41=H0776 48-53=H1396 61-66=H2617 84-88=H3373	
+psa.103.12	As far as the east is from the west, [so] far hath he removed our transgressions from us.	7-9=H7368 14-18=H4217 31-35=H4628 54-61=H7368 66-80=H6588	
+psa.103.13	Like as a father pitieth [his] children, [so] the LORD pitieth them that fear him.	10-16=H0001 17-24=H7355 31-39=H1121 50-54=H3068 55-62=H7355 73-77=H3373	
+psa.103.14	For he knoweth our frame; he remembereth that we [are] dust.	7-14=H3045 19-24=H3336 29-40=H2142 55-59=H6083	
+psa.103.15	[As for] man, his days [are] as grass: as a flower of the field, so he flourisheth.	9-12=H0582 18-22=H3117 32-37=H2682 44-50=H6731 58-63=H7704 71-82=H6692	
+psa.103.16	For the wind passeth over it, and it is gone; and the place thereof shall know it no more.	8-12=H7307 21-25=H5674 54-59=H4725 74-78=H5234	
+psa.103.17	But the mercy of the LORD [is] from everlasting to everlasting upon them that fear him, and his righteousness unto children’s children;	8-13=H2617 21-25=H3068 36-47=H5769 48-50=H5704 51-62=H5769 78-82=H3373 96-109=H6666 115-125=H1121 126-134=H1121	
+psa.103.18	To such as keep his covenant, and to those that remember his commandments to do them.	11-15=H8104 20-28=H1285 48-56=H2142 61-73=H6490 77-79=H6213	
+psa.103.19	The LORD hath prepared his throne in the heavens; and his kingdom ruleth over all.	4-8=H3068 14-22=H3559 27-33=H3678 41-48=H8064 58-65=H4438 66-72=H4910	
+psa.103.20	Bless the LORD, ye his angels, that excel in strength, that do his commandments, hearkening unto the voice of his word.	0-5=H1288 10-14=H3068 23-29=H4397 36-41=H1368 45-53=H3581 60-62=H6213 67-79=H1697 81-91=H8085 101-106=H6963 114-118=H1697	
+psa.103.21	Bless ye the LORD, all [ye] his hosts; [ye] ministers of his, that do his pleasure.	0-5=H1288 13-17=H3068 32-37=H6635 44-53=H8334 67-69=H6213 74-82=H7522	
+psa.103.22	Bless the LORD, all his works in all places of his dominion: bless the LORD, O my soul.	0-5=H1288 10-14=H3068 24-29=H4639 37-43=H4725 51-59=H4475 61-66=H1288 71-75=H3068 82-86=H5315	

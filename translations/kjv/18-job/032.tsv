@@ -1,23 +1,23 @@
-id	text	strong
-job.32.1	So these three men ceased to answer Job, because he [was] righteous in his own eyes.	9-14=H7969 15-18=H0582 19-25=H7673 29-35=H6030 36-39=H0347 58-67=H6662 79-83=H5869
-job.32.2	Then was kindled the wrath of Elihu the son of Barachel the Buzite, of the kindred of Ram: against Job was his wrath kindled, because he justified himself rather than God.	9-16=H2734 21-26=H0639 30-35=H0453 40-43=H1121 47-55=H1292 60-66=H0940 75-82=H4940 86-89=H7410 99-102=H0347 111-116=H0639 117-124=H2734 137-146=H6663 147-154=H5315 167-170=H0430
-job.32.3	Also against his three friends was his wrath kindled, because they had found no answer, and [yet] had condemned Job.	17-22=H7969 23-30=H7453 39-44=H0639 45-52=H2734 71-76=H4672 80-86=H4617 102-111=H7561 112-115=H0347
-job.32.4	Now Elihu had waited till Job had spoken, because they [were] elder than he.	4-9=H0453 14-20=H2442 26-29=H0347 34-40=H1697 62-67=H2205
-job.32.5	When Elihu saw that [there was] no answer in the mouth of [these] three men, then his wrath was kindled.	5-10=H0453 11-14=H7200 35-41=H4617 49-54=H6310 66-71=H7969 72-75=H0582 86-91=H0639 96-103=H2734
-job.32.6	And Elihu the son of Barachel the Buzite answered and said, I [am] young, and ye [are] very old; wherefore I was afraid, and durst not shew you mine opinion.	4-9=H0453 14-17=H1121 21-29=H1292 34-40=H0940 41-49=H6030 54-58=H0559 67-72=H6810 92-95=H3453 113-119=H2119 125-130=H3372 135-139=H2331 149-156=H1843
-job.32.7	I said, Days should speak, and multitude of years should teach wisdom.	2-6=H0559 8-12=H3117 20-25=H1696 31-40=H7230 44-49=H8141 57-62=H3045 63-69=H2451
-job.32.8	But [there is] a spirit in man: and the inspiration of the Almighty giveth them understanding.	0-3=H0403 17-23=H7307 27-30=H0582 40-51=H5397 59-67=H7706 80-93=H0995
-job.32.9	Great men are not [always] wise: neither do the aged understand judgment.	6-9=H7227 27-31=H2449 48-52=H2205 53-63=H0995 64-72=H4941
-job.32.10	Therefore I said, Hearken to me; I also will shew mine opinion.	12-16=H0559 18-25=H8085 45-49=H2331 55-62=H1843
-job.32.11	Behold, I waited for your words; I gave ear to your reasons, whilst ye searched out what to say.	10-16=H3176 26-31=H1697 40-43=H0238 52-59=H8394 80-83=H2713 92-95=H4405
-job.32.12	Yea, I attended unto you, and, behold, [there was] none of you that convinced Job, [or] that answered his words:	7-15=H0995 68-77=H3198 78-81=H0347 93-101=H6030 106-111=H0561
-job.32.13	Lest ye should say, We have found out wisdom: God thrusteth him down, not man.	15-18=H0559 34-37=H4672 38-44=H2451 46-49=H0410 64-68=H5086 74-77=H0376
-job.32.14	Now he hath not directed [his] words against me: neither will I answer him with your speeches.	16-24=H6186 31-36=H4405 64-70=H7725 85-93=H0561
-job.32.15	They were amazed, they answered no more: they left off speaking.	10-16=H2865 23-31=H6030 51-54=H6275 55-63=H4405
-job.32.16	When I had waited, (for they spake not, but stood still, [and] answered no more;)	11-17=H3176 29-34=H1696 50-55=H5975 63-71=H6030
-job.32.17	[I said], I will answer also my part, I also will shew mine opinion.	17-23=H6030 32-36=H2506 50-54=H2331 60-67=H1843
-job.32.18	For I am full of matter, the spirit within me constraineth me.	9-13=H4390 17-23=H4405 29-35=H7307 36-42=H0990 46-58=H6693
-job.32.19	Behold, my belly [is] as wine [which] hath no vent; it is ready to burst like new bottles.	11-16=H0990 25-29=H3196 46-50=H6605 67-72=H1234 78-81=H2319 82-89=H0178
-job.32.20	I will speak, that I may be refreshed: I will open my lips and answer.	7-12=H1696 28-37=H7304 46-50=H6605 54-58=H8193 63-69=H6030
-job.32.21	Let me not, I pray you, accept any man’s person, neither let me give flattering titles unto man.	24-30=H5375 35-40=H0376 41-47=H6440 80-86=H3655 92-95=H0120
-job.32.22	For I know not to give flattering titles; [in so doing] my maker would soon take me away.	6-10=H3045 34-40=H3655 59-64=H6213 71-75=H4592 84-88=H5375
+id	text	strong	wj
+job.32.1	So these three men ceased to answer Job, because he [was] righteous in his own eyes.	9-14=H7969 15-18=H0582 19-25=H7673 29-35=H6030 36-39=H0347 58-67=H6662 79-83=H5869	
+job.32.2	Then was kindled the wrath of Elihu the son of Barachel the Buzite, of the kindred of Ram: against Job was his wrath kindled, because he justified himself rather than God.	9-16=H2734 21-26=H0639 30-35=H0453 40-43=H1121 47-55=H1292 60-66=H0940 75-82=H4940 86-89=H7410 99-102=H0347 111-116=H0639 117-124=H2734 137-146=H6663 147-154=H5315 167-170=H0430	
+job.32.3	Also against his three friends was his wrath kindled, because they had found no answer, and [yet] had condemned Job.	17-22=H7969 23-30=H7453 39-44=H0639 45-52=H2734 71-76=H4672 80-86=H4617 102-111=H7561 112-115=H0347	
+job.32.4	Now Elihu had waited till Job had spoken, because they [were] elder than he.	4-9=H0453 14-20=H2442 26-29=H0347 34-40=H1697 62-67=H2205	
+job.32.5	When Elihu saw that [there was] no answer in the mouth of [these] three men, then his wrath was kindled.	5-10=H0453 11-14=H7200 35-41=H4617 49-54=H6310 66-71=H7969 72-75=H0582 86-91=H0639 96-103=H2734	
+job.32.6	And Elihu the son of Barachel the Buzite answered and said, I [am] young, and ye [are] very old; wherefore I was afraid, and durst not shew you mine opinion.	4-9=H0453 14-17=H1121 21-29=H1292 34-40=H0940 41-49=H6030 54-58=H0559 67-72=H6810 92-95=H3453 113-119=H2119 125-130=H3372 135-139=H2331 149-156=H1843	
+job.32.7	I said, Days should speak, and multitude of years should teach wisdom.	2-6=H0559 8-12=H3117 20-25=H1696 31-40=H7230 44-49=H8141 57-62=H3045 63-69=H2451	
+job.32.8	But [there is] a spirit in man: and the inspiration of the Almighty giveth them understanding.	0-3=H0403 17-23=H7307 27-30=H0582 40-51=H5397 59-67=H7706 80-93=H0995	
+job.32.9	Great men are not [always] wise: neither do the aged understand judgment.	6-9=H7227 27-31=H2449 48-52=H2205 53-63=H0995 64-72=H4941	
+job.32.10	Therefore I said, Hearken to me; I also will shew mine opinion.	12-16=H0559 18-25=H8085 45-49=H2331 55-62=H1843	
+job.32.11	Behold, I waited for your words; I gave ear to your reasons, whilst ye searched out what to say.	10-16=H3176 26-31=H1697 40-43=H0238 52-59=H8394 80-83=H2713 92-95=H4405	
+job.32.12	Yea, I attended unto you, and, behold, [there was] none of you that convinced Job, [or] that answered his words:	7-15=H0995 68-77=H3198 78-81=H0347 93-101=H6030 106-111=H0561	
+job.32.13	Lest ye should say, We have found out wisdom: God thrusteth him down, not man.	15-18=H0559 34-37=H4672 38-44=H2451 46-49=H0410 64-68=H5086 74-77=H0376	
+job.32.14	Now he hath not directed [his] words against me: neither will I answer him with your speeches.	16-24=H6186 31-36=H4405 64-70=H7725 85-93=H0561	
+job.32.15	They were amazed, they answered no more: they left off speaking.	10-16=H2865 23-31=H6030 51-54=H6275 55-63=H4405	
+job.32.16	When I had waited, (for they spake not, but stood still, [and] answered no more;)	11-17=H3176 29-34=H1696 50-55=H5975 63-71=H6030	
+job.32.17	[I said], I will answer also my part, I also will shew mine opinion.	17-23=H6030 32-36=H2506 50-54=H2331 60-67=H1843	
+job.32.18	For I am full of matter, the spirit within me constraineth me.	9-13=H4390 17-23=H4405 29-35=H7307 36-42=H0990 46-58=H6693	
+job.32.19	Behold, my belly [is] as wine [which] hath no vent; it is ready to burst like new bottles.	11-16=H0990 25-29=H3196 46-50=H6605 67-72=H1234 78-81=H2319 82-89=H0178	
+job.32.20	I will speak, that I may be refreshed: I will open my lips and answer.	7-12=H1696 28-37=H7304 46-50=H6605 54-58=H8193 63-69=H6030	
+job.32.21	Let me not, I pray you, accept any man’s person, neither let me give flattering titles unto man.	24-30=H5375 35-40=H0376 41-47=H6440 80-86=H3655 92-95=H0120	
+job.32.22	For I know not to give flattering titles; [in so doing] my maker would soon take me away.	6-10=H3045 34-40=H3655 59-64=H6213 71-75=H4592 84-88=H5375	

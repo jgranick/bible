@@ -1,23 +1,23 @@
-id	text	strong
-psa.38.1	A Psalm of David, to bring to remembrance. O LORD, rebuke me not in thy wrath: neither chasten me in thy hot displeasure.	2-7=H4210 11-16=H1732 30-41=H2142 45-49=H3068 51-57=H3198 72-77=H7110 87-94=H3256 109-120=H2534
-psa.38.2	For thine arrows stick fast in me, and thy hand presseth me sore.	10-16=H2671 23-27=H5181 43-47=H3027 60-64=H5181
-psa.38.3	[There is] no soundness in my flesh because of thine anger; neither [is there any] rest in my bones because of my sin.	14-23=H4974 30-35=H1320 36-43=H6440 53-58=H2195 83-87=H7965 94-99=H6106 100-107=H6440 114-117=H2403
-psa.38.4	For mine iniquities are gone over mine head: as an heavy burden they are too heavy for me.	9-19=H5771 29-33=H5674 39-43=H7218 51-56=H3515 57-63=H4853 77-82=H3513
-psa.38.5	My wounds stink [and] are corrupt because of my foolishness.	3-9=H2250 10-15=H0887 26-33=H4743 34-41=H6440 48-59=H0200
-psa.38.6	I am troubled; I am bowed down greatly; I go mourning all the day long.	5-13=H5753 26-30=H7817 31-38=H3966 42-44=H1980 45-53=H6937 62-65=H3117
-psa.38.7	For my loins are filled with a loathsome [disease:] and [there is] no soundness in my flesh.	7-12=H3689 17-23=H4390 31-40=H7033 70-79=H4974 86-91=H1320
-psa.38.8	I am feeble and sore broken: I have roared by reason of the disquietness of my heart.	5-11=H6313 16-20=H3966 21-27=H1794 36-42=H7580 60-72=H5100 79-84=H3820
-psa.38.9	Lord, all my desire [is] before thee; and my groaning is not hid from thee.	0-4=H0136 13-19=H8378 45-53=H0585 61-64=H5641
-psa.38.10	My heart panteth, my strength faileth me: as for the light of mine eyes, it also is gone from me.	3-8=H3820 9-16=H5503 21-29=H3581 30-37=H5800 53-58=H0216 67-71=H5869 73-75=H1992 84-88=H0369
-psa.38.11	My lovers and my friends stand aloof from my sore; and my kinsmen stand afar off.	3-9=H0157 17-24=H7453 25-30=H5975 37-41=H5048 45-49=H5061 58-65=H7138 66-71=H5975 77-80=H7350
-psa.38.12	They also that seek after my life lay snares [for me:] and they that seek my hurt speak mischievous things, and imagine deceits all the day long.	15-19=H1245 29-33=H5315 38-44=H5367 69-73=H1875 77-81=H7451 82-87=H1696 100-106=H1942 112-119=H1897 120-127=H4820 136-139=H3117
-psa.38.13	But I, as a deaf [man], heard not; and [I was] as a dumb man [that] openeth not his mouth.	12-16=H2795 24-29=H8085 57-60=H0483 68-75=H6605 84-89=H6310
-psa.38.14	Thus I was as a man that heareth not, and in whose mouth [are] no reproofs.	16-19=H0376 25-32=H8085 51-56=H6310 66-74=H8433
-psa.38.15	For in thee, O LORD, do I hope: thou wilt hear, O Lord my God.	15-19=H3068 26-30=H3176 42-46=H6030 50-54=H0136 58-61=H0430
-psa.38.16	For I said, [Hear me], lest [otherwise] they should rejoice over me: when my foot slippeth, they magnify [themselves] against me.	6-10=H0559 52-59=H8055 77-81=H7272 82-90=H4131 97-104=H1431
-psa.38.17	For I [am] ready to halt, and my sorrow [is] continually before me.	11-16=H3559 20-24=H6761 33-39=H4341 45-56=H8548
-psa.38.18	For I will declare mine iniquity; I will be sorry for my sin.	11-18=H5046 24-32=H5771 44-49=H1672 57-60=H2403
-psa.38.19	But mine enemies [are] lively, [and] they are strong: and they that hate me wrongfully are multiplied.	9-16=H0341 23-29=H2416 46-52=H6105 68-72=H8130 76-86=H8267 91-101=H7231
-psa.38.20	They also that render evil for good are mine adversaries; because I follow [the thing that] good [is].	15-21=H7999 22-26=H7451 31-35=H2896 45-56=H7853 68-74=H7291 92-96=H2896
-psa.38.21	Forsake me not, O LORD: O my God, be not far from me.	0-7=H5800 18-22=H3068 29-32=H0430 41-44=H7368
-psa.38.22	Make haste to help me, O Lord my salvation.	5-10=H2363 14-18=H5833 25-29=H0136 33-42=H8668
+id	text	strong	wj
+psa.38.1	A Psalm of David, to bring to remembrance. O LORD, rebuke me not in thy wrath: neither chasten me in thy hot displeasure.	2-7=H4210 11-16=H1732 30-41=H2142 45-49=H3068 51-57=H3198 72-77=H7110 87-94=H3256 109-120=H2534	
+psa.38.2	For thine arrows stick fast in me, and thy hand presseth me sore.	10-16=H2671 23-27=H5181 43-47=H3027 60-64=H5181	
+psa.38.3	[There is] no soundness in my flesh because of thine anger; neither [is there any] rest in my bones because of my sin.	14-23=H4974 30-35=H1320 36-43=H6440 53-58=H2195 83-87=H7965 94-99=H6106 100-107=H6440 114-117=H2403	
+psa.38.4	For mine iniquities are gone over mine head: as an heavy burden they are too heavy for me.	9-19=H5771 29-33=H5674 39-43=H7218 51-56=H3515 57-63=H4853 77-82=H3513	
+psa.38.5	My wounds stink [and] are corrupt because of my foolishness.	3-9=H2250 10-15=H0887 26-33=H4743 34-41=H6440 48-59=H0200	
+psa.38.6	I am troubled; I am bowed down greatly; I go mourning all the day long.	5-13=H5753 26-30=H7817 31-38=H3966 42-44=H1980 45-53=H6937 62-65=H3117	
+psa.38.7	For my loins are filled with a loathsome [disease:] and [there is] no soundness in my flesh.	7-12=H3689 17-23=H4390 31-40=H7033 70-79=H4974 86-91=H1320	
+psa.38.8	I am feeble and sore broken: I have roared by reason of the disquietness of my heart.	5-11=H6313 16-20=H3966 21-27=H1794 36-42=H7580 60-72=H5100 79-84=H3820	
+psa.38.9	Lord, all my desire [is] before thee; and my groaning is not hid from thee.	0-4=H0136 13-19=H8378 45-53=H0585 61-64=H5641	
+psa.38.10	My heart panteth, my strength faileth me: as for the light of mine eyes, it also is gone from me.	3-8=H3820 9-16=H5503 21-29=H3581 30-37=H5800 53-58=H0216 67-71=H5869 73-75=H1992 84-88=H0369	
+psa.38.11	My lovers and my friends stand aloof from my sore; and my kinsmen stand afar off.	3-9=H0157 17-24=H7453 25-30=H5975 37-41=H5048 45-49=H5061 58-65=H7138 66-71=H5975 77-80=H7350	
+psa.38.12	They also that seek after my life lay snares [for me:] and they that seek my hurt speak mischievous things, and imagine deceits all the day long.	15-19=H1245 29-33=H5315 38-44=H5367 69-73=H1875 77-81=H7451 82-87=H1696 100-106=H1942 112-119=H1897 120-127=H4820 136-139=H3117	
+psa.38.13	But I, as a deaf [man], heard not; and [I was] as a dumb man [that] openeth not his mouth.	12-16=H2795 24-29=H8085 57-60=H0483 68-75=H6605 84-89=H6310	
+psa.38.14	Thus I was as a man that heareth not, and in whose mouth [are] no reproofs.	16-19=H0376 25-32=H8085 51-56=H6310 66-74=H8433	
+psa.38.15	For in thee, O LORD, do I hope: thou wilt hear, O Lord my God.	15-19=H3068 26-30=H3176 42-46=H6030 50-54=H0136 58-61=H0430	
+psa.38.16	For I said, [Hear me], lest [otherwise] they should rejoice over me: when my foot slippeth, they magnify [themselves] against me.	6-10=H0559 52-59=H8055 77-81=H7272 82-90=H4131 97-104=H1431	
+psa.38.17	For I [am] ready to halt, and my sorrow [is] continually before me.	11-16=H3559 20-24=H6761 33-39=H4341 45-56=H8548	
+psa.38.18	For I will declare mine iniquity; I will be sorry for my sin.	11-18=H5046 24-32=H5771 44-49=H1672 57-60=H2403	
+psa.38.19	But mine enemies [are] lively, [and] they are strong: and they that hate me wrongfully are multiplied.	9-16=H0341 23-29=H2416 46-52=H6105 68-72=H8130 76-86=H8267 91-101=H7231	
+psa.38.20	They also that render evil for good are mine adversaries; because I follow [the thing that] good [is].	15-21=H7999 22-26=H7451 31-35=H2896 45-56=H7853 68-74=H7291 92-96=H2896	
+psa.38.21	Forsake me not, O LORD: O my God, be not far from me.	0-7=H5800 18-22=H3068 29-32=H0430 41-44=H7368	
+psa.38.22	Make haste to help me, O Lord my salvation.	5-10=H2363 14-18=H5833 25-29=H0136 33-42=H8668	

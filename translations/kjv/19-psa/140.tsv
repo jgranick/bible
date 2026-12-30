@@ -1,14 +1,14 @@
-id	text	strong
-psa.140.1	To the chief Musician, A Psalm of David. Deliver me, O LORD, from the evil man: preserve me from the violent man;	13-21=H5329 25-30=H4210 34-39=H1732 41-48=H2502 55-59=H3068 70-74=H7451 75-78=H0120 80-88=H5341 101-108=H2555 109-112=H0376
-psa.140.2	Which imagine mischiefs in [their] heart; continually are they gathered together [for] war.	6-13=H2803 14-23=H7451 35-40=H3820 42-53=H3117 72-80=H1481 87-90=H4421
-psa.140.3	They have sharpened their tongues like a serpent; adders’ poison [is] under their lips. Selah.	10-19=H8150 26-33=H3956 41-48=H5175 50-57=H5919 58-64=H2534 82-86=H8193 88-93=H5542
-psa.140.4	Keep me, O LORD, from the hands of the wicked; preserve me from the violent man; who have purposed to overthrow my goings.	0-4=H8104 11-15=H3068 26-31=H3027 39-45=H7563 47-55=H5341 68-75=H2555 76-79=H0376 90-98=H2803 102-111=H1760 115-121=H6471
-psa.140.5	The proud have hid a snare for me, and cords; they have spread a net by the wayside; they have set gins for me. Selah.	4-9=H1343 15-18=H2934 21-26=H6341 39-44=H2256 56-62=H6566 65-68=H7568 76-83=H3027 95-98=H7896 99-103=H4170 112-117=H5542
-psa.140.6	I said unto the LORD, Thou [art] my God: hear the voice of my supplications, O LORD.	2-6=H0559 16-20=H3068 36-39=H0410 41-45=H0238 50-55=H6963 62-75=H8469 79-83=H3068
-psa.140.7	O GOD the Lord, the strength of my salvation, thou hast covered my head in the day of battle.	2-5=H3069 10-14=H0136 20-28=H5797 35-44=H3444 56-63=H5526 67-71=H7218 79-82=H3117 86-92=H5402
-psa.140.8	Grant not, O LORD, the desires of the wicked: further not his wicked device; [lest] they exalt themselves. Selah.	0-5=H5414 13-17=H3068 23-30=H3970 38-44=H7563 46-53=H6329 69-75=H2162 89-94=H7311 107-112=H5542
-psa.140.9	[As for] the head of those that compass me about, let the mischief of their own lips cover them.	13-17=H7218 43-48=H4524 58-66=H5999 80-84=H8193 85-90=H3680
-psa.140.10	Let burning coals fall upon them: let them be cast into the fire; into deep pits, that they rise not up again.	12-17=H1513 18-22=H4131 46-50=H5307 60-64=H0784 76-80=H4113 104-109=H6965
-psa.140.11	Let not an evil speaker be established in the earth: evil shall hunt the violent man to overthrow [him].	16-23=H0376 27-38=H3559 46-51=H0776 53-57=H7451 64-68=H6679 73-80=H2555 81-84=H0376 88-97=H4073
-psa.140.12	I know that the LORD will maintain the cause of the afflicted, [and] the right of the poor.	2-6=H3045 16-20=H3068 26-34=H6213 39-44=H1779 52-61=H6041 73-78=H4941 86-90=H0034
-psa.140.13	Surely the righteous shall give thanks unto thy name: the upright shall dwell in thy presence.	11-20=H6662 32-38=H3034 48-52=H8034 58-65=H3477 72-77=H3427 85-93=H6440
+id	text	strong	wj
+psa.140.1	To the chief Musician, A Psalm of David. Deliver me, O LORD, from the evil man: preserve me from the violent man;	13-21=H5329 25-30=H4210 34-39=H1732 41-48=H2502 55-59=H3068 70-74=H7451 75-78=H0120 80-88=H5341 101-108=H2555 109-112=H0376	
+psa.140.2	Which imagine mischiefs in [their] heart; continually are they gathered together [for] war.	6-13=H2803 14-23=H7451 35-40=H3820 42-53=H3117 72-80=H1481 87-90=H4421	
+psa.140.3	They have sharpened their tongues like a serpent; adders’ poison [is] under their lips. Selah.	10-19=H8150 26-33=H3956 41-48=H5175 50-57=H5919 58-64=H2534 82-86=H8193 88-93=H5542	
+psa.140.4	Keep me, O LORD, from the hands of the wicked; preserve me from the violent man; who have purposed to overthrow my goings.	0-4=H8104 11-15=H3068 26-31=H3027 39-45=H7563 47-55=H5341 68-75=H2555 76-79=H0376 90-98=H2803 102-111=H1760 115-121=H6471	
+psa.140.5	The proud have hid a snare for me, and cords; they have spread a net by the wayside; they have set gins for me. Selah.	4-9=H1343 15-18=H2934 21-26=H6341 39-44=H2256 56-62=H6566 65-68=H7568 76-83=H3027 95-98=H7896 99-103=H4170 112-117=H5542	
+psa.140.6	I said unto the LORD, Thou [art] my God: hear the voice of my supplications, O LORD.	2-6=H0559 16-20=H3068 36-39=H0410 41-45=H0238 50-55=H6963 62-75=H8469 79-83=H3068	
+psa.140.7	O GOD the Lord, the strength of my salvation, thou hast covered my head in the day of battle.	2-5=H3069 10-14=H0136 20-28=H5797 35-44=H3444 56-63=H5526 67-71=H7218 79-82=H3117 86-92=H5402	
+psa.140.8	Grant not, O LORD, the desires of the wicked: further not his wicked device; [lest] they exalt themselves. Selah.	0-5=H5414 13-17=H3068 23-30=H3970 38-44=H7563 46-53=H6329 69-75=H2162 89-94=H7311 107-112=H5542	
+psa.140.9	[As for] the head of those that compass me about, let the mischief of their own lips cover them.	13-17=H7218 43-48=H4524 58-66=H5999 80-84=H8193 85-90=H3680	
+psa.140.10	Let burning coals fall upon them: let them be cast into the fire; into deep pits, that they rise not up again.	12-17=H1513 18-22=H4131 46-50=H5307 60-64=H0784 76-80=H4113 104-109=H6965	
+psa.140.11	Let not an evil speaker be established in the earth: evil shall hunt the violent man to overthrow [him].	16-23=H0376 27-38=H3559 46-51=H0776 53-57=H7451 64-68=H6679 73-80=H2555 81-84=H0376 88-97=H4073	
+psa.140.12	I know that the LORD will maintain the cause of the afflicted, [and] the right of the poor.	2-6=H3045 16-20=H3068 26-34=H6213 39-44=H1779 52-61=H6041 73-78=H4941 86-90=H0034	
+psa.140.13	Surely the righteous shall give thanks unto thy name: the upright shall dwell in thy presence.	11-20=H6662 32-38=H3034 48-52=H8034 58-65=H3477 72-77=H3427 85-93=H6440	

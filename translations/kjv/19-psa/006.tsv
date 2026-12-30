@@ -1,11 +1,11 @@
-id	text	strong
-psa.6.1	To the chief Musician on Neginoth upon Sheminith, A Psalm of David. O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure.	13-21=H5329 25-33=H5058 39-48=H8067 52-57=H4210 61-66=H1732 70-74=H3068 76-82=H3198 99-104=H0639 114-121=H3256 136-147=H2534
-psa.6.2	Have mercy upon me, O LORD; for I [am] weak: O LORD, heal me; for my bones are vexed.	5-10=H2603 22-26=H3068 39-43=H0536 47-51=H3068 53-57=H7495 69-74=H6106 79-84=H0926
-psa.6.3	My soul is also sore vexed: but thou, O LORD, how long?	3-7=H5315 16-20=H3966 21-26=H0926 40-44=H3068
-psa.6.4	Return, O LORD, deliver my soul: oh save me for thy mercies’ sake.	0-6=H7725 10-14=H3068 16-23=H2502 27-31=H5315 36-40=H3467 52-60=H2617
-psa.6.5	For in death [there is] no remembrance of thee: in the grave who shall give thee thanks?	7-12=H4194 27-38=H2143 55-60=H7585 81-87=H3034
-psa.6.6	I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears.	5-10=H3021 19-27=H0585 37-42=H3915 53-56=H4296 60-64=H7811 68-73=H4529 77-82=H6210 91-96=H1832
-psa.6.7	Mine eye is consumed because of grief; it waxeth old because of all mine enemies.	5-8=H5869 12-20=H6244 32-37=H3708 49-52=H6275 73-80=H6887
-psa.6.8	Depart from me, all ye workers of iniquity; for the LORD hath heard the voice of my weeping.	0-6=H5493 23-30=H6466 34-42=H0205 52-56=H3068 62-67=H8085 72-77=H6963 84-91=H1065
-psa.6.9	The LORD hath heard my supplication; the LORD will receive my prayer.	4-8=H3068 14-19=H8085 23-35=H8467 41-45=H3068 51-58=H3947 62-68=H8605
-psa.6.10	Let all mine enemies be ashamed and sore vexed: let them return [and] be ashamed suddenly.	13-20=H0341 24-31=H0954 36-40=H3966 41-46=H0926 57-63=H7725 73-80=H0954 81-89=H7281
+id	text	strong	wj
+psa.6.1	To the chief Musician on Neginoth upon Sheminith, A Psalm of David. O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure.	13-21=H5329 25-33=H5058 39-48=H8067 52-57=H4210 61-66=H1732 70-74=H3068 76-82=H3198 99-104=H0639 114-121=H3256 136-147=H2534	
+psa.6.2	Have mercy upon me, O LORD; for I [am] weak: O LORD, heal me; for my bones are vexed.	5-10=H2603 22-26=H3068 39-43=H0536 47-51=H3068 53-57=H7495 69-74=H6106 79-84=H0926	
+psa.6.3	My soul is also sore vexed: but thou, O LORD, how long?	3-7=H5315 16-20=H3966 21-26=H0926 40-44=H3068	
+psa.6.4	Return, O LORD, deliver my soul: oh save me for thy mercies’ sake.	0-6=H7725 10-14=H3068 16-23=H2502 27-31=H5315 36-40=H3467 52-60=H2617	
+psa.6.5	For in death [there is] no remembrance of thee: in the grave who shall give thee thanks?	7-12=H4194 27-38=H2143 55-60=H7585 81-87=H3034	
+psa.6.6	I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears.	5-10=H3021 19-27=H0585 37-42=H3915 53-56=H4296 60-64=H7811 68-73=H4529 77-82=H6210 91-96=H1832	
+psa.6.7	Mine eye is consumed because of grief; it waxeth old because of all mine enemies.	5-8=H5869 12-20=H6244 32-37=H3708 49-52=H6275 73-80=H6887	
+psa.6.8	Depart from me, all ye workers of iniquity; for the LORD hath heard the voice of my weeping.	0-6=H5493 23-30=H6466 34-42=H0205 52-56=H3068 62-67=H8085 72-77=H6963 84-91=H1065	
+psa.6.9	The LORD hath heard my supplication; the LORD will receive my prayer.	4-8=H3068 14-19=H8085 23-35=H8467 41-45=H3068 51-58=H3947 62-68=H8605	
+psa.6.10	Let all mine enemies be ashamed and sore vexed: let them return [and] be ashamed suddenly.	13-20=H0341 24-31=H0954 36-40=H3966 41-46=H0926 57-63=H7725 73-80=H0954 81-89=H7281	

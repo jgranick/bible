@@ -1,11 +1,11 @@
-id	text	strong
-psa.112.1	Praise ye the LORD. Blessed [is] the man [that] feareth the LORD, [that] delighteth greatly in his commandments.	0-6=H1984 14-18=H3050 20-27=H0835 37-40=H0376 48-55=H3372 60-64=H3068 73-83=H2654 84-91=H3966 99-111=H4687
-psa.112.2	His seed shall be mighty upon earth: the generation of the upright shall be blessed.	4-8=H2233 18-24=H1368 30-35=H0776 41-51=H1755 59-66=H3477 76-83=H1288
-psa.112.3	Wealth and riches [shall be] in his house: and his righteousness endureth for ever.	0-6=H1952 11-17=H6239 36-41=H1004 51-64=H6666 65-73=H5975 78-82=H5703
-psa.112.4	Unto the upright there ariseth light in the darkness: [he is] gracious, and full of compassion, and righteous.	9-16=H3477 23-30=H2224 31-36=H0216 44-52=H2822 62-70=H2587 84-94=H7349 100-109=H6662
-psa.112.5	A good man sheweth favour, and lendeth: he will guide his affairs with discretion.	2-6=H2896 7-10=H0376 19-25=H2603 31-38=H3867 48-53=H3557 58-65=H1697 71-81=H4941
-psa.112.6	Surely he shall not be moved for ever: the righteous shall be in everlasting remembrance.	23-28=H4131 33-37=H5769 43-52=H6662 65-76=H5769 77-88=H2143
-psa.112.7	He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.	16-22=H3372 26-30=H7451 31-38=H8052 44-49=H3820 53-58=H3559 60-68=H0982 76-80=H3068
-psa.112.8	His heart [is] established, he shall not be afraid, until he see [his desire] upon his enemies.	4-9=H3820 15-26=H5564 44-50=H3372 61-64=H7200 87-94=H6862
-psa.112.9	He hath dispersed, he hath given to the poor; his righteousness endureth for ever; his horn shall be exalted with honour.	8-17=H6340 27-32=H5414 40-44=H0034 50-63=H6666 64-72=H5975 77-81=H5703 87-91=H7161 101-108=H7311 114-120=H3519
-psa.112.10	The wicked shall see [it], and be grieved; he shall gnash with his teeth, and melt away: the desire of the wicked shall perish.	4-10=H7563 17-20=H7200 34-41=H3707 52-57=H2786 67-72=H8127 83-87=H4549 93-99=H8378 107-113=H7563 120-126=H0006
+id	text	strong	wj
+psa.112.1	Praise ye the LORD. Blessed [is] the man [that] feareth the LORD, [that] delighteth greatly in his commandments.	0-6=H1984 14-18=H3050 20-27=H0835 37-40=H0376 48-55=H3372 60-64=H3068 73-83=H2654 84-91=H3966 99-111=H4687	
+psa.112.2	His seed shall be mighty upon earth: the generation of the upright shall be blessed.	4-8=H2233 18-24=H1368 30-35=H0776 41-51=H1755 59-66=H3477 76-83=H1288	
+psa.112.3	Wealth and riches [shall be] in his house: and his righteousness endureth for ever.	0-6=H1952 11-17=H6239 36-41=H1004 51-64=H6666 65-73=H5975 78-82=H5703	
+psa.112.4	Unto the upright there ariseth light in the darkness: [he is] gracious, and full of compassion, and righteous.	9-16=H3477 23-30=H2224 31-36=H0216 44-52=H2822 62-70=H2587 84-94=H7349 100-109=H6662	
+psa.112.5	A good man sheweth favour, and lendeth: he will guide his affairs with discretion.	2-6=H2896 7-10=H0376 19-25=H2603 31-38=H3867 48-53=H3557 58-65=H1697 71-81=H4941	
+psa.112.6	Surely he shall not be moved for ever: the righteous shall be in everlasting remembrance.	23-28=H4131 33-37=H5769 43-52=H6662 65-76=H5769 77-88=H2143	
+psa.112.7	He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.	16-22=H3372 26-30=H7451 31-38=H8052 44-49=H3820 53-58=H3559 60-68=H0982 76-80=H3068	
+psa.112.8	His heart [is] established, he shall not be afraid, until he see [his desire] upon his enemies.	4-9=H3820 15-26=H5564 44-50=H3372 61-64=H7200 87-94=H6862	
+psa.112.9	He hath dispersed, he hath given to the poor; his righteousness endureth for ever; his horn shall be exalted with honour.	8-17=H6340 27-32=H5414 40-44=H0034 50-63=H6666 64-72=H5975 77-81=H5703 87-91=H7161 101-108=H7311 114-120=H3519	
+psa.112.10	The wicked shall see [it], and be grieved; he shall gnash with his teeth, and melt away: the desire of the wicked shall perish.	4-10=H7563 17-20=H7200 34-41=H3707 52-57=H2786 67-72=H8127 83-87=H4549 93-99=H8378 107-113=H7563 120-126=H0006	

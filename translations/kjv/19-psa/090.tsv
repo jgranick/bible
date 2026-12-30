@@ -1,18 +1,18 @@
-id	text	strong
-psa.90.1	A Prayer of Moses the man of God. Lord, thou hast been our dwelling place in all generations.	2-8=H8605 12-17=H4872 22-25=H0376 29-32=H0430 34-38=H0136 68-73=H4583 77-80=H1755 81-92=H1755
-psa.90.2	Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou [art] God.	11-20=H2022 34-39=H3205 60-66=H2342 71-76=H0776 85-90=H8398 102-113=H5769 114-116=H5704 117-128=H5769 141-144=H0410
-psa.90.3	Thou turnest man to destruction; and sayest, Return, ye children of men.	5-12=H7725 13-16=H0582 20-31=H1793 37-43=H0559 45-51=H7725 56-64=H1121 68-71=H0120
-psa.90.4	For a thousand years in thy sight [are but] as yesterday when it is past, and [as] a watch in the night.	6-14=H0505 15-20=H8141 28-33=H5869 44-46=H3117 47-56=H0865 68-72=H5674 85-90=H0821 98-103=H3915
-psa.90.5	Thou carriest them away as with a flood; they are [as] a sleep: in the morning [they are] like grass [which] groweth up.	34-39=H2229 57-62=H8142 71-78=H1242 95-100=H2682 117-119=H2498
-psa.90.6	In the morning it flourisheth, and groweth up; in the evening it is cut down, and withereth.	7-14=H1242 18-29=H6692 43-45=H2498 54-61=H6153 72-76=H4135 82-91=H3001
-psa.90.7	For we are consumed by thine anger, and by thy wrath are we troubled.	11-19=H3615 29-34=H0639 47-52=H2534 60-68=H0926
-psa.90.8	Thou hast set our iniquities before thee, our secret [sins] in the light of thy countenance.	10-13=H7896 18-28=H5771 46-52=H5956 67-72=H3974 80-91=H6440
-psa.90.9	For all our days are passed away in thy wrath: we spend our years as a tale [that is told].	12-16=H3117 28-32=H6437 40-45=H5678 50-55=H3615 60-65=H8141 71-75=H1899
-psa.90.10	The days of our years [are] threescore years and ten; and if by reason of strength [they be] fourscore years, yet [is] their strength labour and sorrow; for it is soon cut off, and we fly away.	4-8=H3117 16-21=H8141 28-38=H7657 39-44=H8141 49-52=H7657 74-82=H1369 93-102=H8084 103-108=H8141 125-133=H7296 134-140=H5999 145-151=H0205 163-167=H2440 172-175=H1468 188-192=H5774
-psa.90.11	Who knoweth the power of thine anger? even according to thy fear, [so is] thy wrath.	4-11=H3045 16-21=H5797 31-36=H0639 60-64=H3374 78-83=H5678
-psa.90.12	So teach [us] to number our days, that we may apply [our] hearts unto wisdom.	3-8=H3045 17-23=H4487 28-32=H3117 46-51=H0935 58-64=H3824 70-76=H2451
-psa.90.13	Return, O LORD, how long? and let it repent thee concerning thy servants.	0-6=H7725 10-14=H3068 37-43=H5162 64-72=H5650
-psa.90.14	O satisfy us early with thy mercy; that we may rejoice and be glad all our days.	2-9=H7646 13-18=H1242 28-33=H2617 47-54=H7442 62-66=H8055 75-79=H3117
-psa.90.15	Make us glad according to the days [wherein] thou hast afflicted us, [and] the years [wherein] we have seen evil.	8-12=H8055 30-34=H3117 55-64=H6031 79-84=H8141 103-107=H7200 108-112=H7451
-psa.90.16	Let thy work appear unto thy servants, and thy glory unto their children.	8-12=H6467 13-19=H7200 29-37=H5650 47-52=H1926 64-72=H1121
-psa.90.17	And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it.	12-18=H5278 26-30=H3068 35-38=H0430 55-64=H3559 74-78=H4639 86-91=H3027 110-114=H4639 122-127=H3027 128-137=H3559
+id	text	strong	wj
+psa.90.1	A Prayer of Moses the man of God. Lord, thou hast been our dwelling place in all generations.	2-8=H8605 12-17=H4872 22-25=H0376 29-32=H0430 34-38=H0136 68-73=H4583 77-80=H1755 81-92=H1755	
+psa.90.2	Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou [art] God.	11-20=H2022 34-39=H3205 60-66=H2342 71-76=H0776 85-90=H8398 102-113=H5769 114-116=H5704 117-128=H5769 141-144=H0410	
+psa.90.3	Thou turnest man to destruction; and sayest, Return, ye children of men.	5-12=H7725 13-16=H0582 20-31=H1793 37-43=H0559 45-51=H7725 56-64=H1121 68-71=H0120	
+psa.90.4	For a thousand years in thy sight [are but] as yesterday when it is past, and [as] a watch in the night.	6-14=H0505 15-20=H8141 28-33=H5869 44-46=H3117 47-56=H0865 68-72=H5674 85-90=H0821 98-103=H3915	
+psa.90.5	Thou carriest them away as with a flood; they are [as] a sleep: in the morning [they are] like grass [which] groweth up.	34-39=H2229 57-62=H8142 71-78=H1242 95-100=H2682 117-119=H2498	
+psa.90.6	In the morning it flourisheth, and groweth up; in the evening it is cut down, and withereth.	7-14=H1242 18-29=H6692 43-45=H2498 54-61=H6153 72-76=H4135 82-91=H3001	
+psa.90.7	For we are consumed by thine anger, and by thy wrath are we troubled.	11-19=H3615 29-34=H0639 47-52=H2534 60-68=H0926	
+psa.90.8	Thou hast set our iniquities before thee, our secret [sins] in the light of thy countenance.	10-13=H7896 18-28=H5771 46-52=H5956 67-72=H3974 80-91=H6440	
+psa.90.9	For all our days are passed away in thy wrath: we spend our years as a tale [that is told].	12-16=H3117 28-32=H6437 40-45=H5678 50-55=H3615 60-65=H8141 71-75=H1899	
+psa.90.10	The days of our years [are] threescore years and ten; and if by reason of strength [they be] fourscore years, yet [is] their strength labour and sorrow; for it is soon cut off, and we fly away.	4-8=H3117 16-21=H8141 28-38=H7657 39-44=H8141 49-52=H7657 74-82=H1369 93-102=H8084 103-108=H8141 125-133=H7296 134-140=H5999 145-151=H0205 163-167=H2440 172-175=H1468 188-192=H5774	
+psa.90.11	Who knoweth the power of thine anger? even according to thy fear, [so is] thy wrath.	4-11=H3045 16-21=H5797 31-36=H0639 60-64=H3374 78-83=H5678	
+psa.90.12	So teach [us] to number our days, that we may apply [our] hearts unto wisdom.	3-8=H3045 17-23=H4487 28-32=H3117 46-51=H0935 58-64=H3824 70-76=H2451	
+psa.90.13	Return, O LORD, how long? and let it repent thee concerning thy servants.	0-6=H7725 10-14=H3068 37-43=H5162 64-72=H5650	
+psa.90.14	O satisfy us early with thy mercy; that we may rejoice and be glad all our days.	2-9=H7646 13-18=H1242 28-33=H2617 47-54=H7442 62-66=H8055 75-79=H3117	
+psa.90.15	Make us glad according to the days [wherein] thou hast afflicted us, [and] the years [wherein] we have seen evil.	8-12=H8055 30-34=H3117 55-64=H6031 79-84=H8141 103-107=H7200 108-112=H7451	
+psa.90.16	Let thy work appear unto thy servants, and thy glory unto their children.	8-12=H6467 13-19=H7200 29-37=H5650 47-52=H1926 64-72=H1121	
+psa.90.17	And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it.	12-18=H5278 26-30=H3068 35-38=H0430 55-64=H3559 74-78=H4639 86-91=H3027 110-114=H4639 122-127=H3027 128-137=H3559	

@@ -1,17 +1,17 @@
-id	text	strong
-job.35.1	Elihu spake moreover, and said,	0-5=H0453 6-11=H6030 26-30=H0559
-job.35.2	Thinkest thou this to be right, [that] thou saidst, My righteousness [is] more than God’s?	0-8=H2803 25-30=H4941 44-50=H0559 55-68=H6664 84-89=H0410
-job.35.3	For thou saidst, What advantage will it be unto thee? [and], What profit shall I have, [if I be cleansed] from my sin?	9-15=H0559 22-31=H5532 66-72=H3276 114-117=H2403
-job.35.4	I will answer thee, and thy companions with thee.	7-13=H7725 28-38=H7453
-job.35.5	Look unto the heavens, and see; and behold the clouds [which] are higher than thou.	0-4=H5027 14-21=H8064 27-30=H7200 36-42=H7789 47-53=H7834 66-72=H1361
-job.35.6	If thou sinnest, what doest thou against him? or [if] thy transgressions be multiplied, what doest thou unto him?	8-15=H2398 22-27=H6466 58-72=H6588 76-86=H7231 93-98=H6213
-job.35.7	If thou be righteous, what givest thou him? or what receiveth he of thine hand?	11-20=H6663 27-33=H5414 52-61=H3947 74-78=H3027
-job.35.8	Thy wickedness [may hurt] a man as thou [art;] and thy righteousness [may profit] the son of man.	4-14=H7562 28-31=H0376 55-68=H6666 86-89=H1121 93-96=H0120
-job.35.9	By reason of the multitude of oppressions they make [the oppressed] to cry: they cry out by reason of the arm of the mighty.	17-26=H7230 30-41=H6217 71-74=H2199 85-88=H7768 106-109=H2220 117-123=H7227
-job.35.10	But none saith, Where [is] God my maker, who giveth songs in the night;	9-14=H0559 27-30=H0433 34-39=H6213 45-51=H5414 52-57=H2158 65-70=H3915
-job.35.11	Who teacheth us more than the beasts of the earth, and maketh us wiser than the fowls of heaven?	4-12=H0502 30-36=H0929 44-49=H0776 65-70=H2449 80-85=H5775 89-95=H8064
-job.35.12	There they cry, but none giveth answer, because of the pride of evil men.	11-14=H6817 32-38=H6030 40-47=H6440 55-60=H1347 69-72=H7451
-job.35.13	Surely God will not hear vanity, neither will the Almighty regard it.	7-10=H0410 20-24=H8085 25-31=H7723 50-58=H7706 59-65=H7789
-job.35.14	Although thou sayest thou shalt not see him, [yet] judgment [is] before him; therefore trust thou in him.	0-8=H0637 14-20=H0559 36-39=H7789 51-59=H1779 65-71=H6440 87-92=H2342
-job.35.15	But now, because [it is] not [so], he hath visited in his anger; yet he knoweth [it] not in great extremity:	43-50=H6485 58-63=H0639 72-79=H3045 92-97=H3966 98-107=H6580
-job.35.16	Therefore doth Job open his mouth in vain; he multiplieth words without knowledge.	15-18=H0347 19-23=H6475 28-33=H6310 37-41=H1892 46-57=H3527 58-63=H4405 64-71=H1097 72-81=H1847
+id	text	strong	wj
+job.35.1	Elihu spake moreover, and said,	0-5=H0453 6-11=H6030 26-30=H0559	
+job.35.2	Thinkest thou this to be right, [that] thou saidst, My righteousness [is] more than God’s?	0-8=H2803 25-30=H4941 44-50=H0559 55-68=H6664 84-89=H0410	
+job.35.3	For thou saidst, What advantage will it be unto thee? [and], What profit shall I have, [if I be cleansed] from my sin?	9-15=H0559 22-31=H5532 66-72=H3276 114-117=H2403	
+job.35.4	I will answer thee, and thy companions with thee.	7-13=H7725 28-38=H7453	
+job.35.5	Look unto the heavens, and see; and behold the clouds [which] are higher than thou.	0-4=H5027 14-21=H8064 27-30=H7200 36-42=H7789 47-53=H7834 66-72=H1361	
+job.35.6	If thou sinnest, what doest thou against him? or [if] thy transgressions be multiplied, what doest thou unto him?	8-15=H2398 22-27=H6466 58-72=H6588 76-86=H7231 93-98=H6213	
+job.35.7	If thou be righteous, what givest thou him? or what receiveth he of thine hand?	11-20=H6663 27-33=H5414 52-61=H3947 74-78=H3027	
+job.35.8	Thy wickedness [may hurt] a man as thou [art;] and thy righteousness [may profit] the son of man.	4-14=H7562 28-31=H0376 55-68=H6666 86-89=H1121 93-96=H0120	
+job.35.9	By reason of the multitude of oppressions they make [the oppressed] to cry: they cry out by reason of the arm of the mighty.	17-26=H7230 30-41=H6217 71-74=H2199 85-88=H7768 106-109=H2220 117-123=H7227	
+job.35.10	But none saith, Where [is] God my maker, who giveth songs in the night;	9-14=H0559 27-30=H0433 34-39=H6213 45-51=H5414 52-57=H2158 65-70=H3915	
+job.35.11	Who teacheth us more than the beasts of the earth, and maketh us wiser than the fowls of heaven?	4-12=H0502 30-36=H0929 44-49=H0776 65-70=H2449 80-85=H5775 89-95=H8064	
+job.35.12	There they cry, but none giveth answer, because of the pride of evil men.	11-14=H6817 32-38=H6030 40-47=H6440 55-60=H1347 69-72=H7451	
+job.35.13	Surely God will not hear vanity, neither will the Almighty regard it.	7-10=H0410 20-24=H8085 25-31=H7723 50-58=H7706 59-65=H7789	
+job.35.14	Although thou sayest thou shalt not see him, [yet] judgment [is] before him; therefore trust thou in him.	0-8=H0637 14-20=H0559 36-39=H7789 51-59=H1779 65-71=H6440 87-92=H2342	
+job.35.15	But now, because [it is] not [so], he hath visited in his anger; yet he knoweth [it] not in great extremity:	43-50=H6485 58-63=H0639 72-79=H3045 92-97=H3966 98-107=H6580	
+job.35.16	Therefore doth Job open his mouth in vain; he multiplieth words without knowledge.	15-18=H0347 19-23=H6475 28-33=H6310 37-41=H1892 46-57=H3527 58-63=H4405 64-71=H1097 72-81=H1847	

@@ -1,20 +1,20 @@
-id	text	strong
-psa.51.1	To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath-sheba. Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.	13-21=H5329 25-30=H4210 34-39=H1732 46-52=H5416 57-64=H5030 65-69=H0935 98-100=H0935 104-114=H1339 121-126=H2603 138-141=H0430 160-174=H2617 195-204=H7230 219-226=H7356 232-235=H4229 239-253=H6588
-psa.51.2	Wash me throughly from mine iniquity, and cleanse me from my sin.	0-4=H3526 8-17=H7235 28-36=H5771 42-49=H2891 61-64=H2403
-psa.51.3	For I acknowledge my transgressions: and my sin [is] ever before me.	6-17=H3045 21-35=H6588 44-47=H2403 53-57=H8548
-psa.51.4	Against thee, thee only, have I sinned, and done [this] evil in thy sight: that thou mightest be justified when thou speakest, [and] be clear when thou judgest.	32-38=H2398 44-48=H6213 56-60=H7451 68-73=H5869 97-106=H6663 117-125=H1696 136-141=H2135 152-159=H8199
-psa.51.5	Behold, I was shapen in iniquity; and in sin did my mother conceive me.	14-20=H2342 24-32=H5771 41-44=H2399 52-58=H0517 59-67=H3179
-psa.51.6	Behold, thou desirest truth in the inward parts: and in the hidden [part] thou shalt make me to know wisdom.	13-21=H2654 22-27=H0571 42-47=H2910 60-66=H5640 96-100=H3045 101-107=H2451
-psa.51.7	Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.	0-5=H2398 14-20=H0231 37-42=H2891 44-48=H3526 68-74=H3835 80-84=H7950
-psa.51.8	Make me to hear joy and gladness; [that] the bones [which] thou hast broken may rejoice.	11-15=H8085 16-19=H8342 24-32=H8057 45-50=H6106 69-75=H1794 80-87=H1523
-psa.51.9	Hide thy face from my sins, and blot out all mine iniquities.	0-4=H5641 9-13=H6440 22-26=H2399 37-40=H4229 50-60=H5771
-psa.51.10	Create in me a clean heart, O God; and renew a right spirit within me.	0-6=H1254 15-20=H2889 21-26=H3820 30-33=H0430 39-44=H2318 47-52=H3559 53-59=H7307 60-66=H7130
-psa.51.11	Cast me not away from thy presence; and take not thy holy spirit from me.	12-16=H7993 26-34=H6440 40-44=H3947 53-57=H6944 58-64=H7307
-psa.51.12	Restore unto me the joy of thy salvation; and uphold me [with thy] free spirit.	0-7=H7725 20-23=H8342 31-40=H3468 46-52=H5564 67-71=H5081 72-78=H7307
-psa.51.13	[Then] will I teach transgressors thy ways; and sinners shall be converted unto thee.	14-19=H3925 20-33=H6586 38-42=H1870 48-55=H2400 65-74=H7725
-psa.51.14	Deliver me from bloodguiltiness, O God, thou God of my salvation: [and] my tongue shall sing aloud of thy righteousness.	0-7=H5337 16-31=H1818 35-38=H0430 45-48=H0430 55-64=H8668 75-81=H3956 93-98=H7442 106-119=H6666
-psa.51.15	O Lord, open thou my lips; and my mouth shall shew forth thy praise.	2-6=H0136 8-12=H6605 21-25=H8193 34-39=H6310 51-56=H5046 61-67=H8416
-psa.51.16	For thou desirest not sacrifice; else would I give [it:] thou delightest not in burnt offering.	9-17=H2654 22-31=H2077 46-50=H5414 62-72=H7521 86-94=H5930
-psa.51.17	The sacrifices of God [are] a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.	4-14=H2077 18-21=H0430 30-36=H7665 37-43=H7307 47-53=H7665 60-68=H1794 69-74=H3820 78-81=H0430 97-104=H0959
-psa.51.18	Do good in thy good pleasure unto Zion: build thou the walls of Jerusalem.	3-7=H3190 20-28=H7522 34-38=H6726 40-45=H1129 55-60=H2346 64-73=H3389
-psa.51.19	Then shalt thou be pleased with the sacrifices of righteousness, with burnt offering and whole burnt offering: then shall they offer bullocks upon thine altar.	19-26=H2654 36-46=H2077 50-63=H6664 76-84=H5930 89-94=H3632 101-109=H5930 127-132=H5927 133-141=H6499 153-158=H4196
+id	text	strong	wj
+psa.51.1	To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath-sheba. Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.	13-21=H5329 25-30=H4210 34-39=H1732 46-52=H5416 57-64=H5030 65-69=H0935 98-100=H0935 104-114=H1339 121-126=H2603 138-141=H0430 160-174=H2617 195-204=H7230 219-226=H7356 232-235=H4229 239-253=H6588	
+psa.51.2	Wash me throughly from mine iniquity, and cleanse me from my sin.	0-4=H3526 8-17=H7235 28-36=H5771 42-49=H2891 61-64=H2403	
+psa.51.3	For I acknowledge my transgressions: and my sin [is] ever before me.	6-17=H3045 21-35=H6588 44-47=H2403 53-57=H8548	
+psa.51.4	Against thee, thee only, have I sinned, and done [this] evil in thy sight: that thou mightest be justified when thou speakest, [and] be clear when thou judgest.	32-38=H2398 44-48=H6213 56-60=H7451 68-73=H5869 97-106=H6663 117-125=H1696 136-141=H2135 152-159=H8199	
+psa.51.5	Behold, I was shapen in iniquity; and in sin did my mother conceive me.	14-20=H2342 24-32=H5771 41-44=H2399 52-58=H0517 59-67=H3179	
+psa.51.6	Behold, thou desirest truth in the inward parts: and in the hidden [part] thou shalt make me to know wisdom.	13-21=H2654 22-27=H0571 42-47=H2910 60-66=H5640 96-100=H3045 101-107=H2451	
+psa.51.7	Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.	0-5=H2398 14-20=H0231 37-42=H2891 44-48=H3526 68-74=H3835 80-84=H7950	
+psa.51.8	Make me to hear joy and gladness; [that] the bones [which] thou hast broken may rejoice.	11-15=H8085 16-19=H8342 24-32=H8057 45-50=H6106 69-75=H1794 80-87=H1523	
+psa.51.9	Hide thy face from my sins, and blot out all mine iniquities.	0-4=H5641 9-13=H6440 22-26=H2399 37-40=H4229 50-60=H5771	
+psa.51.10	Create in me a clean heart, O God; and renew a right spirit within me.	0-6=H1254 15-20=H2889 21-26=H3820 30-33=H0430 39-44=H2318 47-52=H3559 53-59=H7307 60-66=H7130	
+psa.51.11	Cast me not away from thy presence; and take not thy holy spirit from me.	12-16=H7993 26-34=H6440 40-44=H3947 53-57=H6944 58-64=H7307	
+psa.51.12	Restore unto me the joy of thy salvation; and uphold me [with thy] free spirit.	0-7=H7725 20-23=H8342 31-40=H3468 46-52=H5564 67-71=H5081 72-78=H7307	
+psa.51.13	[Then] will I teach transgressors thy ways; and sinners shall be converted unto thee.	14-19=H3925 20-33=H6586 38-42=H1870 48-55=H2400 65-74=H7725	
+psa.51.14	Deliver me from bloodguiltiness, O God, thou God of my salvation: [and] my tongue shall sing aloud of thy righteousness.	0-7=H5337 16-31=H1818 35-38=H0430 45-48=H0430 55-64=H8668 75-81=H3956 93-98=H7442 106-119=H6666	
+psa.51.15	O Lord, open thou my lips; and my mouth shall shew forth thy praise.	2-6=H0136 8-12=H6605 21-25=H8193 34-39=H6310 51-56=H5046 61-67=H8416	
+psa.51.16	For thou desirest not sacrifice; else would I give [it:] thou delightest not in burnt offering.	9-17=H2654 22-31=H2077 46-50=H5414 62-72=H7521 86-94=H5930	
+psa.51.17	The sacrifices of God [are] a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.	4-14=H2077 18-21=H0430 30-36=H7665 37-43=H7307 47-53=H7665 60-68=H1794 69-74=H3820 78-81=H0430 97-104=H0959	
+psa.51.18	Do good in thy good pleasure unto Zion: build thou the walls of Jerusalem.	3-7=H3190 20-28=H7522 34-38=H6726 40-45=H1129 55-60=H2346 64-73=H3389	
+psa.51.19	Then shalt thou be pleased with the sacrifices of righteousness, with burnt offering and whole burnt offering: then shall they offer bullocks upon thine altar.	19-26=H2654 36-46=H2077 50-63=H6664 76-84=H5930 89-94=H3632 101-109=H5930 127-132=H5927 133-141=H6499 153-158=H4196	

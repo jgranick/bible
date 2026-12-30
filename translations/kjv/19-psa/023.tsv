@@ -1,7 +1,7 @@
-id	text	strong
-psa.23.1	A Psalm of David. The LORD [is] my shepherd; I shall not want.	2-7=H4210 11-16=H1732 22-26=H3068 35-43=H7462 57-61=H2637
-psa.23.2	He maketh me to lie down in green pastures: he leadeth me beside the still waters.	20-24=H7257 28-33=H1877 34-42=H4999 47-54=H5095 69-74=H4496 75-81=H4325
-psa.23.3	He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.	3-12=H7725 16-20=H5315 25-32=H5148 43-48=H4570 52-65=H6664 74-80=H8034
-psa.23.4	Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou [art] with me; thy rod and thy staff they comfort me.	14-18=H3212 31-37=H1516 55-60=H6757 69-73=H3372 77-81=H7451 111-114=H7626 123-128=H4938 134-141=H5162
-psa.23.5	Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.	5-14=H6186 17-22=H7979 23-29=H6440 57-64=H6887 71-80=H1878 84-88=H7218 94-97=H8081 102-105=H3563 114-118=H7310
-psa.23.6	Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.	7-15=H2896 20-25=H2617 32-38=H7291 50-54=H3117 61-65=H2416 78-83=H3427 91-96=H1004 104-108=H3068 113-117=H0753
+id	text	strong	wj
+psa.23.1	A Psalm of David. The LORD [is] my shepherd; I shall not want.	2-7=H4210 11-16=H1732 22-26=H3068 35-43=H7462 57-61=H2637	
+psa.23.2	He maketh me to lie down in green pastures: he leadeth me beside the still waters.	20-24=H7257 28-33=H1877 34-42=H4999 47-54=H5095 69-74=H4496 75-81=H4325	
+psa.23.3	He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.	3-12=H7725 16-20=H5315 25-32=H5148 43-48=H4570 52-65=H6664 74-80=H8034	
+psa.23.4	Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou [art] with me; thy rod and thy staff they comfort me.	14-18=H3212 31-37=H1516 55-60=H6757 69-73=H3372 77-81=H7451 111-114=H7626 123-128=H4938 134-141=H5162	
+psa.23.5	Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.	5-14=H6186 17-22=H7979 23-29=H6440 57-64=H6887 71-80=H1878 84-88=H7218 94-97=H8081 102-105=H3563 114-118=H7310	
+psa.23.6	Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.	7-15=H2896 20-25=H2617 32-38=H7291 50-54=H3117 61-65=H2416 78-83=H3427 91-96=H1004 104-108=H3068 113-117=H0753	

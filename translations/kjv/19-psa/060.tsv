@@ -1,13 +1,13 @@
-id	text	strong
-psa.60.1	To the chief Musician upon Shushan-eduth, Michtam of David, to teach; when he strove with Aram-naharaim and with Aram-zobah, when Joab returned, and smote of Edom in the valley of salt twelve thousand. O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again.	13-21=H5329 27-40=H7802 42-49=H4387 53-58=H1732 63-68=H3925 78-84=H5327 90-103=H0763 113-123=H0760 130-134=H3097 135-143=H7725 149-154=H5221 158-162=H0123 170-176=H1516 180-184=H4417 185-191=H8147 192-200=H0505 204-207=H0430 227-230=H2186 242-251=H6555 271-281=H0599 304-309=H7725
-psa.60.2	Thou hast made the earth to tremble; thou hast broken it: heal the breaches thereof; for it shaketh.	19-24=H0776 28-35=H7493 47-53=H6480 58-62=H7495 67-75=H7667 92-99=H4131
-psa.60.3	Thou hast shewed thy people hard things: thou hast made us to drink the wine of astonishment.	10-16=H7200 21-27=H5971 33-39=H7186 62-67=H8248 72-76=H3196 80-92=H8653
-psa.60.4	Thou hast given a banner to them that fear thee, that it may be displayed because of the truth. Selah.	10-15=H5414 18-24=H5251 38-42=H3373 64-73=H5127 74-81=H6440 89-94=H7189 96-101=H5542
-psa.60.5	That thy beloved may be delivered; save [with] thy right hand, and hear me.	9-16=H3039 24-33=H2502 35-39=H3467 57-61=H3225 67-71=H6030
-psa.60.6	God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth.	0-3=H0430 9-15=H1696 23-31=H6944 40-47=H5937 56-62=H2505 63-70=H7927 81-84=H4058 89-95=H6010 99-106=H5523
-psa.60.7	Gilead [is] mine, and Manasseh [is] mine; Ephraim also [is] the strength of mine head; Judah [is] my lawgiver;	0-6=H1568 22-30=H4519 42-49=H0669 64-72=H4581 81-85=H7218 87-92=H3063 101-109=H2710
-psa.60.8	Moab [is] my washpot; over Edom will I cast out my shoe: Philistia, triumph thou because of me.	0-4=H4124 13-20=H5518 27-31=H0123 44-47=H7993 51-55=H5275 57-66=H6429 68-75=H7321
-psa.60.9	Who will bring me [into] the strong city? who will lead me into Edom?	9-14=H2986 29-35=H4692 36-40=H5892 51-55=H5148 64-68=H0123
-psa.60.10	[Wilt] not thou, O God, [which] hadst cast us off? and [thou], O God, [which] didst not go out with our armies?	19-22=H0430 46-49=H2186 65-68=H0430 91-94=H3318 104-110=H6635
-psa.60.11	Give us help from trouble: for vain [is] the help of man.	0-4=H3051 8-12=H5833 18-25=H6862 31-35=H7723 45-49=H8668 53-56=H0120
-psa.60.12	Through God we shall do valiantly: for he [it is that] shall tread down our enemies.	8-11=H0430 21-23=H6213 24-33=H2428 67-71=H0947 76-83=H6862
+id	text	strong	wj
+psa.60.1	To the chief Musician upon Shushan-eduth, Michtam of David, to teach; when he strove with Aram-naharaim and with Aram-zobah, when Joab returned, and smote of Edom in the valley of salt twelve thousand. O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again.	13-21=H5329 27-40=H7802 42-49=H4387 53-58=H1732 63-68=H3925 78-84=H5327 90-103=H0763 113-123=H0760 130-134=H3097 135-143=H7725 149-154=H5221 158-162=H0123 170-176=H1516 180-184=H4417 185-191=H8147 192-200=H0505 204-207=H0430 227-230=H2186 242-251=H6555 271-281=H0599 304-309=H7725	
+psa.60.2	Thou hast made the earth to tremble; thou hast broken it: heal the breaches thereof; for it shaketh.	19-24=H0776 28-35=H7493 47-53=H6480 58-62=H7495 67-75=H7667 92-99=H4131	
+psa.60.3	Thou hast shewed thy people hard things: thou hast made us to drink the wine of astonishment.	10-16=H7200 21-27=H5971 33-39=H7186 62-67=H8248 72-76=H3196 80-92=H8653	
+psa.60.4	Thou hast given a banner to them that fear thee, that it may be displayed because of the truth. Selah.	10-15=H5414 18-24=H5251 38-42=H3373 64-73=H5127 74-81=H6440 89-94=H7189 96-101=H5542	
+psa.60.5	That thy beloved may be delivered; save [with] thy right hand, and hear me.	9-16=H3039 24-33=H2502 35-39=H3467 57-61=H3225 67-71=H6030	
+psa.60.6	God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth.	0-3=H0430 9-15=H1696 23-31=H6944 40-47=H5937 56-62=H2505 63-70=H7927 81-84=H4058 89-95=H6010 99-106=H5523	
+psa.60.7	Gilead [is] mine, and Manasseh [is] mine; Ephraim also [is] the strength of mine head; Judah [is] my lawgiver;	0-6=H1568 22-30=H4519 42-49=H0669 64-72=H4581 81-85=H7218 87-92=H3063 101-109=H2710	
+psa.60.8	Moab [is] my washpot; over Edom will I cast out my shoe: Philistia, triumph thou because of me.	0-4=H4124 13-20=H5518 27-31=H0123 44-47=H7993 51-55=H5275 57-66=H6429 68-75=H7321	
+psa.60.9	Who will bring me [into] the strong city? who will lead me into Edom?	9-14=H2986 29-35=H4692 36-40=H5892 51-55=H5148 64-68=H0123	
+psa.60.10	[Wilt] not thou, O God, [which] hadst cast us off? and [thou], O God, [which] didst not go out with our armies?	19-22=H0430 46-49=H2186 65-68=H0430 91-94=H3318 104-110=H6635	
+psa.60.11	Give us help from trouble: for vain [is] the help of man.	0-4=H3051 8-12=H5833 18-25=H6862 31-35=H7723 45-49=H8668 53-56=H0120	
+psa.60.12	Through God we shall do valiantly: for he [it is that] shall tread down our enemies.	8-11=H0430 21-23=H6213 24-33=H2428 67-71=H0947 76-83=H6862	

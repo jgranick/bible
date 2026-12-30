@@ -1,7 +1,7 @@
-id	text	strong
-psa.150.1	Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power.	0-6=H1984 14-18=H3050 20-26=H1984 27-30=H0410 38-47=H6944 49-55=H1984 67-76=H7549 84-89=H5797
-psa.150.2	Praise him for his mighty acts: praise him according to his excellent greatness.	0-6=H1984 26-30=H1369 32-38=H1984 60-69=H7230 70-79=H1433
-psa.150.3	Praise him with the sound of the trumpet: praise him with the psaltery and harp.	0-6=H1984 20-25=H8629 33-40=H7782 42-48=H1984 62-70=H5035 75-79=H3658
-psa.150.4	Praise him with the timbrel and dance: praise him with stringed instruments and organs.	0-6=H1984 20-27=H8596 32-37=H4234 39-45=H1984 64-75=H4482 80-86=H5748
-psa.150.5	Praise him upon the loud cymbals: praise him upon the high sounding cymbals.	0-6=H1984 20-24=H8088 25-32=H6767 34-40=H1984 59-67=H8643 68-75=H6767
-psa.150.6	Let every thing that hath breath praise the LORD. Praise ye the LORD.	26-32=H5397 33-39=H1984 44-48=H3050 50-56=H1984 64-68=H3050
+id	text	strong	wj
+psa.150.1	Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power.	0-6=H1984 14-18=H3050 20-26=H1984 27-30=H0410 38-47=H6944 49-55=H1984 67-76=H7549 84-89=H5797	
+psa.150.2	Praise him for his mighty acts: praise him according to his excellent greatness.	0-6=H1984 26-30=H1369 32-38=H1984 60-69=H7230 70-79=H1433	
+psa.150.3	Praise him with the sound of the trumpet: praise him with the psaltery and harp.	0-6=H1984 20-25=H8629 33-40=H7782 42-48=H1984 62-70=H5035 75-79=H3658	
+psa.150.4	Praise him with the timbrel and dance: praise him with stringed instruments and organs.	0-6=H1984 20-27=H8596 32-37=H4234 39-45=H1984 64-75=H4482 80-86=H5748	
+psa.150.5	Praise him upon the loud cymbals: praise him upon the high sounding cymbals.	0-6=H1984 20-24=H8088 25-32=H6767 34-40=H1984 59-67=H8643 68-75=H6767	
+psa.150.6	Let every thing that hath breath praise the LORD. Praise ye the LORD.	26-32=H5397 33-39=H1984 44-48=H3050 50-56=H1984 64-68=H3050	

@@ -1,19 +1,19 @@
-id	text	strong
-psa.115.1	Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, [and] for thy truth’s sake.	15-19=H3068 47-51=H8034 52-56=H5414 57-62=H3519 72-77=H2617 93-100=H0571
-psa.115.2	Wherefore should the heathen say, Where [is] now their God?	21-28=H1471 29-32=H0559 55-58=H0430
-psa.115.3	But our God [is] in the heavens: he hath done whatsoever he hath pleased.	8-11=H0430 24-31=H8064 41-45=H6213 65-72=H2654
-psa.115.4	Their idols [are] silver and gold, the work of men’s hands.	6-11=H6091 18-24=H3701 29-33=H2091 39-43=H4639 47-52=H0120 53-58=H3027
-psa.115.5	They have mouths, but they speak not: eyes have they, but they see not:	10-16=H6310 27-32=H1696 38-42=H5869 63-66=H7200
-psa.115.6	They have ears, but they hear not: noses have they, but they smell not:	10-14=H0241 25-29=H8085 35-40=H0639 61-66=H7306
-psa.115.7	They have hands, but they handle not: feet have they, but they walk not: neither speak they through their throat.	10-15=H3027 26-32=H4184 38-42=H7272 63-67=H1980 81-86=H1897 106-112=H1627
-psa.115.8	They that make them are like unto them; [so is] every one that trusteth in them.	10-14=H6213 63-71=H0982
-psa.115.9	O Israel, trust thou in the LORD: he [is] their help and their shield.	2-8=H3478 10-15=H0982 28-32=H3068 48-52=H5828 63-69=H4043
-psa.115.10	O house of Aaron, trust in the LORD: he [is] their help and their shield.	2-7=H1004 11-16=H0175 18-23=H0982 31-35=H3068 51-55=H5828 66-72=H4043
-psa.115.11	Ye that fear the LORD, trust in the LORD: he [is] their help and their shield.	8-12=H3373 17-21=H3068 23-28=H0982 36-40=H3068 56-60=H5828 71-77=H4043
-psa.115.12	The LORD hath been mindful of us: he will bless [us;] he will bless the house of Israel; he will bless the house of Aaron.	4-8=H3068 19-26=H2142 42-47=H1288 62-67=H1288 72-77=H1004 81-87=H3478 97-102=H1288 107-112=H1004 116-121=H0175
-psa.115.13	He will bless them that fear the LORD, [both] small and great.	8-13=H1288 24-28=H3373 33-37=H3068 46-51=H6996 56-61=H1419
-psa.115.14	The LORD shall increase you more and more, you and your children.	4-8=H3068 15-23=H3254 56-64=H1121
-psa.115.15	Ye [are] blessed of the LORD which made heaven and earth.	9-16=H1288 24-28=H3068 35-39=H6213 40-46=H8064 51-56=H0776
-psa.115.16	The heaven, [even] the heavens, [are] the LORD’s: but the earth hath he given to the children of men.	4-10=H8064 23-30=H8064 42-48=H3068 58-63=H0776 72-77=H5414 85-93=H1121 97-100=H0120
-psa.115.17	The dead praise not the LORD, neither any that go down into silence.	4-8=H4191 9-15=H1984 24-28=H3050 50-54=H3381 60-67=H1745
-psa.115.18	But we will bless the LORD from this time forth and for evermore. Praise the LORD.	12-17=H1288 22-26=H3050 52-55=H5704 56-64=H5769 66-72=H1984 77-81=H3050
+id	text	strong	wj
+psa.115.1	Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, [and] for thy truth’s sake.	15-19=H3068 47-51=H8034 52-56=H5414 57-62=H3519 72-77=H2617 93-100=H0571	
+psa.115.2	Wherefore should the heathen say, Where [is] now their God?	21-28=H1471 29-32=H0559 55-58=H0430	
+psa.115.3	But our God [is] in the heavens: he hath done whatsoever he hath pleased.	8-11=H0430 24-31=H8064 41-45=H6213 65-72=H2654	
+psa.115.4	Their idols [are] silver and gold, the work of men’s hands.	6-11=H6091 18-24=H3701 29-33=H2091 39-43=H4639 47-52=H0120 53-58=H3027	
+psa.115.5	They have mouths, but they speak not: eyes have they, but they see not:	10-16=H6310 27-32=H1696 38-42=H5869 63-66=H7200	
+psa.115.6	They have ears, but they hear not: noses have they, but they smell not:	10-14=H0241 25-29=H8085 35-40=H0639 61-66=H7306	
+psa.115.7	They have hands, but they handle not: feet have they, but they walk not: neither speak they through their throat.	10-15=H3027 26-32=H4184 38-42=H7272 63-67=H1980 81-86=H1897 106-112=H1627	
+psa.115.8	They that make them are like unto them; [so is] every one that trusteth in them.	10-14=H6213 63-71=H0982	
+psa.115.9	O Israel, trust thou in the LORD: he [is] their help and their shield.	2-8=H3478 10-15=H0982 28-32=H3068 48-52=H5828 63-69=H4043	
+psa.115.10	O house of Aaron, trust in the LORD: he [is] their help and their shield.	2-7=H1004 11-16=H0175 18-23=H0982 31-35=H3068 51-55=H5828 66-72=H4043	
+psa.115.11	Ye that fear the LORD, trust in the LORD: he [is] their help and their shield.	8-12=H3373 17-21=H3068 23-28=H0982 36-40=H3068 56-60=H5828 71-77=H4043	
+psa.115.12	The LORD hath been mindful of us: he will bless [us;] he will bless the house of Israel; he will bless the house of Aaron.	4-8=H3068 19-26=H2142 42-47=H1288 62-67=H1288 72-77=H1004 81-87=H3478 97-102=H1288 107-112=H1004 116-121=H0175	
+psa.115.13	He will bless them that fear the LORD, [both] small and great.	8-13=H1288 24-28=H3373 33-37=H3068 46-51=H6996 56-61=H1419	
+psa.115.14	The LORD shall increase you more and more, you and your children.	4-8=H3068 15-23=H3254 56-64=H1121	
+psa.115.15	Ye [are] blessed of the LORD which made heaven and earth.	9-16=H1288 24-28=H3068 35-39=H6213 40-46=H8064 51-56=H0776	
+psa.115.16	The heaven, [even] the heavens, [are] the LORD’s: but the earth hath he given to the children of men.	4-10=H8064 23-30=H8064 42-48=H3068 58-63=H0776 72-77=H5414 85-93=H1121 97-100=H0120	
+psa.115.17	The dead praise not the LORD, neither any that go down into silence.	4-8=H4191 9-15=H1984 24-28=H3050 50-54=H3381 60-67=H1745	
+psa.115.18	But we will bless the LORD from this time forth and for evermore. Praise the LORD.	12-17=H1288 22-26=H3050 52-55=H5704 56-64=H5769 66-72=H1984 77-81=H3050	

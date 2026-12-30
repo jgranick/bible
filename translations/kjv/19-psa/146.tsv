@@ -1,11 +1,11 @@
-id	text	strong
-psa.146.1	Praise ye the LORD. Praise the LORD, O my soul.	0-6=H1984 14-18=H3050 20-26=H1984 31-35=H3068 42-46=H5315
-psa.146.2	While I live will I praise the LORD: I will sing praises unto my God while I have any being.	8-12=H2416 20-26=H1984 31-35=H3068 49-56=H2167 65-68=H0430
-psa.146.3	Put not your trust in princes, [nor] in the son of man, in whom [there is] no help.	13-18=H0982 22-29=H5081 44-47=H1121 51-54=H0120 78-82=H8668
-psa.146.4	His breath goeth forth, he returneth to his earth; in that very day his thoughts perish.	4-10=H7307 17-22=H3318 27-36=H7725 44-49=H0127 64-67=H3117 72-80=H6250 81-87=H0006
-psa.146.5	Happy [is he] that [hath] the God of Jacob for his help, whose hope [is] in the LORD his God:	0-5=H0835 30-33=H0410 37-42=H3290 51-55=H5828 63-67=H7664 80-84=H3068 89-92=H0430
-psa.146.6	Which made heaven, and earth, the sea, and all that therein [is:] which keepeth truth for ever:	6-10=H6213 11-17=H8064 23-28=H0776 34-37=H3220 72-79=H8104 80-85=H0571 90-94=H5769
-psa.146.7	Which executeth judgment for the oppressed: which giveth food to the hungry. The LORD looseth the prisoners:	6-15=H6213 16-24=H4941 33-42=H6231 50-56=H5414 57-61=H3899 69-75=H7457 81-85=H3068 86-93=H5425 98-107=H0631
-psa.146.8	The LORD openeth [the eyes of] the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous:	4-8=H3068 9-16=H6491 35-40=H5787 46-50=H3068 51-58=H2210 79-83=H3721 89-93=H3068 94-100=H0157 105-114=H6662
-psa.146.9	The LORD preserveth the strangers; he relieveth the fatherless and widow: but the way of the wicked he turneth upside down.	4-8=H3068 9-19=H8104 24-33=H1616 38-47=H5749 52-62=H3490 67-72=H0490 82-85=H1870 93-99=H7563 118-122=H5791
-psa.146.10	The LORD shall reign for ever, [even] thy God, O Zion, unto all generations. Praise ye the LORD.	4-8=H3068 15-20=H4427 25-29=H5769 42-45=H0430 49-53=H6726 60-63=H1755 64-75=H1755 77-83=H1984 91-95=H3050
+id	text	strong	wj
+psa.146.1	Praise ye the LORD. Praise the LORD, O my soul.	0-6=H1984 14-18=H3050 20-26=H1984 31-35=H3068 42-46=H5315	
+psa.146.2	While I live will I praise the LORD: I will sing praises unto my God while I have any being.	8-12=H2416 20-26=H1984 31-35=H3068 49-56=H2167 65-68=H0430	
+psa.146.3	Put not your trust in princes, [nor] in the son of man, in whom [there is] no help.	13-18=H0982 22-29=H5081 44-47=H1121 51-54=H0120 78-82=H8668	
+psa.146.4	His breath goeth forth, he returneth to his earth; in that very day his thoughts perish.	4-10=H7307 17-22=H3318 27-36=H7725 44-49=H0127 64-67=H3117 72-80=H6250 81-87=H0006	
+psa.146.5	Happy [is he] that [hath] the God of Jacob for his help, whose hope [is] in the LORD his God:	0-5=H0835 30-33=H0410 37-42=H3290 51-55=H5828 63-67=H7664 80-84=H3068 89-92=H0430	
+psa.146.6	Which made heaven, and earth, the sea, and all that therein [is:] which keepeth truth for ever:	6-10=H6213 11-17=H8064 23-28=H0776 34-37=H3220 72-79=H8104 80-85=H0571 90-94=H5769	
+psa.146.7	Which executeth judgment for the oppressed: which giveth food to the hungry. The LORD looseth the prisoners:	6-15=H6213 16-24=H4941 33-42=H6231 50-56=H5414 57-61=H3899 69-75=H7457 81-85=H3068 86-93=H5425 98-107=H0631	
+psa.146.8	The LORD openeth [the eyes of] the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous:	4-8=H3068 9-16=H6491 35-40=H5787 46-50=H3068 51-58=H2210 79-83=H3721 89-93=H3068 94-100=H0157 105-114=H6662	
+psa.146.9	The LORD preserveth the strangers; he relieveth the fatherless and widow: but the way of the wicked he turneth upside down.	4-8=H3068 9-19=H8104 24-33=H1616 38-47=H5749 52-62=H3490 67-72=H0490 82-85=H1870 93-99=H7563 118-122=H5791	
+psa.146.10	The LORD shall reign for ever, [even] thy God, O Zion, unto all generations. Praise ye the LORD.	4-8=H3068 15-20=H4427 25-29=H5769 42-45=H0430 49-53=H6726 60-63=H1755 64-75=H1755 77-83=H1984 91-95=H3050	

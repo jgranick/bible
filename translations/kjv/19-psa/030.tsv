@@ -1,13 +1,13 @@
-id	text	strong
-psa.30.1	A Psalm [and] Song [at] the dedication of the house of David. I will extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me.	2-7=H4210 14-18=H7892 28-38=H2598 46-51=H1004 55-60=H1732 69-74=H7311 83-87=H3068 113-115=H1802 138-142=H0341 146-153=H8055
-psa.30.2	O LORD my God, I cried unto thee, and thou hast healed me.	2-6=H3068 10-13=H0430 17-22=H7768 48-54=H7495
-psa.30.3	O LORD, thou hast brought up my soul from the grave: thou hast kept me alive, that I should not go down to the pit.	2-6=H3068 26-28=H5927 32-36=H5315 46-51=H7585 71-76=H2421 99-103=H3381 111-114=H0953
-psa.30.4	Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness.	0-4=H2167 14-18=H3068 25-31=H2623 49-55=H3034 63-74=H2143 82-90=H6944
-psa.30.5	For his anger [endureth but] a moment; in his favour [is] life: weeping may endure for a night, but joy [cometh] in the morning.	8-13=H0639 31-37=H7281 46-52=H7522 58-62=H2416 64-71=H1065 76-82=H3885 89-94=H6153 100-103=H7440 120-127=H1242
-psa.30.6	And in my prosperity I said, I shall never be moved.	10-20=H7959 23-27=H0559 37-42=H5769 46-51=H4131
-psa.30.7	LORD, by thy favour thou hast made my mountain to stand strong: thou didst hide thy face, [and] I was troubled.	0-4=H3068 13-19=H7522 38-46=H2042 50-55=H5975 56-62=H5797 75-79=H5641 84-88=H6440 102-110=H0926
-psa.30.8	I cried to thee, O LORD; and unto the LORD I made supplication.	2-7=H7121 19-23=H3068 38-42=H3068 50-62=H2603
-psa.30.9	What profit [is there] in my blood, when I go down to the pit? Shall the dust praise thee? shall it declare thy truth?	5-11=H1215 29-34=H1818 46-50=H3381 58-61=H7845 73-77=H6083 78-84=H3034 100-107=H5046 112-117=H0571
-psa.30.10	Hear, O LORD, and have mercy upon me: LORD, be thou my helper.	0-4=H8085 8-12=H3068 23-28=H2603 38-42=H3068 55-61=H5826
-psa.30.11	Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness;	10-16=H2015 27-35=H4553 41-48=H4234 64-67=H6605 71-80=H8242 86-92=H0247 101-109=H8057
-psa.30.12	To the end that [my] glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.	21-26=H3519 31-35=H2167 63-69=H1826 73-77=H3068 81-84=H0430 98-104=H3034 119-123=H5769
+id	text	strong	wj
+psa.30.1	A Psalm [and] Song [at] the dedication of the house of David. I will extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me.	2-7=H4210 14-18=H7892 28-38=H2598 46-51=H1004 55-60=H1732 69-74=H7311 83-87=H3068 113-115=H1802 138-142=H0341 146-153=H8055	
+psa.30.2	O LORD my God, I cried unto thee, and thou hast healed me.	2-6=H3068 10-13=H0430 17-22=H7768 48-54=H7495	
+psa.30.3	O LORD, thou hast brought up my soul from the grave: thou hast kept me alive, that I should not go down to the pit.	2-6=H3068 26-28=H5927 32-36=H5315 46-51=H7585 71-76=H2421 99-103=H3381 111-114=H0953	
+psa.30.4	Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness.	0-4=H2167 14-18=H3068 25-31=H2623 49-55=H3034 63-74=H2143 82-90=H6944	
+psa.30.5	For his anger [endureth but] a moment; in his favour [is] life: weeping may endure for a night, but joy [cometh] in the morning.	8-13=H0639 31-37=H7281 46-52=H7522 58-62=H2416 64-71=H1065 76-82=H3885 89-94=H6153 100-103=H7440 120-127=H1242	
+psa.30.6	And in my prosperity I said, I shall never be moved.	10-20=H7959 23-27=H0559 37-42=H5769 46-51=H4131	
+psa.30.7	LORD, by thy favour thou hast made my mountain to stand strong: thou didst hide thy face, [and] I was troubled.	0-4=H3068 13-19=H7522 38-46=H2042 50-55=H5975 56-62=H5797 75-79=H5641 84-88=H6440 102-110=H0926	
+psa.30.8	I cried to thee, O LORD; and unto the LORD I made supplication.	2-7=H7121 19-23=H3068 38-42=H3068 50-62=H2603	
+psa.30.9	What profit [is there] in my blood, when I go down to the pit? Shall the dust praise thee? shall it declare thy truth?	5-11=H1215 29-34=H1818 46-50=H3381 58-61=H7845 73-77=H6083 78-84=H3034 100-107=H5046 112-117=H0571	
+psa.30.10	Hear, O LORD, and have mercy upon me: LORD, be thou my helper.	0-4=H8085 8-12=H3068 23-28=H2603 38-42=H3068 55-61=H5826	
+psa.30.11	Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness;	10-16=H2015 27-35=H4553 41-48=H4234 64-67=H6605 71-80=H8242 86-92=H0247 101-109=H8057	
+psa.30.12	To the end that [my] glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.	21-26=H3519 31-35=H2167 63-69=H1826 73-77=H3068 81-84=H0430 98-104=H3034 119-123=H5769	

@@ -1,12 +1,12 @@
-id	text	strong
-psa.29.1	A Psalm of David. Give unto the LORD, O ye mighty, give unto the LORD glory and strength.	2-7=H4210 11-16=H1732 18-22=H3051 32-36=H3068 43-49=H1121 51-55=H3051 65-69=H3068 70-75=H3519 80-88=H5797
-psa.29.2	Give unto the LORD the glory due unto his name; worship the LORD in the beauty of holiness.	0-4=H3051 14-18=H3068 23-28=H3519 42-46=H8034 48-55=H7812 60-64=H3068 72-78=H1927 82-90=H6944
-psa.29.3	The voice of the LORD [is] upon the waters: the God of glory thundereth: the LORD [is] upon many waters.	4-9=H6963 17-21=H3068 36-42=H4325 48-51=H0410 55-60=H3519 61-71=H7481 77-81=H3068 92-96=H7227 97-103=H4325
-psa.29.4	The voice of the LORD [is] powerful; the voice of the LORD [is] full of majesty.	4-9=H6963 17-21=H3068 27-35=H3581 41-46=H6963 54-58=H3068 72-79=H1926
-psa.29.5	The voice of the LORD breaketh the cedars; yea, the LORD breaketh the cedars of Lebanon.	4-9=H6963 17-21=H3068 22-30=H7665 35-41=H0730 52-56=H3068 57-65=H7665 70-76=H0730 80-87=H3844
-psa.29.6	He maketh them also to skip like a calf; Lebanon and Sirion like a young unicorn.	23-27=H7540 35-39=H5695 41-48=H3844 53-59=H8303 67-72=H1121 73-80=H7214
-psa.29.7	The voice of the LORD divideth the flames of fire.	4-9=H6963 17-21=H3068 22-30=H2672 35-41=H3852 45-49=H0784
-psa.29.8	The voice of the LORD shaketh the wilderness; the LORD shaketh the wilderness of Kadesh.	4-9=H6963 17-21=H3068 22-29=H2342 34-44=H4057 50-54=H3068 55-62=H2342 67-77=H4057 81-87=H6946
-psa.29.9	The voice of the LORD maketh the hinds to calve, and discovereth the forests: and in his temple doth every one speak of [his] glory.	4-9=H6963 17-21=H3068 33-38=H0355 42-47=H2342 53-64=H2834 69-76=H3295 89-95=H1964 111-116=H0559 126-131=H3519
-psa.29.10	The LORD sitteth upon the flood; yea, the LORD sitteth King for ever.	4-8=H3068 9-16=H3427 26-31=H3999 42-46=H3068 47-54=H3427 55-59=H4428 64-68=H5769
-psa.29.11	The LORD will give strength unto his people; the LORD will bless his people with peace.	4-8=H3068 14-18=H5414 19-27=H5797 37-43=H5971 49-53=H3068 59-64=H1288 69-75=H5971 81-86=H7965
+id	text	strong	wj
+psa.29.1	A Psalm of David. Give unto the LORD, O ye mighty, give unto the LORD glory and strength.	2-7=H4210 11-16=H1732 18-22=H3051 32-36=H3068 43-49=H1121 51-55=H3051 65-69=H3068 70-75=H3519 80-88=H5797	
+psa.29.2	Give unto the LORD the glory due unto his name; worship the LORD in the beauty of holiness.	0-4=H3051 14-18=H3068 23-28=H3519 42-46=H8034 48-55=H7812 60-64=H3068 72-78=H1927 82-90=H6944	
+psa.29.3	The voice of the LORD [is] upon the waters: the God of glory thundereth: the LORD [is] upon many waters.	4-9=H6963 17-21=H3068 36-42=H4325 48-51=H0410 55-60=H3519 61-71=H7481 77-81=H3068 92-96=H7227 97-103=H4325	
+psa.29.4	The voice of the LORD [is] powerful; the voice of the LORD [is] full of majesty.	4-9=H6963 17-21=H3068 27-35=H3581 41-46=H6963 54-58=H3068 72-79=H1926	
+psa.29.5	The voice of the LORD breaketh the cedars; yea, the LORD breaketh the cedars of Lebanon.	4-9=H6963 17-21=H3068 22-30=H7665 35-41=H0730 52-56=H3068 57-65=H7665 70-76=H0730 80-87=H3844	
+psa.29.6	He maketh them also to skip like a calf; Lebanon and Sirion like a young unicorn.	23-27=H7540 35-39=H5695 41-48=H3844 53-59=H8303 67-72=H1121 73-80=H7214	
+psa.29.7	The voice of the LORD divideth the flames of fire.	4-9=H6963 17-21=H3068 22-30=H2672 35-41=H3852 45-49=H0784	
+psa.29.8	The voice of the LORD shaketh the wilderness; the LORD shaketh the wilderness of Kadesh.	4-9=H6963 17-21=H3068 22-29=H2342 34-44=H4057 50-54=H3068 55-62=H2342 67-77=H4057 81-87=H6946	
+psa.29.9	The voice of the LORD maketh the hinds to calve, and discovereth the forests: and in his temple doth every one speak of [his] glory.	4-9=H6963 17-21=H3068 33-38=H0355 42-47=H2342 53-64=H2834 69-76=H3295 89-95=H1964 111-116=H0559 126-131=H3519	
+psa.29.10	The LORD sitteth upon the flood; yea, the LORD sitteth King for ever.	4-8=H3068 9-16=H3427 26-31=H3999 42-46=H3068 47-54=H3427 55-59=H4428 64-68=H5769	
+psa.29.11	The LORD will give strength unto his people; the LORD will bless his people with peace.	4-8=H3068 14-18=H5414 19-27=H5797 37-43=H5971 49-53=H3068 59-64=H1288 69-75=H5971 81-86=H7965	

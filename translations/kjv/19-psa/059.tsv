@@ -1,18 +1,18 @@
-id	text	strong
-psa.59.1	To the chief Musician, Al-taschith, Michtam of David; when Saul sent, and they watched the house to kill him. Deliver me from mine enemies, O my God: defend me from them that rise up against me.	13-21=H5329 23-34=H0516 36-43=H4387 47-52=H1732 59-63=H7586 64-68=H7971 79-86=H8104 91-96=H1004 105-108=H4191 110-117=H5337 131-138=H0341 145-148=H0430 150-156=H7682 180-182=H6965
-psa.59.2	Deliver me from the workers of iniquity, and save me from bloody men.	0-7=H5337 20-27=H6466 31-39=H0205 45-49=H3467 58-64=H1818 65-68=H0582
-psa.59.3	For, lo, they lie in wait for my soul: the mighty are gathered against me; not [for] my transgression, nor [for] my sin, O LORD.	21-25=H0693 33-37=H5315 43-49=H5794 54-62=H1481 88-101=H6588 116-119=H2403 123-127=H3068
-psa.59.4	They run and prepare themselves without [my] fault: awake to help me, and behold.	5-8=H7323 13-20=H3559 45-50=H5771 52-57=H5782 61-65=H7125 74-80=H7200
-psa.59.5	Thou therefore, O LORD God of hosts, the God of Israel, awake to visit all the heathen: be not merciful to any wicked transgressors. Selah.	18-22=H3068 23-26=H0430 30-35=H6635 41-44=H0430 48-54=H3478 56-61=H6974 65-70=H6485 79-86=H1471 95-103=H2603 111-117=H0205 118-131=H0898 133-138=H5542
-psa.59.6	They return at evening: they make a noise like a dog, and go round about the city.	5-11=H7725 15-22=H6153 36-41=H1993 49-52=H3611 67-72=H5437 77-81=H5892
-psa.59.7	Behold, they belch out with their mouth: swords [are] in their lips: for who, [say they], doth hear?	19-22=H5042 34-39=H6310 41-47=H2719 63-67=H8193 95-99=H8085
-psa.59.8	But thou, O LORD, shalt laugh at them; thou shalt have all the heathen in derision.	12-16=H3068 24-29=H7832 63-70=H1471 74-82=H3932
-psa.59.9	[Because of] his strength will I wait upon thee: for God [is] my defence.	17-25=H5797 33-37=H8104 53-56=H0430 65-72=H4869
-psa.59.10	The God of my mercy shall prevent me: God shall let me see [my desire] upon mine enemies.	4-7=H0430 14-19=H2617 26-33=H6923 38-41=H0430 55-58=H7200 81-88=H8324
-psa.59.11	Slay them not, lest my people forget: scatter them by thy power; and bring them down, O Lord our shield.	0-4=H2026 23-29=H5971 30-36=H7911 38-45=H5128 58-63=H2428 80-84=H3381 88-92=H0136 97-103=H4043
-psa.59.12	[For] the sin of their mouth [and] the words of their lips let them even be taken in their pride: and for cursing and lying [which] they speak.	10-13=H2403 23-28=H6310 39-44=H1697 54-58=H8193 76-81=H3920 91-96=H1347 106-113=H0423 118-123=H3585 137-142=H5608
-psa.59.13	Consume [them] in wrath, consume [them], that they [may] not [be:] and let them know that God ruleth in Jacob unto the ends of the earth. Selah.	0-7=H3615 18-23=H2534 25-32=H3615 80-84=H3045 90-93=H0430 94-100=H4910 104-109=H3290 119-123=H0657 131-136=H0776 138-143=H5542
-psa.59.14	And at evening let them return; [and] let them make a noise like a dog, and go round about the city.	7-14=H6153 24-30=H7725 54-59=H1993 67-70=H3611 85-90=H5437 95-99=H5892
-psa.59.15	Let them wander up and down for meat, and grudge if they be not satisfied.	23-27=H5128 32-36=H0398 42-48=H3885 64-73=H7646
-psa.59.16	But I will sing of thy power; yea, I will sing aloud of thy mercy in the morning: for thou hast been my defence and refuge in the day of my trouble.	11-15=H7891 23-28=H5797 47-52=H7442 60-65=H2617 73-80=H1242 104-111=H4869 116-122=H4498 130-133=H3117 140-147=H6862
-psa.59.17	Unto thee, O my strength, will I sing: for God [is] my defence, [and] the God of my mercy.	16-24=H5797 33-37=H2167 43-46=H0430 55-62=H4869 74-77=H0430 84-89=H2617
+id	text	strong	wj
+psa.59.1	To the chief Musician, Al-taschith, Michtam of David; when Saul sent, and they watched the house to kill him. Deliver me from mine enemies, O my God: defend me from them that rise up against me.	13-21=H5329 23-34=H0516 36-43=H4387 47-52=H1732 59-63=H7586 64-68=H7971 79-86=H8104 91-96=H1004 105-108=H4191 110-117=H5337 131-138=H0341 145-148=H0430 150-156=H7682 180-182=H6965	
+psa.59.2	Deliver me from the workers of iniquity, and save me from bloody men.	0-7=H5337 20-27=H6466 31-39=H0205 45-49=H3467 58-64=H1818 65-68=H0582	
+psa.59.3	For, lo, they lie in wait for my soul: the mighty are gathered against me; not [for] my transgression, nor [for] my sin, O LORD.	21-25=H0693 33-37=H5315 43-49=H5794 54-62=H1481 88-101=H6588 116-119=H2403 123-127=H3068	
+psa.59.4	They run and prepare themselves without [my] fault: awake to help me, and behold.	5-8=H7323 13-20=H3559 45-50=H5771 52-57=H5782 61-65=H7125 74-80=H7200	
+psa.59.5	Thou therefore, O LORD God of hosts, the God of Israel, awake to visit all the heathen: be not merciful to any wicked transgressors. Selah.	18-22=H3068 23-26=H0430 30-35=H6635 41-44=H0430 48-54=H3478 56-61=H6974 65-70=H6485 79-86=H1471 95-103=H2603 111-117=H0205 118-131=H0898 133-138=H5542	
+psa.59.6	They return at evening: they make a noise like a dog, and go round about the city.	5-11=H7725 15-22=H6153 36-41=H1993 49-52=H3611 67-72=H5437 77-81=H5892	
+psa.59.7	Behold, they belch out with their mouth: swords [are] in their lips: for who, [say they], doth hear?	19-22=H5042 34-39=H6310 41-47=H2719 63-67=H8193 95-99=H8085	
+psa.59.8	But thou, O LORD, shalt laugh at them; thou shalt have all the heathen in derision.	12-16=H3068 24-29=H7832 63-70=H1471 74-82=H3932	
+psa.59.9	[Because of] his strength will I wait upon thee: for God [is] my defence.	17-25=H5797 33-37=H8104 53-56=H0430 65-72=H4869	
+psa.59.10	The God of my mercy shall prevent me: God shall let me see [my desire] upon mine enemies.	4-7=H0430 14-19=H2617 26-33=H6923 38-41=H0430 55-58=H7200 81-88=H8324	
+psa.59.11	Slay them not, lest my people forget: scatter them by thy power; and bring them down, O Lord our shield.	0-4=H2026 23-29=H5971 30-36=H7911 38-45=H5128 58-63=H2428 80-84=H3381 88-92=H0136 97-103=H4043	
+psa.59.12	[For] the sin of their mouth [and] the words of their lips let them even be taken in their pride: and for cursing and lying [which] they speak.	10-13=H2403 23-28=H6310 39-44=H1697 54-58=H8193 76-81=H3920 91-96=H1347 106-113=H0423 118-123=H3585 137-142=H5608	
+psa.59.13	Consume [them] in wrath, consume [them], that they [may] not [be:] and let them know that God ruleth in Jacob unto the ends of the earth. Selah.	0-7=H3615 18-23=H2534 25-32=H3615 80-84=H3045 90-93=H0430 94-100=H4910 104-109=H3290 119-123=H0657 131-136=H0776 138-143=H5542	
+psa.59.14	And at evening let them return; [and] let them make a noise like a dog, and go round about the city.	7-14=H6153 24-30=H7725 54-59=H1993 67-70=H3611 85-90=H5437 95-99=H5892	
+psa.59.15	Let them wander up and down for meat, and grudge if they be not satisfied.	23-27=H5128 32-36=H0398 42-48=H3885 64-73=H7646	
+psa.59.16	But I will sing of thy power; yea, I will sing aloud of thy mercy in the morning: for thou hast been my defence and refuge in the day of my trouble.	11-15=H7891 23-28=H5797 47-52=H7442 60-65=H2617 73-80=H1242 104-111=H4869 116-122=H4498 130-133=H3117 140-147=H6862	
+psa.59.17	Unto thee, O my strength, will I sing: for God [is] my defence, [and] the God of my mercy.	16-24=H5797 33-37=H2167 43-46=H0430 55-62=H4869 74-77=H0430 84-89=H2617	

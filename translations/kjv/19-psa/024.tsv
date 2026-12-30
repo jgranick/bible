@@ -1,11 +1,11 @@
-id	text	strong
-psa.24.1	A Psalm of David. The earth [is] the LORD’s, and the fulness thereof; the world, and they that dwell therein.	2-7=H4210 11-16=H1732 22-27=H0776 37-43=H3068 53-60=H4393 74-79=H8398 95-100=H3427
-psa.24.2	For he hath founded it upon the seas, and established it upon the floods.	12-19=H3245 32-36=H3220 42-53=H3559 66-72=H5104
-psa.24.3	Who shall ascend into the hill of the LORD? or who shall stand in his holy place?	10-16=H5927 26-30=H2022 38-42=H3068 57-62=H6965 70-74=H6944 75-80=H4725
-psa.24.4	He that hath clean hands, and a pure heart; who hath not lifted up his soul unto vanity, nor sworn deceitfully.	13-18=H5355 19-24=H3709 32-36=H1249 37-42=H3824 64-66=H5375 71-75=H5315 81-87=H7723 93-98=H7650 99-110=H4820
-psa.24.5	He shall receive the blessing from the LORD, and righteousness from the God of his salvation.	9-16=H5375 21-29=H1293 39-43=H3068 49-62=H6666 72-75=H0430 83-92=H3468
-psa.24.6	This [is] the generation of them that seek him, that seek thy face, O Jacob. Selah.	14-24=H1755 38-42=H1875 53-57=H1245 62-66=H6440 70-75=H3290 77-82=H5542
-psa.24.7	Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.	5-7=H5375 13-18=H7218 25-30=H8179 47-49=H5375 54-65=H5769 66-71=H6607 81-85=H4428 89-94=H3519 106-108=H0935
-psa.24.8	Who [is] this King of glory? The LORD strong and mighty, the LORD mighty in battle.	14-18=H4428 22-27=H3519 33-37=H3068 38-44=H5808 49-55=H1368 61-65=H3068 66-72=H1368 76-82=H4421
-psa.24.9	Lift up your heads, O ye gates; even lift [them] up, ye everlasting doors; and the King of glory shall come in.	5-7=H5375 13-18=H7218 25-30=H8179 49-51=H5375 56-67=H5769 68-73=H6607 83-87=H4428 91-96=H3519 108-110=H0935
-psa.24.10	Who is this King of glory? The LORD of hosts, he [is] the King of glory. Selah.	12-16=H4428 20-25=H3519 31-35=H3068 39-44=H6635 58-62=H4428 66-71=H3519 73-78=H5542
+id	text	strong	wj
+psa.24.1	A Psalm of David. The earth [is] the LORD’s, and the fulness thereof; the world, and they that dwell therein.	2-7=H4210 11-16=H1732 22-27=H0776 37-43=H3068 53-60=H4393 74-79=H8398 95-100=H3427	
+psa.24.2	For he hath founded it upon the seas, and established it upon the floods.	12-19=H3245 32-36=H3220 42-53=H3559 66-72=H5104	
+psa.24.3	Who shall ascend into the hill of the LORD? or who shall stand in his holy place?	10-16=H5927 26-30=H2022 38-42=H3068 57-62=H6965 70-74=H6944 75-80=H4725	
+psa.24.4	He that hath clean hands, and a pure heart; who hath not lifted up his soul unto vanity, nor sworn deceitfully.	13-18=H5355 19-24=H3709 32-36=H1249 37-42=H3824 64-66=H5375 71-75=H5315 81-87=H7723 93-98=H7650 99-110=H4820	
+psa.24.5	He shall receive the blessing from the LORD, and righteousness from the God of his salvation.	9-16=H5375 21-29=H1293 39-43=H3068 49-62=H6666 72-75=H0430 83-92=H3468	
+psa.24.6	This [is] the generation of them that seek him, that seek thy face, O Jacob. Selah.	14-24=H1755 38-42=H1875 53-57=H1245 62-66=H6440 70-75=H3290 77-82=H5542	
+psa.24.7	Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.	5-7=H5375 13-18=H7218 25-30=H8179 47-49=H5375 54-65=H5769 66-71=H6607 81-85=H4428 89-94=H3519 106-108=H0935	
+psa.24.8	Who [is] this King of glory? The LORD strong and mighty, the LORD mighty in battle.	14-18=H4428 22-27=H3519 33-37=H3068 38-44=H5808 49-55=H1368 61-65=H3068 66-72=H1368 76-82=H4421	
+psa.24.9	Lift up your heads, O ye gates; even lift [them] up, ye everlasting doors; and the King of glory shall come in.	5-7=H5375 13-18=H7218 25-30=H8179 49-51=H5375 56-67=H5769 68-73=H6607 83-87=H4428 91-96=H3519 108-110=H0935	
+psa.24.10	Who is this King of glory? The LORD of hosts, he [is] the King of glory. Selah.	12-16=H4428 20-25=H3519 31-35=H3068 39-44=H6635 58-62=H4428 66-71=H3519 73-78=H5542	

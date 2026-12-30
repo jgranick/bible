@@ -1,11 +1,11 @@
-id	text	strong
-psa.141.1	A Psalm of David. LORD, I cry unto thee: make haste unto me; give ear unto my voice, when I cry unto thee.	2-7=H4210 11-16=H1732 18-22=H3068 26-29=H7121 46-51=H2363 66-69=H0238 78-83=H6963 92-95=H7121
-psa.141.2	Let my prayer be set forth before thee [as] incense; [and] the lifting up of my hands [as] the evening sacrifice.	7-13=H8605 21-26=H3559 27-33=H6440 44-51=H7004 71-73=H4864 80-85=H3709 95-102=H6153 103-112=H4503
-psa.141.3	Set a watch, O LORD, before my mouth; keep the door of my lips.	0-3=H7896 6-11=H8108 15-19=H3068 31-36=H6310 38-42=H5341 47-51=H1817 58-62=H8193
-psa.141.4	Incline not my heart to [any] evil thing, to practise wicked works with men that work iniquity: and let me not eat of their dainties.	0-7=H5186 15-20=H3820 30-34=H7451 35-40=H1697 45-53=H5953 54-60=H7562 61-66=H5949 72-75=H0376 81-85=H6466 86-94=H0205 111-114=H3898 124-132=H4516
-psa.141.5	Let the righteous smite me; [it shall be] a kindness: and let him reprove me; [it shall be] an excellent oil, [which] shall not break my head: for yet my prayer also [shall be] in their calamities.	8-17=H6662 18-23=H1986 44-52=H2617 66-73=H3198 95-104=H7218 105-108=H8081 128-133=H5106 137-141=H7218 154-160=H8605 186-196=H7451
-psa.141.6	When their judges are overthrown in stony places, they shall hear my words; for they are sweet.	11-17=H8199 22-32=H8058 36-41=H5553 42-48=H3027 61-65=H8085 69-74=H0561 89-94=H5276
-psa.141.7	Our bones are scattered at the grave’s mouth, as when one cutteth and cleaveth [wood] upon the earth.	4-9=H6106 14-23=H6340 31-38=H7585 39-44=H6310 58-65=H6398 70-78=H1234 95-100=H0776
-psa.141.8	But mine eyes [are] unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute.	9-13=H5869 33-36=H3069 41-45=H0136 61-66=H2620 68-73=H6168 81-85=H5315 86-95=H6168
-psa.141.9	Keep me from the snares [which] they have laid for me, and the gins of the workers of iniquity.	0-4=H8104 17-23=H3027 42-46=H3369 63-67=H4170 75-82=H6466 86-94=H0205
-psa.141.10	Let the wicked fall into their own nets, whilst that I withal escape.	8-14=H7563 15-19=H5307 35-39=H4364 55-61=H3162 62-68=H5674
+id	text	strong	wj
+psa.141.1	A Psalm of David. LORD, I cry unto thee: make haste unto me; give ear unto my voice, when I cry unto thee.	2-7=H4210 11-16=H1732 18-22=H3068 26-29=H7121 46-51=H2363 66-69=H0238 78-83=H6963 92-95=H7121	
+psa.141.2	Let my prayer be set forth before thee [as] incense; [and] the lifting up of my hands [as] the evening sacrifice.	7-13=H8605 21-26=H3559 27-33=H6440 44-51=H7004 71-73=H4864 80-85=H3709 95-102=H6153 103-112=H4503	
+psa.141.3	Set a watch, O LORD, before my mouth; keep the door of my lips.	0-3=H7896 6-11=H8108 15-19=H3068 31-36=H6310 38-42=H5341 47-51=H1817 58-62=H8193	
+psa.141.4	Incline not my heart to [any] evil thing, to practise wicked works with men that work iniquity: and let me not eat of their dainties.	0-7=H5186 15-20=H3820 30-34=H7451 35-40=H1697 45-53=H5953 54-60=H7562 61-66=H5949 72-75=H0376 81-85=H6466 86-94=H0205 111-114=H3898 124-132=H4516	
+psa.141.5	Let the righteous smite me; [it shall be] a kindness: and let him reprove me; [it shall be] an excellent oil, [which] shall not break my head: for yet my prayer also [shall be] in their calamities.	8-17=H6662 18-23=H1986 44-52=H2617 66-73=H3198 95-104=H7218 105-108=H8081 128-133=H5106 137-141=H7218 154-160=H8605 186-196=H7451	
+psa.141.6	When their judges are overthrown in stony places, they shall hear my words; for they are sweet.	11-17=H8199 22-32=H8058 36-41=H5553 42-48=H3027 61-65=H8085 69-74=H0561 89-94=H5276	
+psa.141.7	Our bones are scattered at the grave’s mouth, as when one cutteth and cleaveth [wood] upon the earth.	4-9=H6106 14-23=H6340 31-38=H7585 39-44=H6310 58-65=H6398 70-78=H1234 95-100=H0776	
+psa.141.8	But mine eyes [are] unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute.	9-13=H5869 33-36=H3069 41-45=H0136 61-66=H2620 68-73=H6168 81-85=H5315 86-95=H6168	
+psa.141.9	Keep me from the snares [which] they have laid for me, and the gins of the workers of iniquity.	0-4=H8104 17-23=H3027 42-46=H3369 63-67=H4170 75-82=H6466 86-94=H0205	
+psa.141.10	Let the wicked fall into their own nets, whilst that I withal escape.	8-14=H7563 15-19=H5307 35-39=H4364 55-61=H3162 62-68=H5674	

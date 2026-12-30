@@ -1,9 +1,9 @@
-id	text	strong
-psa.130.1	A Song of degrees. Out of the depths have I cried unto thee, O LORD.	2-6=H7892 10-17=H4609 30-36=H4615 44-49=H7121 63-67=H3068
-psa.130.2	Lord, hear my voice: let thine ears be attentive to the voice of my supplications.	0-4=H0136 6-10=H8085 14-19=H6963 31-35=H0241 39-48=H7183 56-61=H6963 68-81=H8469
-psa.130.3	If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?	9-13=H3050 25-29=H8104 30-40=H5771 44-48=H0136 60-65=H5975
-psa.130.4	But [there is] forgiveness with thee, that thou mayest be feared.	15-26=H5547 58-64=H3372
-psa.130.5	I wait for the LORD, my soul doth wait, and in his word do I hope.	2-6=H6960 15-19=H3068 24-28=H5315 34-38=H6960 51-55=H1697 61-65=H3176
-psa.130.6	My soul [waiteth] for the Lord more than they that watch for the morning: [I say, more than] they that watch for the morning.	3-7=H5315 26-30=H0136 51-56=H8104 65-72=H1242 103-108=H8104 117-124=H1242
-psa.130.7	Let Israel hope in the LORD: for with the LORD [there is] mercy, and with him [is] plenteous redemption.	4-10=H3478 11-15=H3176 23-27=H3068 42-46=H3068 58-63=H2617 83-92=H7235 93-103=H6304
-psa.130.8	And he shall redeem Israel from all his iniquities.	13-19=H6299 20-26=H3478 40-50=H5771
+id	text	strong	wj
+psa.130.1	A Song of degrees. Out of the depths have I cried unto thee, O LORD.	2-6=H7892 10-17=H4609 30-36=H4615 44-49=H7121 63-67=H3068	
+psa.130.2	Lord, hear my voice: let thine ears be attentive to the voice of my supplications.	0-4=H0136 6-10=H8085 14-19=H6963 31-35=H0241 39-48=H7183 56-61=H6963 68-81=H8469	
+psa.130.3	If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?	9-13=H3050 25-29=H8104 30-40=H5771 44-48=H0136 60-65=H5975	
+psa.130.4	But [there is] forgiveness with thee, that thou mayest be feared.	15-26=H5547 58-64=H3372	
+psa.130.5	I wait for the LORD, my soul doth wait, and in his word do I hope.	2-6=H6960 15-19=H3068 24-28=H5315 34-38=H6960 51-55=H1697 61-65=H3176	
+psa.130.6	My soul [waiteth] for the Lord more than they that watch for the morning: [I say, more than] they that watch for the morning.	3-7=H5315 26-30=H0136 51-56=H8104 65-72=H1242 103-108=H8104 117-124=H1242	
+psa.130.7	Let Israel hope in the LORD: for with the LORD [there is] mercy, and with him [is] plenteous redemption.	4-10=H3478 11-15=H3176 23-27=H3068 42-46=H3068 58-63=H2617 83-92=H7235 93-103=H6304	
+psa.130.8	And he shall redeem Israel from all his iniquities.	13-19=H6299 20-26=H3478 40-50=H5771	

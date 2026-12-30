@@ -1,23 +1,23 @@
-id	text	strong
-job.8.1	Then answered Bildad the Shuhite, and said,	5-13=H6030 14-20=H1085 25-32=H7747 38-42=H0559
-job.8.2	How long wilt thou speak these [things]? and [how long shall] the words of thy mouth [be like] a strong wind?	0-3=H0575 4-8=H5704 19-24=H4448 66-71=H0561 79-84=H6310 97-103=H3524 104-108=H7307
-job.8.3	Doth God pervert judgment? or doth the Almighty pervert justice?	5-8=H0410 9-16=H5791 17-25=H4941 39-47=H7706 48-55=H5791 56-63=H6664
-job.8.4	If thy children have sinned against him, and he have cast them away for their transgression;	7-15=H1121 21-27=H2398 63-67=H7971 68-71=H3027 78-91=H6588
-job.8.5	If thou wouldest seek unto God betimes, and make thy supplication to the Almighty;	17-21=H7836 27-30=H0410 31-38=H7836 53-65=H2603 73-81=H7706
-job.8.6	If thou [wert] pure and upright; surely now he would awake for thee, and make the habitation of thy righteousness prosperous.	15-19=H2134 24-31=H3477 53-58=H5782 82-92=H5116 100-113=H6664 114-124=H7999
-job.8.7	Though thy beginning was small, yet thy latter end should greatly increase.	11-20=H7225 25-30=H4705 47-50=H0319 58-65=H3966 66-74=H7685
-job.8.8	For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:	4-11=H7592 33-39=H7223 40-43=H1755 49-56=H3559 72-78=H2714 88-95=H0001
-job.8.9	(For we [are but of] yesterday, and know nothing, because our days upon earth [are] a shadow:)	21-30=H8543 36-40=H3045 62-66=H3117 72-77=H0776 86-92=H6738
-job.8.10	Shall not they teach thee, [and] tell thee, and utter words out of their heart?	15-20=H3384 33-37=H0559 48-53=H3318 54-59=H4405 73-78=H3820
-job.8.11	Can the rush grow up without mire? can the flag grow without water?	8-12=H1573 18-20=H1342 29-33=H1207 35-38=H7685 43-47=H0260 48-52=H7685 53-60=H1097 61-66=H4325
-job.8.12	Whilst it [is] yet in his greenness, [and] not cut down, it withereth before any [other] herb.	26-35=H0003 51-55=H6998 60-69=H3001 70-76=H6440 89-93=H2682
-job.8.13	So [are] the paths of all that forget God; and the hypocrite’s hope shall perish:	13-18=H0734 31-37=H7911 38-41=H0410 51-62=H2611 63-67=H8615 74-80=H0006
-job.8.14	Whose hope shall be cut off, and whose trust [shall be] a spider’s web.	6-10=H3689 24-27=H6990 39-44=H4009 58-66=H5908 67-70=H1004
-job.8.15	He shall lean upon his house, but it shall not stand: he shall hold it fast, but it shall not endure.	9-13=H8172 23-28=H1004 47-52=H5975 63-67=H2388 94-100=H6965
-job.8.16	He [is] green before the sun, and his branch shooteth forth in his garden.	8-13=H7373 14-20=H6440 25-28=H8121 38-44=H3127 54-59=H3318 67-73=H1593
-job.8.17	His roots are wrapped about the heap, [and] seeth the place of stones.	4-9=H8328 22-27=H5440 32-36=H1530 44-49=H2372 54-59=H1004 63-69=H0068
-job.8.18	If he destroy him from his place, then [it] shall deny him, [saying], I have not seen thee.	6-13=H1104 27-32=H4725 50-54=H3584 81-85=H7200
-job.8.19	Behold, this [is] the joy of his way, and out of the earth shall others grow.	22-25=H4885 33-36=H1870 53-58=H6083 65-71=H0312 72-76=H6779
-job.8.20	Behold, God will not cast away a perfect [man], neither will he help the evil doers:	8-11=H0410 26-30=H3988 33-40=H8535 64-68=H2388 78-83=H7489
-job.8.21	Till he fill thy mouth with laughing, and thy lips with rejoicing.	8-12=H4390 17-22=H6310 28-36=H7814 46-50=H8193 56-65=H8643
-job.8.22	They that hate thee shall be clothed with shame; and the dwelling place of the wicked shall come to nought.	10-14=H8130 29-36=H3847 42-47=H1322 57-65=H0168 79-85=H7563 100-106=H0369
+id	text	strong	wj
+job.8.1	Then answered Bildad the Shuhite, and said,	5-13=H6030 14-20=H1085 25-32=H7747 38-42=H0559	
+job.8.2	How long wilt thou speak these [things]? and [how long shall] the words of thy mouth [be like] a strong wind?	0-3=H0575 4-8=H5704 19-24=H4448 66-71=H0561 79-84=H6310 97-103=H3524 104-108=H7307	
+job.8.3	Doth God pervert judgment? or doth the Almighty pervert justice?	5-8=H0410 9-16=H5791 17-25=H4941 39-47=H7706 48-55=H5791 56-63=H6664	
+job.8.4	If thy children have sinned against him, and he have cast them away for their transgression;	7-15=H1121 21-27=H2398 63-67=H7971 68-71=H3027 78-91=H6588	
+job.8.5	If thou wouldest seek unto God betimes, and make thy supplication to the Almighty;	17-21=H7836 27-30=H0410 31-38=H7836 53-65=H2603 73-81=H7706	
+job.8.6	If thou [wert] pure and upright; surely now he would awake for thee, and make the habitation of thy righteousness prosperous.	15-19=H2134 24-31=H3477 53-58=H5782 82-92=H5116 100-113=H6664 114-124=H7999	
+job.8.7	Though thy beginning was small, yet thy latter end should greatly increase.	11-20=H7225 25-30=H4705 47-50=H0319 58-65=H3966 66-74=H7685	
+job.8.8	For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:	4-11=H7592 33-39=H7223 40-43=H1755 49-56=H3559 72-78=H2714 88-95=H0001	
+job.8.9	(For we [are but of] yesterday, and know nothing, because our days upon earth [are] a shadow:)	21-30=H8543 36-40=H3045 62-66=H3117 72-77=H0776 86-92=H6738	
+job.8.10	Shall not they teach thee, [and] tell thee, and utter words out of their heart?	15-20=H3384 33-37=H0559 48-53=H3318 54-59=H4405 73-78=H3820	
+job.8.11	Can the rush grow up without mire? can the flag grow without water?	8-12=H1573 18-20=H1342 29-33=H1207 35-38=H7685 43-47=H0260 48-52=H7685 53-60=H1097 61-66=H4325	
+job.8.12	Whilst it [is] yet in his greenness, [and] not cut down, it withereth before any [other] herb.	26-35=H0003 51-55=H6998 60-69=H3001 70-76=H6440 89-93=H2682	
+job.8.13	So [are] the paths of all that forget God; and the hypocrite’s hope shall perish:	13-18=H0734 31-37=H7911 38-41=H0410 51-62=H2611 63-67=H8615 74-80=H0006	
+job.8.14	Whose hope shall be cut off, and whose trust [shall be] a spider’s web.	6-10=H3689 24-27=H6990 39-44=H4009 58-66=H5908 67-70=H1004	
+job.8.15	He shall lean upon his house, but it shall not stand: he shall hold it fast, but it shall not endure.	9-13=H8172 23-28=H1004 47-52=H5975 63-67=H2388 94-100=H6965	
+job.8.16	He [is] green before the sun, and his branch shooteth forth in his garden.	8-13=H7373 14-20=H6440 25-28=H8121 38-44=H3127 54-59=H3318 67-73=H1593	
+job.8.17	His roots are wrapped about the heap, [and] seeth the place of stones.	4-9=H8328 22-27=H5440 32-36=H1530 44-49=H2372 54-59=H1004 63-69=H0068	
+job.8.18	If he destroy him from his place, then [it] shall deny him, [saying], I have not seen thee.	6-13=H1104 27-32=H4725 50-54=H3584 81-85=H7200	
+job.8.19	Behold, this [is] the joy of his way, and out of the earth shall others grow.	22-25=H4885 33-36=H1870 53-58=H6083 65-71=H0312 72-76=H6779	
+job.8.20	Behold, God will not cast away a perfect [man], neither will he help the evil doers:	8-11=H0410 26-30=H3988 33-40=H8535 64-68=H2388 78-83=H7489	
+job.8.21	Till he fill thy mouth with laughing, and thy lips with rejoicing.	8-12=H4390 17-22=H6310 28-36=H7814 46-50=H8193 56-65=H8643	
+job.8.22	They that hate thee shall be clothed with shame; and the dwelling place of the wicked shall come to nought.	10-14=H8130 29-36=H3847 42-47=H1322 57-65=H0168 79-85=H7563 100-106=H0369	

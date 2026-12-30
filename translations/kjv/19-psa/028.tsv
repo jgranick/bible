@@ -1,10 +1,10 @@
-id	text	strong
-psa.28.1	[A Psalm] of David. Unto thee will I cry, O LORD my rock; be not silent to me: lest, [if] thou be silent to me, I become like them that go down into the pit.	13-18=H1732 37-40=H7121 44-48=H3068 52-56=H6697 65-71=H2814 98-104=H2790 114-120=H4911 139-143=H3381 153-156=H0953
-psa.28.2	Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle.	0-4=H8085 9-14=H6963 21-34=H8469 43-46=H7768 70-72=H5375 76-81=H3027 93-97=H6944 98-104=H1687
-psa.28.3	Draw me not away with the wicked, and with the workers of iniquity, which speak peace to their neighbours, but mischief [is] in their hearts.	12-16=H4900 26-32=H7563 47-54=H6466 58-66=H0205 74-79=H1696 80-85=H7965 95-105=H7453 111-119=H7451 134-140=H3824
-psa.28.4	Give them according to their deeds, and according to the wickedness of their endeavours: give them after the work of their hands; render to them their desert.	0-4=H5414 29-34=H6467 57-67=H7455 77-87=H4611 89-93=H5414 109-113=H4639 123-128=H3027 130-136=H7725 151-157=H1576
-psa.28.5	Because they regard not the works of the LORD, nor the operation of his hands, he shall destroy them, and not build them up.	13-19=H0995 28-33=H6468 41-45=H3068 55-64=H4639 72-77=H3027 88-95=H2040 121-123=H1129
-psa.28.6	Blessed [be] the LORD, because he hath heard the voice of my supplications.	0-7=H1288 17-21=H3068 39-44=H8085 49-54=H6963 61-74=H8469
-psa.28.7	The LORD [is] my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him.	4-8=H3068 17-25=H5797 33-39=H4043 44-49=H3820 50-57=H0982 75-81=H5826 96-101=H3820 110-119=H5937 133-137=H7892 145-151=H3034
-psa.28.8	The LORD [is] their strength, and he [is] the saving strength of his anointed.	4-8=H3068 20-28=H5797 46-52=H3444 53-61=H4581 69-77=H4899
-psa.28.9	Save thy people, and bless thine inheritance: feed them also, and lift them up for ever.	0-4=H3467 9-15=H5971 21-26=H1288 33-44=H5159 46-50=H7462 76-78=H5375 83-87=H5769
+id	text	strong	wj
+psa.28.1	[A Psalm] of David. Unto thee will I cry, O LORD my rock; be not silent to me: lest, [if] thou be silent to me, I become like them that go down into the pit.	13-18=H1732 37-40=H7121 44-48=H3068 52-56=H6697 65-71=H2814 98-104=H2790 114-120=H4911 139-143=H3381 153-156=H0953	
+psa.28.2	Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle.	0-4=H8085 9-14=H6963 21-34=H8469 43-46=H7768 70-72=H5375 76-81=H3027 93-97=H6944 98-104=H1687	
+psa.28.3	Draw me not away with the wicked, and with the workers of iniquity, which speak peace to their neighbours, but mischief [is] in their hearts.	12-16=H4900 26-32=H7563 47-54=H6466 58-66=H0205 74-79=H1696 80-85=H7965 95-105=H7453 111-119=H7451 134-140=H3824	
+psa.28.4	Give them according to their deeds, and according to the wickedness of their endeavours: give them after the work of their hands; render to them their desert.	0-4=H5414 29-34=H6467 57-67=H7455 77-87=H4611 89-93=H5414 109-113=H4639 123-128=H3027 130-136=H7725 151-157=H1576	
+psa.28.5	Because they regard not the works of the LORD, nor the operation of his hands, he shall destroy them, and not build them up.	13-19=H0995 28-33=H6468 41-45=H3068 55-64=H4639 72-77=H3027 88-95=H2040 121-123=H1129	
+psa.28.6	Blessed [be] the LORD, because he hath heard the voice of my supplications.	0-7=H1288 17-21=H3068 39-44=H8085 49-54=H6963 61-74=H8469	
+psa.28.7	The LORD [is] my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him.	4-8=H3068 17-25=H5797 33-39=H4043 44-49=H3820 50-57=H0982 75-81=H5826 96-101=H3820 110-119=H5937 133-137=H7892 145-151=H3034	
+psa.28.8	The LORD [is] their strength, and he [is] the saving strength of his anointed.	4-8=H3068 20-28=H5797 46-52=H3444 53-61=H4581 69-77=H4899	
+psa.28.9	Save thy people, and bless thine inheritance: feed them also, and lift them up for ever.	0-4=H3467 9-15=H5971 21-26=H1288 33-44=H5159 46-50=H7462 76-78=H5375 83-87=H5769	

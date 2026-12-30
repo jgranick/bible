@@ -1,18 +1,18 @@
-id	text	strong
-psa.7.1	Shiggaion of David, which he sang unto the LORD, concerning the words of Cush the Benjamite. O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me:	0-9=H7692 13-18=H1732 29-33=H7891 43-47=H3068 64-69=H1697 73-77=H3568 82-91=H1121 95-99=H3068 103-106=H0430 128-133=H2620 135-139=H3467 162-171=H7291 180-187=H5337
-psa.7.2	Lest he tear my soul like a lion, rending [it] in pieces, while [there is] none to deliver.	8-12=H2963 16-20=H5315 28-32=H0738 50-56=H6561 83-90=H5337
-psa.7.3	O LORD my God, if I have done this; if there be iniquity in my hands;	2-6=H3068 10-13=H0430 25-29=H6213 45-47=H3426 48-56=H5766 63-68=H3709
-psa.7.4	If I have rewarded evil unto him that was at peace with me; (yea, I have delivered him that without cause is mine enemy:)	10-18=H1580 19-23=H7451 45-50=H7999 73-82=H2502 100-105=H7387 114-119=H6887
-psa.7.5	Let the enemy persecute my soul, and take [it;] yea, let him tread down my life upon the earth, and lay mine honour in the dust. Selah.	8-13=H0341 14-23=H7291 27-31=H5315 37-41=H5381 67-71=H7429 75-79=H2416 89-94=H0776 100-103=H7931 109-115=H3519 123-127=H6083 129-134=H5542
-psa.7.6	Arise, O LORD, in thine anger, lift up thyself because of the rage of mine enemies: and awake for me [to] the judgment [that] thou hast commanded.	0-5=H6965 9-13=H3068 24-29=H0639 36-38=H5375 62-66=H5678 75-82=H6887 88-93=H5782 110-118=H4941 136-145=H6680
-psa.7.7	So shall the congregation of the people compass thee about: for their sakes therefore return thou on high.	13-25=H5712 33-39=H3816 53-58=H5437 86-92=H7725 101-105=H4791
-psa.7.8	The LORD shall judge the people: judge me, O LORD, according to my righteousness, and according to mine integrity [that is] in me.	4-8=H3068 15-20=H1777 25-31=H5971 33-38=H8199 45-49=H3068 67-80=H6664 104-113=H8537
-psa.7.9	Oh let the wickedness of the wicked come to an end; but establish the just: for the righteous God trieth the hearts and reins.	11-21=H7451 29-35=H7563 47-50=H1584 56-65=H3559 70-74=H6662 84-93=H6662 94-97=H0430 98-104=H0974 109-115=H3826 120-125=H3629
-psa.7.10	My defence [is] of God, which saveth the upright in heart.	3-10=H4043 19-22=H0430 30-36=H3467 41-48=H3477 52-57=H3820
-psa.7.11	God judgeth the righteous, and God is angry [with the wicked] every day.	0-3=H0430 4-11=H8199 16-25=H6662 31-34=H0410 38-43=H2194 68-71=H3117
-psa.7.12	If he turn not, he will whet his sword; he hath bent his bow, and made it ready.	6-10=H7725 24-28=H3913 33-38=H2719 48-52=H1869 57-60=H7198 74-79=H3559
-psa.7.13	He hath also prepared for him the instruments of death; he ordaineth his arrows against the persecutors.	13-21=H3559 34-45=H3627 49-54=H4194 59-68=H6466 73-79=H2671 92-103=H1814
-psa.7.14	Behold, he travaileth with iniquity, and hath conceived mischief, and brought forth falsehood.	11-21=H2254 27-35=H0205 46-55=H2029 56-64=H5999 78-83=H3205 84-93=H8267
-psa.7.15	He made a pit, and digged it, and is fallen into the ditch [which] he made.	3-7=H3738 10-13=H0953 19-25=H2658 37-43=H5307 53-58=H7845 70-74=H6466
-psa.7.16	His mischief shall return upon his own head, and his violent dealing shall come down upon his own pate.	4-12=H5999 19-25=H7725 39-43=H7218 53-60=H2555 80-84=H3381 98-102=H6936
-psa.7.17	I will praise the LORD according to his righteousness: and will sing praise to the name of the LORD most high.	7-13=H3034 18-22=H3068 40-53=H6664 69-75=H2167 83-87=H8034 95-99=H3068 105-109=H5945
+id	text	strong	wj
+psa.7.1	Shiggaion of David, which he sang unto the LORD, concerning the words of Cush the Benjamite. O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me:	0-9=H7692 13-18=H1732 29-33=H7891 43-47=H3068 64-69=H1697 73-77=H3568 82-91=H1121 95-99=H3068 103-106=H0430 128-133=H2620 135-139=H3467 162-171=H7291 180-187=H5337	
+psa.7.2	Lest he tear my soul like a lion, rending [it] in pieces, while [there is] none to deliver.	8-12=H2963 16-20=H5315 28-32=H0738 50-56=H6561 83-90=H5337	
+psa.7.3	O LORD my God, if I have done this; if there be iniquity in my hands;	2-6=H3068 10-13=H0430 25-29=H6213 45-47=H3426 48-56=H5766 63-68=H3709	
+psa.7.4	If I have rewarded evil unto him that was at peace with me; (yea, I have delivered him that without cause is mine enemy:)	10-18=H1580 19-23=H7451 45-50=H7999 73-82=H2502 100-105=H7387 114-119=H6887	
+psa.7.5	Let the enemy persecute my soul, and take [it;] yea, let him tread down my life upon the earth, and lay mine honour in the dust. Selah.	8-13=H0341 14-23=H7291 27-31=H5315 37-41=H5381 67-71=H7429 75-79=H2416 89-94=H0776 100-103=H7931 109-115=H3519 123-127=H6083 129-134=H5542	
+psa.7.6	Arise, O LORD, in thine anger, lift up thyself because of the rage of mine enemies: and awake for me [to] the judgment [that] thou hast commanded.	0-5=H6965 9-13=H3068 24-29=H0639 36-38=H5375 62-66=H5678 75-82=H6887 88-93=H5782 110-118=H4941 136-145=H6680	
+psa.7.7	So shall the congregation of the people compass thee about: for their sakes therefore return thou on high.	13-25=H5712 33-39=H3816 53-58=H5437 86-92=H7725 101-105=H4791	
+psa.7.8	The LORD shall judge the people: judge me, O LORD, according to my righteousness, and according to mine integrity [that is] in me.	4-8=H3068 15-20=H1777 25-31=H5971 33-38=H8199 45-49=H3068 67-80=H6664 104-113=H8537	
+psa.7.9	Oh let the wickedness of the wicked come to an end; but establish the just: for the righteous God trieth the hearts and reins.	11-21=H7451 29-35=H7563 47-50=H1584 56-65=H3559 70-74=H6662 84-93=H6662 94-97=H0430 98-104=H0974 109-115=H3826 120-125=H3629	
+psa.7.10	My defence [is] of God, which saveth the upright in heart.	3-10=H4043 19-22=H0430 30-36=H3467 41-48=H3477 52-57=H3820	
+psa.7.11	God judgeth the righteous, and God is angry [with the wicked] every day.	0-3=H0430 4-11=H8199 16-25=H6662 31-34=H0410 38-43=H2194 68-71=H3117	
+psa.7.12	If he turn not, he will whet his sword; he hath bent his bow, and made it ready.	6-10=H7725 24-28=H3913 33-38=H2719 48-52=H1869 57-60=H7198 74-79=H3559	
+psa.7.13	He hath also prepared for him the instruments of death; he ordaineth his arrows against the persecutors.	13-21=H3559 34-45=H3627 49-54=H4194 59-68=H6466 73-79=H2671 92-103=H1814	
+psa.7.14	Behold, he travaileth with iniquity, and hath conceived mischief, and brought forth falsehood.	11-21=H2254 27-35=H0205 46-55=H2029 56-64=H5999 78-83=H3205 84-93=H8267	
+psa.7.15	He made a pit, and digged it, and is fallen into the ditch [which] he made.	3-7=H3738 10-13=H0953 19-25=H2658 37-43=H5307 53-58=H7845 70-74=H6466	
+psa.7.16	His mischief shall return upon his own head, and his violent dealing shall come down upon his own pate.	4-12=H5999 19-25=H7725 39-43=H7218 53-60=H2555 80-84=H3381 98-102=H6936	
+psa.7.17	I will praise the LORD according to his righteousness: and will sing praise to the name of the LORD most high.	7-13=H3034 18-22=H3068 40-53=H6664 69-75=H2167 83-87=H8034 95-99=H3068 105-109=H5945	

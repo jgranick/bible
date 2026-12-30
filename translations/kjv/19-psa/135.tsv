@@ -1,22 +1,22 @@
-id	text	strong
-psa.135.1	Praise ye the LORD. Praise ye the name of the LORD; praise [him], O ye servants of the LORD.	0-6=H1984 14-18=H3050 20-26=H1984 34-38=H8034 46-50=H3068 52-58=H1984 71-79=H5650 87-91=H3068
-psa.135.2	Ye that stand in the house of the LORD, in the courts of the house of our God,	8-13=H5975 21-26=H1004 34-38=H3068 47-53=H2691 61-66=H1004 74-77=H0430
-psa.135.3	Praise the LORD; for the LORD [is] good: sing praises unto his name; for [it is] pleasant.	0-6=H1984 11-15=H3050 25-29=H3068 35-39=H2896 46-53=H2167 63-67=H8034 81-89=H5273
-psa.135.4	For the LORD hath chosen Jacob unto himself, [and] Israel for his peculiar treasure.	8-12=H3050 18-24=H0977 25-30=H3290 51-57=H3478 75-83=H5459
-psa.135.5	For I know that the LORD [is] great, and [that] our Lord [is] above all gods.	6-10=H3045 20-24=H3068 30-35=H1419 52-56=H0113 72-76=H0430
-psa.135.6	Whatsoever the LORD pleased, [that] did he in heaven, and in earth, in the seas, and all deep places.	15-19=H3068 20-27=H2654 36-39=H6213 46-52=H8064 61-66=H0776 75-79=H3220 94-100=H8415
-psa.135.7	He causeth the vapours to ascend from the ends of the earth; he maketh lightnings for the rain; he bringeth the wind out of his treasuries.	15-22=H5387 26-32=H5927 42-46=H7097 54-59=H0776 64-70=H6213 71-81=H1300 90-94=H4306 99-107=H3318 112-116=H7307 128-138=H0214
-psa.135.8	Who smote the firstborn of Egypt, both of man and beast.	4-9=H5221 14-23=H1060 27-32=H4714 42-45=H0120 50-55=H0929
-psa.135.9	[Who] sent tokens and wonders into the midst of thee, O Egypt, upon Pharaoh, and upon all his servants.	6-10=H7971 11-17=H0226 22-29=H4159 39-44=H8432 56-61=H4714 68-75=H6547 94-102=H5650
-psa.135.10	Who smote great nations, and slew mighty kings;	4-9=H5221 10-15=H7227 16-23=H1471 29-33=H2026 34-40=H6099 41-46=H4428
-psa.135.11	Sihon king of the Amorites, and Og king of Bashan, and all the kingdoms of Canaan:	0-5=H5511 6-10=H4428 18-26=H0567 32-34=H5747 35-39=H4428 43-49=H1316 63-71=H4467 75-81=H3667
-psa.135.12	And gave their land [for] an heritage, an heritage unto Israel his people.	4-8=H5414 15-19=H0776 29-37=H5159 42-50=H5159 56-62=H3478 67-73=H5971
-psa.135.13	Thy name, O LORD, [endureth] for ever; [and] thy memorial, O LORD, throughout all generations.	4-8=H8034 12-16=H3068 33-37=H5769 49-57=H2143 61-65=H3068 78-81=H1755 82-93=H1755
-psa.135.14	For the LORD will judge his people, and he will repent himself concerning his servants.	8-12=H3068 18-23=H1777 28-34=H5971 48-54=H5162 78-86=H5650
-psa.135.15	The idols of the heathen [are] silver and gold, the work of men’s hands.	4-9=H6091 17-24=H1471 31-37=H3701 42-46=H2091 52-56=H4639 60-65=H0120 66-71=H3027
-psa.135.16	They have mouths, but they speak not; eyes have they, but they see not;	10-16=H6310 27-32=H1696 38-42=H5869 63-66=H7200
-psa.135.17	They have ears, but they hear not; neither is there [any] breath in their mouths.	10-14=H0241 25-29=H0238 46-51=H3426 58-64=H7307 74-80=H6310
-psa.135.18	They that make them are like unto them: [so is] every one that trusteth in them.	10-14=H6213 63-71=H0982
-psa.135.19	Bless the LORD, O house of Israel: bless the LORD, O house of Aaron:	0-5=H1288 10-14=H3068 18-23=H1004 27-33=H3478 35-40=H1288 45-49=H3068 53-58=H1004 62-67=H0175
-psa.135.20	Bless the LORD, O house of Levi: ye that fear the LORD, bless the LORD.	0-5=H1288 10-14=H3068 18-23=H1004 27-31=H3878 41-45=H3373 50-54=H3068 56-61=H1288 66-70=H3068
-psa.135.21	Blessed be the LORD out of Zion, which dwelleth at Jerusalem. Praise ye the LORD.	0-7=H1288 15-19=H3068 27-31=H6726 39-47=H7931 51-60=H3389 62-68=H1984 76-80=H3050
+id	text	strong	wj
+psa.135.1	Praise ye the LORD. Praise ye the name of the LORD; praise [him], O ye servants of the LORD.	0-6=H1984 14-18=H3050 20-26=H1984 34-38=H8034 46-50=H3068 52-58=H1984 71-79=H5650 87-91=H3068	
+psa.135.2	Ye that stand in the house of the LORD, in the courts of the house of our God,	8-13=H5975 21-26=H1004 34-38=H3068 47-53=H2691 61-66=H1004 74-77=H0430	
+psa.135.3	Praise the LORD; for the LORD [is] good: sing praises unto his name; for [it is] pleasant.	0-6=H1984 11-15=H3050 25-29=H3068 35-39=H2896 46-53=H2167 63-67=H8034 81-89=H5273	
+psa.135.4	For the LORD hath chosen Jacob unto himself, [and] Israel for his peculiar treasure.	8-12=H3050 18-24=H0977 25-30=H3290 51-57=H3478 75-83=H5459	
+psa.135.5	For I know that the LORD [is] great, and [that] our Lord [is] above all gods.	6-10=H3045 20-24=H3068 30-35=H1419 52-56=H0113 72-76=H0430	
+psa.135.6	Whatsoever the LORD pleased, [that] did he in heaven, and in earth, in the seas, and all deep places.	15-19=H3068 20-27=H2654 36-39=H6213 46-52=H8064 61-66=H0776 75-79=H3220 94-100=H8415	
+psa.135.7	He causeth the vapours to ascend from the ends of the earth; he maketh lightnings for the rain; he bringeth the wind out of his treasuries.	15-22=H5387 26-32=H5927 42-46=H7097 54-59=H0776 64-70=H6213 71-81=H1300 90-94=H4306 99-107=H3318 112-116=H7307 128-138=H0214	
+psa.135.8	Who smote the firstborn of Egypt, both of man and beast.	4-9=H5221 14-23=H1060 27-32=H4714 42-45=H0120 50-55=H0929	
+psa.135.9	[Who] sent tokens and wonders into the midst of thee, O Egypt, upon Pharaoh, and upon all his servants.	6-10=H7971 11-17=H0226 22-29=H4159 39-44=H8432 56-61=H4714 68-75=H6547 94-102=H5650	
+psa.135.10	Who smote great nations, and slew mighty kings;	4-9=H5221 10-15=H7227 16-23=H1471 29-33=H2026 34-40=H6099 41-46=H4428	
+psa.135.11	Sihon king of the Amorites, and Og king of Bashan, and all the kingdoms of Canaan:	0-5=H5511 6-10=H4428 18-26=H0567 32-34=H5747 35-39=H4428 43-49=H1316 63-71=H4467 75-81=H3667	
+psa.135.12	And gave their land [for] an heritage, an heritage unto Israel his people.	4-8=H5414 15-19=H0776 29-37=H5159 42-50=H5159 56-62=H3478 67-73=H5971	
+psa.135.13	Thy name, O LORD, [endureth] for ever; [and] thy memorial, O LORD, throughout all generations.	4-8=H8034 12-16=H3068 33-37=H5769 49-57=H2143 61-65=H3068 78-81=H1755 82-93=H1755	
+psa.135.14	For the LORD will judge his people, and he will repent himself concerning his servants.	8-12=H3068 18-23=H1777 28-34=H5971 48-54=H5162 78-86=H5650	
+psa.135.15	The idols of the heathen [are] silver and gold, the work of men’s hands.	4-9=H6091 17-24=H1471 31-37=H3701 42-46=H2091 52-56=H4639 60-65=H0120 66-71=H3027	
+psa.135.16	They have mouths, but they speak not; eyes have they, but they see not;	10-16=H6310 27-32=H1696 38-42=H5869 63-66=H7200	
+psa.135.17	They have ears, but they hear not; neither is there [any] breath in their mouths.	10-14=H0241 25-29=H0238 46-51=H3426 58-64=H7307 74-80=H6310	
+psa.135.18	They that make them are like unto them: [so is] every one that trusteth in them.	10-14=H6213 63-71=H0982	
+psa.135.19	Bless the LORD, O house of Israel: bless the LORD, O house of Aaron:	0-5=H1288 10-14=H3068 18-23=H1004 27-33=H3478 35-40=H1288 45-49=H3068 53-58=H1004 62-67=H0175	
+psa.135.20	Bless the LORD, O house of Levi: ye that fear the LORD, bless the LORD.	0-5=H1288 10-14=H3068 18-23=H1004 27-31=H3878 41-45=H3373 50-54=H3068 56-61=H1288 66-70=H3068	
+psa.135.21	Blessed be the LORD out of Zion, which dwelleth at Jerusalem. Praise ye the LORD.	0-7=H1288 15-19=H3068 27-31=H6726 39-47=H7931 51-60=H3389 62-68=H1984 76-80=H3050	

@@ -1,15 +1,15 @@
-id	text	strong
-psa.48.1	A Song [and] Psalm for the sons of Korah. Great [is] the LORD, and greatly to be praised in the city of our God, [in] the mountain of his holiness.	2-6=H7892 13-18=H4210 27-31=H1121 35-40=H7141 42-47=H1419 57-61=H3068 67-74=H3966 81-88=H1984 96-100=H5892 108-111=H0430 122-130=H2022 138-146=H6944
-psa.48.2	Beautiful for situation, the joy of the whole earth, [is] mount Zion, [on] the sides of the north, the city of the great King.	0-9=H3303 14-23=H5131 29-32=H4885 46-51=H0776 58-63=H2022 64-68=H6726 79-84=H3411 92-97=H6828 103-107=H7151 115-120=H7227 121-125=H4428
-psa.48.3	God is known in her palaces for a refuge.	0-3=H0430 7-12=H3045 20-27=H0759 34-40=H4869
-psa.48.4	For, lo, the kings were assembled, they passed by together.	13-18=H4428 24-33=H3259 47-49=H5674 50-58=H3162
-psa.48.5	They saw [it, and] so they marvelled; they were troubled, [and] hasted away.	5-8=H7200 27-36=H8539 48-56=H0926 71-75=H2648
-psa.48.6	Fear took hold upon them there, [and] pain, as of a woman in travail.	0-4=H7461 10-14=H0270 38-42=H2427 61-68=H3205
-psa.48.7	Thou breakest the ships of Tarshish with an east wind.	5-13=H7665 18-23=H0591 27-35=H8659 44-48=H6921 49-53=H7307
-psa.48.8	As we have heard, so have we seen in the city of the LORD of hosts, in the city of our God: God will establish it for ever. Selah.	11-16=H8085 29-33=H7200 41-45=H5892 53-57=H3068 61-66=H6635 75-79=H5892 87-90=H0430 92-95=H0430 101-110=H3559 114-117=H5704 118-122=H5769 124-129=H5542
-psa.48.9	We have thought of thy lovingkindness, O God, in the midst of thy temple.	8-15=H1819 23-37=H2617 41-44=H0430 53-58=H7130 66-72=H1964
-psa.48.10	According to thy name, O God, so [is] thy praise unto the ends of the earth: thy right hand is full of righteousness.	17-21=H8034 25-28=H0430 42-48=H8416 58-62=H7099 70-75=H0776 87-91=H3225 95-99=H4390 103-116=H6664
-psa.48.11	Let mount Zion rejoice, let the daughters of Judah be glad, because of thy judgments.	4-9=H2022 10-14=H6726 15-22=H8055 32-41=H1323 45-50=H3063 54-58=H1523 75-84=H4941
-psa.48.12	Walk about Zion, and go round about her: tell the towers thereof.	5-10=H5437 11-15=H6726 30-35=H5362 41-45=H5608 50-56=H4026
-psa.48.13	Mark ye well her bulwarks, consider her palaces; that ye may tell [it] to the generation following.	0-4=H7896 8-12=H3820 17-25=H2430 27-35=H6448 40-47=H0759 61-65=H5608 78-88=H1755 89-98=H0314
-psa.48.14	For this God [is] our God for ever and ever: he will be our guide [even] unto death.	9-12=H0430 22-25=H0430 30-34=H5769 39-43=H5703 60-65=H5090 78-83=H4192
+id	text	strong	wj
+psa.48.1	A Song [and] Psalm for the sons of Korah. Great [is] the LORD, and greatly to be praised in the city of our God, [in] the mountain of his holiness.	2-6=H7892 13-18=H4210 27-31=H1121 35-40=H7141 42-47=H1419 57-61=H3068 67-74=H3966 81-88=H1984 96-100=H5892 108-111=H0430 122-130=H2022 138-146=H6944	
+psa.48.2	Beautiful for situation, the joy of the whole earth, [is] mount Zion, [on] the sides of the north, the city of the great King.	0-9=H3303 14-23=H5131 29-32=H4885 46-51=H0776 58-63=H2022 64-68=H6726 79-84=H3411 92-97=H6828 103-107=H7151 115-120=H7227 121-125=H4428	
+psa.48.3	God is known in her palaces for a refuge.	0-3=H0430 7-12=H3045 20-27=H0759 34-40=H4869	
+psa.48.4	For, lo, the kings were assembled, they passed by together.	13-18=H4428 24-33=H3259 47-49=H5674 50-58=H3162	
+psa.48.5	They saw [it, and] so they marvelled; they were troubled, [and] hasted away.	5-8=H7200 27-36=H8539 48-56=H0926 71-75=H2648	
+psa.48.6	Fear took hold upon them there, [and] pain, as of a woman in travail.	0-4=H7461 10-14=H0270 38-42=H2427 61-68=H3205	
+psa.48.7	Thou breakest the ships of Tarshish with an east wind.	5-13=H7665 18-23=H0591 27-35=H8659 44-48=H6921 49-53=H7307	
+psa.48.8	As we have heard, so have we seen in the city of the LORD of hosts, in the city of our God: God will establish it for ever. Selah.	11-16=H8085 29-33=H7200 41-45=H5892 53-57=H3068 61-66=H6635 75-79=H5892 87-90=H0430 92-95=H0430 101-110=H3559 114-117=H5704 118-122=H5769 124-129=H5542	
+psa.48.9	We have thought of thy lovingkindness, O God, in the midst of thy temple.	8-15=H1819 23-37=H2617 41-44=H0430 53-58=H7130 66-72=H1964	
+psa.48.10	According to thy name, O God, so [is] thy praise unto the ends of the earth: thy right hand is full of righteousness.	17-21=H8034 25-28=H0430 42-48=H8416 58-62=H7099 70-75=H0776 87-91=H3225 95-99=H4390 103-116=H6664	
+psa.48.11	Let mount Zion rejoice, let the daughters of Judah be glad, because of thy judgments.	4-9=H2022 10-14=H6726 15-22=H8055 32-41=H1323 45-50=H3063 54-58=H1523 75-84=H4941	
+psa.48.12	Walk about Zion, and go round about her: tell the towers thereof.	5-10=H5437 11-15=H6726 30-35=H5362 41-45=H5608 50-56=H4026	
+psa.48.13	Mark ye well her bulwarks, consider her palaces; that ye may tell [it] to the generation following.	0-4=H7896 8-12=H3820 17-25=H2430 27-35=H6448 40-47=H0759 61-65=H5608 78-88=H1755 89-98=H0314	
+psa.48.14	For this God [is] our God for ever and ever: he will be our guide [even] unto death.	9-12=H0430 22-25=H0430 30-34=H5769 39-43=H5703 60-65=H5090 78-83=H4192	

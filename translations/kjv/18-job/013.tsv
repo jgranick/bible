@@ -1,29 +1,29 @@
-id	text	strong
-job.13.1	Lo, mine eye hath seen all [this], mine ear hath heard and understood it.	9-12=H5869 18-22=H7200 40-43=H0241 49-54=H8085 59-69=H0995
-job.13.2	What ye know, [the same] do I know also: I [am] not inferior unto you.	8-12=H1847 30-34=H3045 52-60=H5307
-job.13.3	Surely I would speak to the Almighty, and I desire to reason with God.	0-6=H0199 15-20=H1696 28-36=H7706 44-50=H2654 54-60=H3198 66-69=H0410
-job.13.4	But ye [are] forgers of lies, ye [are] all physicians of no value.	0-3=H0199 13-20=H2950 24-28=H8267 43-53=H7495 60-65=H0457
-job.13.5	O that ye would altogether hold your peace! and it should be your wisdom.	2-6=H5414 16-26=H2790 37-42=H2790 66-72=H2451
-job.13.6	Hear now my reasoning, and hearken to the pleadings of my lips.	0-4=H8085 12-21=H8433 27-34=H7181 42-51=H7379 58-62=H8193
-job.13.7	Will ye speak wickedly for God? and talk deceitfully for him?	8-13=H1696 14-22=H5766 27-30=H0410 36-40=H1696 41-52=H7423
-job.13.8	Will ye accept his person? will ye contend for God?	8-14=H5375 19-25=H6440 35-42=H7378 47-50=H0410
-job.13.9	Is it good that he should search you out? or as one man mocketh another, do ye [so] mock him?	6-10=H2895 37-40=H2713 52-55=H0582 56-63=H2048 84-88=H2048
-job.13.10	He will surely reprove you, if ye do secretly accept persons.	8-14=H3198 15-22=H3198 37-45=H5643 46-52=H5375 53-60=H6440
-job.13.11	Shall not his excellency make you afraid? and his dread fall upon you?	14-24=H7613 34-40=H1204 50-55=H6343 56-60=H5307
-job.13.12	Your remembrances [are] like unto ashes, your bodies to bodies of clay.	5-17=H2146 24-28=H4912 34-39=H0665 46-52=H1354 56-62=H1354 66-70=H2563
-job.13.13	Hold your peace, let me alone, that I may speak, and let come on me what [will].	10-15=H2790 42-47=H1696 57-61=H5674
-job.13.14	Wherefore do I take my flesh in my teeth, and put my life in mine hand?	15-19=H5375 23-28=H1320 35-40=H8127 46-49=H7760 53-57=H5315 66-70=H3709
-job.13.15	Though he slay me, yet will I trust in him: but I will maintain mine own ways before him.	0-6=H2005 10-14=H6991 30-35=H3176 55-63=H3198 73-77=H1870 78-84=H6440
-job.13.16	He also [shall be] my salvation: for an hypocrite shall not come before him.	22-31=H3444 40-49=H2611 60-64=H0935 65-71=H6440
-job.13.17	Hear diligently my speech, and my declaration with your ears.	0-4=H8085 5-15=H8085 19-25=H4405 34-45=H0262 56-60=H0241
-job.13.18	Behold now, I have ordered [my] cause; I know that I shall be justified.	19-26=H6186 32-37=H4941 41-45=H3045 62-71=H6663
-job.13.19	Who [is] he [that] will plead with me? for now, if I hold my tongue, I shall give up the ghost.	24-29=H7378 61-67=H2790 89-94=H1478
-job.13.20	Only do not two [things] unto me: then will I not hide myself from thee.	5-7=H6213 12-15=H8147 50-54=H5641 67-71=H6440
-job.13.21	Withdraw thine hand far from me: and let not thy dread make me afraid.	0-8=H7368 15-19=H3709 20-23=H7368 49-54=H0367 63-69=H1204
-job.13.22	Then call thou, and I will answer: or let me speak, and answer thou me.	5-9=H7121 27-33=H6030 45-50=H1696 56-62=H7725
-job.13.23	How many [are] mine iniquities and sins? make me to know my transgression and my sin.	20-30=H5771 35-39=H2403 52-56=H3045 60-73=H6588 81-84=H2403
-job.13.24	Wherefore hidest thou thy face, and holdest me for thine enemy?	10-16=H5641 26-30=H6440 36-43=H2803 57-62=H0341
-job.13.25	Wilt thou break a leaf driven to and fro? and wilt thou pursue the dry stubble?	10-15=H6206 18-22=H5929 37-40=H5086 56-62=H7291 67-70=H3002 71-78=H7179
-job.13.26	For thou writest bitter things against me, and makest me to possess the iniquities of my youth.	9-16=H3789 24-30=H4846 60-67=H3423 72-82=H5771 89-94=H5271
-job.13.27	Thou puttest my feet also in the stocks, and lookest narrowly unto all my paths; thou settest a print upon the heels of my feet.	5-12=H7760 16-20=H7272 33-39=H5465 53-61=H8104 74-79=H0734 96-101=H2707 111-116=H8328 123-127=H7272
-job.13.28	And he, as a rotten thing, consumeth, as a garment that is moth eaten.	20-25=H7538 27-36=H1086 43-50=H0899 59-63=H6211 64-69=H0398
+id	text	strong	wj
+job.13.1	Lo, mine eye hath seen all [this], mine ear hath heard and understood it.	9-12=H5869 18-22=H7200 40-43=H0241 49-54=H8085 59-69=H0995	
+job.13.2	What ye know, [the same] do I know also: I [am] not inferior unto you.	8-12=H1847 30-34=H3045 52-60=H5307	
+job.13.3	Surely I would speak to the Almighty, and I desire to reason with God.	0-6=H0199 15-20=H1696 28-36=H7706 44-50=H2654 54-60=H3198 66-69=H0410	
+job.13.4	But ye [are] forgers of lies, ye [are] all physicians of no value.	0-3=H0199 13-20=H2950 24-28=H8267 43-53=H7495 60-65=H0457	
+job.13.5	O that ye would altogether hold your peace! and it should be your wisdom.	2-6=H5414 16-26=H2790 37-42=H2790 66-72=H2451	
+job.13.6	Hear now my reasoning, and hearken to the pleadings of my lips.	0-4=H8085 12-21=H8433 27-34=H7181 42-51=H7379 58-62=H8193	
+job.13.7	Will ye speak wickedly for God? and talk deceitfully for him?	8-13=H1696 14-22=H5766 27-30=H0410 36-40=H1696 41-52=H7423	
+job.13.8	Will ye accept his person? will ye contend for God?	8-14=H5375 19-25=H6440 35-42=H7378 47-50=H0410	
+job.13.9	Is it good that he should search you out? or as one man mocketh another, do ye [so] mock him?	6-10=H2895 37-40=H2713 52-55=H0582 56-63=H2048 84-88=H2048	
+job.13.10	He will surely reprove you, if ye do secretly accept persons.	8-14=H3198 15-22=H3198 37-45=H5643 46-52=H5375 53-60=H6440	
+job.13.11	Shall not his excellency make you afraid? and his dread fall upon you?	14-24=H7613 34-40=H1204 50-55=H6343 56-60=H5307	
+job.13.12	Your remembrances [are] like unto ashes, your bodies to bodies of clay.	5-17=H2146 24-28=H4912 34-39=H0665 46-52=H1354 56-62=H1354 66-70=H2563	
+job.13.13	Hold your peace, let me alone, that I may speak, and let come on me what [will].	10-15=H2790 42-47=H1696 57-61=H5674	
+job.13.14	Wherefore do I take my flesh in my teeth, and put my life in mine hand?	15-19=H5375 23-28=H1320 35-40=H8127 46-49=H7760 53-57=H5315 66-70=H3709	
+job.13.15	Though he slay me, yet will I trust in him: but I will maintain mine own ways before him.	0-6=H2005 10-14=H6991 30-35=H3176 55-63=H3198 73-77=H1870 78-84=H6440	
+job.13.16	He also [shall be] my salvation: for an hypocrite shall not come before him.	22-31=H3444 40-49=H2611 60-64=H0935 65-71=H6440	
+job.13.17	Hear diligently my speech, and my declaration with your ears.	0-4=H8085 5-15=H8085 19-25=H4405 34-45=H0262 56-60=H0241	
+job.13.18	Behold now, I have ordered [my] cause; I know that I shall be justified.	19-26=H6186 32-37=H4941 41-45=H3045 62-71=H6663	
+job.13.19	Who [is] he [that] will plead with me? for now, if I hold my tongue, I shall give up the ghost.	24-29=H7378 61-67=H2790 89-94=H1478	
+job.13.20	Only do not two [things] unto me: then will I not hide myself from thee.	5-7=H6213 12-15=H8147 50-54=H5641 67-71=H6440	
+job.13.21	Withdraw thine hand far from me: and let not thy dread make me afraid.	0-8=H7368 15-19=H3709 20-23=H7368 49-54=H0367 63-69=H1204	
+job.13.22	Then call thou, and I will answer: or let me speak, and answer thou me.	5-9=H7121 27-33=H6030 45-50=H1696 56-62=H7725	
+job.13.23	How many [are] mine iniquities and sins? make me to know my transgression and my sin.	20-30=H5771 35-39=H2403 52-56=H3045 60-73=H6588 81-84=H2403	
+job.13.24	Wherefore hidest thou thy face, and holdest me for thine enemy?	10-16=H5641 26-30=H6440 36-43=H2803 57-62=H0341	
+job.13.25	Wilt thou break a leaf driven to and fro? and wilt thou pursue the dry stubble?	10-15=H6206 18-22=H5929 37-40=H5086 56-62=H7291 67-70=H3002 71-78=H7179	
+job.13.26	For thou writest bitter things against me, and makest me to possess the iniquities of my youth.	9-16=H3789 24-30=H4846 60-67=H3423 72-82=H5771 89-94=H5271	
+job.13.27	Thou puttest my feet also in the stocks, and lookest narrowly unto all my paths; thou settest a print upon the heels of my feet.	5-12=H7760 16-20=H7272 33-39=H5465 53-61=H8104 74-79=H0734 96-101=H2707 111-116=H8328 123-127=H7272	
+job.13.28	And he, as a rotten thing, consumeth, as a garment that is moth eaten.	20-25=H7538 27-36=H1086 43-50=H0899 59-63=H6211 64-69=H0398	

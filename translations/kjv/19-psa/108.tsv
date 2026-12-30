@@ -1,14 +1,14 @@
-id	text	strong
-psa.108.1	A Song [or] Psalm of David. O God, my heart is fixed; I will sing and give praise, even with my glory.	2-6=H7892 12-17=H4210 21-26=H1732 30-33=H0430 38-43=H3820 47-52=H3559 61-65=H7891 75-81=H2167 96-101=H3519
-psa.108.2	Awake, psaltery and harp: I [myself] will awake early.	0-5=H5782 7-15=H5035 20-24=H3658 42-47=H5782 48-53=H7837
-psa.108.3	I will praise thee, O LORD, among the people: and I will sing praises unto thee among the nations.	7-13=H3034 22-26=H3068 38-44=H5971 62-69=H2167 90-97=H3816
-psa.108.4	For thy mercy [is] great above the heavens: and thy truth [reacheth] unto the clouds.	8-13=H2617 19-24=H1419 35-42=H8064 52-57=H0571 78-84=H7834
-psa.108.5	Be thou exalted, O God, above the heavens: and thy glory above all the earth;	8-15=H7311 19-22=H0430 34-41=H8064 51-56=H3519 71-76=H0776
-psa.108.6	That thy beloved may be delivered: save [with] thy right hand, and answer me.	9-16=H3039 24-33=H2502 35-39=H3467 57-61=H3225 67-73=H6030
-psa.108.7	God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth.	0-3=H0430 9-15=H1696 23-31=H6944 40-47=H5937 56-62=H2505 63-70=H7927 81-84=H4058 89-95=H6010 99-106=H5523
-psa.108.8	Gilead [is] mine; Manasseh [is] mine; Ephraim also [is] the strength of mine head; Judah [is] my lawgiver;	0-6=H1568 18-26=H4519 38-45=H0669 60-68=H4581 77-81=H7218 83-88=H3063 97-105=H2710
-psa.108.9	Moab [is] my washpot; over Edom will I cast out my shoe; over Philistia will I triumph.	0-4=H4124 13-20=H7366 27-31=H0123 44-47=H7993 51-55=H5275 62-71=H6429 79-86=H7321
-psa.108.10	Who will bring me into the strong city? who will lead me into Edom?	9-14=H2986 27-33=H4013 34-38=H5892 49-53=H5148 62-66=H0123
-psa.108.11	[Wilt] not [thou], O God, [who] hast cast us off? and wilt not thou, O God, go forth with our hosts?	21-24=H0430 45-48=H2186 71-74=H0430 79-84=H3318 94-99=H6635
-psa.108.12	Give us help from trouble: for vain [is] the help of man.	0-4=H3051 8-12=H5833 18-25=H6862 31-35=H7723 45-49=H8668 53-56=H0120
-psa.108.13	Through God we shall do valiantly: for he [it is that] shall tread down our enemies.	8-11=H0430 21-23=H6213 24-33=H2428 67-71=H0947 76-83=H6862
+id	text	strong	wj
+psa.108.1	A Song [or] Psalm of David. O God, my heart is fixed; I will sing and give praise, even with my glory.	2-6=H7892 12-17=H4210 21-26=H1732 30-33=H0430 38-43=H3820 47-52=H3559 61-65=H7891 75-81=H2167 96-101=H3519	
+psa.108.2	Awake, psaltery and harp: I [myself] will awake early.	0-5=H5782 7-15=H5035 20-24=H3658 42-47=H5782 48-53=H7837	
+psa.108.3	I will praise thee, O LORD, among the people: and I will sing praises unto thee among the nations.	7-13=H3034 22-26=H3068 38-44=H5971 62-69=H2167 90-97=H3816	
+psa.108.4	For thy mercy [is] great above the heavens: and thy truth [reacheth] unto the clouds.	8-13=H2617 19-24=H1419 35-42=H8064 52-57=H0571 78-84=H7834	
+psa.108.5	Be thou exalted, O God, above the heavens: and thy glory above all the earth;	8-15=H7311 19-22=H0430 34-41=H8064 51-56=H3519 71-76=H0776	
+psa.108.6	That thy beloved may be delivered: save [with] thy right hand, and answer me.	9-16=H3039 24-33=H2502 35-39=H3467 57-61=H3225 67-73=H6030	
+psa.108.7	God hath spoken in his holiness; I will rejoice, I will divide Shechem, and mete out the valley of Succoth.	0-3=H0430 9-15=H1696 23-31=H6944 40-47=H5937 56-62=H2505 63-70=H7927 81-84=H4058 89-95=H6010 99-106=H5523	
+psa.108.8	Gilead [is] mine; Manasseh [is] mine; Ephraim also [is] the strength of mine head; Judah [is] my lawgiver;	0-6=H1568 18-26=H4519 38-45=H0669 60-68=H4581 77-81=H7218 83-88=H3063 97-105=H2710	
+psa.108.9	Moab [is] my washpot; over Edom will I cast out my shoe; over Philistia will I triumph.	0-4=H4124 13-20=H7366 27-31=H0123 44-47=H7993 51-55=H5275 62-71=H6429 79-86=H7321	
+psa.108.10	Who will bring me into the strong city? who will lead me into Edom?	9-14=H2986 27-33=H4013 34-38=H5892 49-53=H5148 62-66=H0123	
+psa.108.11	[Wilt] not [thou], O God, [who] hast cast us off? and wilt not thou, O God, go forth with our hosts?	21-24=H0430 45-48=H2186 71-74=H0430 79-84=H3318 94-99=H6635	
+psa.108.12	Give us help from trouble: for vain [is] the help of man.	0-4=H3051 8-12=H5833 18-25=H6862 31-35=H7723 45-49=H8668 53-56=H0120	
+psa.108.13	Through God we shall do valiantly: for he [it is that] shall tread down our enemies.	8-11=H0430 21-23=H6213 24-33=H2428 67-71=H0947 76-83=H6862	

@@ -1,13 +1,13 @@
-id	text	strong
-psa.5.1	To the chief Musician upon Nehiloth, A Psalm of David. Give ear to my words, O LORD, consider my meditation.	13-21=H5329 27-35=H5155 39-44=H4210 48-53=H1732 60-63=H0238 70-75=H0561 79-83=H3068 85-93=H0995 97-107=H1901
-psa.5.2	Hearken unto the voice of my cry, my King, and my God: for unto thee will I pray.	0-7=H7181 17-22=H6963 29-32=H7773 37-41=H4428 50-53=H0430 76-80=H6419
-psa.5.3	My voice shalt thou hear in the morning, O LORD; in the morning will I direct [my prayer] unto thee, and will look up.	3-8=H6963 20-24=H8085 32-39=H1242 43-47=H3068 56-63=H1242 71-77=H6186 115-117=H6822
-psa.5.4	For thou [art] not a God that hath pleasure in wickedness: neither shall evil dwell with thee.	21-24=H0410 35-43=H2655 47-57=H7562 73-77=H7451 78-83=H1481
-psa.5.5	The foolish shall not stand in thy sight: thou hatest all workers of iniquity.	4-11=H1984 22-27=H3320 35-40=H5869 47-53=H8130 58-65=H6466 69-77=H0205
-psa.5.6	Thou shalt destroy them that speak leasing: the LORD will abhor the bloody and deceitful man.	11-18=H0006 29-34=H1696 35-42=H3577 48-52=H3068 58-63=H8581 68-74=H1818 79-88=H4820 89-92=H0376
-psa.5.7	But as for me, I will come [into] thy house in the multitude of thy mercy: [and] in thy fear will I worship toward thy holy temple.	22-26=H0935 38-43=H1004 51-60=H7230 68-73=H2617 88-92=H3374 100-107=H7812 119-123=H6944 124-130=H1964
-psa.5.8	Lead me, O LORD, in thy righteousness because of mine enemies; make thy way straight before my face.	0-4=H5148 11-15=H3068 24-37=H6666 54-61=H8324 72-75=H1870 76-84=H3474 95-99=H6440
-psa.5.9	For [there is] no faithfulness in their mouth; their inward part [is] very wickedness; their throat [is] an open sepulchre; they flatter with their tongue.	18-30=H3559 40-45=H6310 53-59=H7130 75-85=H1942 93-99=H1627 108-112=H6605 113-122=H6913 129-136=H2505 148-154=H3956
-psa.5.10	Destroy thou them, O God; let them fall by their own counsels; cast them out in the multitude of their transgressions; for they have rebelled against thee.	0-7=H0816 21-24=H0430 35-39=H5307 53-61=H4156 73-76=H5080 84-93=H7230 103-117=H6588 133-141=H4784
-psa.5.11	But let all those that put their trust in thee rejoice: let them ever shout for joy, because thou defendest them: let them also that love thy name be joyful in thee.	33-38=H2620 47-54=H8055 65-69=H5769 80-83=H7442 98-107=H5526 133-137=H0157 142-146=H8034 150-156=H5970
-psa.5.12	For thou, LORD, wilt bless the righteous; with favour wilt thou compass him as [with] a shield.	10-14=H3068 21-26=H1288 31-40=H6662 47-53=H7522 64-71=H5849 88-94=H6793
+id	text	strong	wj
+psa.5.1	To the chief Musician upon Nehiloth, A Psalm of David. Give ear to my words, O LORD, consider my meditation.	13-21=H5329 27-35=H5155 39-44=H4210 48-53=H1732 60-63=H0238 70-75=H0561 79-83=H3068 85-93=H0995 97-107=H1901	
+psa.5.2	Hearken unto the voice of my cry, my King, and my God: for unto thee will I pray.	0-7=H7181 17-22=H6963 29-32=H7773 37-41=H4428 50-53=H0430 76-80=H6419	
+psa.5.3	My voice shalt thou hear in the morning, O LORD; in the morning will I direct [my prayer] unto thee, and will look up.	3-8=H6963 20-24=H8085 32-39=H1242 43-47=H3068 56-63=H1242 71-77=H6186 115-117=H6822	
+psa.5.4	For thou [art] not a God that hath pleasure in wickedness: neither shall evil dwell with thee.	21-24=H0410 35-43=H2655 47-57=H7562 73-77=H7451 78-83=H1481	
+psa.5.5	The foolish shall not stand in thy sight: thou hatest all workers of iniquity.	4-11=H1984 22-27=H3320 35-40=H5869 47-53=H8130 58-65=H6466 69-77=H0205	
+psa.5.6	Thou shalt destroy them that speak leasing: the LORD will abhor the bloody and deceitful man.	11-18=H0006 29-34=H1696 35-42=H3577 48-52=H3068 58-63=H8581 68-74=H1818 79-88=H4820 89-92=H0376	
+psa.5.7	But as for me, I will come [into] thy house in the multitude of thy mercy: [and] in thy fear will I worship toward thy holy temple.	22-26=H0935 38-43=H1004 51-60=H7230 68-73=H2617 88-92=H3374 100-107=H7812 119-123=H6944 124-130=H1964	
+psa.5.8	Lead me, O LORD, in thy righteousness because of mine enemies; make thy way straight before my face.	0-4=H5148 11-15=H3068 24-37=H6666 54-61=H8324 72-75=H1870 76-84=H3474 95-99=H6440	
+psa.5.9	For [there is] no faithfulness in their mouth; their inward part [is] very wickedness; their throat [is] an open sepulchre; they flatter with their tongue.	18-30=H3559 40-45=H6310 53-59=H7130 75-85=H1942 93-99=H1627 108-112=H6605 113-122=H6913 129-136=H2505 148-154=H3956	
+psa.5.10	Destroy thou them, O God; let them fall by their own counsels; cast them out in the multitude of their transgressions; for they have rebelled against thee.	0-7=H0816 21-24=H0430 35-39=H5307 53-61=H4156 73-76=H5080 84-93=H7230 103-117=H6588 133-141=H4784	
+psa.5.11	But let all those that put their trust in thee rejoice: let them ever shout for joy, because thou defendest them: let them also that love thy name be joyful in thee.	33-38=H2620 47-54=H8055 65-69=H5769 80-83=H7442 98-107=H5526 133-137=H0157 142-146=H8034 150-156=H5970	
+psa.5.12	For thou, LORD, wilt bless the righteous; with favour wilt thou compass him as [with] a shield.	10-14=H3068 21-26=H1288 31-40=H6662 47-53=H7522 64-71=H5849 88-94=H6793	

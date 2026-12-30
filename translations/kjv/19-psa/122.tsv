@@ -1,10 +1,10 @@
-id	text	strong
-psa.122.1	A Song of degrees of David. I was glad when they said unto me, Let us go into the house of the LORD.	2-6=H7892 10-17=H4609 21-26=H1732 34-38=H8055 49-53=H0559 70-72=H3212 82-87=H1004 95-99=H3068
-psa.122.2	Our feet shall stand within thy gates, O Jerusalem.	4-8=H7272 15-20=H5975 32-37=H8179 41-50=H3389
-psa.122.3	Jerusalem is builded as a city that is compact together:	0-9=H3389 13-20=H1129 26-30=H5892 39-46=H2266 47-55=H3162
-psa.122.4	Whither the tribes go up, the tribes of the LORD, unto the testimony of Israel, to give thanks unto the name of the LORD.	0-7=H8033 12-18=H7626 22-24=H5927 30-36=H7626 44-48=H3050 59-68=H5715 72-78=H3478 88-94=H3034 104-108=H8034 116-120=H3068
-psa.122.5	For there are set thrones of judgment, the thrones of the house of David.	14-17=H3427 18-25=H3678 29-37=H4941 43-50=H3678 58-63=H1004 67-72=H1732
-psa.122.6	Pray for the peace of Jerusalem: they shall prosper that love thee.	0-4=H7592 13-18=H7965 22-31=H3389 44-51=H7951 57-61=H0157
-psa.122.7	Peace be within thy walls, [and] prosperity within thy palaces.	0-5=H7965 20-25=H2426 33-43=H7962 55-62=H0759
-psa.122.8	For my brethren and companions’ sakes, I will now say, Peace [be] within thee.	7-15=H0251 20-31=H7453 50-53=H1696 55-60=H7965
-psa.122.9	Because of the house of the LORD our God I will seek thy good.	15-20=H1004 28-32=H3068 37-40=H0430 48-52=H1245 57-61=H2896
+id	text	strong	wj
+psa.122.1	A Song of degrees of David. I was glad when they said unto me, Let us go into the house of the LORD.	2-6=H7892 10-17=H4609 21-26=H1732 34-38=H8055 49-53=H0559 70-72=H3212 82-87=H1004 95-99=H3068	
+psa.122.2	Our feet shall stand within thy gates, O Jerusalem.	4-8=H7272 15-20=H5975 32-37=H8179 41-50=H3389	
+psa.122.3	Jerusalem is builded as a city that is compact together:	0-9=H3389 13-20=H1129 26-30=H5892 39-46=H2266 47-55=H3162	
+psa.122.4	Whither the tribes go up, the tribes of the LORD, unto the testimony of Israel, to give thanks unto the name of the LORD.	0-7=H8033 12-18=H7626 22-24=H5927 30-36=H7626 44-48=H3050 59-68=H5715 72-78=H3478 88-94=H3034 104-108=H8034 116-120=H3068	
+psa.122.5	For there are set thrones of judgment, the thrones of the house of David.	14-17=H3427 18-25=H3678 29-37=H4941 43-50=H3678 58-63=H1004 67-72=H1732	
+psa.122.6	Pray for the peace of Jerusalem: they shall prosper that love thee.	0-4=H7592 13-18=H7965 22-31=H3389 44-51=H7951 57-61=H0157	
+psa.122.7	Peace be within thy walls, [and] prosperity within thy palaces.	0-5=H7965 20-25=H2426 33-43=H7962 55-62=H0759	
+psa.122.8	For my brethren and companions’ sakes, I will now say, Peace [be] within thee.	7-15=H0251 20-31=H7453 50-53=H1696 55-60=H7965	
+psa.122.9	Because of the house of the LORD our God I will seek thy good.	15-20=H1004 28-32=H3068 37-40=H0430 48-52=H1245 57-61=H2896	

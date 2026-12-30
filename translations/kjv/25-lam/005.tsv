@@ -1,23 +1,23 @@
-id	text	strong
-lam.5.1	Remember, O LORD, what is come upon us: consider, and behold our reproach.	0-8=H2142 12-16=H3068 40-48=H5027 54-60=H7200 65-73=H2781
-lam.5.2	Our inheritance is turned to strangers, our houses to aliens.	4-15=H5159 19-25=H2015 29-38=H2114 44-50=H1004 54-60=H5237
-lam.5.3	We are orphans and fatherless, our mothers [are] as widows.	7-14=H3490 19-29=H0369 35-42=H0517 52-58=H0490
-lam.5.4	We have drunken our water for money; our wood is sold unto us.	8-15=H8354 20-25=H4325 30-35=H3701 41-45=H6086 49-53=H0935
-lam.5.5	Our necks [are] under persecution: we labour, [and] have no rest.	4-9=H6677 22-33=H7291 38-44=H3021 60-64=H5117
-lam.5.6	We have given the hand [to] the Egyptians, [and to] the Assyrians, to be satisfied with bread.	8-13=H5414 18-22=H3027 32-41=H4714 56-65=H0804 73-82=H7646 88-93=H3899
-lam.5.7	Our fathers have sinned, [and are] not; and we have borne their iniquities.	4-11=H0001 17-23=H2398 35-38=H0369 52-57=H5445 64-74=H5771
-lam.5.8	Servants have ruled over us: [there is] none that doth deliver [us] out of their hand.	0-8=H5650 14-19=H4910 55-62=H6561 81-85=H3027
-lam.5.9	We gat our bread with [the peril of] our lives because of the sword of the wilderness.	3-6=H0935 11-16=H3899 41-46=H5315 47-54=H6440 62-67=H2719 75-85=H4057
-lam.5.10	Our skin was black like an oven because of the terrible famine.	4-8=H5785 13-18=H3648 27-31=H8574 32-39=H6440 47-55=H2152 56-62=H7458
-lam.5.11	They ravished the women in Zion, [and] the maids in the cities of Judah.	5-13=H6031 18-23=H0802 27-31=H6726 43-48=H1330 56-62=H5892 66-71=H3063
-lam.5.12	Princes are hanged up by their hand: the faces of elders were not honoured.	0-7=H8269 19-21=H8518 31-35=H3027 41-46=H6440 50-56=H2205 66-74=H1921
-lam.5.13	They took the young men to grind, and the children fell under the wood.	5-9=H5375 20-23=H0970 27-32=H2911 42-50=H5288 51-55=H3782 66-70=H6086
-lam.5.14	The elders have ceased from the gate, the young men from their musick.	4-10=H2205 16-22=H7673 32-36=H8179 48-51=H0970 63-69=H5058
-lam.5.15	The joy of our heart is ceased; our dance is turned into mourning.	4-7=H4885 15-20=H3820 24-30=H7673 36-41=H4234 45-51=H2015 57-65=H0060
-lam.5.16	The crown is fallen [from] our head: woe unto us, that we have sinned!	4-9=H5850 13-19=H5307 31-35=H7218 37-40=H0188 63-69=H2398
-lam.5.17	For this our heart is faint; for these [things] our eyes are dim.	13-18=H3820 22-27=H1739 52-56=H5869 61-64=H2821
-lam.5.18	Because of the mountain of Zion, which is desolate, the foxes walk upon it.	15-23=H2022 27-31=H6726 42-50=H8074 56-61=H7776 62-66=H1980
-lam.5.19	Thou, O LORD, remainest for ever; thy throne from generation to generation.	8-12=H3068 14-23=H3427 28-32=H5769 38-44=H3678 50-60=H1755 64-74=H1755
-lam.5.20	Wherefore dost thou forget us for ever, [and] forsake us so long time?	20-26=H7911 34-38=H5331 46-53=H5800 60-64=H0753 65-69=H3117
-lam.5.21	Turn thou us unto thee, O LORD, and we shall be turned; renew our days as of old.	0-4=H7725 26-30=H3068 48-54=H7725 56-61=H2318 66-70=H3117 77-80=H6924
-lam.5.22	But thou hast utterly rejected us; thou art very wroth against us.	14-21=H3988 22-30=H3988 44-48=H3966 49-54=H7107
+id	text	strong	wj
+lam.5.1	Remember, O LORD, what is come upon us: consider, and behold our reproach.	0-8=H2142 12-16=H3068 40-48=H5027 54-60=H7200 65-73=H2781	
+lam.5.2	Our inheritance is turned to strangers, our houses to aliens.	4-15=H5159 19-25=H2015 29-38=H2114 44-50=H1004 54-60=H5237	
+lam.5.3	We are orphans and fatherless, our mothers [are] as widows.	7-14=H3490 19-29=H0369 35-42=H0517 52-58=H0490	
+lam.5.4	We have drunken our water for money; our wood is sold unto us.	8-15=H8354 20-25=H4325 30-35=H3701 41-45=H6086 49-53=H0935	
+lam.5.5	Our necks [are] under persecution: we labour, [and] have no rest.	4-9=H6677 22-33=H7291 38-44=H3021 60-64=H5117	
+lam.5.6	We have given the hand [to] the Egyptians, [and to] the Assyrians, to be satisfied with bread.	8-13=H5414 18-22=H3027 32-41=H4714 56-65=H0804 73-82=H7646 88-93=H3899	
+lam.5.7	Our fathers have sinned, [and are] not; and we have borne their iniquities.	4-11=H0001 17-23=H2398 35-38=H0369 52-57=H5445 64-74=H5771	
+lam.5.8	Servants have ruled over us: [there is] none that doth deliver [us] out of their hand.	0-8=H5650 14-19=H4910 55-62=H6561 81-85=H3027	
+lam.5.9	We gat our bread with [the peril of] our lives because of the sword of the wilderness.	3-6=H0935 11-16=H3899 41-46=H5315 47-54=H6440 62-67=H2719 75-85=H4057	
+lam.5.10	Our skin was black like an oven because of the terrible famine.	4-8=H5785 13-18=H3648 27-31=H8574 32-39=H6440 47-55=H2152 56-62=H7458	
+lam.5.11	They ravished the women in Zion, [and] the maids in the cities of Judah.	5-13=H6031 18-23=H0802 27-31=H6726 43-48=H1330 56-62=H5892 66-71=H3063	
+lam.5.12	Princes are hanged up by their hand: the faces of elders were not honoured.	0-7=H8269 19-21=H8518 31-35=H3027 41-46=H6440 50-56=H2205 66-74=H1921	
+lam.5.13	They took the young men to grind, and the children fell under the wood.	5-9=H5375 20-23=H0970 27-32=H2911 42-50=H5288 51-55=H3782 66-70=H6086	
+lam.5.14	The elders have ceased from the gate, the young men from their musick.	4-10=H2205 16-22=H7673 32-36=H8179 48-51=H0970 63-69=H5058	
+lam.5.15	The joy of our heart is ceased; our dance is turned into mourning.	4-7=H4885 15-20=H3820 24-30=H7673 36-41=H4234 45-51=H2015 57-65=H0060	
+lam.5.16	The crown is fallen [from] our head: woe unto us, that we have sinned!	4-9=H5850 13-19=H5307 31-35=H7218 37-40=H0188 63-69=H2398	
+lam.5.17	For this our heart is faint; for these [things] our eyes are dim.	13-18=H3820 22-27=H1739 52-56=H5869 61-64=H2821	
+lam.5.18	Because of the mountain of Zion, which is desolate, the foxes walk upon it.	15-23=H2022 27-31=H6726 42-50=H8074 56-61=H7776 62-66=H1980	
+lam.5.19	Thou, O LORD, remainest for ever; thy throne from generation to generation.	8-12=H3068 14-23=H3427 28-32=H5769 38-44=H3678 50-60=H1755 64-74=H1755	
+lam.5.20	Wherefore dost thou forget us for ever, [and] forsake us so long time?	20-26=H7911 34-38=H5331 46-53=H5800 60-64=H0753 65-69=H3117	
+lam.5.21	Turn thou us unto thee, O LORD, and we shall be turned; renew our days as of old.	0-4=H7725 26-30=H3068 48-54=H7725 56-61=H2318 66-70=H3117 77-80=H6924	
+lam.5.22	But thou hast utterly rejected us; thou art very wroth against us.	14-21=H3988 22-30=H3988 44-48=H3966 49-54=H7107	
