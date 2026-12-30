@@ -87,6 +87,11 @@ lemma  case  number  gender  gloss
 ἐγώ          P               us
 ```
 
+For a Greek verb the form may be its voice. `lexicon/grc.byvoice.tsv` has one line per
+verb and voice letter of the grammar code (`lemma`, `voice`, `gloss`, `note`), for a
+verb whose middle says something its active does not: κόπτω is "cut", and in the
+middle "cut-self" (to beat oneself in grief).
+
 For Hebrew and Aramaic the form is the verb stem. `lexicon/hbo.byform.tsv` has one line
 per word and stem, and its gloss is inflected like any other:
 

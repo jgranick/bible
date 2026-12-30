@@ -12,6 +12,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `patches/` | One line per correction to a source edition, with the reason. The only way to change what is in `text/`. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `lexicon/<lang>.byform.tsv` | One line per word and grammatical form (Greek: case, number, gender; Hebrew: verb stem), where English needs a different word for the form. |
+| `lexicon/grc.byvoice.tsv` | One line per Greek verb and voice, where the middle says something the active does not. |
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `forms/eng.tsv` | One line per English form a rule cannot make (irregular plural or participle, comparative, a name that does not pluralize). |
 | `overrides/` | One line per occurrence that departs from the lexicon. |

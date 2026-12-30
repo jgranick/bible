@@ -410,9 +410,15 @@ def load_form_glosses(lang):
     lexicon/<lang>.byform.tsv, one line per (lemma, case, number, gender). A blank field
     matches anything. For a preposition the case is the one it governs.
     lexicon/hbo.byform.tsv has one line per (word, verb stem) instead; its gloss takes
-    the place of the lexicon gloss and is inflected like it."""
+    the place of the lexicon gloss and is inflected like it.
+    lexicon/grc.byvoice.tsv has one line per (verb, voice letter of its form), for a
+    verb whose middle says something the active does not ("cut", "cut-self")."""
     path = ROOT / "lexicon" / f"{lang}.byform.tsv"
     table = collections.defaultdict(list)
+    voices = ROOT / "lexicon" / f"{lang}.byvoice.tsv"
+    if voices.exists():
+        for r in read_tsv(voices):
+            table[r["lemma"]].append(("voice:" + r["voice"], "", "", r["gloss"]))
     if path.exists():
         for r in read_tsv(path):
             if "stem" in r:     # Hebrew and Aramaic: one line per (word, verb stem)
@@ -477,6 +483,8 @@ def glossed(tokens, lang, lexicon, overrides, forms, view, byform):
         elif lines:
             if t["morph"] == "PREP":
                 fg = form_gloss(lines, governed_case(tokens, i), None, None)
+            elif t["morph"].startswith("V-"):
+                base = form_gloss(lines, "voice:" + t["morph"].split("-")[1][1:2], None, None)
             else:
                 m = FEATURES.search(t["morph"])
                 if m:
