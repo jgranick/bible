@@ -646,8 +646,8 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
 }
 
 /**
- * What the public dictionaries say of the word, each under its own name and closed until
- * asked for, except the first.
+ * What the public dictionaries say of the word, each under its own name. All are open; a
+ * long one can be closed by its name to reach the next.
  */
 function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
   const box = h('div', { class: 'dictionaries' });
@@ -655,7 +655,7 @@ function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
     .then(([entries, sources]) => {
       if (!entries.length) return;
       box.append(h('h3', null, 'Dictionaries'));
-      entries.forEach((entry, index) => {
+      entries.forEach((entry) => {
         const source = sources[entry.source];
         const body = h('div', { class: 'dict-body' });
         for (const [label, text] of entry.parts) {
@@ -664,7 +664,7 @@ function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
         }
         if (source) body.append(h('p', { class: 'dim small' }, source.credit));
         const lemma = entry.lemma ? [' ', h('span', { lang: lang === 'grc' ? 'grc' : 'he' }, h('bdi', null, entry.lemma))] : [];
-        box.append(h('details', { open: index === 0 ? '' : null }, h('summary', null, h('strong', null, source?.name ?? entry.source), h('span', { class: 'dim' }, ' · ' + entry.id, ...lemma)), body));
+        box.append(h('details', { open: '' }, h('summary', null, h('strong', null, source?.name ?? entry.source), h('span', { class: 'dim' }, ' · ' + entry.id, ...lemma)), body));
       });
     })
     .catch(() => undefined);
