@@ -25,7 +25,7 @@ lemma	translit	render	gloss
 Βερνίκη	bernikē	gloss	Bernice
 Βεροιαῖος	beroiaios	gloss	from-Berea
 Βηθανία	bēthania	gloss	Bethany
-Βηθεσδά	bēthesda	gloss	Bethzatha,
+Βηθεσδά	bēthesda	gloss	Bethesda
 Βηθλέεμ	bēthleem	gloss	Bethlehem
 Βηθσαϊδά	bēthsaida	gloss	Bethsaida
 Βηθσαϊδάν	bēthsaidan	gloss	Bethsaida
@@ -338,7 +338,7 @@ lemma	translit	render	gloss
 Τίτος	titos	gloss	Titus
 Ταβέρνη	tabernē	gloss	tavern
 Ταβιθά	tabitha	gloss	Tabitha
-Ταρσεύς	tarseus	gloss	man-from-Tarsus
+Ταρσεύς	tarseus	gloss	of-Tarsus
 Ταρσός	tarsos	gloss	Tarsus
 Τιβέριος	tiberios	gloss	Tiberius
 Τιβεριάς	tiberias	gloss	Tiberias
@@ -353,7 +353,7 @@ lemma	translit	render	gloss
 Τρῳάς	trōas	gloss	Troas
 Τυχικός	tuchikos	gloss	Tychicus
 Τύραννος	turannos	gloss	Tyrannus
-Τύριος	turios	gloss	people-of-Tyre
+Τύριος	turios	gloss	Tyrian
 Τύρος	turos	gloss	Tyre
 Φάλεκ	phalek	gloss	Peleg
 Φίλητος	philētos	gloss	Philetus
@@ -1186,7 +1186,7 @@ lemma	translit	render	gloss
 κέραμος	keramos	gloss	tile
 κέρας	keras	gloss	horn
 κέρδος	kerdos	gloss	gain
-κέρμα	kerma	gloss	coins,
+κέρμα	kerma	gloss	coin
 κήρυγμα	kērugma	gloss	preaching
 κίνδυνος	kindunos	gloss	danger
 κίνησις	kinēsis	gloss	movement
@@ -4368,7 +4368,7 @@ lemma	translit	render	gloss
 ἐκ	ek	gloss	out-of
 ἐκβάλλω	ekballō	gloss	cast-out
 ἐκβαίνω	ekbainō	gloss	step-out
-ἐκβολή	ekbolē	gloss	*-throwing-the-cargo-overboard,
+ἐκβολή	ekbolē	gloss	casting-out
 ἐκδέχομαι	ekdechomai	gloss	wait-for
 ἐκδίδωμι	ekdidōmi	gloss	lease
 ἐκδίκησις	ekdikēsis	gloss	doing-justice
@@ -4877,7 +4877,7 @@ lemma	translit	render	gloss
 ἔντιμος	entimos	gloss	precious
 ἔντρομος	entromos	gloss	trembling
 ἔξειμι	exeimi	gloss	go-out
-ἔξεστι(ν)	exestin	gloss	lawful
+ἔξεστι(ν)	exestin	gloss	be-lawful
 ἔξοδος	exodos	gloss	departure
 ἔξυπνος	exupnos	gloss	awake
 ἔξω	exō	gloss	outside
@@ -5100,14 +5100,14 @@ lemma	translit	render	gloss
 Ἰσσαχάρ	issachar	gloss	Issachar
 Ἰταλία	italia	gloss	Italy
 Ἰταλικός	italikos	gloss	Italian
-Ἰτουραῖος	itouraios	gloss	iturea
+Ἰτουραῖος	itouraios	gloss	Iturean
 Ἰωάννα	iōanna	gloss	Joanna
 Ἰωάννης	iōannēs	gloss	John
 Ἰωήλ	iōēl	gloss	Joel
 Ἰωαθάμ	iōatham	gloss	Jotham
 Ἰωανάν	iōanan	gloss	Joanan
 Ἰωβήδ	iōbēd	gloss	Obed
-Ἰωβήλ	iōbēl	gloss	of-Obed
+Ἰωβήλ	iōbēl	gloss	Obed
 Ἰωδά	iōda	gloss	Joda
 Ἰωνάμ	iōnam	gloss	Jonam
 Ἰωνᾶς	iōnas	gloss	Jonah
@@ -5121,7 +5121,7 @@ lemma	translit	render	gloss
 Ἰόππη	ioppē	gloss	Joppa
 Ἰώβ	iōb	gloss	Job
 Ἱεράπολις	hierapolis	gloss	Hierapolis
-Ἱεροσολυμίτης	hierosolumitēs	gloss	people-of-Jerusalem
+Ἱεροσολυμίτης	hierosolumitēs	gloss	Jerusalemite
 Ἱεροσόλυμα	hierosoluma	gloss	Jerusalem
 ὀγδοήκοντα	ogdoēkonta	gloss	eighty
 ὀδούς	odous	gloss	tooth
@@ -5480,7 +5480,7 @@ lemma	translit	render	gloss
 Ῥούθ	rhouth	gloss	Ruth
 Ῥοῦφος	rhouphos	gloss	Rufus
 Ῥωμαϊκός	rhōmaikos	gloss	Roman
-Ῥωμαϊστί	rhōmaisti	gloss	Latin
+Ῥωμαϊστί	rhōmaisti	gloss	in-Roman
 Ῥωμαῖος	rhōmaios	gloss	Roman
 Ῥόδη	rhodē	gloss	Rhoda
 Ῥόδος	rhodos	gloss	Rhodes
