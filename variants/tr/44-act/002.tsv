@@ -1,7 +1,6 @@
 id	at	text	after	lemma	strong	morph
-act.2.7.t1	act.2.7.2	πάντες		πᾶς	G3956	A-NPM
-act.2.7.t2	act.2.7.5	πρὸς		πρός	G4314	PREP
-act.2.7.t3	act.2.7.5	ἀλλήλους·		ἀλλήλων	G0240	C-APM
+act.2.7.t1	act.2.7.5	πρὸς		πρός	G4314	PREP
+act.2.7.t2	act.2.7.5	ἀλλήλους·		ἀλλήλων	G0240	C-APM
 act.2.21.t1	act.2.21.4	ἂν		ἄν	G0302	PRT
 act.2.23.t1	act.2.23.9	λαβόντες		λαμβάνω	G2983	V-2AAP-NPM
 act.2.30.t1	act.2.30.16	τὸ		ὁ	G3588	T-ASN

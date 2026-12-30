@@ -81,6 +81,9 @@ def main():
     for book, ch, vs, alt, kind, cells in source_rows():
         verses.setdefault((book, ch, vs), []).append((alt, kind, cells))
 
+    last = {}                                     # book -> its last verse
+    for book, ch, vs in verses:
+        last[book] = (ch, vs)
     chapters = collections.defaultdict(list)
     seeds, skipped = {}, collections.Counter()
     for (book, ch, vs), words in verses.items():
@@ -105,6 +108,28 @@ def main():
             for x, y, size in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
                 for k in range(size):
                     anchor[shared[x + k]] = mine[y + k]["id"]
+        # A passage the source counts as absent from SBL but which our text has (SBL
+        # prints it in double brackets) is ours already, not an addition.
+        loose = [t for t in mine if t["id"] not in set(anchor.values())]
+        if loose:
+            a = [fold(words[i][2][1].split(" (")[0]) for i in adds]
+            b = [fold(t["text"]) for t in loose]
+            have = set()
+            for x, y, size in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+                for k in range(size):
+                    anchor[adds[x + k]] = loose[y + k]["id"]
+                    have.add(adds[x + k])
+            skipped["already in our text"] += len(have)
+            adds = [i for i in adds if i not in have]
+        # The note after a letter ("to the Colossians, written from Rome through
+        # Tychicus") is an editor's, not part of the letter.
+        if last[book] == (ch, vs):
+            folded = [fold(words[i][2][1].split(" (")[0]) for i in adds]
+            if "εγραφη" in folded:
+                wrote = folded.index("εγραφη")
+                start = max((k for k in range(wrote) if folded[k] == "προς"), default=wrote)
+                skipped["note after a letter"] += len(adds) - start
+                adds = adds[:start]
         n = 0
         for i in adds:
             cells = words[i][2]

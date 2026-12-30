@@ -230,7 +230,9 @@ def inflect(lang, token, gloss, forms, stated=False, by_stem=False):
         if d:
             return english.degree(gloss, "cmp" if d == "C" else "sup")
         m = FEATURES.search(morph)
-        if m and m.group(2) == "P" and ("plural", gloss) in english.TABLE:
+        # A neuter describes a thing ("letters Roman"), so it is not the people's name.
+        if (m and m.group(2) == "P" and m.group(3) != "N"
+                and ("plural", gloss) in english.TABLE):
             return english.plural(gloss)
         return gloss
     if cls == "V" and len(parts) >= 2:
