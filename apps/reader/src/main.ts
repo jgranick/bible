@@ -25,8 +25,42 @@ async function createReaderHost(name: HostName): Promise<ReaderHost> {
   return (await import('./hosts/web.ts')).createWebReaderHost();
 }
 
+/**
+ * On the web a service worker keeps what has been read, for reading with no connection. The
+ * native shells carry the whole text with them and need none.
+ */
+async function keepWhatIsRead(): Promise<boolean> {
+  if (!import.meta.env.PROD || !('serviceWorker' in navigator) || !('caches' in globalThis)) return false;
+  try {
+    await navigator.serviceWorker.register(new URL('sw.js', document.baseURI));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * The page, its scripts and the first files of the text are fetched before the worker is
+ * there to keep them. Once it is, they are asked for again, which keeps them.
+ */
+async function keepWhatWasFetchedFirst(): Promise<void> {
+  await navigator.serviceWorker.ready;
+  const mine = performance
+    .getEntriesByType('resource')
+    .map((entry) => entry.name)
+    .filter((url) => url.startsWith(new URL('.', document.baseURI).href));
+  const cache = await caches.open('reader');
+  // One at a time, each only once: a file that fails must not undo the rest.
+  for (const url of new Set([document.baseURI.split('#')[0] ?? '', ...mine])) {
+    if (!(await cache.match(url))) await cache.add(url).catch(() => undefined);
+  }
+}
+
 const root = document.getElementById('app');
 if (root) {
-  const host = await createReaderHost(resolveHostName());
-  await mountReader(root, host, createFetchDataSource(new URL('data/', document.baseURI).href, __BUILD_ID__));
+  const name = resolveHostName();
+  const host = await createReaderHost(name);
+  const keeps = name === 'web' && (await keepWhatIsRead());
+  await mountReader(root, host, createFetchDataSource(new URL('data/', document.baseURI).href, __BUILD_ID__, keeps));
+  if (keeps) void keepWhatWasFetchedFirst();
 }

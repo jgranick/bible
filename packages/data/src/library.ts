@@ -4,6 +4,12 @@ import type { Book, Chapter, DictionaryEntry, DictionarySource, IssueRef, Langua
 export interface DataSource {
   json(path: string): Promise<unknown>;
   text(path: string): Promise<string>;
+  /**
+   * Fetches a file and lets it go, where fetching one keeps it for reading with no
+   * connection (the web app, through its service worker). Absent where nothing is kept so,
+   * or where the data is already on the device.
+   */
+  keep?(path: string): Promise<void>;
 }
 
 /**
@@ -11,7 +17,7 @@ export interface DataSource {
  * belongs to and is sent with every request, so that an app never reads a file its browser kept
  * from an earlier build, whose shape may differ.
  */
-export function createFetchDataSource(baseUrl: string, version = ''): DataSource {
+export function createFetchDataSource(baseUrl: string, version = '', keeps = false): DataSource {
   const base = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
   const query = version ? '?v=' + encodeURIComponent(version) : '';
   async function once(path: string): Promise<Response> {
@@ -45,6 +51,7 @@ export function createFetchDataSource(baseUrl: string, version = ''): DataSource
       }
     },
     text: async (path) => (await get(path)).text(),
+    ...(keeps ? { keep: async (path: string) => void (await (await get(path)).arrayBuffer()) } : {}),
   };
 }
 
@@ -96,6 +103,42 @@ function cached<Value>(library: Library, path: string, kind: 'json' | 'text' = '
     library.cache.set(path, entry);
   }
   return entry as Promise<Value>;
+}
+
+/** Every file a book's text is in. */
+export function chapterPaths(book: Readonly<Book>): string[] {
+  return book.chapters.map((_, index) => `ch/${book.dir}/${String(index + 1).padStart(3, '0')}.json`);
+}
+
+/** Every file of the compiled data that a reader may ask for. */
+export function allPaths(books: readonly Book[]): string[] {
+  const shards = Array.from({ length: CONCORDANCE_SHARDS }, (_, n) => String(n).padStart(2, '0'));
+  return [
+    ...['books.json', 'translations.json', 'dictionaries.json', 'originals.json', 'morph.json', 'issues.json', 'sources.md', 'guide.md', 'lexicon.grc.json', 'lexicon.hbo.json'],
+    ...books.flatMap(chapterPaths),
+    ...(['grc', 'hbo'] as const).flatMap((lang) => ['conc', 'form', 'dict'].flatMap((kind) => shards.map((n) => `${kind}/${lang}/${n}.json`))),
+  ];
+}
+
+/**
+ * Keeps the given files for reading with no connection, a few at a time, telling how many
+ * are done. Resolves to how many could not be fetched.
+ */
+export async function keepPaths(library: Library, paths: readonly string[], progress: (done: number, all: number) => void): Promise<number> {
+  const keep = library.source.keep?.bind(library.source);
+  if (!keep) return paths.length;
+  let next = 0;
+  let done = 0;
+  let failed = 0;
+  const worker = async (): Promise<void> => {
+    while (next < paths.length) {
+      const path = paths[next++] ?? '';
+      await keep(path).catch(() => (failed += 1));
+      progress(++done, paths.length);
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+  return failed;
 }
 
 export function loadBooks(library: Library): Promise<readonly Book[]> {

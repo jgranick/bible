@@ -487,6 +487,14 @@ What the reader does:
   Settings can run the words left to right while the glosses show, so the glosses read
   as English does (each word's letters still run right to left). Settings can also put
   the translation under each verse.
+- **Reading with no connection.** On the web a service worker (`apps/reader/public/sw.js`)
+  keeps every file the first time it is fetched, and the chapter after the one being read
+  is fetched ahead. Settings can keep a whole book, or the whole text, at once. The page
+  itself is asked of the network first, so a new version is taken when there is one; a
+  newer build's copy of a file replaces the older, and with no connection the older is
+  used. The desktop and mobile builds carry the whole text and need none of this.
+- **A file that will not load** is asked for once more; a chapter that still fails says
+  why (no connection, not there, a server error, damaged) and offers to try again.
 - **Two views side by side.** Settings can set a second view beside the first, verse
   against verse (the original beside its reading line, say); a narrow page sets it
   under the first instead.

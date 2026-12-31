@@ -1,8 +1,11 @@
 import {
+  allPaths,
+  chapterPaths,
   createLibrary,
   describeLoadError,
   formatReference,
   formatVerseId,
+  keepPaths,
   loadBooks,
   loadChapter,
   loadConcordance,
@@ -488,6 +491,11 @@ async function showRoute(app: App, route: Route): Promise<void> {
     }
     renderChapter(app);
     void needLexicon(app, book.lang);
+    // The chapter after this one is fetched ahead, so turning to it does not wait (and, where
+    // what is fetched is kept, so it can be read with no connection).
+    const ahead = stepChapter(route.ref, 1, app.books);
+    const aheadBook = ahead && app.books.find((b) => b.code === ahead.book);
+    if (ahead && aheadBook) void loadChapter(app.library, aheadBook, ahead.chapter).catch(() => undefined);
     const target = route.ref.verse > 0 ? app.el.page.querySelector<HTMLElement>(`#v${route.ref.verse}`) : null;
     const pager = pagerOf(app);
     if (pager) {
@@ -1559,6 +1567,29 @@ function openSettings(app: App): void {
       choice('Beside it, on a wide page', settings.beside, [['none', 'Nothing'], ...(['interlinear', 'reading', 'translation'] as const).filter((v) => v !== settings.view).map((v) => [v, VIEW_LABELS[v]] as const)], (v) => (settings.beside = v)),
       ...(settings.verses[settings.view] === 'lines' && (settings.beside === 'none' || settings.beside === settings.view) ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
+    if (app.library.source.keep) {
+      const here = app.books.find((b) => b.code === parseVerseId(settings.last)?.book);
+      const keep = (paths: readonly string[], what: string): void => {
+        dialog.close();
+        toast(app, `Keeping ${what}…`);
+        void keepPaths(app.library, paths, (done, all) => done % 20 === 0 && toast(app, `Keeping ${what}: ${done.toLocaleString()} of ${all.toLocaleString()} files`)).then((failed) =>
+          toast(app, failed ? `${failed.toLocaleString()} files of ${what} could not be fetched` : `${what[0]?.toUpperCase()}${what.slice(1)} can now be read with no connection`),
+        );
+      };
+      dialog.append(
+        h(
+          'div',
+          { class: 'setting' },
+          h('span', null, 'Keep for reading with no connection'),
+          h(
+            'div',
+            { class: 'views' },
+            ...(here ? [h('button', { type: 'button', onclick: () => keep(chapterPaths(here), here.name) }, here.name)] : []),
+            h('button', { type: 'button', onclick: () => keep(allPaths(app.books), 'the whole text') }, 'The whole text'),
+          ),
+        ),
+      );
+    }
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));
     dialog.append(h('h3', null, 'Words kept in the original'));
