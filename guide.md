@@ -1,0 +1,57 @@
+# How to read this
+
+This is the Greek and Hebrew text of the Bible with every word rendered into English by
+rule. It is not a translation. A translator reads a sentence and writes what it means;
+here each original word is given one English word, the same one wherever it stands, and
+the grammar is printed from the word's form. The result is rougher than a translation and
+shows more of what the text says and of what it leaves unsaid.
+
+## The three views
+
+- **Interlinear** is the original text. The switch beside the chapter name sets what
+  stands under it: a gloss under every word, *helps* (a gloss only under the rarer words,
+  and none under a word you have marked as known), or nothing, the original alone.
+- **Reading** is the same English words put into English order. Words are moved and
+  never changed, so a word that is the same in two verses is the same in both.
+- **Translation** is a published translation, for comparison: the Berean Standard Bible
+  or the King James Version.
+
+Select any word to see what it is: the original word, its form said in plain words, what
+the public dictionaries say of it, and every other place it stands.
+
+## What the marks mean
+
+| You see | It means |
+|---|---|
+| `in-beginning`, `of-him` | The words joined by a hyphen are one word in the original, or one word and what its form says ("of-" is the genitive case). |
+| small grey `he·she·it` before a verb | The verb's ending says "third person, singular" and no subject stands beside it. The form does not say which of the three, so all are shown. |
+| `get-` before a Hebrew verb | The stem is passive or reflexive, and the form does not say which. |
+| a verb with no tense, `create` | Hebrew verbs do not mark time. Greek verbs print a tense only where the form marks it. |
+| `obj` in grey | A Hebrew word that only marks the object and has no English word. |
+| `/` in Hebrew | The main pause the reading tradition makes in the verse. In Psalms, Proverbs and Job the pause ends a line instead. |
+| `⟦ ⟧` and faded words | Words the Textus Receptus has (the Greek text behind the King James Version) that our Greek text, the SBL edition, does not. |
+| a word left in Greek or Hebrew | It is shown as written, to be read as it is. Ἰησοῦς and יהוה are shown so from the start. Any word can be: select it and choose "Show in Greek everywhere" or "Show in Hebrew everywhere". |
+| red words, when turned on | Words an editor of the King James text marks as spoken by Jesus. The Greek does not mark them. |
+
+## Why it reads strangely
+
+One English word stands for each original word, chosen to be general enough that every
+use of the original is a kind of it. So ἄφεσις is always "letting-go" and never sometimes
+"forgiveness", and λόγος is always "account". Where two readings are possible the
+rendering keeps both open and does not pick one. A phrase that sounds odd is often the
+place where a translation had to decide something.
+
+The reasons for particular words are in the notes, reached from a word's page.
+
+## Paragraphs, lines and verses
+
+Verse numbers were added in the sixteenth century. Settings can set verses one to a line,
+as running text with small numbers, or with no numbers at all. Paragraphs in Hebrew are
+the text's own. In Greek they are those of the SBL edition, an editor's judgment. Psalms,
+Proverbs and the speeches of Job are set as lines of verse, because the Hebrew text
+marks them as verse with accents of their own.
+
+## What is yours
+
+The words you mark as known, the verses you keep, your notes and your own translation
+stay on this device. Settings can write them out as files and read them back in.

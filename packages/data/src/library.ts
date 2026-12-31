@@ -171,6 +171,11 @@ export function loadSourcesText(library: Library): Promise<string> {
   return cached(library, 'sources.md', 'text');
 }
 
+/** guide.md: how to read what the reader shows. */
+export function loadGuideText(library: Library): Promise<string> {
+  return cached(library, 'guide.md', 'text');
+}
+
 export function loadIssueText(library: Library, file: string): Promise<string> {
   return cached(library, `issues/${file}`, 'text');
 }

@@ -487,8 +487,26 @@ What the reader does:
   Settings can run the words left to right while the glosses show, so the glosses read
   as English does (each word's letters still run right to left). Settings can also put
   the translation under each verse.
-- **What a reader adds is kept apart.** The words marked as known are the first of it:
-  kept on the device under `bible.personal.*`, apart from the settings.
+- **What a reader adds is kept apart**, on the device under `bible.personal.*`: the words
+  marked as known, kept verses (bookmarks and named lists), a note on a verse, and the
+  reader's own translation. A verse's panel keeps it, notes it and takes its translation;
+  "Mine" on the Translation view sets each verse's reading line over a box to write it
+  in, with a button to begin from the reading line's words. The page "Yours" (from
+  Settings) lists all of it and saves it as a zip of files in this repository's formats,
+  or reads such a zip in:
+
+  ```
+  personal/known.grc.tsv, known.hbo.tsv   key
+  personal/kept.tsv                       id, list, added     (list "" is the bookmarks)
+  personal/notes.tsv                      id, note            (\n for a line break)
+  translations/mine/<book>/<chapter>.tsv  id, text
+  ```
+
+  Every id is a verse of the original's numbering, not the English: a translation
+  written here follows the text it was written from. The build does not yet read
+  `translations/mine/`.
+- **How to read this**: `guide.md`, shown in the reader from Settings and under each
+  chapter, explains the views and marks to a first-time reader.
 - **A choice of translation.** On the Translation view a small switch beside the chapter
   heading changes between the translations (`BSB`, `KJV`); the choice is kept. A verse's
   panel shows every translation, the one in use first. A King James word tagged with a

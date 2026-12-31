@@ -887,6 +887,105 @@ div.poem .source {
   flex-basis: auto;
 }
 
+/* What the reader adds: a kept verse's number, the boxes to write in, their own translation. */
+.reader button.vn.kept {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.reader button.vn.noted::after {
+  content: '·';
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.reader textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  resize: none;
+  overflow: hidden;
+  font: inherit;
+  color: var(--ink);
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.reader textarea:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.own {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+  font: 14px/1.45 var(--sans);
+}
+
+.own .chips {
+  margin: 0;
+  align-items: center;
+}
+
+.own .chips input {
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 1px dashed var(--rule);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.mine-verse .from {
+  font-size: 0.8em;
+  color: var(--dim);
+  margin: 0 0 4px;
+}
+
+.mine-row {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.reader .mine-row button.start {
+  flex: none;
+  font: 14px var(--sans);
+  color: var(--dim);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 6px 9px;
+  background: var(--raised);
+}
+
+.kept-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+}
+
+.kept-list li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.kept-list li .icon {
+  margin-left: auto;
+}
+
+.kept-list .note {
+  white-space: pre-wrap;
+}
+
 .parbreak {
   display: block;
   height: 1.1em;

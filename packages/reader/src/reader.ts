@@ -8,6 +8,7 @@ import {
   loadConcordance,
   loadDictionary,
   loadDictionarySources,
+  loadGuideText,
   loadIssueText,
   loadIssues,
   loadLexicon,
@@ -44,7 +45,8 @@ import { formatAcceleratorForDisplay } from '@flighthq/shortcut';
 import { clear, h } from './dom.ts';
 import type { ReaderHost } from './host.ts';
 import { renderMarkdown } from './markdown.ts';
-import { isKnown, loadPersonal, saveKnown, toggleKnown } from './personal.ts';
+import { mergePersonal, personalFiles, readPersonalFiles, unzipFiles, zipFiles } from './files.ts';
+import { isKnown, loadPersonal, saveKept, saveKnown, saveNotes, savePersonal, saveTranslation, toggleKnown } from './personal.ts';
 import type { Personal } from './personal.ts';
 import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
 import type { Settings } from './settings.ts';
@@ -53,7 +55,9 @@ type Route =
   | { readonly kind: 'read'; readonly ref: Reference }
   | { readonly kind: 'word'; readonly lang: Language; readonly key: string }
   | { readonly kind: 'issue'; readonly file: string }
-  | { readonly kind: 'sources' };
+  | { readonly kind: 'sources' }
+  | { readonly kind: 'guide' }
+  | { readonly kind: 'mine' };
 
 type Panel =
   | { readonly kind: 'word'; readonly verse: number; readonly token: number }
@@ -445,6 +449,8 @@ function parseHash(app: App, hash: string): Route {
   }
   if (parts[0] === 'issue' && parts[1]) return { kind: 'issue', file: parts[1] };
   if (parts[0] === 'sources') return { kind: 'sources' };
+  if (parts[0] === 'guide') return { kind: 'guide' };
+  if (parts[0] === 'mine') return { kind: 'mine' };
   const ref = parseVerseId(parts.slice(0, 3).join('.'));
   const book = ref && app.books.find((b) => b.code === ref.book);
   if (ref && book && ref.chapter <= book.chapters.length) return { kind: 'read', ref };
@@ -498,12 +504,15 @@ async function showRoute(app: App, route: Route): Promise<void> {
   } else if (route.kind === 'word') {
     app.chapter = null;
     await renderWordPage(app, route.lang, route.key, generation);
+  } else if (route.kind === 'mine') {
+    app.chapter = null;
+    renderMinePage(app);
   } else {
     app.chapter = null;
-    const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
+    const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : route.kind === 'guide' ? loadGuideText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
     if (generation !== app.generation) return;
     clear(app.el.page);
-    app.el.place.textContent = route.kind === 'sources' ? 'Sources' : 'Notes';
+    app.el.place.textContent = route.kind === 'sources' ? 'Sources' : route.kind === 'guide' ? 'Guide' : 'Notes';
     const article = h('article', { class: 'issue' });
     article.innerHTML = text === null ? '<p>This page could not be loaded.</p>' : renderMarkdown(text);
     app.el.page.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), article);
@@ -614,10 +623,12 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
 
 /** The translation in use: the one chosen, or the first the data offers. */
 function translationName(app: App): string {
+  if (app.settings.translation === MINE) return MINE;
   return app.settings.translation in app.translations ? app.settings.translation : (Object.keys(app.translations)[0] ?? '');
 }
 
 function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = translationName(app)): (Node | string)[] {
+  if (name === MINE) return [app.personal.translation[id] ?? h('span', { class: 'dim' }, 'Not yet translated')];
   const lines = (verse.tr[name] ?? []).filter((line) => line[1]);
   if (!lines.length) return [h('span', { class: 'dim' }, 'Not in this translation')];
   const nodes: (Node | string)[] = [];
@@ -659,10 +670,9 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
 
 /** The translations to switch between, where there is more than one. */
 function translationSwitch(app: App): HTMLElement | null {
-  const names = Object.keys(app.translations);
-  if (names.length < 2) return null;
+  const names = [...Object.keys(app.translations), MINE];
   const now = translationName(app);
-  return h('div', { class: 'views switch', role: 'group', 'aria-label': 'Translation' }, ...names.map((name) => h('button', { type: 'button', dataset: { translation: name }, 'aria-selected': String(name === now), title: app.translations[name]?.name ?? name }, app.translations[name]?.short ?? name)));
+  return h('div', { class: 'views switch', role: 'group', 'aria-label': 'Translation' }, ...names.map((name) => h('button', { type: 'button', dataset: { translation: name }, 'aria-selected': String(name === now), title: name === MINE ? 'Your own translation, written here verse by verse' : app.translations[name]?.name ?? name }, name === MINE ? 'Mine' : app.translations[name]?.short ?? name)));
 }
 
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
@@ -734,12 +744,14 @@ function renderChapter(app: App): void {
   } else if (view === 'translation' || app.settings.parallel) {
     article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
-  const verses = app.settings.verses[view];
+  // Writing one's own translation is done a verse to a line, whatever the layout chosen.
+  const writing = view === 'translation' && translationName(app) === MINE;
+  const verses = writing ? 'lines' : app.settings.verses[view];
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
       const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : '') + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
-      row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
-      const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
+      row.append(h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
+      const text = h('div', { class: 'vt' }, writing ? translationEditor(app, chapter, verse) : h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
       if (app.settings.parallel && view !== 'translation') {
         text.append(h('p', { class: 'line parallel' }, ...translationNodes(app, verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
       }
@@ -758,7 +770,7 @@ function renderChapter(app: App): void {
       }
       const span = h('span', { class: 'verse' + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
       if (verses === 'inline') {
-        span.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');
+        span.append(h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');
       }
       span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
       flow.append(span);
@@ -785,7 +797,7 @@ function renderChapter(app: App): void {
         ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
         : []),
       ...(chapter.lang === 'grc' ? ['The Greek paragraphs are those of the SBL edition (CC BY 4.0), an editor\u2019s and not the manuscripts\u2019. '] : []),
-      h('a', { href: '#/sources' }, 'Sources and licenses')),
+      h('a', { href: '#/guide' }, 'How to read this'), ' · ', h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
   if (app.settings.paging) {
     const pager = h('div', { class: 'pager' }, article);
@@ -975,6 +987,7 @@ function issueList(app: App, files: readonly string[]): HTMLElement {
 function versePanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, ref: Readonly<Reference>): HTMLElement {
   const box = h('div', { class: 'panel-body' });
   const lang = chapter.lang;
+  box.append(ownSection(app, formatVerseId(ref)));
   for (const view of ['reading', 'plain', 'original'] as const) {
     box.append(h('h3', null, LINE_LABELS[view]), h('p', { class: 'line small' }, ...verseBody(app, chapter, verse, view, null, null)));
   }
@@ -1061,6 +1074,209 @@ function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null
   });
   line.append(...word);
   return line;
+}
+
+// ---------------------------------------------------------------- what the reader adds
+
+/** The name the reader's own translation goes by among the translations. */
+const MINE = 'mine';
+
+/** Marks a verse number whose verse is kept or has a note. */
+function marked(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>): string {
+  const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
+  return (app.personal.kept.some((k) => k.id === id) ? ' kept' : '') + (app.personal.notes[id] ? ' noted' : '');
+}
+
+/** A text box that grows with what is written in it. */
+function writingBox(value: string, placeholder: string, label: string, save: (text: string) => void): HTMLTextAreaElement {
+  const box = h('textarea', { rows: '1', placeholder, 'aria-label': label, spellcheck: 'true' });
+  box.value = value;
+  const fit = (): void => {
+    box.style.height = 'auto';
+    box.style.height = box.scrollHeight + 2 + 'px';
+  };
+  box.addEventListener('input', () => {
+    fit();
+    save(box.value.trim());
+  });
+  // Its height can be measured only once it is on the page.
+  requestAnimationFrame(fit);
+  return box;
+}
+
+function setTranslation(app: App, id: string, text: string): void {
+  if (text) app.personal.translation[id] = text;
+  else delete app.personal.translation[id];
+  saveTranslation(app.host, app.personal, id.split('.')[0] ?? '');
+}
+
+/** One verse of the reader's own translation: the reading line to work from, and the verse as they write it. */
+function translationEditor(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>): HTMLElement {
+  const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
+  const from = h('p', { class: 'line from' }, ...verseBody(app, chapter, verse, 'reading', null, null));
+  const box = writingBox(app.personal.translation[id] ?? '', 'Your translation of this verse', `Your translation of verse ${verse.n}`, (text) => setTranslation(app, id, text));
+  // Starting from the reading line's own words is the first step from a rendering to a translation.
+  const start = h(
+    'button',
+    {
+      type: 'button',
+      class: 'start',
+      title: 'Begin from the reading line',
+      onclick: () => {
+        if (box.value.trim()) return;
+        box.value = (from.textContent ?? '').replace(/\s+/g, ' ').trim();
+        box.dispatchEvent(new Event('input'));
+        box.focus();
+      },
+    },
+    '↓',
+  );
+  return h('div', { class: 'mine-verse' }, from, h('div', { class: 'mine-row' }, box, start));
+}
+
+/** In a verse's panel: keeping it, a note on it, and the reader's own translation of it. */
+function ownSection(app: App, id: string): HTMLElement {
+  const box = h('div', { class: 'own' });
+  const lists = h('div', { class: 'chips' });
+  const today = new Date().toISOString().slice(0, 10);
+  const redraw = (): void => {
+    saveKept(app.host, app.personal);
+    if (app.route.kind === 'read') {
+      const number = app.el.page.querySelector<HTMLElement>(`#v${id.split('.')[2]} .vn, .vn[data-v="${id.split('.')[2]}"]`);
+      number?.classList.toggle('kept', app.personal.kept.some((k) => k.id === id));
+    }
+    draw();
+  };
+  const toggle = (list: string): void => {
+    const at = app.personal.kept.findIndex((k) => k.id === id && k.list === list);
+    if (at >= 0) app.personal.kept.splice(at, 1);
+    else app.personal.kept.push({ id, list, added: today });
+    redraw();
+  };
+  const draw = (): void => {
+    clear(lists);
+    const names = ['', ...new Set(app.personal.kept.map((k) => k.list).filter(Boolean))].sort();
+    for (const name of names) {
+      const on = app.personal.kept.some((k) => k.id === id && k.list === name);
+      lists.append(h('button', { type: 'button', 'aria-pressed': String(on), onclick: () => toggle(name) }, name || (on ? '★ Kept' : '☆ Keep')));
+    }
+    const fresh = h('input', { type: 'text', placeholder: 'New list…', 'aria-label': 'Keep in a new list', size: '10' });
+    fresh.addEventListener('keydown', (event) => {
+      const name = fresh.value.trim();
+      if (event.key !== 'Enter' || !name) return;
+      if (!app.personal.kept.some((k) => k.id === id && k.list === name)) app.personal.kept.push({ id, list: name, added: today });
+      redraw();
+    });
+    lists.append(fresh);
+  };
+  draw();
+  const note = writingBox(app.personal.notes[id] ?? '', 'A note on this verse', 'Note', (text) => {
+    if (text) app.personal.notes[id] = text;
+    else delete app.personal.notes[id];
+    saveNotes(app.host, app.personal);
+  });
+  const own = writingBox(app.personal.translation[id] ?? '', 'Your translation of this verse', 'Your translation', (text) => setTranslation(app, id, text));
+  box.append(lists, note, own);
+  return box;
+}
+
+function download(name: string, bytes: Uint8Array): void {
+  const url = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'application/zip' }));
+  const link = h('a', { href: url, download: name });
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
+/** Everything the reader has added, in one place, with the way to write it out and read it in. */
+function renderMinePage(app: App): void {
+  const { page } = app.el;
+  const { personal } = app;
+  app.el.place.textContent = 'Yours';
+  clear(page);
+  const article = h('article', { class: 'wordpage mine' });
+  const link = (id: string): HTMLElement => {
+    const ref = parseVerseId(id);
+    return h('a', { class: 'ref-name', href: '#/' + id.replace(/\./g, '/') }, ref ? formatReference(ref, app.books) : id);
+  };
+  const again = (): void => renderMinePage(app);
+  article.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), h('h1', null, 'Yours'));
+  article.append(h('p', { class: 'dim' }, 'What you add is kept on this device, apart from the text. Save it as files to keep a copy, move it to another device, or put it under version control: the files are in the same formats as the rest of the project.'));
+
+  const input = h('input', { type: 'file', accept: '.zip,application/zip', hidden: true });
+  input.addEventListener('change', () => {
+    const file = input.files?.[0];
+    if (!file) return;
+    void file
+      .arrayBuffer()
+      .then((buffer) => unzipFiles(new Uint8Array(buffer)))
+      .then((files) => {
+        mergePersonal(personal, readPersonalFiles(files));
+        savePersonal(app.host, personal);
+        toast(app, 'Read in and added to what was here');
+        again();
+      })
+      .catch(() => toast(app, 'That file could not be read'));
+  });
+  article.append(
+    h(
+      'div',
+      { class: 'actions' },
+      h('button', { type: 'button', class: 'primary', onclick: () => download(`bible-personal-${new Date().toISOString().slice(0, 10)}.zip`, zipFiles(personalFiles(personal, app.books))) }, 'Save as files'),
+      h('button', { type: 'button', onclick: () => input.click() }, 'Read in files'),
+      input,
+    ),
+  );
+
+  const lists = [...new Set(personal.kept.map((k) => k.list))].sort();
+  article.append(h('h2', null, 'Kept verses'));
+  if (!lists.length) article.append(h('p', { class: 'dim' }, 'None yet. Select a verse number while reading, then “Keep”.'));
+  for (const name of lists) {
+    const rows = h('ul', { class: 'kept-list' });
+    for (const kept of personal.kept.filter((k) => k.list === name)) {
+      rows.append(
+        h('li', null, link(kept.id), personal.translation[kept.id] ? h('span', { class: 'dim' }, ' ' + personal.translation[kept.id]) : '', h('button', { type: 'button', class: 'icon', 'aria-label': 'Stop keeping', onclick: () => (personal.kept.splice(personal.kept.indexOf(kept), 1), saveKept(app.host, personal), again()) }, '×')),
+      );
+    }
+    article.append(h('h3', null, name || 'Bookmarks'), rows);
+  }
+
+  const noted = Object.keys(personal.notes);
+  article.append(h('h2', null, 'Notes'));
+  if (!noted.length) article.append(h('p', { class: 'dim' }, 'None yet. A verse’s panel has a place for one.'));
+  else article.append(h('ul', { class: 'kept-list' }, ...noted.map((id) => h('li', null, link(id), h('span', { class: 'note' }, ' ' + personal.notes[id])))));
+
+  const translated = Object.keys(personal.translation);
+  article.append(h('h2', null, 'Your translation'));
+  if (!translated.length) article.append(h('p', { class: 'dim' }, 'Not begun. On the Translation view choose “Mine”, and write each verse under its reading line.'));
+  else {
+    const byBook = new Map<string, string[]>();
+    for (const id of translated) byBook.set(id.split('.')[0] ?? '', [...(byBook.get(id.split('.')[0] ?? '') ?? []), id]);
+    const rows = h('ul', { class: 'kept-list' });
+    for (const book of app.books) {
+      const ids = byBook.get(book.code);
+      if (!ids) continue;
+      const total = book.chapters.reduce((n, verses) => n + verses, 0);
+      rows.append(h('li', null, link(ids[0] ?? ''), h('span', { class: 'dim' }, ` ${book.name}: ${ids.length} of ${total.toLocaleString()} verses`)));
+    }
+    article.append(rows);
+  }
+
+  article.append(h('h2', null, 'Words you know'));
+  const known = (['grc', 'hbo'] as const).flatMap((lang) => personal.known[lang].map((key) => ({ lang, key })));
+  if (!known.length) article.append(h('p', { class: 'dim' }, 'None yet. A word’s panel has “I know this word”; the helps of the interlinear then leave it without a gloss.'));
+  else {
+    const chips = h('div', { class: 'chips' });
+    for (const { lang, key } of known) {
+      const entry = app.lexicon[lang]?.get(key);
+      chips.append(h('button', { type: 'button', title: 'No longer known', onclick: () => (toggleKnown(personal, lang, key), saveKnown(app.host, personal), again()) }, original(lang, entry?.lemma ?? key, 'orig-inline'), entry ? ` ${entry.gloss}` : '', ' ×'));
+    }
+    article.append(chips);
+    const missing = (['grc', 'hbo'] as const).filter((lang) => personal.known[lang].length && !app.lexicon[lang]);
+    if (missing.length) void Promise.all(missing.map((lang) => needLexicon(app, lang))).then(() => app.route.kind === 'mine' && again());
+  }
+  page.append(article);
 }
 
 // ---------------------------------------------------------------- every place a word stands
@@ -1338,7 +1554,7 @@ function openSettings(app: App): void {
       choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
       ...(settings.verses[settings.view] === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
-    dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
+    dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));
     dialog.append(h('h3', null, 'Words kept in the original'));
     if (!kept.length) {

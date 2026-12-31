@@ -21,6 +21,7 @@ views, and is never stored:
     morph.json                 what each grammar code means, from forms/
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
+    guide.md                   how to read what the app shows, for a first-time reader
 
 A translation's verse is [English verse id, text], with a third item where the translation
 tags its words with Strong's numbers: [start, end, number, token] over the characters of the
@@ -484,6 +485,7 @@ def main():
             named[w].append(path.name)
     (OUT / "issues.json").write_text(json.dumps(issues, ensure_ascii=False), encoding="utf-8")
     shutil.copy(build.ROOT / "sources.md", OUT / "sources.md")    # the app's credits page
+    shutil.copy(build.ROOT / "guide.md", OUT / "guide.md")        # how to read what it shows
 
     septuagint = septuagint_pairs(strongs)
     for lang, lexicon in lexicons.items():
