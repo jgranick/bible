@@ -584,7 +584,9 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
   for (const [gloss, token, after] of words) {
     const tok = token >= 0 ? verse.tokens[token] : undefined;
     if (!tok) {
-      nodes.push(h('span', { class: 'mark' }, gloss), after);
+      // In verse the pause ends a line; elsewhere it is printed.
+      if (gloss === '/' && verse.lines) nodes.push(h('br', null));
+      else nodes.push(h('span', { class: 'mark' }, gloss), after);
       continue;
     }
     const key = tok[1];
@@ -663,6 +665,24 @@ function translationSwitch(app: App): HTMLElement | null {
 }
 
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
+  const nodes = verseWords(app, chapter, verse, view, ref, mark);
+  // Verse set as verse: in the original, a new line after each word a line ends with.
+  if (verse.lines && (view === 'interlinear' || view === 'original')) {
+    const line = nodes[0];
+    if (line instanceof HTMLElement) {
+      for (const end of verse.lines) {
+        const next = line.querySelector(`.w[data-t="${end + 1}"]`);
+        const whole = next?.closest('.unit, .helped') ?? next;
+        // Among the interlinear's units a line is ended by an item as wide as the page.
+        if (line.classList.contains('inter')) whole?.before(h('span', { class: 'lb' }), h('span', { class: 'tab' }));
+        else whole?.before(h('br', null));
+      }
+    }
+  }
+  return nodes;
+}
+
+function verseWords(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
   if (view === 'translation') return translationNodes(app, verse, id);
   // Without its glosses the original is set as text, spaced and joined as it is written.
@@ -716,7 +736,7 @@ function renderChapter(app: App): void {
   const verses = app.settings.verses[view];
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
-      const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : ''), id: 'v' + verse.n });
+      const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : '') + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
       row.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
       const text = h('div', { class: 'vt' }, h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
       if (app.settings.parallel && view !== 'translation') {
@@ -735,7 +755,7 @@ function renderChapter(app: App): void {
         article.append(flow);
         flow = h('p', { class: 'flow par-' + verse.par, dir: rtl ? 'rtl' : null });
       }
-      const span = h('span', { class: 'verse', id: 'v' + verse.n });
+      const span = h('span', { class: 'verse' + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
       if (verses === 'inline') {
         span.append(h('button', { class: 'vn', type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');
       }

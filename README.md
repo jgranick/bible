@@ -532,6 +532,11 @@ What the reader does:
   keeps its verse when the window changes size.
 - **The Hebrew text's paragraphs.** A verse that follows one of the text's own breaks (פ
   open, ס closed) begins a paragraph, in lines and in running text.
+- **Verse set as verse.** Psalms, Proverbs and the speeches of Job (3:2 to 42:6) are
+  pointed with accents of their own, the text's one mark of poetry. There each verse is
+  set as lines, ended where those accents pause (the "/" of the reading view, which is
+  not printed there), later lines set in; in running text each such verse still begins a
+  line. The songs and oracles of other books are accented as prose and are set as prose.
 - **The SBL edition's Greek paragraphs.** Greek manuscripts hand down no agreed
   paragraphs, so the New Testament's are the SBL edition's, an editor's judgment, kept in
   `paragraphs/sblgnt.tsv` apart from the text and credited under each chapter. Thirty-four

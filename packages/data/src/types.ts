@@ -49,6 +49,11 @@ export interface Verse {
    * one. Greek: the SBL edition's, an editor's, always "open".
    */
   readonly par?: 'open' | 'closed';
+  /**
+   * A verse of the Hebrew poetical books, set as lines: the token each line ends with, but
+   * the last. The lines are those of the text's accents (the pauses the reading view marks).
+   */
+  readonly lines?: readonly number[];
   /** Tokens inside the verse that a paragraph begins at (Greek, the SBL edition's). */
   readonly breaks?: readonly number[];
 }

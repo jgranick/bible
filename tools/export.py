@@ -297,6 +297,20 @@ def words_in(text):
     return found | set(re.findall(r"\b[GH]\d{4}[a-z]?\b", text))
 
 
+def poetic(verse):
+    """Whether a verse ("psa.23.1") is in the accents of the three poetical books.
+
+    Psalms, Proverbs and the speeches of Job (3:2 to 42:6) are pointed with a system of
+    accents of their own, which divides a verse into lines of verse. That is the text's own
+    mark of poetry, and the only one it has: the songs and oracles of the other books are
+    accented as prose, so nothing here calls them verse.
+    """
+    book, chapter, number = verse.split(".")
+    if book in ("psa", "pro"):
+        return True
+    return book == "job" and (3, 2) <= (int(chapter), int(number)) <= (42, 6)
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -422,6 +436,15 @@ def main():
                         red.append(i)
             ours = [t["id"] for t in vtokens if not t.get("edition")]
             inside = [at[i] for i in ours[1:] if i in starts]
+            # Verse set as verse: the token each of its lines ends with, but the last.
+            ends = []
+            if poetic(verse):
+                for i, t in enumerate(vtokens):
+                    if reading.PAUSE & set(t["text"]):
+                        while i + 1 < len(vtokens) and vtokens[i]["after"] == "+":
+                            i += 1                  # the pause is on a word; the line ends with it
+                        if i + 1 < len(vtokens) and i not in ends:
+                            ends.append(i)
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
                            "plain": link(pitems), "reading": link(ritems), "tr": eng,
                            **({"wj": red} if red else {}),
@@ -431,7 +454,8 @@ def main():
                            # verse's first word, or at a word inside it.
                            **({"par": ended} if ended else {}),
                            **({"par": "open"} if ours and ours[0] in starts else {}),
-                           **({"breaks": inside} if inside else {})})
+                           **({"breaks": inside} if inside else {}),
+                           **({"lines": ends} if ends else {})})
             ended = next(({"\u05e4": "open", "\u05e1": "closed"}[c]
                           for c in (vtokens[-1]["after"] if lang == "hbo" else "")
                           if c in "\u05e4\u05e1"), "")

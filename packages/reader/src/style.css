@@ -818,6 +818,44 @@
   margin-top: 1.1em;
 }
 
+/* Verse set as verse: each line of it on a line of its own, the later ones and any that
+   wrap set in. In running text such a verse still begins a line. */
+.poem .line:not(.parallel),
+.flow .verse.poem {
+  padding-inline-start: 1.6em;
+  text-indent: -1.6em;
+}
+
+.flow .verse.poem {
+  display: block;
+}
+
+/* The original line sets its own direction, so it carries the setting-in itself. */
+.poem .line:has(> .source) {
+  padding-inline-start: 0;
+  text-indent: 0;
+}
+
+div.poem .source {
+  padding-inline-start: 1.6em;
+  text-indent: -1.6em;
+}
+
+.poem .inter,
+.poem .unit,
+.poem .helped {
+  text-indent: 0;
+}
+
+.inter .lb {
+  flex-basis: 100%;
+  height: 0;
+}
+
+.inter .tab {
+  width: 1.2em;
+}
+
 .parbreak {
   display: block;
   height: 1.1em;
