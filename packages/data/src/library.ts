@@ -128,6 +128,13 @@ export async function loadConcordance(library: Library, lang: Language, key: str
   return file[key] ?? [];
 }
 
+/** For each grammatical form of a word, which of its concordance's verses hold it, as numbers into that list. */
+export async function loadWordForms(library: Library, lang: Language, key: string): Promise<Readonly<Record<string, readonly number[]>>> {
+  const shard = String(concordanceShard(key)).padStart(2, '0');
+  const file = await cached<Readonly<Record<string, Readonly<Record<string, readonly number[]>>>>>(library, `form/${lang}/${shard}.json`);
+  return file[key] ?? {};
+}
+
 /** What the public dictionaries say of a word, in the order they are shown. */
 export async function loadDictionary(library: Library, lang: Language, key: string): Promise<readonly DictionaryEntry[]> {
   const shard = String(concordanceShard(key)).padStart(2, '0');

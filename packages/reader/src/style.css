@@ -856,6 +856,37 @@ div.poem .source {
   width: 1.2em;
 }
 
+/* A word's places, narrowed to a form or to verses another word shares. */
+.narrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 10px 0 4px;
+  font: 13px var(--sans);
+  color: var(--dim);
+}
+
+.narrow select,
+.narrow input {
+  font: inherit;
+  color: var(--ink);
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 4px 8px;
+  max-width: 260px;
+}
+
+.narrow .chips {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.narrow .chips.picked {
+  flex-basis: auto;
+}
+
 .parbreak {
   display: block;
   height: 1.1em;

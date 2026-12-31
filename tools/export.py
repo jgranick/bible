@@ -318,6 +318,7 @@ def main():
     versemap = Map()
     lexicons, counts, strongs = {}, {}, {}
     concordance = {}
+    form_places = {}
     morphs = collections.defaultdict(dict)
     translation_cache = {}
     chapters = collections.defaultdict(list)
@@ -338,6 +339,7 @@ def main():
             counts[lang] = collections.Counter()
             strongs[lang] = collections.defaultdict(collections.Counter)
             concordance[lang] = collections.defaultdict(list)
+            form_places[lang] = collections.defaultdict(lambda: collections.defaultdict(list))
         lexicon = lexicons[lang]
         overrides = build.load_overrides(lang, path)
         forms = build.load_forms(lang)
@@ -368,6 +370,10 @@ def main():
                 if key not in seen:
                     seen.add(key)
                     concordance[lang][key].append(verse)
+                # The same places by grammatical form, as numbers into the word's list.
+                place = len(concordance[lang][key]) - 1
+                if place not in form_places[lang][key][t["morph"]][-1:]:
+                    form_places[lang][key][t["morph"]].append(place)
                 if t["morph"] not in morphs[lang]:
                     morphs[lang][t["morph"]] = morph_meaning(lang, t["morph"], meanings)
                 # What stands between this token and the next in the source: nothing inside
@@ -522,6 +528,18 @@ def main():
         (OUT / "conc" / lang).mkdir(parents=True)
         for n in range(SHARDS):
             (OUT / "conc" / lang / f"{n:02d}.json").write_text(
+                json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8")
+
+    # conc/<lang>/<shard>.json lists a word's verses; form/<lang>/<shard>.json says, for each
+    # grammatical form of the word, which of those verses hold it.
+    for lang in form_places:
+        shards = collections.defaultdict(dict)
+        for key, forms_of in form_places[lang].items():
+            shards[shard(key)][key] = forms_of
+        (OUT / "form" / lang).mkdir(parents=True)
+        for n in range(SHARDS):
+            (OUT / "form" / lang / f"{n:02d}.json").write_text(
                 json.dumps(shards.get(n, {}), ensure_ascii=False, separators=(",", ":")),
                 encoding="utf-8")
 

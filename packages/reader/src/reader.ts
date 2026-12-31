@@ -16,6 +16,7 @@ import {
   loadSourcesText,
   loadOriginals,
   loadTranslations,
+  loadWordForms,
   parseReference,
   parseVerseId,
   searchLexicon,
@@ -1129,12 +1130,17 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
     if (!list) byBook.set(code, (list = []));
     list.push(id);
   }
-  article.append(h('h2', null, `${verses.length.toLocaleString()} ${verses.length === 1 ? 'verse' : 'verses'}`));
+  const count = h('h2', null);
   const chips = h('div', { class: 'chips' });
+  const narrow = h('div', { class: 'narrow' });
   const list = h('div', { class: 'refs' });
-  article.append(chips, list);
+  article.append(count, chips, narrow, list);
   let shown = 0;
   let filter: string | null = null;
+  // Two more ways to narrow the places: to one grammatical form, and to verses another word stands in too.
+  let inForm: ReadonlySet<string> | null = null;
+  let together: { readonly label: string; readonly verses: ReadonlySet<string> } | null = null;
+  const current = (): readonly string[] => (filter ? (byBook.get(filter) ?? []) : verses).filter((id) => (!inForm || inForm.has(id)) && (!together || together.verses.has(id)));
   const observer = new IntersectionObserver(
     (entries) => {
       for (const seen of entries) {
@@ -1147,7 +1153,9 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   );
   const more = h('button', { type: 'button', class: 'more' }, 'Show more');
   const draw = (): void => {
-    const ids = filter ? (byBook.get(filter) ?? []) : verses;
+    const ids = current();
+    const all = filter ? (byBook.get(filter) ?? []).length : verses.length;
+    count.textContent = (ids.length === all ? '' : `${ids.length.toLocaleString()} of `) + `${all.toLocaleString()} ${all === 1 ? 'verse' : 'verses'}`;
     for (const id of ids.slice(shown, shown + PAGE_SIZE)) {
       const ref = parseVerseId(id);
       if (!ref) continue;
@@ -1176,6 +1184,47 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   page.append(article);
   page.scrollTop = 0;
   pick(null);
+  const again = (): void => pick(filter);
+
+  // By form: the forms the word takes, commonest first, each said in words.
+  const select = h('select', { 'aria-label': 'Grammatical form' }, h('option', { value: '' }, 'Any form'));
+  narrow.append(h('label', null, 'Form ', select));
+  void Promise.all([loadWordForms(app.library, lang, key).catch(() => ({}) as Readonly<Record<string, readonly number[]>>), app.morphology ?? loadMorphology(app.library).catch(() => null)]).then(([forms, morphology]) => {
+    if (morphology) app.morphology = morphology;
+    for (const [morph, places] of Object.entries(forms).sort((a, b) => b[1].length - a[1].length)) {
+      select.append(h('option', { value: morph }, `${morphology?.[lang]?.[morph] || morph} (${places.length})`));
+    }
+    select.addEventListener('change', () => {
+      const places = forms[select.value];
+      inForm = places ? new Set(places.map((n) => verses[n] ?? '')) : null;
+      again();
+    });
+  });
+
+  // Together with: another word of the same language, to keep the verses both stand in.
+  const input = h('input', { type: 'search', placeholder: 'another word', 'aria-label': 'Together with another word', autocomplete: 'off', spellcheck: 'false' });
+  const found = h('div', { class: 'chips' });
+  const chosen = h('span', { class: 'chips picked' });
+  narrow.append(h('label', null, 'Together with ', input), chosen, found);
+  const choose = async (other: Readonly<LexiconEntry>): Promise<void> => {
+    const theirs = await loadConcordance(app.library, lang, other.key).catch(() => [] as readonly string[]);
+    together = { label: other.gloss || other.lemma, verses: new Set(theirs) };
+    input.value = '';
+    clear(found);
+    clear(chosen);
+    chosen.append(
+      h('button', { type: 'button', 'aria-pressed': 'true', title: 'Stop narrowing by this word', onclick: () => ((together = null), clear(chosen), again()) }, original(lang, other.lemma, 'orig-inline'), ` ${other.gloss} ×`),
+    );
+    again();
+  };
+  input.addEventListener('input', () => {
+    clear(found);
+    const entries = lexicon ? [...lexicon.values()] : [];
+    for (const { entry: match } of searchLexicon(entries, input.value, 8)) {
+      if (match.key === key) continue;
+      found.append(h('button', { type: 'button', onclick: () => void choose(match) }, original(lang, match.lemma, 'orig-inline'), ` ${match.gloss}`));
+    }
+  });
 }
 
 async function fillReference(app: App, row: HTMLElement, key: string): Promise<void> {

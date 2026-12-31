@@ -548,7 +548,9 @@ What the reader does:
   the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
   The data keeps the brackets and slashes.
 - **Every place a word stands** (the concordance), by book, each verse shown in the
-  current view with the word marked.
+  current view with the word marked. The places can be narrowed to one grammatical form
+  of the word (said in words, with its count) and to the verses another word of the same
+  language stands in too.
 - **A verse's detail** (select its number): all three views, the original, and each
   token with its form tags; copy and share.
 - **Search**: a reference ("ps 23", "1 cor 13:4") or a word by its gloss, lemma,
@@ -573,6 +575,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 | `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them and then `[start, end]` for each run it marks as words of Jesus; and under `wj` the tokens of the verse that take that marking. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. and under `lxx` the other testament's words the Septuagint pairs it with as `[key, lemma, places]`. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |
+| `form/<lang>/<nn>.json` | For each grammatical form of a word, which of those verses hold it, as numbers into the word's list. |
 | `dict/<lang>/<nn>.json` | What the dictionaries in `dictionaries/` say of a word, in 64 files chosen by word key. |
 | `dictionaries.json` | The name and credit of each dictionary. |
 | `translations.json` | The name, short name and credit of each translation, in the order offered. |
