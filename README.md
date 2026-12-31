@@ -481,9 +481,9 @@ What the reader does:
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
   word. A Glosses switch beside the chapter heading (or the G key) hides them to leave the
-  original alone. While the glosses show, Hebrew words run left to right so the glosses
-  read as English does (Settings can set them right to left); each word's letters, and
-  the text with the glosses hidden, run right to left as written. Settings can also put
+  original alone. Hebrew runs right to left as written, with the glosses or without;
+  Settings can run the words left to right while the glosses show, so the glosses read
+  as English does (each word's letters still run right to left). Settings can also put
   the translation under each verse.
 - **A choice of translation.** On the Translation view a small switch beside the chapter
   heading changes between the translations (`BSB`, `KJV`); the choice is kept. A verse's
@@ -496,8 +496,8 @@ What the reader does:
   order come from `TRANSLATIONS` in `tools/export.py`.
 - **Verses three ways** (Settings), chosen for each view: one per line with its number,
   running text with small numbers, or running text with no numbers, as the original is
-  written. Reading starts as running text, in the text's paragraphs; the interlinear and
-  the translation start with a verse per line. A selected word's
+  written. Reading and the translation start as running text, in the text's paragraphs;
+  the interlinear starts with a verse per line. A selected word's
   reference still opens its verse.
 - **Any word in its original.** Select a word, then "Show in Greek everywhere" (or Hebrew):
   every place that word stands shows it as written, or in Latin letters ("Logos"), in

@@ -22,8 +22,8 @@ export interface Settings {
   /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
   glosses: boolean;
   /**
-   * Which way the Hebrew words run while their glosses are shown: left to right, so the
-   * glosses read as English does, or right to left as Hebrew is written. Each word's own
+   * Which way the Hebrew words run while their glosses are shown: right to left as Hebrew
+   * is written, or left to right, so the glosses read as English does. Each word's own
    * letters always run right to left, and so does the text with the glosses hidden.
    */
   hebrewOrder: 'ltr' | 'rtl';
@@ -37,7 +37,16 @@ export interface Settings {
   size: number;
   /** The last place read, as a verse id ("jhn.15"). */
   last: string;
+  /** Which defaults these settings were saved under (see DEFAULTS). */
+  defaults: number;
 }
+
+/**
+ * Raised when a default changes, so settings saved under the old default take the new one
+ * instead of keeping the old as if it had been chosen. 2: Hebrew runs right to left under
+ * its glosses too, and the translation is running text.
+ */
+const DEFAULTS = 2;
 
 export type VerseLayout = 'lines' | 'inline' | 'none';
 
@@ -56,13 +65,14 @@ export function defaultSettings(): Settings {
     redLetters: false,
     paging: false,
     glosses: true,
-    hebrewOrder: 'ltr',
-    // Reading runs on as prose does, in the text's paragraphs; where words are studied or
-    // looked up, each verse keeps its own line.
-    verses: { reading: 'inline', interlinear: 'lines', translation: 'lines' },
+    hebrewOrder: 'rtl',
+    // Reading and the translation run on as prose does, in the text's paragraphs; where
+    // words are studied one by one, each verse keeps its own line.
+    verses: { reading: 'inline', interlinear: 'lines', translation: 'inline' },
     theme: 'auto',
     size: 19,
     last: 'jhn.1',
+    defaults: DEFAULTS,
   };
 }
 
@@ -77,7 +87,8 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
   if (typeof saved.translation === 'string') settings.translation = saved.translation;
   if (typeof saved.glosses === 'boolean') settings.glosses = saved.glosses;
-  if (saved.hebrewOrder === 'ltr' || saved.hebrewOrder === 'rtl') settings.hebrewOrder = saved.hebrewOrder;
+  const current = saved.defaults === DEFAULTS;
+  if (current && (saved.hebrewOrder === 'ltr' || saved.hebrewOrder === 'rtl')) settings.hebrewOrder = saved.hebrewOrder;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
@@ -90,7 +101,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   } else if (verses && typeof verses === 'object') {
     for (const view of ['reading', 'interlinear', 'translation'] as const) {
       const layout = (verses as Record<string, unknown>)[view];
-      if (LAYOUTS.includes(layout)) settings.verses[view] = layout as VerseLayout;
+      if (LAYOUTS.includes(layout) && (current || view !== 'translation')) settings.verses[view] = layout as VerseLayout;
     }
   }
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
