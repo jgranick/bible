@@ -487,6 +487,9 @@ What the reader does:
   Settings can run the words left to right while the glosses show, so the glosses read
   as English does (each word's letters still run right to left). Settings can also put
   the translation under each verse.
+- **Two views side by side.** Settings can set a second view beside the first, verse
+  against verse (the original beside its reading line, say); a narrow page sets it
+  under the first instead.
 - **What a reader adds is kept apart**, on the device under `bible.personal.*`: the words
   marked as known, kept verses (bookmarks and named lists), a note on a verse, and the
   reader's own translation. A verse's panel keeps it, notes it and takes its translation;

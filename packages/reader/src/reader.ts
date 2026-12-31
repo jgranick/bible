@@ -741,18 +741,22 @@ function renderChapter(app: App): void {
         ),
       ),
     );
-  } else if (view === 'translation' || app.settings.parallel) {
+  } else if (view === 'translation' || app.settings.parallel || app.settings.beside === 'translation') {
     article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
   // Writing one's own translation is done a verse to a line, whatever the layout chosen.
   const writing = view === 'translation' && translationName(app) === MINE;
-  const verses = writing ? 'lines' : app.settings.verses[view];
+  // A second view beside the first is set verse against verse, so each verse is a line.
+  const beside = !writing && app.settings.beside !== 'none' && app.settings.beside !== view ? app.settings.beside : null;
+  if (beside) article.classList.add('two');
+  const verses = writing || beside ? 'lines' : app.settings.verses[view];
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
       const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : '') + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
       row.append(h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
       const text = h('div', { class: 'vt' }, writing ? translationEditor(app, chapter, verse) : h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
-      if (app.settings.parallel && view !== 'translation') {
+      if (beside) text.append(h('p', { class: 'line beside beside-' + beside }, ...verseBody(app, chapter, verse, beside, null, null)));
+      else if (app.settings.parallel && view !== 'translation') {
         text.append(h('p', { class: 'line parallel' }, ...translationNodes(app, verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
       }
       row.append(text);
@@ -1552,7 +1556,8 @@ function openSettings(app: App): void {
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
       choice('Reading', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
       choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
-      ...(settings.verses[settings.view] === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
+      choice('Beside it, on a wide page', settings.beside, [['none', 'Nothing'], ...(['interlinear', 'reading', 'translation'] as const).filter((v) => v !== settings.view).map((v) => [v, VIEW_LABELS[v]] as const)], (v) => (settings.beside = v)),
+      ...(settings.verses[settings.view] === 'lines' && (settings.beside === 'none' || settings.beside === settings.view) ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));

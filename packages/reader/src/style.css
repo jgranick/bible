@@ -986,6 +986,43 @@ div.poem .source {
   white-space: pre-wrap;
 }
 
+/* Two views side by side, verse against verse. A narrow page sets the second under the first. */
+.chapter.two {
+  max-width: 72em;
+}
+
+/* With an English view beside it the Hebrew keeps its verse numbers where the English has them. */
+.view-interlinear.rtl.two div.verse {
+  flex-direction: row;
+}
+
+.pager:has(.two) {
+  max-width: calc(72 * var(--reading-size));
+}
+
+.two .vt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2.2em;
+  align-items: start;
+}
+
+.two .line.beside {
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .two .vt {
+    grid-template-columns: 1fr;
+  }
+
+  .two .line.beside {
+    font-size: 0.86em;
+    color: var(--dim);
+    margin-top: 0.2em;
+  }
+}
+
 .parbreak {
   display: block;
   height: 1.1em;

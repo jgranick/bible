@@ -15,6 +15,8 @@ export interface Settings {
   script: 'original' | 'translit';
   /** Show the translation under each verse of the reading and plain views. */
   parallel: boolean;
+  /** A second view set beside the first, verse against verse, where the page is wide enough. */
+  beside: ViewName | 'none';
   /** Draw in red the words an editor marks as words of Jesus. Off unless asked for. */
   redLetters: boolean;
   /** Turn pages, as a book does, instead of scrolling a chapter. */
@@ -67,6 +69,7 @@ export function defaultSettings(): Settings {
     glossed: { grc: [], hbo: [] },
     script: 'original',
     parallel: false,
+    beside: 'none',
     redLetters: false,
     paging: false,
     glosses: 'all',
@@ -102,6 +105,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;
   if (saved.theme === 'auto' || saved.theme === 'light' || saved.theme === 'dark') settings.theme = saved.theme;
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
+  if (saved.beside === 'none' || saved.beside === 'reading' || saved.beside === 'interlinear' || saved.beside === 'translation') settings.beside = saved.beside;
   if (typeof saved.redLetters === 'boolean') settings.redLetters = saved.redLetters;
   if (typeof saved.paging === 'boolean') settings.paging = saved.paging;
   // Once one choice for every view. One that was made (not the old default) is kept for all.
