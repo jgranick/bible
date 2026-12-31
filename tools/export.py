@@ -307,6 +307,8 @@ def main():
     morphs = collections.defaultdict(dict)
     translation_cache = {}
     chapters = collections.defaultdict(list)
+    # The tokens of our Greek text that the SBL edition begins a paragraph at.
+    paragraphs = {r["token"] for r in build.read_tsv(build.ROOT / "paragraphs" / "sblgnt.tsv")}
 
     def translation(name, bdir, ch):
         if (name, bdir, ch) not in translation_cache:
@@ -340,6 +342,7 @@ def main():
             by_verse.setdefault(".".join(t["id"].split(".")[:3]), []).append(t)
         bdir = path.parent.name
         verses, ended = [], ""
+        starts = paragraphs if lang == "grc" else ()
         for verse, vtokens in by_verse.items():
             at = {t["id"]: i for i, t in enumerate(vtokens)}
             rows = []
@@ -417,12 +420,18 @@ def main():
                     state = d if d is not None else (first if state is None else state)
                     if state:
                         red.append(i)
+            ours = [t["id"] for t in vtokens if not t.get("edition")]
+            inside = [at[i] for i in ours[1:] if i in starts]
             verses.append({"n": int(verse.split(".")[2]), "tokens": rows,
                            "plain": link(pitems), "reading": link(ritems), "tr": eng,
                            **({"wj": red} if red else {}),
                            # The Hebrew text's own paragraph marks: a verse that follows an
                            # open break (פ, a new line) or a closed one (ס, a space in the line).
-                           **({"par": ended} if ended else {})})
+                           # In Greek the SBL edition's paragraphs, an editor's: at the
+                           # verse's first word, or at a word inside it.
+                           **({"par": ended} if ended else {}),
+                           **({"par": "open"} if ours and ours[0] in starts else {}),
+                           **({"breaks": inside} if inside else {})})
             ended = next(({"\u05e4": "open", "\u05e1": "closed"}[c]
                           for c in (vtokens[-1]["after"] if lang == "hbo" else "")
                           if c in "\u05e4\u05e1"), "")

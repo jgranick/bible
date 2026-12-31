@@ -44,8 +44,13 @@ export interface Verse {
   readonly tr: Readonly<Record<string, readonly TranslationVerse[]>>;
   /** Tokens an editor marks as words of Jesus (see the translation that has `speech`). */
   readonly wj?: readonly number[];
-  /** The verse begins a paragraph of the Hebrew text: after an open break or a closed one. */
+  /**
+   * The verse begins a paragraph. Hebrew: the text's own, after an open break or a closed
+   * one. Greek: the SBL edition's, an editor's, always "open".
+   */
   readonly par?: 'open' | 'closed';
+  /** Tokens inside the verse that a paragraph begins at (Greek, the SBL edition's). */
+  readonly breaks?: readonly number[];
 }
 
 export interface Chapter {

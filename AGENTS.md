@@ -10,6 +10,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 |---|---|
 | `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
 | `variants/tr/` | Written by `tools/textus.py` only: the words the Textus Receptus adds to our Greek text, each after the token of ours it follows. Never hand-edit. |
+| `paragraphs/` | Written by `tools/paragraphs.py` only: where the SBL edition begins its Greek paragraphs, an editor's layout. Never hand-edit. |
 | `patches/` | One line per correction to a source edition, with the reason. The only way to change what is in `text/`. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `lexicon/<lang>.byform.tsv` | One line per word and grammatical form (Greek: case, number, gender; Hebrew: verb stem), where English needs a different word for the form. |
@@ -94,6 +95,7 @@ tools/reading.py                # write build/reading: the plain view in English
 tools/check.py                  # round-trip against raw/ and verse-map coverage
 tools/build.py where G0026      # tokens by lemma, Strong's number or Septuagint equivalent
 tools/textus.py                 # re-import variants/tr from raw/ (only when the source changes)
+tools/paragraphs.py             # re-import paragraphs/ from raw/ (only when the source changes)
 tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 npm run data && npm run dev     # compile everything and open the reader
