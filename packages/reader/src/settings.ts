@@ -19,8 +19,13 @@ export interface Settings {
   redLetters: boolean;
   /** Turn pages, as a book does, instead of scrolling a chapter. */
   paging: boolean;
-  /** Show the gloss under each word of the interlinear view; off leaves the original alone. */
-  glosses: boolean;
+  /**
+   * The glosses of the interlinear view: under every word, under the rarer words only (the
+   * way a reader's edition helps), or under none, which leaves the original alone.
+   */
+  glosses: 'all' | 'rare' | 'none';
+  /** With glosses under the rarer words only: a word used fewer times than this gets one. */
+  rareBelow: number;
   /**
    * Which way the Hebrew words run while their glosses are shown: right to left as Hebrew
    * is written, or left to right, so the glosses read as English does. Each word's own
@@ -64,7 +69,8 @@ export function defaultSettings(): Settings {
     parallel: false,
     redLetters: false,
     paging: false,
-    glosses: true,
+    glosses: 'all',
+    rareBelow: 50,
     hebrewOrder: 'rtl',
     // Reading and the translation run on as prose does, in the text's paragraphs; where
     // words are studied one by one, each verse keeps its own line.
@@ -86,7 +92,11 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   // The plain and original views became the one interlinear view.
   else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
   if (typeof saved.translation === 'string') settings.translation = saved.translation;
-  if (typeof saved.glosses === 'boolean') settings.glosses = saved.glosses;
+  const glosses: unknown = saved.glosses;
+  // Once only shown or hidden.
+  if (typeof glosses === 'boolean') settings.glosses = glosses ? 'all' : 'none';
+  else if (glosses === 'all' || glosses === 'rare' || glosses === 'none') settings.glosses = glosses;
+  if (typeof saved.rareBelow === 'number' && saved.rareBelow > 0) settings.rareBelow = saved.rareBelow;
   const current = saved.defaults === DEFAULTS;
   if (current && (saved.hebrewOrder === 'ltr' || saved.hebrewOrder === 'rtl')) settings.hebrewOrder = saved.hebrewOrder;
   if (saved.script === 'original' || saved.script === 'translit') settings.script = saved.script;

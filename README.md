@@ -480,11 +480,15 @@ What the reader does:
 - **Interlinear, reading and translation views** of a chapter, switched from the bar, in
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
-  word. A Glosses switch beside the chapter heading (or the G key) hides them to leave the
-  original alone. Hebrew runs right to left as written, with the glosses or without;
+  word. A switch beside the chapter heading (or the G key) chooses between the gloss
+  under every word, helps (a gloss under the rarer words only, as a reader's edition
+  gives: Settings says how rare, and a word marked "I know this word" in its panel gets
+  none), and the original alone. Hebrew runs right to left as written, with the glosses or without;
   Settings can run the words left to right while the glosses show, so the glosses read
   as English does (each word's letters still run right to left). Settings can also put
   the translation under each verse.
+- **What a reader adds is kept apart.** The words marked as known are the first of it:
+  kept on the device under `bible.personal.*`, apart from the settings.
 - **A choice of translation.** On the Translation view a small switch beside the chapter
   heading changes between the translations (`BSB`, `KJV`); the choice is kept. A verse's
   panel shows every translation, the one in use first. A King James word tagged with a

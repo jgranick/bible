@@ -43,6 +43,8 @@ import { formatAcceleratorForDisplay } from '@flighthq/shortcut';
 import { clear, h } from './dom.ts';
 import type { ReaderHost } from './host.ts';
 import { renderMarkdown } from './markdown.ts';
+import { isKnown, loadPersonal, saveKnown, toggleKnown } from './personal.ts';
+import type { Personal } from './personal.ts';
 import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
 import type { Settings } from './settings.ts';
 
@@ -77,6 +79,8 @@ interface App {
   pageWatch: ResizeObserver | null;
   /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
   landLast: boolean;
+  /** What the reader has added of their own. */
+  readonly personal: Personal;
   /** Why the chapter asked for last could not be loaded, in words; empty when it was. */
   failure: string;
   wheeled: number;
@@ -140,6 +144,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     pageVerse: 0,
     pageWatch: null,
     landLast: false,
+    personal: loadPersonal(host),
     failure: '',
     wheeled: 0,
     generation: 0,
@@ -223,7 +228,8 @@ function wireShell(app: App): void {
     const view = hit('[data-view]');
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
-    if (hit('[data-action="glosses"]')) return toggleGlosses(app);
+    const glosses = hit('[data-glosses]')?.dataset['glosses'];
+    if (glosses === 'all' || glosses === 'rare' || glosses === 'none') return setGlosses(app, glosses);
     const turn = hit('[data-turn]');
     if (turn) return turnPage(app, turn.dataset['turn'] === '1' ? 1 : -1);
     const translation = hit('[data-translation]');
@@ -315,7 +321,7 @@ function handleKey(app: App, event: KeyboardEvent): void {
     event.preventDefault();
     app.el.search.focus();
   } else if (event.key === 'Escape') setPanel(app, null);
-  else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') toggleGlosses(app);
+  else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') setGlosses(app, GLOSS_ORDER[(GLOSS_ORDER.indexOf(app.settings.glosses) + 1) % GLOSS_ORDER.length] ?? 'all');
   else if (event.key === 'ArrowLeft') turnPage(app, -1);
   else if (event.key === 'ArrowRight') turnPage(app, 1);
   else if (pagerOf(app) && ['PageDown', 'PageUp', ' '].includes(event.key)) {
@@ -511,8 +517,8 @@ async function stepBy(app: App, step: -1 | 1): Promise<void> {
 }
 
 /** Show or hide the glosses of the interlinear view, keeping the verse at the top of the page in place. */
-function toggleGlosses(app: App): void {
-  app.settings.glosses = !app.settings.glosses;
+function setGlosses(app: App, glosses: Settings['glosses']): void {
+  app.settings.glosses = glosses;
   saveSettings(app.host, app.settings);
   if (app.route.kind !== 'read') return;
   const top = app.el.page.getBoundingClientRect().top;
@@ -523,7 +529,7 @@ function toggleGlosses(app: App): void {
 
 /** Whether the interlinear sets Hebrew right to left: always when it stands alone, by the setting under glosses. */
 function hebrewRunsRight(app: App): boolean {
-  return !app.settings.glosses || app.settings.hebrewOrder === 'rtl';
+  return app.settings.glosses !== 'all' || app.settings.hebrewOrder === 'rtl';
 }
 
 function setView(app: App, view: ViewName): void {
@@ -542,13 +548,30 @@ async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string
   if (!index) return null;
   const first = !app.lexicon[lang];
   app.lexicon[lang] = index;
-  if (first && keptOriginals(app.settings, lang).length && app.chapter?.lang === lang) {
+  // The chapter was drawn before the lexicon came: draw it again if what it shows depends on it.
+  const helped = app.settings.view === 'interlinear' && app.settings.glosses === 'rare';
+  if (first && (keptOriginals(app.settings, lang).length || helped) && app.chapter?.lang === lang && app.route.kind === 'read') {
     renderChapter(app);
   }
   return index;
 }
 
 // ---------------------------------------------------------------- the text
+
+const GLOSS_ORDER = ['all', 'rare', 'none'] as const;
+const GLOSS_LABELS: Readonly<Record<Settings['glosses'], string>> = { all: 'Glosses', rare: 'Helps', none: 'Alone' };
+const GLOSS_HINTS: Readonly<Record<Settings['glosses'], string>> = {
+  all: 'The plain gloss under every word',
+  rare: 'A gloss under the rarer words only, and none under a word you have marked as known',
+  none: 'The original alone',
+};
+const RARE_STEPS = [10, 20, 50, 100, 200, 500] as const;
+
+/** Whether the rarer-word helps gloss a word: it is used fewer times than the reader set, and is not one they know. */
+function needsHelp(app: App, lang: Language, key: string): boolean {
+  const entry = app.lexicon[lang]?.get(key);
+  return !!entry && entry.count < app.settings.rareBelow && !isKnown(app.personal, lang, key);
+}
 
 /** Hebrew as written carries the chanting accents; a single word reads better without them. */
 function tidyOriginal(text: string): string {
@@ -643,7 +666,8 @@ function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
   if (view === 'translation') return translationNodes(app, verse, id);
   // Without its glosses the original is set as text, spaced and joined as it is written.
-  if (view === 'original' || (view === 'interlinear' && !app.settings.glosses)) return [originalLine(chapter.lang, verse, ref, mark)];
+  if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark, null)];
+  if (view === 'interlinear' && app.settings.glosses !== 'all') return [originalLine(chapter.lang, verse, ref, mark, app.settings.glosses === 'rare' ? app : null)];
   if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark, chapter.lang === 'hbo' && hebrewRunsRight(app))];
   return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
 }
@@ -671,11 +695,21 @@ function renderChapter(app: App): void {
   const view = app.settings.view;
   const book = app.books.find((b) => b.code === chapter.book);
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
-  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses ? '' : ' no-glosses') + (rtl ? ' rtl' : '') + (app.settings.redLetters ? ' red-letters' : '') });
+  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses === 'all' ? '' : ' no-glosses') + (app.settings.glosses === 'rare' ? ' helps' : '') + (rtl ? ' rtl' : '') + (app.settings.redLetters ? ' red-letters' : '') });
   const heading = h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter)));
   if (view === 'interlinear') {
-    const title = app.settings.glosses ? 'Hide the glosses and read the original alone' : 'Show the plain gloss under each word';
-    article.append(h('div', { class: 'head' }, heading, h('button', { class: 'toggle', type: 'button', dataset: { action: 'glosses' }, 'aria-pressed': String(app.settings.glosses), title }, 'Glosses')));
+    article.append(
+      h(
+        'div',
+        { class: 'head' },
+        heading,
+        h(
+          'div',
+          { class: 'views switch', role: 'group', 'aria-label': 'Glosses' },
+          ...GLOSS_ORDER.map((glosses) => h('button', { type: 'button', dataset: { glosses }, 'aria-selected': String(glosses === app.settings.glosses), title: GLOSS_HINTS[glosses] }, GLOSS_LABELS[glosses])),
+        ),
+      ),
+    );
   } else if (view === 'translation' || app.settings.parallel) {
     article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
@@ -838,6 +872,21 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
           },
           on ? 'Show in English' : `Show in ${LANGUAGE_NAMES[lang]} everywhere`,
         ),
+        h(
+          'button',
+          {
+            type: 'button',
+            title: 'A word you know gets no gloss among the rarer-word helps',
+            onclick: () => {
+              const now = toggleKnown(app.personal, lang, key);
+              saveKnown(app.host, app.personal);
+              renderChapter(app);
+              renderPanel(app);
+              toast(app, now ? `${entry?.lemma ?? text} marked as known` : `${entry?.lemma ?? text} no longer marked as known`);
+            },
+          },
+          isKnown(app.personal, lang, key) ? 'I do not know this word' : 'I know this word',
+        ),
         h('a', { class: 'button', href: wordHash(lang, key) }, entry ? `All ${entry.count.toLocaleString()} places →` : 'Every place it stands →'),
       ),
     );
@@ -970,12 +1019,26 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
 }
 
 /** The verse in its own language, each token a word that can be selected. Hebrew runs right to left. */
-function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null): HTMLElement {
+function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null, mark: string | null, helps: App | null): HTMLElement {
   const line = h('span', { class: 'source', lang: lang === 'grc' ? 'grc' : 'he', dir: lang === 'hbo' ? 'rtl' : null });
+  const glosses = helps ? new Map(verse.plain.map((w) => [w[1], w[0]] as const)) : null;
+  // The tokens of one written word (a Hebrew word and what is joined to it), and the helps for them.
+  let word: HTMLElement[] = [];
+  let help: (Node | string)[] = [];
   verse.tokens.forEach(([text, key, , , after], index) => {
+    word.push(h('span', { class: 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '') + (verse.wj?.includes(index) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)));
+    // A reader's help: the plain gloss of a word rare enough to need one and not marked as known.
+    const gloss = helps && needsHelp(helps, lang, key) ? glosses?.get(index) : undefined;
+    if (gloss !== undefined) help.push(...(help.length ? [' '] : []), ...glossNodes(gloss));
     // `after` is absent from a chapter file exported before the field was added.
-    line.append(h('span', { class: 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '') + (verse.wj?.includes(index) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(index), k: key, ...(ref ? { ref } : {}) } }, tidyOriginal(text)), after ?? ' ');
+    if (after === '') return;
+    // The help hangs under the whole word, so that a wide one never parts the word's letters.
+    if (help.length) line.append(h('span', { class: 'helped' }, h('span', { class: 'hw' }, ...word), h('span', { class: 'help', lang: 'en', dir: 'ltr' }, ...help)), after ?? ' ');
+    else line.append(...word, after ?? ' ');
+    word = [];
+    help = [];
   });
+  line.append(...word);
   return line;
 }
 
@@ -1195,7 +1258,10 @@ function openSettings(app: App): void {
         settings.script = v;
         if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
       }),
-      choice('Glosses in the interlinear', settings.glosses ? 'on' : 'off', [['on', 'Shown'], ['off', 'Hidden']], (v) => (settings.glosses = v === 'on')),
+      choice('Glosses in the interlinear', settings.glosses, [['all', 'Every word'], ['rare', 'Rarer words'], ['none', 'Hidden']], (v) => (settings.glosses = v)),
+      ...(settings.glosses === 'rare'
+        ? [choice('Gloss a word used fewer than', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n} times`] as const), (v) => (settings.rareBelow = Number(v)))]
+        : []),
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),

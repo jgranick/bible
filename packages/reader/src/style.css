@@ -536,6 +536,30 @@
   gap: 0.1em 0.5em;
 }
 
+/* Helps: a gloss hangs under a rarer word, and every line leaves room for one. */
+.helps .source {
+  line-height: 2.5;
+}
+
+.helped {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: baseline;
+}
+
+.helped .hw {
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.help {
+  font: 0.52em/1.1 var(--sans);
+  color: var(--dim);
+  white-space: nowrap;
+  margin-top: -0.2em;
+}
+
 .view-interlinear.no-glosses .flow {
   display: block;
 }
@@ -746,6 +770,14 @@
   gap: 8px;
   margin: 16px 0 4px;
   font: 14px var(--sans);
+}
+
+.reader .actions button:not(.primary) {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 6px 12px;
+  background: var(--raised);
+  color: var(--ink);
 }
 
 .reader button.primary,
