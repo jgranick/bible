@@ -493,6 +493,12 @@ What the reader does:
   itself is asked of the network first, so a new version is taken when there is one; a
   newer build's copy of a file replaces the older, and with no connection the older is
   used. The desktop and mobile builds carry the whole text and need none of this.
+- **Installable from the browser.** The web app has a manifest and icons, so a phone or
+  desktop browser can add it to the home screen or install it; with what it has kept it
+  then opens with no connection.
+- **The desktop app is built by a workflow run by hand** (`.github/workflows/desktop.yml`,
+  Linux, macOS and Windows; the installers are artifacts of the run). Building it on a
+  Linux machine needs the system packages that workflow installs.
 - **A file that will not load** is asked for once more; a chapter that still fails says
   why (no connection, not there, a server error, damaged) and offers to try again.
 - **Two views side by side.** Settings can set a second view beside the first, verse

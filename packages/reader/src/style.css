@@ -1346,6 +1346,24 @@ div.poem .source {
   }
 }
 
+/* Under a finger a word and a verse number are given more to land on. */
+@media (pointer: coarse) {
+  .line .w,
+  .flow .w {
+    padding-block: 3px;
+  }
+
+  .reader div.verse > button.vn {
+    min-width: 30px;
+    min-height: 30px;
+  }
+
+  .reader .flow button.vn {
+    padding: 4px 5px;
+    margin: -4px -2px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .page {
     scroll-behavior: auto;
