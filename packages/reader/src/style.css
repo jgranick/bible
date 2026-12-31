@@ -796,9 +796,14 @@
   margin-top: 0.4em;
 }
 
-/* A Hebrew word among English ones is set a little larger, as its letters are smaller. */
+/* An original word among English ones sits at the size of the words around it: the Hebrew
+   face at its own size, the Greek a touch larger, as its small letters are lower. */
 .w.orig[lang='he'] {
-  font-size: 1.18em;
+  line-height: 1;
+}
+
+.w.orig[lang='grc'] {
+  font-size: 1.06em;
   line-height: 1;
 }
 
