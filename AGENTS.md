@@ -80,7 +80,9 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
   claim is contested or is a folk etymology.
 - **Open sources only.** Public domain or CC BY. No share-alike, non-commercial or
   "used with permission" data (this is why Macula's semantic-domain columns are not
-  imported). Record every source, pin and license in `sources.md`.
+  imported). Record every source, pin and license in `sources.md`. The one exception is
+  fonts: the reader may ship a font under the SIL Open Font License, as its maker
+  publishes it and unmodified. A font draws the data and never becomes part of it.
 
 ## Working here
 

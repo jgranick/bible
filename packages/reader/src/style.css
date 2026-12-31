@@ -1,5 +1,19 @@
 /* The reader. Text first: a quiet page, one measure wide, with the controls out of the way. */
 
+/* The Greek and Hebrew faces ship with the reader, as SIL publishes them (fonts/ holds their
+   licenses), so the original reads the same on every device. Each loads when first drawn. */
+@font-face {
+  font-family: 'Gentium';
+  src: url('./fonts/Gentium-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ezra SIL';
+  src: url('./fonts/SILEOT.woff') format('woff');
+  font-display: swap;
+}
+
 .reader {
   --paper: #fbf9f4;
   --ink: #23201b;
@@ -15,8 +29,8 @@
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', 'Noto Serif', Georgia, serif;
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-  --hebrew: 'SBL Hebrew', 'Ezra SIL', 'Noto Serif Hebrew', 'Frank Ruehl CLM', 'Times New Roman', serif;
-  --greek: 'SBL Greek', 'Gentium Plus', 'Noto Serif', 'Palatino Linotype', Palatino, 'Times New Roman', serif;
+  --hebrew: 'Ezra SIL', 'SBL Hebrew', 'Noto Serif Hebrew', 'Frank Ruehl CLM', 'Times New Roman', serif;
+  --greek: 'Gentium', 'Gentium Plus', 'SBL Greek', 'Noto Serif', 'Palatino Linotype', Palatino, 'Times New Roman', serif;
 
   position: fixed;
   inset: 0;

@@ -35,6 +35,19 @@ Leningrad Codex, the Open Scriptures Hebrew Bible (CC BY 4.0), the Groves Center
 Westminster Hebrew Syntax (CC BY 4.0), the Berean Interlinear (public domain) and
 Cherith Analytics glosses (CC BY 4.0).
 
+## Fonts
+
+The reader ships two fonts in `packages/reader/src/fonts/`, each the file its maker
+publishes, unmodified, with its license beside it. They are the one exception to "public
+domain or CC BY": the SIL Open Font License asks that a changed font keep the license and
+drop the reserved name, and that the font not be sold by itself. It does not reach the
+text or the app.
+
+| File | What | License | From |
+|---|---|---|---|
+| `Gentium-Regular.woff2` | Gentium 7.000 (SIL Global), for Greek | SIL Open Font License 1.1, reserved names "Gentium" and "SIL" (`Gentium-OFL.txt`) | <https://software.sil.org/gentium/>, `Gentium-7.000.zip`, file `web/Gentium-Regular.woff2`, sha256 `e8d06bee…` (fetched 2026-12-30) |
+| `SILEOT.woff` | Ezra SIL 2.51 (SIL International), for Hebrew | SIL Open Font License 1.1, reserved names "SIL" and "Ezra"; its Hebrew layout rules (Ralph Hancock and John Hudson) under the MIT/X11 license (`EzraSIL-Licenses.txt`) | <https://software.sil.org/ezra/>, `EzraSIL-2.51-web.zip`, file `web/SILEOT.woff`, sha256 `c5b6a195…` (fetched 2026-12-30) |
+
 ## Deliberately not imported
 
 Macula's semantic-domain columns (`domain`, `ln`, `sdbh`, `lexdomain`, …) come from
