@@ -1,5 +1,6 @@
 import {
   createLibrary,
+  describeLoadError,
   formatReference,
   formatVerseId,
   loadBooks,
@@ -76,6 +77,8 @@ interface App {
   pageWatch: ResizeObserver | null;
   /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
   landLast: boolean;
+  /** Why the chapter asked for last could not be loaded, in words; empty when it was. */
+  failure: string;
   wheeled: number;
   readonly el: {
     place: HTMLButtonElement;
@@ -137,6 +140,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     pageVerse: 0,
     pageWatch: null,
     landLast: false,
+    failure: '',
     wheeled: 0,
     generation: 0,
     el: buildShell(root),
@@ -460,7 +464,11 @@ async function showRoute(app: App, route: Route): Promise<void> {
     const sameChapter = app.chapter && app.chapter.book === book.code && app.chapter.chapter === route.ref.chapter;
     if (!sameChapter) {
       app.el.page.classList.add('loading');
-      const chapter = await loadChapter(app.library, book, route.ref.chapter).catch(() => null);
+      app.failure = '';
+      const chapter = await loadChapter(app.library, book, route.ref.chapter).catch((error: unknown) => {
+        app.failure = describeLoadError(error);
+        return null;
+      });
       if (generation !== app.generation) return;
       app.el.page.classList.remove('loading');
       app.chapter = chapter;
@@ -649,7 +657,14 @@ function renderChapter(app: App): void {
   clear(page);
   page.classList.toggle('paged', app.settings.paging && !!chapter && app.route.kind === 'read');
   if (!chapter || app.route.kind !== 'read') {
-    page.append(h('div', { class: 'notice' }, h('p', null, 'This chapter could not be loaded.')));
+    page.append(
+      h(
+        'div',
+        { class: 'notice' },
+        h('p', null, 'This chapter could not be loaded. ', app.failure),
+        h('p', null, h('button', { type: 'button', class: 'toggle', onclick: () => void showRoute(app, app.route) }, 'Try again')),
+      ),
+    );
     return;
   }
   const view = app.settings.view;

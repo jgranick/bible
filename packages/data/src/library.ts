@@ -14,15 +14,58 @@ export interface DataSource {
 export function createFetchDataSource(baseUrl: string, version = ''): DataSource {
   const base = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
   const query = version ? '?v=' + encodeURIComponent(version) : '';
-  async function get(path: string): Promise<Response> {
-    const response = await fetch(base + path + query);
-    if (!response.ok) throw new Error(`${path}: ${response.status}`);
+  async function once(path: string): Promise<Response> {
+    let response: Response;
+    try {
+      response = await fetch(base + path + query);
+    } catch {
+      throw new LoadError('offline', path);
+    }
+    if (!response.ok) throw new LoadError(response.status === 404 ? 'missing' : 'server', path, response.status);
     return response;
   }
+  // A request that fails for a passing reason (no answer, a server error) is made once more
+  // after a moment; a file that is not there is not asked for twice.
+  async function get(path: string): Promise<Response> {
+    try {
+      return await once(path);
+    } catch (error) {
+      if (error instanceof LoadError && error.kind === 'missing') throw error;
+      await new Promise((resolve) => setTimeout(resolve, 700));
+      return once(path);
+    }
+  }
   return {
-    json: async (path) => (await get(path)).json(),
+    json: async (path) => {
+      const response = await get(path);
+      try {
+        return await response.json();
+      } catch {
+        throw new LoadError('damaged', path);
+      }
+    },
     text: async (path) => (await get(path)).text(),
   };
+}
+
+/** Why a file could not be read: no answer, not there, the server's fault, or not what it should be. */
+export class LoadError extends Error {
+  readonly kind: 'offline' | 'missing' | 'server' | 'damaged';
+  readonly status: number;
+  constructor(kind: LoadError['kind'], path: string, status = 0) {
+    super(`${path}: ${status || kind}`);
+    this.kind = kind;
+    this.status = status;
+  }
+}
+
+/** A load failure in words a reader can act on. */
+export function describeLoadError(error: unknown): string {
+  if (!(error instanceof LoadError)) return 'Something went wrong while reading it.';
+  if (error.kind === 'offline') return 'There was no answer: the connection may be down.';
+  if (error.kind === 'missing') return 'Its file is not there. A newer version of the reader may have been published; reloading the page will fetch it.';
+  if (error.kind === 'server') return `The server answered with an error (${error.status}).`;
+  return 'Its file arrived damaged.';
 }
 
 export const CONCORDANCE_SHARDS = 64;
