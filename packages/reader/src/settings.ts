@@ -27,14 +27,21 @@ export interface Settings {
    * letters always run right to left, and so does the text with the glosses hidden.
    */
   hebrewOrder: 'ltr' | 'rtl';
-  /** How verses are set: one per line with its number, running text with small numbers, or running text with none. */
-  verses: 'lines' | 'inline' | 'none';
+  /**
+   * How verses are set in each view: one per line with its number, running text with small
+   * numbers, or running text with none.
+   */
+  verses: Record<ViewName, VerseLayout>;
   theme: 'auto' | 'light' | 'dark';
   /** Reading text size in pixels. */
   size: number;
   /** The last place read, as a verse id ("jhn.15"). */
   last: string;
 }
+
+export type VerseLayout = 'lines' | 'inline' | 'none';
+
+const LAYOUTS: readonly unknown[] = ['lines', 'inline', 'none'];
 
 const KEY = 'bible.reader.settings';
 
@@ -50,7 +57,9 @@ export function defaultSettings(): Settings {
     paging: false,
     glosses: true,
     hebrewOrder: 'ltr',
-    verses: 'lines',
+    // Reading runs on as prose does, in the text's paragraphs; where words are studied or
+    // looked up, each verse keeps its own line.
+    verses: { reading: 'inline', interlinear: 'lines', translation: 'lines' },
     theme: 'auto',
     size: 19,
     last: 'jhn.1',
@@ -74,7 +83,16 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (typeof saved.parallel === 'boolean') settings.parallel = saved.parallel;
   if (typeof saved.redLetters === 'boolean') settings.redLetters = saved.redLetters;
   if (typeof saved.paging === 'boolean') settings.paging = saved.paging;
-  if (saved.verses === 'lines' || saved.verses === 'inline' || saved.verses === 'none') settings.verses = saved.verses;
+  // Once one choice for every view. One that was made (not the old default) is kept for all.
+  const verses: unknown = saved.verses;
+  if (typeof verses === 'string') {
+    if (verses === 'inline' || verses === 'none') settings.verses = { reading: verses, interlinear: verses, translation: verses };
+  } else if (verses && typeof verses === 'object') {
+    for (const view of ['reading', 'interlinear', 'translation'] as const) {
+      const layout = (verses as Record<string, unknown>)[view];
+      if (LAYOUTS.includes(layout)) settings.verses[view] = layout as VerseLayout;
+    }
+  }
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;
   for (const lang of ['grc', 'hbo'] as const) {

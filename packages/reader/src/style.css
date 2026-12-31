@@ -782,6 +782,16 @@
   margin-top: 1.1em;
 }
 
+.parbreak {
+  display: block;
+  height: 1.1em;
+}
+
+.view-interlinear .flow .parbreak {
+  flex-basis: 100%;
+  height: 0.6em;
+}
+
 .flow.par-closed {
   margin-top: 0.4em;
 }

@@ -663,7 +663,7 @@ function renderChapter(app: App): void {
   } else if (view === 'translation' || app.settings.parallel) {
     article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
-  const verses = app.settings.verses;
+  const verses = app.settings.verses[view];
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
       const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : ''), id: 'v' + verse.n });
@@ -691,6 +691,12 @@ function renderChapter(app: App): void {
       }
       span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
       flow.append(span);
+      // A paragraph that begins inside the verse: a break before the word it begins at.
+      if (view !== 'translation') {
+        for (const index of verse.breaks ?? []) {
+          span.querySelector(`.w[data-t="${index}"]`)?.before(h('span', { class: 'parbreak' }));
+        }
+      }
     }
     article.append(flow);
   }
@@ -706,7 +712,9 @@ function renderChapter(app: App): void {
     h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `,
       ...(chapter.verses.some((verse) => verse.tokens.some((token) => token[5]))
         ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
-        : []), h('a', { href: '#/sources' }, 'Sources and licenses')),
+        : []),
+      ...(chapter.lang === 'grc' ? ['The Greek paragraphs are those of the SBL edition (CC BY 4.0), an editor\u2019s and not the manuscripts\u2019. '] : []),
+      h('a', { href: '#/sources' }, 'Sources and licenses')),
   );
   if (app.settings.paging) {
     const pager = h('div', { class: 'pager' }, article);
@@ -1176,8 +1184,8 @@ function openSettings(app: App): void {
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
       choice('Reading', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
-      choice('Verses', settings.verses, [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses = v)),
-      ...(settings.verses === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
+      choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
+      ...(settings.verses[settings.view] === 'lines' ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));

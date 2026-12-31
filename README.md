@@ -13,6 +13,7 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 |---|---|---|---|
 | Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme, as the source gives it plus patches | the importer only |
 | Added words | `variants/tr/<book>/<chapter>.tsv` | one word the Textus Receptus has and our Greek text lacks | `tools/textus.py` only |
+| Greek paragraphs | `paragraphs/sblgnt.tsv` | one paragraph of the SBL edition: the token of ours it begins at | `tools/paragraphs.py` only |
 | Patches | `patches/<lang>.tsv` | one correction to the source edition | you |
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
@@ -445,6 +446,7 @@ tools/build.py where G0026      # every token matching a lemma, Strong's number,
 tools/check.py                  # rebuild the original text from text/ and compare to raw/;
                                 # confirm every translation verse maps onto the original
 tools/textus.py                 # re-import variants/tr from raw/ (only when the source changes)
+tools/paragraphs.py             # re-import paragraphs/ from raw/ (only when the source changes)
 tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 ```
@@ -492,8 +494,10 @@ What the reader does:
   hold in our text is underlined with dots and leads to that word's page if our text has
   it anywhere. These links are a way in, never evidence for a gloss. The translations offered and their
   order come from `TRANSLATIONS` in `tools/export.py`.
-- **Verses three ways** (Settings): one per line with its number, running text with small
-  numbers, or running text with no numbers, as the original is written. A selected word's
+- **Verses three ways** (Settings), chosen for each view: one per line with its number,
+  running text with small numbers, or running text with no numbers, as the original is
+  written. Reading starts as running text, in the text's paragraphs; the interlinear and
+  the translation start with a verse per line. A selected word's
   reference still opens its verse.
 - **Any word in its original.** Select a word, then "Show in Greek everywhere" (or Hebrew):
   every place that word stands shows it as written, or in Latin letters ("Logos"), in
@@ -523,8 +527,13 @@ What the reader does:
   or the buttons under the page; past its last page comes the next chapter. The page
   keeps its verse when the window changes size.
 - **The Hebrew text's paragraphs.** A verse that follows one of the text's own breaks (פ
-  open, ס closed) begins a paragraph, in lines and in running text. The Greek source
-  carries no paragraphs.
+  open, ס closed) begins a paragraph, in lines and in running text.
+- **The SBL edition's Greek paragraphs.** Greek manuscripts hand down no agreed
+  paragraphs, so the New Testament's are the SBL edition's, an editor's judgment, kept in
+  `paragraphs/sblgnt.tsv` apart from the text and credited under each chapter. Thirty-four
+  begin inside a verse; those show in running text only.
+- **Fonts.** Greek is set in Gentium and Hebrew in Ezra SIL, shipped with the reader so
+  the original reads the same on every device (see `sources.md` for their license).
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
   "(he/she/it)-lifts", the choice is drawn small and dimmed without its brackets, with a dot between
   the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
