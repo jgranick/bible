@@ -536,6 +536,10 @@
   gap: 0.1em 0.5em;
 }
 
+.view-interlinear.no-glosses .flow {
+  display: block;
+}
+
 .view-interlinear div.verse {
   margin-bottom: 0.7em;
 }

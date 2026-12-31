@@ -642,7 +642,8 @@ function translationSwitch(app: App): HTMLElement | null {
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
   if (view === 'translation') return translationNodes(app, verse, id);
-  if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark)];
+  // Without its glosses the original is set as text, spaced and joined as it is written.
+  if (view === 'original' || (view === 'interlinear' && !app.settings.glosses)) return [originalLine(chapter.lang, verse, ref, mark)];
   if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark, chapter.lang === 'hbo' && hebrewRunsRight(app))];
   return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
 }
