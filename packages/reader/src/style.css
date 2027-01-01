@@ -1900,6 +1900,12 @@ div.poem .source {
   justify-content: center;
 }
 
+/* With no English under it, a title is still centred, Hebrew as well as Greek. */
+.chap > .title .source,
+.chap > .title .source[dir='rtl'] {
+  text-align: center;
+}
+
 .line.booktitle {
   margin: 0 0 14px;
   font-weight: 600;
