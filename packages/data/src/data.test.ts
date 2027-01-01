@@ -36,6 +36,11 @@ describe('references', () => {
     expect(parseReference('1 cor 13', books)).toEqual({ book: '1co', chapter: 13, verse: 0 });
     expect(parseReference('psalms 23', books)).toEqual({ book: 'psa', chapter: 23, verse: 0 });
     expect(parseReference('gen', books)).toEqual({ book: 'gen', chapter: 1, verse: 0 });
+    // A book is found by the name the text gives it as well as by the English one.
+    expect(parseReference('james 2:17', books)).toEqual({ book: 'jas', chapter: 2, verse: 17 });
+    expect(parseReference('jacob 2:17', books)).toEqual({ book: 'jas', chapter: 2, verse: 17 });
+    expect(parseReference('judah 1', books)).toEqual({ book: 'jud', chapter: 1, verse: 0 });
+    expect(parseReference('judg 1', books)).toEqual({ book: 'jdg', chapter: 1, verse: 0 });
     expect(parseReference('john 99', books)).toBeNull();
     expect(parseReference('jo 1', books)).toBeNull();
     expect(parseReference('account', books)).toBeNull();

@@ -12,6 +12,8 @@ export interface Book {
   readonly dir: string;
   /** "John" */
   readonly name: string;
+  /** "Jacob" for James: the name as the text renders it, where that differs. It heads the book's own page; finding the book uses `name` and accepts both. */
+  readonly written?: string;
   readonly lang: Language;
   /** Verses in each chapter, first chapter first. */
   readonly chapters: readonly number[];

@@ -20,6 +20,15 @@ BOOKS = [
     ("2JN", "2 John"), ("3JN", "3 John"), ("JUD", "Jude"), ("REV", "Revelation"),
 ]
 
+# The name a book is headed by on its own page, where the text renders that name otherwise
+# than English tradition does: the letter known as "James" begins "Jacob". These follow the
+# lexicon's rendering of the name and are the owner's to add; finding a book (the list,
+# a reference, search) keeps the English name and accepts both.
+AS_WRITTEN = {
+    "JAS": "Jacob",
+    "JUD": "Judah",
+}
+
 NUM = {code: i + 1 for i, (code, _) in enumerate(BOOKS)}
 BY_NAME = {name: code for code, name in BOOKS}
 

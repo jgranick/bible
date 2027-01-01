@@ -678,7 +678,7 @@ npm run build:capacitor -w @bible/app-reader  # then: npx cap add android (or io
 
 | File | Contents |
 |---|---|
-| `books.json` | The books, their language, and the verses in each chapter. |
+| `books.json` | The books, their language, and the verses in each chapter; under `written`, the name the text itself renders where that differs from the English name ("Jacob" for James), from `AS_WRITTEN` in `tools/books.py`. |
 | `ch/<book>/<chapter>.json` | Per verse: tokens `[text, word key, grammar code, gloss with form tags, what follows it in the source]` (and `"tr"` after that for a word only the Textus Receptus has), the plain and reading views as words that point at their token, and under `tr`, by translation, its verses that cover it as `[English verse id, text]`, with `[start, end, Strong's number, token index or -1]` for each tagged word where the translation has them and then `[start, end]` for each run it marks as words of Jesus; and under `wj` the tokens of the verse that take that marking. |
 | `lexicon.<lang>.json` | Per word: lemma, transliteration, gloss, Strong's number, count, form-dependent glosses, issue files that name it. and under `lxx` the other testament's words the Septuagint pairs it with as `[key, lemma, places]`. |
 | `conc/<lang>/<nn>.json` | Every verse a word stands in, in 64 files chosen by word key. |

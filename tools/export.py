@@ -42,7 +42,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
 import reading  # noqa: E402
-from books import BOOKS, book_dir, lang_of  # noqa: E402
+from books import AS_WRITTEN, BOOKS, book_dir, lang_of  # noqa: E402
 from versification import Map  # noqa: E402
 
 OUT = build.ROOT / "build" / "app"
@@ -563,7 +563,8 @@ def main():
     (OUT / "morph.json").write_text(
         json.dumps(morphs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     books = [{"code": code.lower(), "dir": book_dir(code), "name": name, "lang": lang_of(code),
-              "chapters": chapters[book_dir(code)]}
+              "chapters": chapters[book_dir(code)],
+              **({"written": AS_WRITTEN[code]} if code in AS_WRITTEN else {})}
              for code, name in BOOKS if book_dir(code) in chapters]
     (OUT / "books.json").write_text(json.dumps(books, ensure_ascii=False), encoding="utf-8")
     print(f"{OUT.relative_to(build.ROOT)}: {len(books)} books, "

@@ -838,7 +838,7 @@ function placeRead(app: App, fromId: string, toId: string): void {
   const percent = progress(book, from.chapter, from.verse);
   // At rest the margins say only the book and how far; asked, the bar says the verses too.
   app.el.place.textContent = `${book.name} ${from.chapter}:${from.verse}${end}`;
-  app.el.runhead.textContent = book.name;
+  app.el.runhead.textContent = book.written ?? book.name;
   setTitle(app, `${book.name} ${from.chapter}`);
   app.el.runfoot.textContent = `${percent}%`;
   drawPlaces(app);
@@ -928,7 +928,7 @@ async function readBack(app: App, reading: ReadWindow): Promise<void> {
 function readSection(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>): HTMLElement {
   const section = h('section', { class: 'chap', id: sectionOf(chapter.chapter), 'aria-label': `Chapter ${chapter.chapter}` });
   // A book opens with its name; a later chapter with an ornament, which shows its number when asked.
-  if (chapter.chapter === 1) section.append(h('h1', { class: 'title' }, book.name));
+  if (chapter.chapter === 1) section.append(h('h1', { class: 'title' }, book.written ?? book.name));
   else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
   const view = app.settings.view;
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
@@ -2505,7 +2505,7 @@ function openPicker(app: App, typing: boolean): void {
     }
     if (!book) {
       for (const [title, lang] of [['Hebrew scriptures', 'hbo'], ['Greek scriptures', 'grc']] as const) {
-        dialog.append(h('h3', null, title), h('div', { class: 'grid books' }, ...app.books.filter((b) => b.lang === lang).map((b) => h('button', { type: 'button', class: b.code === current?.book ? 'on' : '', onclick: () => (b.chapters.length === 1 ? go(b, 1) : show(b)) }, b.name))));
+        dialog.append(h('h3', null, title), h('div', { class: 'grid books' }, ...app.books.filter((b) => b.lang === lang).map((b) => h('button', { type: 'button', class: b.code === current?.book ? 'on' : '', onclick: () => (b.chapters.length === 1 ? go(b, 1) : show(b)) }, b.name, ...(b.written ? [' ', h('span', { class: 'written' }, b.written)] : [])))));
       }
     } else {
       head.prepend(h('button', { class: 'icon', type: 'button', 'aria-label': 'All books', onclick: () => show(null) }, '‹'));

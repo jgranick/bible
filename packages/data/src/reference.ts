@@ -32,9 +32,9 @@ export function parseReference(input: string, books: readonly Book[]): Reference
   if (!m || !m[1]) return null;
   const want = squash(m[1]);
   if (want.length < 2) return null;
-  let book = books.find((b) => b.code === want || squash(b.name) === want);
+  let book = books.find((b) => b.code === want || squash(b.name) === want || (b.written !== undefined && squash(b.written) === want));
   if (!book) {
-    const starts = books.filter((b) => squash(b.name).startsWith(want));
+    const starts = books.filter((b) => squash(b.name).startsWith(want) || (b.written !== undefined && squash(b.written).startsWith(want)));
     // "ps" and "psalms" for "Psalm"; "jo" is ambiguous and matches nothing.
     if (starts.length === 1) book = starts[0];
     else book = books.find((b) => want.startsWith(squash(b.name)) && want.length - squash(b.name).length <= 1);

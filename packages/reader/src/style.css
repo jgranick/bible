@@ -1301,6 +1301,11 @@ div.poem .source {
   gap: 6px;
 }
 
+.grid.books .written {
+  color: var(--dim);
+  font-size: 0.86em;
+}
+
 .grid.books {
   grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
 }
