@@ -82,9 +82,15 @@ interface App {
   morphology: Readonly<Record<Language, Readonly<Record<string, string>>>> | null;
   /** Bumped on every navigation, so a slow load that finishes late is dropped. */
   generation: number;
-  /** Paged reading: the verse at the top of the page shown, and what watches the page's size. */
-  pageVerse: number;
+  /** Paged reading: the verse at the top of the page shown (its element's id), and what watches the page's size. */
+  pageAt: string;
   pageWatch: ResizeObserver | null;
+  /** Reading: the chapters of one book now drawn as one text. Null while studying. */
+  reading: ReadWindow | null;
+  /** Ends the showing of the bar and the verse numbers over a page being read. */
+  revealTimer: number;
+  /** Set when a press was a hold or a swipe, so the click that ends it does nothing more. */
+  swallow: boolean;
   /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
   landLast: boolean;
   /** What the reader has added of their own. */
@@ -94,6 +100,8 @@ interface App {
   wheeled: number;
   readonly el: {
     place: HTMLButtonElement;
+    modes: HTMLElement;
+    readbar: HTMLElement;
     views: HTMLElement;
     search: HTMLInputElement;
     results: HTMLElement;
@@ -107,6 +115,20 @@ interface App {
 export interface Reader {
   destroy(): void;
 }
+
+/** The chapters of a book drawn one after another for reading, each fetched as the reader nears it. */
+interface ReadWindow {
+  readonly book: Book;
+  /** The chapters drawn, by number: `first` to `last` with none missing. */
+  readonly chapters: Map<number, Chapter>;
+  first: number;
+  last: number;
+  /** The chapter after the last is being fetched. */
+  fetching: boolean;
+}
+
+/** More chapters than this are not kept drawn: those read and left behind are taken away. */
+const READ_CHAPTERS = 5;
 
 const VIEW_LABELS: Readonly<Record<ViewName, string>> = {
   reading: 'Reading',
@@ -149,8 +171,11 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     panel: null,
     lexicon: {},
     morphology: null,
-    pageVerse: 0,
+    pageAt: '',
     pageWatch: null,
+    reading: null,
+    revealTimer: 0,
+    swallow: false,
     landLast: false,
     personal: loadPersonal(host),
     failure: '',
@@ -179,6 +204,8 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   const onScheme = (): void => applyAppearance(app);
   media.addEventListener('change', onScheme);
   await showRoute(app, parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/')));
+  // A page with nothing on it but the text: the way to everything else is shown once, on arrival.
+  if (isReading(app)) reveal(app, true, 4000);
   return {
     destroy() {
       window.removeEventListener('hashchange', onHash);
@@ -196,6 +223,13 @@ function buildShell(root: HTMLElement): App['el'] {
   root.classList.add('reader');
   const place = h('button', { class: 'place', type: 'button', title: 'Choose a book and chapter' }, '…');
   const views = h('div', { class: 'views', role: 'tablist', 'aria-label': 'View' });
+  const modes = h(
+    'div',
+    { class: 'views modes', role: 'group', 'aria-label': 'Reading or studying' },
+    h('button', { type: 'button', dataset: { mode: 'read' }, title: 'The text alone, in pages, with no numbers. Tap the middle of the page for this bar.' }, 'Read'),
+    h('button', { type: 'button', dataset: { mode: 'study' }, title: 'Every verse numbered, every word opening onto its lexicon and its other places' }, 'Study'),
+  );
+  const readbar = h('div', { class: 'readbar' });
   const search = h('input', { class: 'search-input', type: 'search', placeholder: 'Search', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Go to a reference or find a word' });
   const results = h('ul', { class: 'results', hidden: true });
   const page = h('main', { class: 'page', tabindex: '-1' });
@@ -207,15 +241,17 @@ function buildShell(root: HTMLElement): App['el'] {
       'header',
       { class: 'bar' },
       h('div', { class: 'bar-place' }, h('button', { class: 'icon', type: 'button', dataset: { step: '-1' }, title: 'Previous chapter', 'aria-label': 'Previous chapter' }, '‹'), place, h('button', { class: 'icon', type: 'button', dataset: { step: '1' }, title: 'Next chapter', 'aria-label': 'Next chapter' }, '›')),
+      modes,
       views,
       h('div', { class: 'search' }, search, results),
       h('button', { class: 'icon gear', type: 'button', title: 'Settings', 'aria-label': 'Settings', dataset: { action: 'settings' } }, 'Aa'),
     ),
     h('div', { class: 'body' }, page, panel),
+    readbar,
     dialog,
     toast,
   );
-  return { place, views, search, results, page, panel, dialog, toast };
+  return { place, modes, readbar, views, search, results, page, panel, dialog, toast };
 }
 
 function wireShell(app: App): void {
@@ -227,9 +263,29 @@ function wireShell(app: App): void {
   const platform = app.host.platform ? getPlatformName(app.host.platform) : 'web';
   el.search.placeholder = `Reference or word  (${formatAcceleratorForDisplay(SEARCH_ACCELERATOR, platform)})`;
 
+  // A new press: whatever the last one was, it is over.
+  app.root.addEventListener('pointerdown', () => (app.swallow = false), true);
   app.root.addEventListener('click', (event) => {
     const target = event.target as HTMLElement;
     const hit = <T extends HTMLElement>(selector: string): T | null => target.closest<T>(selector);
+    if (app.swallow) return void (app.swallow = false);
+    const mode = hit('[data-mode]')?.dataset['mode'];
+    if (mode === 'read' || mode === 'study') return setMode(app, mode);
+    // The bar over a page being read stays while it is in use.
+    if (isReading(app) && hit('.bar, .readbar')) reveal(app, true);
+    if (isReading(app) && pagerOf(app) && hit('.page') && !hit('a')) {
+      const number = hit('.vn[data-v]');
+      if (number) return studyAt(app, number, { kind: 'verse', verse: Number(number.dataset['v']) });
+      // Text being selected is not a tap.
+      if (document.getSelection()?.isCollapsed === false) return;
+      // As a book is held: the edges turn the page, the middle shows where one is.
+      const box = el.page.getBoundingClientRect();
+      const x = (event.clientX - box.left) / box.width;
+      if (x < 0.22) turnPage(app, -1);
+      else if (x > 0.78) turnPage(app, 1);
+      else reveal(app, !app.root.classList.contains('reveal'));
+      return;
+    }
     const step = hit('[data-step]');
     if (step) return void stepBy(app, step.dataset['step'] === '1' ? 1 : -1);
     if (hit('.place')) return openPicker(app);
@@ -328,7 +384,8 @@ function handleKey(app: App, event: KeyboardEvent): void {
   if (event.key === '/') {
     event.preventDefault();
     app.el.search.focus();
-  } else if (event.key === 'Escape') setPanel(app, null);
+  } else if (event.key === 'Escape' && isReading(app)) reveal(app, !app.root.classList.contains('reveal'));
+  else if (event.key === 'Escape') setPanel(app, null);
   else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') setGlosses(app, GLOSS_ORDER[(GLOSS_ORDER.indexOf(app.settings.glosses) + 1) % GLOSS_ORDER.length] ?? 'all');
   else if (event.key === 'ArrowLeft') turnPage(app, -1);
   else if (event.key === 'ArrowRight') turnPage(app, 1);
@@ -355,9 +412,9 @@ function pageCount(pager: HTMLElement): number {
   return Math.max(1, Math.round((pager.scrollWidth + PAGE_GAP) / pageStep(pager)));
 }
 
-/** Where a verse begins, as a page number. */
-function pageOfVerse(pager: HTMLElement, verse: number): number {
-  const rect = pager.querySelector<HTMLElement>(`#v${verse}`)?.getClientRects()[0];
+/** Where the element with this id begins (a verse, a chapter), as a page number. */
+function pageOf(pager: HTMLElement, id: string): number {
+  const rect = id ? document.getElementById(id)?.getClientRects()[0] : undefined;
   if (!rect) return 0;
   // A verse's number hangs a little to the left of its page, into the gap before it.
   return Math.max(0, Math.floor((rect.left - pager.getBoundingClientRect().left + pager.scrollLeft + PAGE_GAP - 8) / pageStep(pager)));
@@ -372,40 +429,52 @@ function showPage(app: App, pager: HTMLElement, page: number): void {
   // The verse that begins on this page, or failing that the one before: kept so the same
   // text stays in view when the page changes size or is drawn again.
   const box = pager.getBoundingClientRect();
-  let kept = app.pageVerse;
+  let before = app.pageAt;
+  let begins = '';
+  let ends = '';
   for (const verse of pager.querySelectorAll<HTMLElement>('.verse')) {
     const rect = verse.getClientRects()[0];
-    if (!rect || rect.left > box.right) break;
+    if (!rect) continue;
+    if (rect.left > box.right) break;
     if (rect.left >= box.left - (PAGE_GAP - 8)) {
-      kept = Number(verse.id.slice(1));
-      break;
-    }
-    kept = Number(verse.id.slice(1));
+      begins ||= verse.id;
+      ends = verse.id;
+    } else before = verse.id;
   }
-  app.pageVerse = kept;
+  app.pageAt = begins || before;
+  if (app.reading) placeRead(app, app.pageAt, ends || app.pageAt);
 }
 
-/** The next or the previous page; past either end of the chapter, the next or previous chapter. */
+/** The next or the previous page; past either end of what is drawn, the next or previous chapter. */
 function turnPage(app: App, step: -1 | 1): void {
   const pager = pagerOf(app);
   if (!pager) return void stepBy(app, step);
+  if (app.reading) reveal(app, false);
   const to = Math.round(pager.scrollLeft / pageStep(pager)) + step;
   if (to >= 0 && to < pageCount(pager)) return showPage(app, pager, to);
+  const reading = app.reading;
+  if (reading && step < 0 && reading.first > 1) return void readBack(app, reading);
+  if (reading && step > 0 && reading.last < reading.book.chapters.length) {
+    // The next chapter is fetched before it is reached; here it was not there in time, or could not be had.
+    return void extendRead(app, true).then((grew) => (grew ? turnPage(app, 1) : toast(app, 'The next chapter could not be loaded.')));
+  }
   app.landLast = step < 0;
   void stepBy(app, step);
 }
 
 /** Sets a chapter that was just drawn into pages, and keeps it on its page as its size changes. */
-function setPages(app: App, pager: HTMLElement, verse: number): void {
+function setPages(app: App, pager: HTMLElement, at: string): void {
   app.pageWatch?.disconnect();
-  showPage(app, pager, verse > 0 ? pageOfVerse(pager, verse) : 0);
+  showPage(app, pager, pageOf(pager, at));
   // Only a change of size: the first report, of the size it already has, must not move the page.
   let size = `${pager.clientWidth}x${pager.clientHeight}`;
   app.pageWatch = new ResizeObserver(() => {
     const now = `${pager.clientWidth}x${pager.clientHeight}`;
     if (now === size) return;
     size = now;
-    showPage(app, pager, app.pageVerse > 0 ? pageOfVerse(pager, app.pageVerse) : 0);
+    // What stood in for chapters taken away was measured for the old size.
+    pager.querySelectorAll('.spacer').forEach((spacer) => spacer.remove());
+    showPage(app, pager, pageOf(pager, app.pageAt));
   });
   app.pageWatch.observe(pager);
   pager.addEventListener(
@@ -424,9 +493,284 @@ function setPages(app: App, pager: HTMLElement, verse: number): void {
   pager.addEventListener('pointerup', (event) => {
     if (!from) return;
     const dx = event.clientX - from.x;
-    if (Math.abs(dx) > 48 && Math.abs(dx) > 2 * Math.abs(event.clientY - from.y)) turnPage(app, dx < 0 ? 1 : -1);
+    if (Math.abs(dx) > 48 && Math.abs(dx) > 2 * Math.abs(event.clientY - from.y)) {
+      app.swallow = true;
+      turnPage(app, dx < 0 ? 1 : -1);
+    }
     from = null;
   });
+}
+
+/* ---------------------------------------------------------------- reading */
+
+/** Whether the page is one being read: the text alone, in pages, its chapters following one another. */
+function isReading(app: App): boolean {
+  return app.settings.mode === 'read' && app.route.kind === 'read';
+}
+
+/** Keeps the shell in step with the mode: the bar is part of the page while studying, and over it while reading. */
+function syncMode(app: App): void {
+  const reading = isReading(app);
+  app.root.classList.toggle('mode-read', reading);
+  if (!reading) {
+    window.clearTimeout(app.revealTimer);
+    app.root.classList.remove('reveal');
+    app.reading = null;
+  }
+  app.el.modes.querySelectorAll<HTMLElement>('[data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['mode'] === app.settings.mode)));
+}
+
+/**
+ * Shows or hides what a page being read leaves out: the bar, the place, and a number at each
+ * verse's beginning. Shown, it goes again by itself unless it is in use.
+ */
+function reveal(app: App, on: boolean, linger = 5000): void {
+  window.clearTimeout(app.revealTimer);
+  app.root.classList.toggle('reveal', on && isReading(app));
+  if (!on) return;
+  app.revealTimer = window.setTimeout(() => {
+    const busy = app.el.dialog.open || document.activeElement === app.el.search || !!app.root.querySelector('.bar:hover, .readbar:hover');
+    reveal(app, busy, 2500);
+  }, linger);
+}
+
+function sectionOf(chapter: number): string {
+  return 'c' + chapter;
+}
+
+/** The chapter and verse an element's id names while reading ("v5-12"). */
+function readPlace(id: string): { chapter: number; verse: number } | null {
+  const found = /^v(\d+)-(\d+)$/.exec(id);
+  return found ? { chapter: Number(found[1]), verse: Number(found[2]) } : null;
+}
+
+/**
+ * Records where the page shown is: for the bar, for the address, and for opening here again.
+ * Then sees to it that the text goes on past the pages drawn.
+ */
+function placeRead(app: App, fromId: string, toId: string): void {
+  const reading = app.reading;
+  const from = readPlace(fromId);
+  if (!reading || !from) return;
+  const to = readPlace(toId) ?? from;
+  const { book } = reading;
+  const ref: Reference = { book: book.code, chapter: from.chapter, verse: from.verse };
+  app.route = { kind: 'read', ref };
+  app.chapter = reading.chapters.get(from.chapter) ?? app.chapter;
+  app.settings.last = formatVerseId(ref);
+  saveSettings(app.host, app.settings);
+  history.replaceState(null, '', '#/' + app.settings.last.replace(/\./g, '/'));
+  app.el.place.textContent = formatReference({ ...ref, verse: 0 }, app.books);
+  const total = book.chapters.reduce((sum, verses) => sum + verses, 0);
+  const done = book.chapters.slice(0, from.chapter - 1).reduce((sum, verses) => sum + verses, 0) + from.verse - 1;
+  const end = to.chapter !== from.chapter ? `–${to.chapter}:${to.verse}` : to.verse !== from.verse ? `–${to.verse}` : '';
+  const where = app.el.readbar.querySelector('.where');
+  if (where) where.textContent = `${book.name} ${from.chapter}:${from.verse}${end} · ${Math.round((100 * done) / Math.max(total, 1))}%`;
+  void extendRead(app, false);
+}
+
+/**
+ * Draws the chapter after the last, when the page shown is near the end of what is drawn (or,
+ * asked for outright, now). Chapters read and left well behind are then taken away.
+ */
+async function extendRead(app: App, now: boolean): Promise<boolean> {
+  const reading = app.reading;
+  const pager = pagerOf(app);
+  if (!reading || !pager || reading.fetching || reading.last >= reading.book.chapters.length) return false;
+  if (!now && Math.round(pager.scrollLeft / pageStep(pager)) < pageCount(pager) - 2) return false;
+  reading.fetching = true;
+  const chapter = await loadChapter(app.library, reading.book, reading.last + 1).catch(() => null);
+  reading.fetching = false;
+  // The page may have been drawn again meanwhile (a view, a setting); the chapter goes onto the one there now.
+  const article = app.reading === reading ? pagerOf(app)?.querySelector<HTMLElement>('.chapter') : null;
+  if (!chapter || !article) return false;
+  reading.last += 1;
+  reading.chapters.set(reading.last, chapter);
+  article.append(readSection(app, reading.book, chapter));
+  if (reading.last === reading.book.chapters.length) article.append(bookEnd(app, reading.book, chapter));
+  trimRead(app, reading);
+  void extendRead(app, false);
+  return true;
+}
+
+/**
+ * Takes away the chapters well behind the page shown. What comes after them is set exactly as
+ * it was: the first chapter left keeps its place in its page, held there by a blank of the
+ * height the text before it took, so no line on the page shown moves.
+ */
+function trimRead(app: App, reading: ReadWindow): void {
+  const pager = pagerOf(app);
+  const here = app.route.kind === 'read' ? app.route.ref.chapter : 0;
+  const keep = here - 1;
+  if (!pager || reading.last - reading.first + 1 <= READ_CHAPTERS || keep <= reading.first) return;
+  const section = document.getElementById(sectionOf(keep));
+  const rect = section?.getClientRects()[0];
+  if (!section || !rect) return;
+  const box = pager.getBoundingClientRect();
+  const pages = Math.round((rect.left - box.left + pager.scrollLeft) / pageStep(pager));
+  const offset = rect.top - box.top;
+  const at = pager.scrollLeft;
+  for (let chapter = reading.first; chapter < keep; chapter += 1) {
+    document.getElementById(sectionOf(chapter))?.remove();
+    reading.chapters.delete(chapter);
+  }
+  reading.first = keep;
+  section.classList.remove('top');
+  if (offset > 0.5) section.prepend(h('div', { class: 'spacer', style: `height:${offset}px` }));
+  pager.scrollLeft = at - pages * pageStep(pager);
+}
+
+/**
+ * The page before the first drawn: the chapter before is drawn ahead of it. What was first
+ * still begins its own page, so the pages already read are the same pages on the way forward.
+ */
+async function readBack(app: App, reading: ReadWindow): Promise<void> {
+  if (reading.fetching) return;
+  reading.fetching = true;
+  const chapter = await loadChapter(app.library, reading.book, reading.first - 1).catch(() => null);
+  reading.fetching = false;
+  const pager = app.reading === reading ? pagerOf(app) : null;
+  const article = pager?.querySelector<HTMLElement>('.chapter');
+  const first = document.getElementById(sectionOf(reading.first));
+  if (!chapter) return toast(app, 'The chapter before could not be loaded.');
+  if (!pager || !article || !first) return;
+  first.classList.add('top');
+  reading.first -= 1;
+  reading.chapters.set(reading.first, chapter);
+  article.prepend(readSection(app, reading.book, chapter));
+  showPage(app, pager, pageOf(pager, first.id) - 1);
+}
+
+/** One chapter of a text being read: a mark where it begins, then its verses as running text. */
+function readSection(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>): HTMLElement {
+  const section = h('section', { class: 'chap', id: sectionOf(chapter.chapter), 'aria-label': `Chapter ${chapter.chapter}` });
+  // A book opens with its name; a later chapter with an ornament, which shows its number when asked.
+  if (chapter.chapter === 1) section.append(h('h1', { class: 'title' }, book.name));
+  else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
+  const view = app.settings.view;
+  const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
+  const flows = flowOf(app, chapter, view, 'float', rtl);
+  if (flows.some((flow) => flow.childNodes.length)) section.append(...flows);
+  else section.append(h('p', { class: 'flow dim' }, 'Nothing of yours is written in this chapter yet.'));
+  return section;
+}
+
+/** What closes a book being read: the way on, and whose work the text is. */
+function bookEnd(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>): HTMLElement {
+  const next = stepChapter({ book: book.code, chapter: book.chapters.length, verse: 0 }, 1, app.books);
+  return h(
+    'div',
+    { class: 'bookend' },
+    h('nav', { class: 'turn' }, h('span', null), next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null)),
+    credits(app, chapter),
+  );
+}
+
+/** Draws the chapters being read as one text in pages, at the place they were, or at the first page. */
+function renderRead(app: App, chapter: Readonly<Chapter>, book: Readonly<Book>, kept: string): void {
+  let reading = app.reading;
+  if (!reading || reading.book !== book || !reading.chapters.has(chapter.chapter)) {
+    reading = app.reading = { book, chapters: new Map([[chapter.chapter, chapter]]), first: chapter.chapter, last: chapter.chapter, fetching: false };
+    kept = '';
+  }
+  const view = app.settings.view;
+  const article = h('article', { class: chapterClass(app, chapter, view) });
+  for (let at = reading.first; at <= reading.last; at += 1) {
+    const drawn = reading.chapters.get(at);
+    if (drawn) article.append(readSection(app, book, drawn));
+  }
+  if (reading.last === book.chapters.length) article.append(bookEnd(app, book, chapter));
+  const pager = h('div', { class: 'pager' }, article);
+  clear(app.el.readbar);
+  const tools = view === 'interlinear' ? glossSwitch(app) : view === 'translation' ? translationSwitch(app) : null;
+  app.el.readbar.append(h('span', { class: 'where' }), ...(tools ? [tools] : []));
+  app.el.page.append(pager);
+  holdToStudy(app, pager);
+  setPages(app, pager, kept);
+}
+
+/** A word held down while reading is opened for study, where it stands. */
+function holdToStudy(app: App, pager: HTMLElement): void {
+  let timer = 0;
+  let from = { x: 0, y: 0 };
+  const stop = (): void => {
+    window.clearTimeout(timer);
+    timer = 0;
+  };
+  pager.addEventListener('pointerdown', (event) => {
+    stop();
+    const word = (event.target as HTMLElement).closest<HTMLElement>('.w[data-t]');
+    if (!word || event.button !== 0) return;
+    from = { x: event.clientX, y: event.clientY };
+    timer = window.setTimeout(() => {
+      timer = 0;
+      app.swallow = true;
+      studyAt(app, word, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
+    }, 520);
+  });
+  pager.addEventListener('pointermove', (event) => {
+    if (timer && Math.hypot(event.clientX - from.x, event.clientY - from.y) > 8) stop();
+  });
+  for (const type of ['pointerup', 'pointercancel', 'pointerleave'] as const) pager.addEventListener(type, stop);
+  // Under a finger a hold would otherwise call up the system's own menu over the word.
+  pager.addEventListener('contextmenu', (event) => {
+    if (app.swallow || timer) event.preventDefault();
+  });
+}
+
+/** Leaves reading for study at a word or a verse of the page being read, and opens it. */
+function studyAt(app: App, within: HTMLElement, panel: NonNullable<Panel>): void {
+  const reading = app.reading;
+  const chapter = reading?.chapters.get(Number(within.closest<HTMLElement>('.chap')?.id.slice(1)));
+  if (!reading || !chapter) return;
+  app.chapter = chapter;
+  app.route = { kind: 'read', ref: { book: reading.book.code, chapter: chapter.chapter, verse: panel.verse } };
+  setMode(app, 'study');
+  setPanel(app, panel);
+}
+
+/** Changes between reading and studying, at the same place in the text. */
+function setMode(app: App, mode: Settings['mode']): void {
+  if (app.settings.mode === mode) return;
+  // Reading keeps its place as it goes. Studying, the place is the verse at the top of what is in view.
+  let verse = app.route.kind === 'read' ? app.route.ref.verse : 0;
+  if (mode === 'read' && app.route.kind === 'read') {
+    const top = app.el.page.getBoundingClientRect().top;
+    const at = pagerOf(app) ? app.pageAt : ([...app.el.page.querySelectorAll<HTMLElement>('.verse')].find((v) => v.getBoundingClientRect().bottom > top + 4)?.id ?? '');
+    verse = Number(at.slice(1)) || 0;
+  }
+  app.settings.mode = mode;
+  saveSettings(app.host, app.settings);
+  app.reading = null;
+  if (app.route.kind !== 'read') return syncMode(app);
+  app.route = { kind: 'read', ref: { ...app.route.ref, verse } };
+  app.el.place.textContent = formatReference({ ...app.route.ref, verse: 0 }, app.books);
+  history.replaceState(null, '', '#/' + formatVerseId(app.route.ref).replace(/\./g, '/'));
+  app.panel = null;
+  renderPanel(app);
+  renderChapter(app);
+  land(app, verse, mode === 'study', true);
+  if (mode === 'read') reveal(app, true, 2500);
+}
+
+/** Brings a verse of the chapter just drawn into view, or the chapter's beginning. */
+function land(app: App, verse: number, flash: boolean, fresh: boolean): void {
+  const chapter = app.chapter;
+  if (!chapter) return;
+  const idOf = (n: number): string => (app.reading ? `v${chapter.chapter}-${n}` : `v${n}`);
+  const target = verse > 0 ? document.getElementById(idOf(verse)) : null;
+  const pager = pagerOf(app);
+  if (pager) {
+    const last = app.landLast && !target;
+    app.landLast = false;
+    app.pageAt = '';
+    // Turning back into a chapter lands where its last verse begins, not on what comes after it.
+    showPage(app, pager, target ? pageOf(pager, target.id) : last ? pageOf(pager, idOf(chapter.verses.at(-1)?.n ?? 0)) : 0);
+    if (flash) target?.classList.add('flash');
+  } else if (target) {
+    target.scrollIntoView({ block: 'center' });
+    if (flash) target.classList.add('flash');
+  } else if (fresh) app.el.page.scrollTop = 0;
 }
 
 function applyAppearance(app: App): void {
@@ -469,6 +813,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
   app.route = route;
   app.panel = null;
   renderPanel(app);
+  syncMode(app);
   if (route.kind !== 'read') app.el.page.classList.remove('paged');
   app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === app.settings.view)));
   if (route.kind === 'read') {
@@ -489,6 +834,8 @@ async function showRoute(app: App, route: Route): Promise<void> {
       app.el.page.classList.remove('loading');
       app.chapter = chapter;
     }
+    // A place asked for begins its own text: the chapter named is the first drawn.
+    app.reading = null;
     renderChapter(app);
     void needLexicon(app, book.lang);
     // The chapter after this one is fetched ahead, so turning to it does not wait (and, where
@@ -496,19 +843,8 @@ async function showRoute(app: App, route: Route): Promise<void> {
     const ahead = stepChapter(route.ref, 1, app.books);
     const aheadBook = ahead && app.books.find((b) => b.code === ahead.book);
     if (ahead && aheadBook) void loadChapter(app.library, aheadBook, ahead.chapter).catch(() => undefined);
-    const target = route.ref.verse > 0 ? app.el.page.querySelector<HTMLElement>(`#v${route.ref.verse}`) : null;
-    const pager = pagerOf(app);
-    if (pager) {
-      const last = app.landLast && !target;
-      app.landLast = false;
-      app.pageVerse = 0;
-      // Turning back into a chapter lands where its last verse begins, not on the credits after it.
-      showPage(app, pager, target ? pageOfVerse(pager, route.ref.verse) : last ? pageOfVerse(pager, app.chapter?.verses.at(-1)?.n ?? 0) : 0);
-      target?.classList.add('flash');
-    } else if (target) {
-      target.scrollIntoView({ block: 'center' });
-      target.classList.add('flash');
-    } else if (!sameChapter) app.el.page.scrollTop = 0;
+    // Opening where one left off needs no mark; a place gone to is marked.
+    land(app, route.ref.verse, generation > 1, !sameChapter);
   } else if (route.kind === 'word') {
     app.chapter = null;
     await renderWordPage(app, route.lang, route.key, generation);
@@ -715,11 +1051,12 @@ function renderChapter(app: App): void {
   const { page } = app.el;
   const chapter = app.chapter;
   // Drawn again in place (a setting, a view), a paged chapter stays at the verse it showed.
-  const kept = page.querySelector('.pager') ? app.pageVerse : 0;
+  const kept = page.querySelector('.pager') ? app.pageAt : '';
   app.pageWatch?.disconnect();
   app.pageWatch = null;
   clear(page);
-  page.classList.toggle('paged', app.settings.paging && !!chapter && app.route.kind === 'read');
+  syncMode(app);
+  page.classList.toggle('paged', (app.settings.paging || isReading(app)) && !!chapter && app.route.kind === 'read');
   if (!chapter || app.route.kind !== 'read') {
     page.append(
       h(
@@ -733,23 +1070,15 @@ function renderChapter(app: App): void {
   }
   const view = app.settings.view;
   const book = app.books.find((b) => b.code === chapter.book);
+  if (book && isReading(app)) {
+    renderRead(app, chapter, book, kept);
+    return markSelection(app);
+  }
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
-  const article = h('article', { class: `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses === 'all' ? '' : ' no-glosses') + (app.settings.glosses === 'rare' ? ' helps' : '') + (rtl ? ' rtl' : '') + (app.settings.redLetters ? ' red-letters' : '') });
+  const article = h('article', { class: chapterClass(app, chapter, view) });
   const heading = h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter)));
-  if (view === 'interlinear') {
-    article.append(
-      h(
-        'div',
-        { class: 'head' },
-        heading,
-        h(
-          'div',
-          { class: 'views switch', role: 'group', 'aria-label': 'Glosses' },
-          ...GLOSS_ORDER.map((glosses) => h('button', { type: 'button', dataset: { glosses }, 'aria-selected': String(glosses === app.settings.glosses), title: GLOSS_HINTS[glosses] }, GLOSS_LABELS[glosses])),
-        ),
-      ),
-    );
-  } else if (view === 'translation' || app.settings.parallel || app.settings.beside === 'translation') {
+  if (view === 'interlinear') article.append(h('div', { class: 'head' }, heading, glossSwitch(app)));
+  else if (view === 'translation' || app.settings.parallel || app.settings.beside === 'translation') {
     article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
   } else article.append(heading);
   // Writing one's own translation is done a verse to a line, whatever the layout chosen.
@@ -770,31 +1099,7 @@ function renderChapter(app: App): void {
       row.append(text);
       article.append(row);
     }
-  } else {
-    // Running text, as the original is written: the verses follow one another in a paragraph,
-    // with small numbers or with none.
-    // A paragraph of the source begins a new one here; a closed break is a smaller gap.
-    let flow = h('p', { class: 'flow', dir: rtl ? 'rtl' : null });
-    for (const verse of chapter.verses) {
-      if (verse.par && flow.childNodes.length) {
-        article.append(flow);
-        flow = h('p', { class: 'flow par-' + verse.par, dir: rtl ? 'rtl' : null });
-      }
-      const span = h('span', { class: 'verse' + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
-      if (verses === 'inline') {
-        span.append(h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)), '\u00a0');
-      }
-      span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
-      flow.append(span);
-      // A paragraph that begins inside the verse: a break before the word it begins at.
-      if (view !== 'translation') {
-        for (const index of verse.breaks ?? []) {
-          span.querySelector(`.w[data-t="${index}"]`)?.before(h('span', { class: 'parbreak' }));
-        }
-      }
-    }
-    article.append(flow);
-  }
+  } else article.append(...flowOf(app, chapter, view, verses, rtl));
   const prev = stepChapter(app.route.ref, -1, app.books);
   const next = stepChapter(app.route.ref, 1, app.books);
   article.append(
@@ -804,12 +1109,7 @@ function renderChapter(app: App): void {
       prev ? h('a', { href: '#/' + formatVerseId(prev).replace(/\./g, '/') }, '← ' + formatReference(prev, app.books)) : h('span', null),
       next ? h('a', { href: '#/' + formatVerseId(next).replace(/\./g, '/') }, formatReference(next, app.books) + ' →') : h('span', null),
     ),
-    h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `,
-      ...(chapter.verses.some((verse) => verse.tokens.some((token) => token[5]))
-        ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
-        : []),
-      ...(chapter.lang === 'grc' ? ['The Greek paragraphs are those of the SBL edition (CC BY 4.0), an editor\u2019s and not the manuscripts\u2019. '] : []),
-      h('a', { href: '#/guide' }, 'How to read this'), ' · ', h('a', { href: '#/sources' }, 'Sources and licenses')),
+    credits(app, chapter),
   );
   if (app.settings.paging) {
     const pager = h('div', { class: 'pager' }, article);
@@ -818,6 +1118,69 @@ function renderChapter(app: App): void {
     setPages(app, pager, kept);
   } else page.append(article);
   markSelection(app);
+}
+
+function chapterClass(app: App, chapter: Readonly<Chapter>, view: ViewName): string {
+  const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
+  return `chapter view-${view} lang-${chapter.lang}` + (app.settings.glosses === 'all' ? '' : ' no-glosses') + (app.settings.glosses === 'rare' ? ' helps' : '') + (rtl ? ' rtl' : '') + (app.settings.redLetters ? ' red-letters' : '');
+}
+
+/** How much the interlinear glosses: every word, the rarer words, or none. */
+function glossSwitch(app: App): HTMLElement {
+  return h(
+    'div',
+    { class: 'views switch', role: 'group', 'aria-label': 'Glosses' },
+    ...GLOSS_ORDER.map((glosses) => h('button', { type: 'button', dataset: { glosses }, 'aria-selected': String(glosses === app.settings.glosses), title: GLOSS_HINTS[glosses] }, GLOSS_LABELS[glosses])),
+  );
+}
+
+/**
+ * A chapter as running text, the way the original is written: the verses follow one another
+ * in the text's paragraphs. Their numbers are small in the line, absent, or (for a page being
+ * read) afloat over each verse's first word, taking no room and unseen until asked for.
+ */
+function flowOf(app: App, chapter: Readonly<Chapter>, view: ViewName, numbers: 'inline' | 'none' | 'float', rtl: boolean): HTMLElement[] {
+  const flows: HTMLElement[] = [];
+  const mine = numbers === 'float' && view === 'translation' && translationName(app) === MINE;
+  // A paragraph of the source begins a new one here; a closed break is a smaller gap.
+  let flow = h('p', { class: 'flow', dir: rtl ? 'rtl' : null });
+  for (const verse of chapter.verses) {
+    // Read back, one's own translation is what has been written and no more.
+    if (mine && !app.personal.translation[`${chapter.book}.${chapter.chapter}.${verse.n}`]) continue;
+    if (verse.par && flow.childNodes.length) {
+      flows.push(flow);
+      flow = h('p', { class: 'flow par-' + verse.par, dir: rtl ? 'rtl' : null });
+    }
+    const span = h('span', { class: 'verse' + (verse.lines ? ' poem' : ''), id: numbers === 'float' ? `v${chapter.chapter}-${verse.n}` : 'v' + verse.n });
+    const number = (): HTMLElement => h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n));
+    if (numbers === 'inline') span.append(number(), '\u00a0');
+    span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
+    if (numbers === 'float') {
+      // The number rides on the verse's first word, so it is never parted from it by the end of a line.
+      const first = span.querySelector<HTMLElement>('.w') ?? span.insertBefore(h('span', null), span.firstChild);
+      first.classList.add('first');
+      first.prepend(number());
+    }
+    flow.append(span);
+    // A paragraph that begins inside the verse: a break before the word it begins at.
+    if (view !== 'translation') {
+      for (const index of verse.breaks ?? []) {
+        span.querySelector(`.w[data-t="${index}"]`)?.before(h('span', { class: 'parbreak' }));
+      }
+    }
+  }
+  flows.push(flow);
+  return flows;
+}
+
+/** Whose work a chapter's text is. */
+function credits(app: App, chapter: Readonly<Chapter>): HTMLElement {
+  return h('p', { class: 'credits' }, `Greek and Hebrew from the MACULA datasets (CC BY 4.0); translation: ${app.translations[translationName(app)]?.credit ?? ''} `,
+    ...(chapter.verses.some((verse) => verse.tokens.some((token) => token[5]))
+      ? ['Words in ⟦ ⟧ are only in the Textus Receptus, not in the SBL text; they are taken from the STEPBible amalgamated Greek New Testament (CC BY 4.0). ']
+      : []),
+    ...(chapter.lang === 'grc' ? ['The Greek paragraphs are those of the SBL edition (CC BY 4.0), an editor\u2019s and not the manuscripts\u2019. '] : []),
+    h('a', { href: '#/guide' }, 'How to read this'), ' · ', h('a', { href: '#/sources' }, 'Sources and licenses'));
 }
 
 /** Marks the selected word, and every other place in the chapter the same word stands. */
@@ -1562,7 +1925,7 @@ function openSettings(app: App): void {
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
-      choice('Reading', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
+      choice('The page while studying', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
       choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
       choice('Beside it, on a wide page', settings.beside, [['none', 'Nothing'], ...(['interlinear', 'reading', 'translation'] as const).filter((v) => v !== settings.view).map((v) => [v, VIEW_LABELS[v]] as const)], (v) => (settings.beside = v)),
       ...(settings.verses[settings.view] === 'lines' && (settings.beside === 'none' || settings.beside === settings.view) ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),

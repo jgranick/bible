@@ -477,6 +477,16 @@ npm run typecheck
 
 What the reader does:
 
+- **Reading and studying.** The reader opens for reading: the text alone in pages, with no
+  verse or chapter numbers, the chapters of a book following one another on the same
+  page with an ornament between them (a chapter is fetched as the page nears it, and
+  chapters left well behind are taken away without moving a line). A tap on the middle
+  of the page shows the bar, the place ("John 5:1–7 · 19%") and, over each verse's first
+  word, its number, for a few seconds; the edges turn the page. The place is kept to the
+  verse, so the reader opens on the page it was left at. A word held down, or a verse
+  number pressed while the numbers show, opens that place for study: every verse
+  numbered and every word opening, as described below. The three views, the glosses
+  and the translation can be changed in either.
 - **Interlinear, reading and translation views** of a chapter, switched from the bar, in
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
@@ -561,7 +571,7 @@ What the reader does:
   says the Septuagint puts for it, and a Greek word the Hebrew words it is put for, each
   with our gloss, the number of places, and a link. The pairing is the source's and does
   not cover every place.
-- **Pages or scrolling.** With "Pages" chosen in the settings a chapter is set in pages
+- **Pages or scrolling, while studying.** With "Pages" chosen in the settings a chapter is set in pages
   that turn with the arrow keys, Page Up and Page Down, the space bar, the wheel, a swipe
   or the buttons under the page; past its last page comes the next chapter. The page
   keeps its verse when the window changes size.

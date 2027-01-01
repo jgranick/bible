@@ -6,17 +6,33 @@ here each original word is given one English word, the same one wherever it stan
 the grammar is printed from the word's form. The result is rougher than a translation and
 shows more of what the text says and of what it leaves unsaid.
 
+## Reading and studying
+
+The text opens for **reading**: a page of words and nothing else, turned like the pages of
+a book. There are no verse numbers and no chapter numbers, and one chapter follows another
+on the same page with a small ornament between them.
+
+- Tap the right or left edge of the page to turn it (or swipe, or use the arrow keys).
+- Tap the middle of the page to see where you are: the book, the chapter and verses on
+  the page, and how far through the book it is. A small number appears over the start of
+  each verse, and each ornament shows its chapter. All of it goes again after a few
+  seconds, or at the next tap.
+- Hold a word down to open it for study, or press a verse's number while the numbers show.
+
+**Study** (in the bar) is the same text with every verse numbered, where any word can be
+selected to see what it is. **Read** goes back to the page, at the same place.
+
 ## The three views
 
-- **Interlinear** is the original text. The switch beside the chapter name sets what
-  stands under it: a gloss under every word, *helps* (a gloss only under the rarer words,
+- **Interlinear** is the original text. The switch beside the chapter name (while
+  reading, at the foot of the page when its middle is tapped) sets what stands under it: a gloss under every word, *helps* (a gloss only under the rarer words,
   and none under a word you have marked as known), or nothing, the original alone.
 - **Reading** is the same English words put into English order. Words are moved and
   never changed, so a word that is the same in two verses is the same in both.
 - **Translation** is a published translation, for comparison: the Berean Standard Bible
   or the King James Version.
 
-Select any word to see what it is: the original word, its form said in plain words, what
+While studying, select any word to see what it is: the original word, its form said in plain words, what
 the public dictionaries say of it, and every other place it stands.
 
 ## What the marks mean

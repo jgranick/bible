@@ -4,6 +4,11 @@ import { getStorageJSONOr, setStorageJSON } from '@flighthq/preferences';
 import type { ReaderHost } from './host.ts';
 
 export interface Settings {
+  /**
+   * What the reader is doing: reading, where the page holds the text and nothing else, or
+   * studying, where every verse has its number and every word opens.
+   */
+  mode: 'read' | 'study';
   view: ViewName;
   /** The translation shown; empty for the first the data offers. */
   translation: string;
@@ -63,6 +68,7 @@ const KEY = 'bible.reader.settings';
 
 export function defaultSettings(): Settings {
   return {
+    mode: 'read',
     view: 'reading',
     translation: '',
     originals: { grc: [], hbo: [] },
@@ -91,6 +97,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (!host.preferences) return settings;
   const saved = getStorageJSONOr<Partial<Settings>>(host.preferences, KEY, {}).value;
   if (!saved || typeof saved !== 'object') return settings;
+  if (saved.mode === 'read' || saved.mode === 'study') settings.mode = saved.mode;
   if (saved.view === 'reading' || saved.view === 'interlinear' || saved.view === 'translation') settings.view = saved.view;
   // The plain and original views became the one interlinear view.
   else if (['plain', 'original'].includes(String(saved.view))) settings.view = 'interlinear';
