@@ -502,8 +502,9 @@ What the reader does:
   one in John, two in the Psalms); each is a button at the foot of the page and a line at
   the top of the book picker, and the keys 1 to 9 go to them in order. Going to a place
   makes it the one read from. Looking a verse up leaves every place where it was, and
-  turning pages from there moves none of them. They are kept on the device with the
-  other settings.
+  turning pages from there moves none of them; "Move … here" then brings the place last
+  read from to the page shown. The book picker puts them in another order or forgets
+  one. They are kept on the device with the other settings.
 - **A verse gone to heads its page.** A reference, a place gone back to, and the page
   the reader was last on all open with that verse's first line at the top of a page; the
   page before it ends short, as at a chapter's end.

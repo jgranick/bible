@@ -1404,6 +1404,44 @@ div.poem .source {
   opacity: 0;
 }
 
+/* The edges of a page being read turn it: said, while the bar is shown, by an arrow at each. */
+.edge {
+  display: none;
+}
+
+.reader.mode-read .edge {
+  display: flex;
+  position: absolute;
+  top: 50%;
+  z-index: 24;
+  width: 26px;
+  height: 64px;
+  margin-top: -32px;
+  align-items: center;
+  justify-content: center;
+  font: 300 30px/1 var(--sans);
+  color: var(--accent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.reader.mode-read .edge.prev {
+  left: env(safe-area-inset-left);
+}
+
+.reader.mode-read .edge.next {
+  right: env(safe-area-inset-right);
+}
+
+.reader.mode-read.reveal .edge {
+  opacity: 0.75;
+}
+
+.reader .places li > button[disabled] {
+  opacity: 0.3;
+}
+
 /* In the bar over a page being read: the way to anywhere, the place, the text shown, the settings. */
 .reader.mode-read .bar [data-step],
 .reader.mode-read .bar .search {

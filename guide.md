@@ -21,9 +21,10 @@ book, and the margin under it says how far through the book you are.
   reference or a word, or choose a book and chapter.
 - To read in several parts of the text and go between them, keep a *place* in each: press
   **+** at the foot of the page. A place is a bookmark that moves: it follows the page as
-  you turn it. Your places are listed at the foot of the page (and in the list of books,
-  where one can be forgotten); press one to go back to it. Looking a verse up does not
-  move any of them.
+  you turn it. Your places are listed at the foot of the page; press one to go back to
+  it. Looking a verse up does not move any of them, but "Move … here" at the foot of the
+  page then brings the place you were reading from to where you now are. In the list of
+  books your places can be put in another order, or forgotten.
 - **Study**, at the foot of the page, is the same page with every verse numbered, where
   any word can be selected to see what it is. Holding a word down while reading opens it
   there directly. **← Reading** goes back to the page, at the same place.
@@ -34,7 +35,7 @@ book, and the margin under it says how far through the book you are.
   reading, at the foot of the page when its middle is tapped, or under the view's name
   on a narrow screen) sets what stands under it: a gloss under every word, *helps* (a gloss only under the rarer words,
   and none under a word you have marked as known), or nothing, the original alone.
-- **Reading** is the same English words put into English order. Words are moved and
+- **Literal** is the same English words put into English order. Words are moved and
   never changed, so a word that is the same in two verses is the same in both.
 - **Translation** is a published translation, for comparison: the Berean Standard Bible
   or the King James Version.

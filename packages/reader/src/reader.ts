@@ -95,6 +95,8 @@ interface App {
   aim: string;
   /** The verse reading was left at for study (a verse id): gone back to, if it is still in sight. */
   left: string;
+  /** The place that was being read from when the reader went elsewhere (its id): it can be brought along. */
+  lastPlace: string;
   /** The place being gone to (its id): it becomes the one read from on arrival. */
   going: string;
   /** Set when a press was a hold or a swipe, so the click that ends it does nothing more. */
@@ -141,7 +143,7 @@ interface ReadWindow {
 const READ_CHAPTERS = 5;
 
 const VIEW_LABELS: Readonly<Record<ViewName, string>> = {
-  reading: 'Reading',
+  reading: 'Literal',
   interlinear: 'Interlinear',
   translation: 'Translation',
 };
@@ -153,7 +155,7 @@ const VIEW_HINTS: Readonly<Record<ViewName, string>> = {
 /** A verse can also be set as one line of the plain rendering or of the original alone. */
 type LineKind = ViewName | 'plain' | 'original';
 const LINE_LABELS: Readonly<Record<Exclude<LineKind, 'interlinear'>, string>> = {
-  reading: 'Reading',
+  reading: 'Literal',
   plain: 'Plain: the same words in the original order',
   original: 'Original',
   translation: 'Translation',
@@ -187,6 +189,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     revealTimer: 0,
     carry: false,
     going: '',
+    lastPlace: '',
     left: '',
     aim: '',
     swallow: false,
@@ -269,6 +272,9 @@ function buildShell(root: HTMLElement): App['el'] {
     h('div', { class: 'body' }, page, panel),
     runhead,
     runfoot,
+    // Shown with the bar: the edges of the page are what turn it.
+    h('div', { class: 'edge prev', 'aria-hidden': 'true' }, '‹'),
+    h('div', { class: 'edge next', 'aria-hidden': 'true' }, '›'),
     readbar,
     dialog,
     toast,
@@ -337,7 +343,7 @@ function wireShell(app: App): void {
     const mode = hit('[data-mode]')?.dataset['mode'];
     if (mode === 'read' || mode === 'study') return setMode(app, mode);
     const place = hit('[data-place]')?.dataset['place'];
-    if (place) return place === '+' ? addPlace(app) : goToPlace(app, place);
+    if (place) return place === '+' ? addPlace(app) : place === 'move' ? movePlace(app) : goToPlace(app, place);
     // The bar over a page being read stays while it is in use.
     if (isReading(app) && hit('.bar, .readbar')) reveal(app, true);
     if (isReading(app) && pagerOf(app) && hit('.page') && !hit('a')) {
@@ -550,6 +556,19 @@ function progress(book: Readonly<Book>, chapter: number, verse: number): number 
   return Math.round((100 * done) / Math.max(total, 1));
 }
 
+/** Moves a place one step earlier or later among the reader's places. */
+function reorderPlace(app: App, id: string, by: -1 | 1): void {
+  const { places } = app.settings;
+  const at = places.findIndex((place) => place.id === id);
+  const other = places[at + by];
+  const place = places[at];
+  if (!place || !other) return;
+  places[at] = other;
+  places[at + by] = place;
+  saveSettings(app.host, app.settings);
+  drawPlaces(app);
+}
+
 /** The reader's places in the order they were made, each as an address and in words. */
 function readingPlaces(app: App): { id: string; now: boolean; hash: string; label: string; percent: number }[] {
   return app.settings.places.flatMap((place) => {
@@ -571,6 +590,17 @@ function goToPlace(app: App, id: string): void {
   }
   app.going = id;
   location.hash = place.hash;
+}
+
+/** Brings the place last read from to the page shown, to be read from here. */
+function movePlace(app: App): void {
+  const place = app.settings.places.find((p) => p.id === app.lastPlace);
+  if (!place || app.route.kind !== 'read') return;
+  place.at = formatVerseId(app.route.ref);
+  place.when = Date.now();
+  app.settings.place = place.id;
+  saveSettings(app.host, app.settings);
+  drawPlaces(app);
 }
 
 /** Makes the page shown a new place, and the one read from. */
@@ -598,6 +628,9 @@ function drawPlaces(app: App): void {
     ),
     h('button', { type: 'button', class: 'thread add', dataset: { place: '+' }, title: 'Keep this page as a place to come back to' }, places.length ? '+' : '+ Keep a place here'),
   );
+  // Gone elsewhere, the place that was being read from stays where it was. It can be brought here instead.
+  const left = app.settings.place ? undefined : places.find((place) => place.id === app.lastPlace);
+  if (left) row.prepend(h('button', { type: 'button', class: 'thread add', dataset: { place: 'move' }, title: `Read from here: the place at ${left.label} comes to this page` }, `Move ${left.label} here`));
 }
 
 /** Sets a chapter that was just drawn into pages, and keeps it on its page as its size changes. */
@@ -1040,7 +1073,10 @@ async function showRoute(app: App, route: Route): Promise<void> {
     // The place being read from stays so when gone to, or read on into the next book, or
     // opened where it was left. Any other way of coming here leaves it where it was.
     if (going) app.settings.place = going;
-    else if (!carry && placeNow(app)?.at !== formatVerseId(route.ref)) app.settings.place = '';
+    else if (!carry && placeNow(app)?.at !== formatVerseId(route.ref)) {
+      app.lastPlace = app.settings.place || app.lastPlace;
+      app.settings.place = '';
+    }
     renderChapter(app);
     void needLexicon(app, book.lang);
     // The chapter after this one is fetched ahead, so turning to it does not wait (and, where
@@ -1118,7 +1154,7 @@ async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string
 // ---------------------------------------------------------------- the text
 
 const GLOSS_ORDER = ['all', 'rare', 'none'] as const;
-const GLOSS_LABELS: Readonly<Record<Settings['glosses'], string>> = { all: 'Glosses', rare: 'Helps', none: 'Alone' };
+const GLOSS_LABELS: Readonly<Record<Settings['glosses'], string>> = { all: 'All glosses', rare: 'Helps', none: 'Off' };
 const GLOSS_HINTS: Readonly<Record<Settings['glosses'], string>> = {
   all: 'The plain gloss under every word',
   rare: 'A gloss under the rarer words only, and none under a word you have marked as known',
@@ -1193,7 +1229,9 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
     // Text between brackets is slanted (the King James italics: words its translators
     // supplied); a bracket may open before a tagged word and close after it.
     let slanted = false;
-    const pieces = (part: string): (Node | string)[] => {
+    const pieces = (whole: string): (Node | string)[] => {
+      // The King James marks its paragraphs with a pilcrow; the verses here are set in the text's own.
+      const part = whole.replace(/¶\s*/g, '');
       if (!supplied) return [part];
       const out: (Node | string)[] = [];
       for (const piece of part.split(/([[\]])/)) {
@@ -2101,11 +2139,14 @@ function openPicker(app: App, typing: boolean): void {
         h(
           'ul',
           { class: 'places' },
-          ...places.map((place) =>
+          ...places.map((place, index) =>
             h(
               'li',
               null,
               h('button', { type: 'button', class: place.now ? 'on' : '', onclick: () => (dialog.close(), goToPlace(app, place.id)) }, h('span', null, place.label), h('span', { class: 'dim' }, `${place.percent}%`)),
+              ...([-1, 1] as const).map((by) =>
+                h('button', { class: 'icon', type: 'button', disabled: index + by < 0 || index + by >= places.length, 'aria-label': `Move ${place.label} ${by < 0 ? 'earlier' : 'later'} in the list`, title: by < 0 ? 'Earlier in the list' : 'Later in the list', onclick: () => (reorderPlace(app, place.id, by), show(book)) }, by < 0 ? '‹' : '›'),
+              ),
               h('button', { class: 'icon', type: 'button', 'aria-label': `Forget the place at ${place.label}`, title: 'Forget this place', onclick: () => ((app.settings.places = app.settings.places.filter((p) => p.id !== place.id)), saveSettings(app.host, app.settings), drawPlaces(app), show(book)) }, '×'),
             ),
           ),
