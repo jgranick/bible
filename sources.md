@@ -23,7 +23,10 @@ repository layout. Fetched 2026-12-27.
 `tools/textus.py` writes `variants/tr/` from the amalgamated Greek New Testament.
 
 `tools/paragraphs.py` writes `paragraphs/sblgnt.tsv` from the SBL edition's files, and
-`tools/titles.py` writes `titles/grc.tsv` from the same files.
+`tools/titles.py` writes `titles/grc.tsv` from the same files. The Hebrew books' names in
+`titles/hbo.names.tsv` are the traditional ones and come from no file: each is given as words
+of our own Hebrew text. The title over a book in a translation is that translation's, from
+the files listed above.
 
 `tools/dictionaries.py` converts the dictionary files into `dictionaries/`. They are shown
 in the reader under their authors' names and decide nothing here: no gloss is taken from them.

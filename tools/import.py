@@ -205,6 +205,34 @@ USFM_TEXT = re.compile(r"(?:p|m|mi|nb|b|pc|pm|pmo|pmc|pmr|pi\d?|ph\d?|q\d?|qc|qr
 USFM_TRANSLATIONS = ("web", "asv", "ylt")
 
 
+def import_headings(raw, name):
+    """The title a translation sets over each book, as its files print it: the main-title
+    lines that stand before a book's first chapter, in their order ("The First Book of
+    Moses," "Commonly Called" "Genesis"), one book per line of translations/<name>/titles.tsv.
+    Capitals are the files' own."""
+    rows = []
+    for path in sorted((raw / name / "usfm").glob("*.usfm")):
+        book, parts = None, []
+        with open(path, encoding="utf-8-sig") as f:
+            for line in f:
+                m = re.match(r"\\(\w+)\s?(.*)", line.rstrip("\n"))
+                if not m:
+                    continue
+                tag, rest = m.groups()
+                if tag == "id":
+                    book = rest.split()[0]
+                elif tag == "c":
+                    break
+                elif re.fullmatch(r"mt\d?", tag) and rest.strip():
+                    parts.append(re.sub(r"\s+", " ", rest).strip())
+        if book in NUM and parts:
+            rows.append((NUM[book], [book.lower(), " ".join(parts)]))
+    if rows:
+        write_tsv(ROOT / "translations" / name / "titles.tsv", ["book", "title"],
+                  [row for _, row in sorted(rows)])
+    return len(rows)
+
+
 def import_usfm(raw, selection, name, tagged=False):
     """A translation from eBible.org's USFM files, one verse per line. "[was]"
     marks a word the translators supplied (its italics) and a pilcrow the start of one of
@@ -219,6 +247,7 @@ def import_usfm(raw, selection, name, tagged=False):
     folder = raw / name / "usfm"
     if not folder.exists():
         return 0
+    import_headings(raw, name)
     chapters = collections.defaultdict(list)
     for path in sorted(folder.glob("*.usfm")):
         book, ch, verse, title, verses = None, 0, None, "", {}

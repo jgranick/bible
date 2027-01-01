@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Import the titles the SBL edition sets over its books.
+"""Write the titles that stand over the books: the SBL edition's for Greek, and for Hebrew
+the names the books are traditionally known by.
 
     tools/titles.py
 
@@ -27,10 +28,25 @@ form is given its lemma and form here (OURS), and says so in "by".
 
 The letters Α, Β, Γ after a title number the letters to one people or by one writer. They
 have no lemma; the build prints them as 1, 2, 3.
+
+The Hebrew text hands down no titles: its books are known by names, most of them the
+book's own first words (בְּרֵאשִׁית, "in-beginning") or the name of the one it tells of.
+titles/hbo.names.tsv, kept by hand, says for each book which words of our text its name
+is, and this writes titles/hbo.tsv from it in the same shape as the Greek:
+
+    book     gen
+    name     the name as it is traditionally written, for the reader of the file
+    at       the tokens of our text that are its words, in order: each is copied with its
+             lemma and form ("text"), without the accents of chanting, which belong to
+             the verse it stands in, and without what follows it there
+    numeral  א or ב, where later custom divides one book in two
+    ours     for a name our text has in no such form (תְּהִלִּים): the word, its Strong's
+             number and its form, given there
 """
 import collections
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -82,7 +98,54 @@ def cases(words):
     return ["G"] if len(words) == 1 else ["N"] + ["G"] * (len(words) - 1)
 
 
+def hebrew():
+    """titles/hbo.tsv from titles/hbo.names.tsv: the words of our text each name points at."""
+    names = build.ROOT / "titles" / "hbo.names.tsv"
+    chapters, rows, ours = {}, [], 0
+
+    def token(ident):
+        book, ch = ident.split(".")[:2]
+        if (book, ch) not in chapters:
+            path = build.ROOT / "text" / "hbo" / book_dir(book.upper()) / f"{int(ch):03d}.tsv"
+            chapters[book, ch] = {t["id"]: t for t in build.read_tsv(path)}
+        return chapters[book, ch][ident]
+
+    def bare(text):
+        return unicodedata.normalize("NFC", "".join(
+            c for c in unicodedata.normalize("NFD", text)
+            if not ("\u0591" <= c <= "\u05af") and c != "\u05bd"))
+
+    for line in build.read_tsv(names):
+        word, last, part = 0, None, 0
+        ids = line["at"].split()
+        for n, ident in enumerate(ids):
+            t = token(ident)
+            if ident.rsplit(".", 1)[0] != last:
+                word, part, last = word + 1, 0, ident.rsplit(".", 1)[0]
+            part += 1
+            # Inside a word the text's own join is kept; what ends the word there is not.
+            joined = n + 1 < len(ids) and ids[n + 1].rsplit(".", 1)[0] == last
+            rows.append((f"{line['book']}.0.0.{word}.{part}", bare(t["text"]),
+                         "+" if joined else "", t["lemma"], t["strong"], t["morph"], "text"))
+        if line["ours"]:
+            text, strong, morph = line["ours"].split()
+            lemma = next(r["lemma"] for r in build.read_tsv(build.ROOT / "lexicon" / "hbo.tsv")
+                         if r["strong"] == strong)
+            word += 1
+            rows.append((f"{line['book']}.0.0.{word}.1", text, "", lemma, strong, morph, "ours"))
+            ours += 1
+        if line["numeral"]:
+            rows.append((f"{line['book']}.0.0.{word + 1}.1", line["numeral"], "", "", "", "NUM", ""))
+    with open(build.ROOT / "titles" / "hbo.tsv", "w", encoding="utf-8", newline="") as f:
+        f.write("id\ttext\tafter\tlemma\tstrong\tmorph\tby\n")
+        for row in rows:
+            f.write("\t".join(row) + "\n")
+    print(f"titles/hbo.tsv: {len(rows)} tokens of {len({r[0].split('.')[0] for r in rows})} titles; "
+          f"grammar given in the names file for {ours}")
+
+
 def main():
+    hebrew()
     forms, lemmas = our_forms()
     rows, ours = [], []
     for code, _ in BOOKS:

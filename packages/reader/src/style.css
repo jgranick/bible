@@ -1881,6 +1881,14 @@ div.poem .source {
   text-align: center;
 }
 
+/* A title printed in capitals keeps them; a long one is set smaller and evenly broken. */
+.chap > .title.long {
+  font-size: 1.08em;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+
 /* Over its glosses a title is words like the rest, a little larger. */
 .view-interlinear .chap > .title {
   font-size: 1.2em;

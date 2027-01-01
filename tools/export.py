@@ -176,6 +176,12 @@ def dictionary_for(found, strong):
     return out
 
 
+def headings(name):
+    """What a translation heads each book with, where its files say (translations/<name>/titles.tsv)."""
+    path = build.ROOT / "translations" / name / "titles.tsv"
+    return {"titles": {r["book"]: r["title"] for r in build.read_tsv(path)}} if path.exists() else {}
+
+
 def plain_items(lang, tokens, pairs):
     """The plain view as words, by the same steps as build.literal_verses."""
     verses = collections.OrderedDict()
@@ -582,7 +588,8 @@ def main():
     (OUT / "originals.json").write_text(
         json.dumps(kept, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "translations.json").write_text(
-        json.dumps(TRANSLATIONS, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        json.dumps({name: {**about, **headings(name)} for name, about in TRANSLATIONS.items()},
+                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "dictionaries.json").write_text(
         json.dumps(DICTIONARIES, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "morph.json").write_text(

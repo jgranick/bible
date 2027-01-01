@@ -11,7 +11,8 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `text/` | Written by `tools/import.py` only. Never hand-edit; fix the importer and re-import. |
 | `variants/tr/` | Written by `tools/textus.py` only: the words the Textus Receptus adds to our Greek text, each after the token of ours it follows. Never hand-edit. |
 | `paragraphs/` | Written by `tools/paragraphs.py` only: where the SBL edition begins its Greek paragraphs, an editor's layout. Never hand-edit. |
-| `titles/` | Written by `tools/titles.py` only: the title the SBL edition sets over each Greek book, one line per word, in the shape of `text/`. A label of the copying tradition, not text. Never hand-edit. |
+| `titles/` | Written by `tools/titles.py` only: the title over each book, one line per word, in the shape of `text/`: the SBL edition's for Greek, and for Hebrew the words of our text that `titles/hbo.names.tsv` names. A label of tradition, not text. Never hand-edit. |
+| `titles/hbo.names.tsv` | One line per Hebrew book: the name it is traditionally known by, as the tokens of our text that are its words. The owner's. |
 | `patches/` | One line per correction to a source edition, with the reason. The only way to change what is in `text/`. |
 | `lexicon/` | One line per lemma: the uniform rendering of that word. These are the owner's translation decisions. |
 | `lexicon/<lang>.byform.tsv` | One line per word and grammatical form (Greek: case, number, gender; Hebrew: verb stem), where English needs a different word for the form. |
@@ -22,7 +23,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ; `<translation>.tsv` where one translation numbers a passage otherwise than the rest. |
 | `dictionaries/` | Written by `tools/dictionaries.py` only, from public dictionaries. Other people's accounts of a word, shown under their names. Never hand-edit, and never take a gloss from them. |
-| `translations/bsb/`, `kjv/`, `web/`, `asv/`, `ylt/` | Published translations (Berean Standard, King James, World English, American Standard, Young's Literal), as published. Written by `tools/import.py` only. Never edit. |
+| `translations/bsb/`, `kjv/`, `web/`, `asv/`, `ylt/` | Published translations (Berean Standard, King James, World English, American Standard, Young's Literal), as published, with `titles.tsv`: the title each sets over a book, where its files have one. Written by `tools/import.py` only. Never edit. |
 | `translations/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
 | `packages/`, `apps/` | The reader app (TypeScript, npm workspaces). It shows what `tools/export.py` compiles into `build/app/` and decides nothing: a word, gloss or note it shows comes from the layers above. |

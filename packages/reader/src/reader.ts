@@ -929,7 +929,12 @@ function readSection(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>)
   const section = h('section', { class: 'chap', id: sectionOf(chapter.chapter), 'aria-label': `Chapter ${chapter.chapter}` });
   const view = app.settings.view;
   // A book opens with its title; a later chapter with an ornament, which shows its number when asked.
-  if (chapter.chapter === 1) section.append(h('div', { class: 'title', role: 'heading', 'aria-level': '1', 'aria-label': book.name }, ...bookTitle(app, book, chapter, view)));
+  if (chapter.chapter === 1) {
+    const title = h('div', { class: 'title', role: 'heading', 'aria-level': '1', 'aria-label': book.name }, ...bookTitle(app, book, chapter, view));
+    // A translation's title can run to a sentence: it is set smaller, so it heads the page without filling it.
+    if (view === 'translation' && (title.textContent?.length ?? 0) > 24) title.classList.add('long');
+    section.append(title);
+  }
   else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
   const flows = flowOf(app, chapter, view, 'float', rtl);
@@ -1679,7 +1684,7 @@ function verseIn(chapter: Readonly<Chapter>, n: number): Verse | undefined {
  * translation, and a book whose edition has no title, is headed by the book's name.
  */
 function bookTitle(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>, view: ViewName): (Node | string)[] {
-  if (view === 'translation') return [book.name];
+  if (view === 'translation') return [app.translations[translationName(app)]?.titles?.[book.code] ?? book.name];
   if (!chapter.title) return [book.written ?? book.name];
   return verseBody(app, chapter, chapter.title, view, null, null);
 }

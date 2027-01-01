@@ -85,7 +85,8 @@ def chapter_files():
         yield path.parts[-3], path
 
 
-NUMERALS = {"\u0391": "1", "\u0392": "2", "\u0393": "3"}   # Α Β Γ after a title: which letter of several
+# Α Β Γ, and א ב, after a title: which of several books of the one name.
+NUMERALS = {"\u0391": "1", "\u0392": "2", "\u0393": "3", "\u05d0": "1", "\u05d1": "2"}
 
 
 def load_titles(lang):

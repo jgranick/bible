@@ -119,6 +119,8 @@ export interface TranslationSource {
   readonly supplied?: boolean;
   /** What its marking of words of Jesus is and whose judgment, where it has one. */
   readonly speech?: string;
+  /** By book ("jhn"), the title it sets over the book, as published. Where it has none, the book's name stands. */
+  readonly titles?: Readonly<Record<string, string>>;
 }
 
 export interface IssueRef {
