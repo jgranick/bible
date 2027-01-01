@@ -28,6 +28,7 @@ book, and the margin under it says how far through the book you are.
 - Hold a word down while reading to see what it is. It opens beside the page, and the
   page stays as it was; then a tap opens any other word, and a tap off the words (or
   Escape) closes it.
+- On a wide window two pages are shown side by side. **Aa** can set it back to one.
 - With a mouse there is no need to hold: click a word to open it, move the pointer to the
   top of the window for the menu, and click at either edge to turn the page.
 - **Study**, at the foot of the page and beside an opened word, is the same place with
@@ -89,3 +90,6 @@ the literal line. To read back what you have written, choose Mine as the transla
 
 The words you mark as known, the verses you keep, your notes and your own translation
 stay on this device. Settings can write them out as files and read them back in.
+
+Every word shown here, and the reason for each choice, is in plain files that anyone can
+read and question: <https://github.com/jgranick/bible>.

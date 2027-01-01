@@ -237,6 +237,8 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   const media = window.matchMedia('(prefers-color-scheme: dark)');
   const onScheme = (): void => applyAppearance(app);
   media.addEventListener('change', onScheme);
+  const onResize = (): void => makeRoom(app);
+  window.addEventListener('resize', onResize);
   const onFonts = (): void => settle(app);
   document.fonts.addEventListener('loadingdone', onFonts);
   const arriving = parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/'));
@@ -258,6 +260,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     destroy() {
       window.removeEventListener('hashchange', onHash);
       window.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', onResize);
       media.removeEventListener('change', onScheme);
       document.fonts.removeEventListener('loadingdone', onFonts);
       clear(root);
@@ -512,6 +515,16 @@ function pagerOf(app: App): HTMLElement | null {
   return app.route.kind === 'read' ? app.el.page.querySelector<HTMLElement>('.pager') : null;
 }
 
+/** How many columns of text make one page shown: two where the pages are set side by side. */
+function columnsOf(pager: HTMLElement): number {
+  return pager.closest('.reader')?.classList.contains('spread') ? 2 : 1;
+}
+
+/** Which column of all those set a place stands in, counted from the first. */
+function columnAt(pager: HTMLElement, rect: DOMRect): number {
+  return Math.round((rect.left - pager.getBoundingClientRect().left + pager.scrollLeft) / (pageStep(pager) / columnsOf(pager)));
+}
+
 function pageStep(pager: HTMLElement): number {
   return pager.clientWidth + PAGE_GAP;
 }
@@ -700,7 +713,7 @@ function setPages(app: App, pager: HTMLElement, at: string): void {
     if (now === size) return;
     size = now;
     // What stood in for chapters taken away was measured for the old size.
-    pager.querySelectorAll('.spacer, .colbreak').forEach((spacer) => spacer.remove());
+    pager.querySelectorAll('.spacer, .colbreak, .colskip').forEach((spacer) => spacer.remove());
     settle(app);
   });
   app.pageWatch.observe(pager);
@@ -858,8 +871,11 @@ function trimRead(app: App, reading: ReadWindow): void {
   const rect = section?.getClientRects()[0];
   if (!section || !rect) return;
   const box = pager.getBoundingClientRect();
-  const pages = Math.round((rect.left - box.left + pager.scrollLeft) / pageStep(pager));
-  const offset = rect.top - box.top;
+  // Where two columns make a page, what is kept stays in the column of the pair it was in.
+  const columns = columnAt(pager, rect);
+  const across = columnsOf(pager);
+  const pages = Math.floor(columns / across);
+  const offset = rect.top - box.top + (columns % across) * (pager.querySelector<HTMLElement>('.chapter')?.clientHeight ?? 0);
   const at = pager.scrollLeft;
   for (let chapter = reading.first; chapter < keep; chapter += 1) {
     document.getElementById(sectionOf(chapter))?.remove();
@@ -888,7 +904,11 @@ async function readBack(app: App, reading: ReadWindow): Promise<void> {
   first.classList.add('top');
   reading.first -= 1;
   reading.chapters.set(reading.first, chapter);
-  article.prepend(readSection(app, reading.book, chapter));
+  const before = readSection(app, reading.book, chapter);
+  article.prepend(before);
+  // Of two pages side by side, what was first stays on the left: the chapter before it ends with an empty page if it must.
+  const rect = firstRect(first);
+  if (rect && columnAt(pager, rect) % columnsOf(pager)) before.append(h('div', { class: 'colskip' }));
   showPage(app, pager, pageOf(pager, first.id) - 1);
 }
 
@@ -982,7 +1002,12 @@ function holdToStudy(app: App, pager: HTMLElement): void {
  */
 function showHint(app: App): void {
   const pointing = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const hint = h('div', { class: 'hint', role: 'status' }, ...(pointing ? ['Click a word to open it', 'Move to the top for the menu', 'Click an edge, or press ← →, to turn the page'] : ['Hold a word to open it', 'Tap the middle for the menu', 'Tap an edge to turn the page']).map((line) => h('span', null, line)));
+  const hint = h(
+    'div',
+    { class: 'hint', role: 'status' },
+    ...(pointing ? ['Click a word to open it', 'Move to the top for the menu', 'Click an edge, or press ← →, to turn the page'] : ['Hold a word to open it', 'Tap the middle for the menu', 'Tap an edge to turn the page']).map((line) => h('span', null, line)),
+    h('a', { href: '#/guide' }, 'What this is'),
+  );
   app.root.append(hint);
   let timer = 0;
   const done = (): void => {
@@ -1023,12 +1048,25 @@ function makeRoom(app: App): void {
   const { root } = app;
   const pager = isReading(app) ? pagerOf(app) : null;
   if (!pager) {
-    root.classList.remove('sheeted');
+    root.classList.remove('sheeted', 'spread', 'over', 'panel-left');
     root.style.removeProperty('--lift');
     return;
   }
-  const sheet = root.clientWidth < 30 * app.settings.size + 52 + PANEL_WIDTH;
+  const { size } = app.settings;
+  const sheet = root.clientWidth < 30 * size + 52 + PANEL_WIDTH;
   root.classList.toggle('sheeted', sheet);
+  // Two pages side by side where each has room for a full line or near it.
+  const spread = app.settings.spread && root.clientWidth >= 52 * size + PAGE_GAP + 52;
+  root.classList.toggle('spread', spread);
+  // Too narrow for both pages and the panel: the panel lies over the page not being looked at, and neither is set again.
+  const over = spread && root.clientWidth < 60 * size + PAGE_GAP + 52 + PANEL_WIDTH;
+  root.classList.toggle('over', over);
+  if (over && app.panel) {
+    const at = app.el.page.querySelector<HTMLElement>('.w.sel, .vsel');
+    const rect = at ? firstRect(at) : undefined;
+    const box = pager.getBoundingClientRect();
+    if (rect) root.classList.toggle('panel-left', rect.left + rect.width / 2 > box.left + box.width / 2);
+  }
   let lift = 0;
   if (sheet && app.panel) {
     const was = parseFloat(root.style.getPropertyValue('--lift')) || 0;
@@ -2476,6 +2514,7 @@ function openSettings(app: App): void {
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
+      choice('Pages shown while reading, on a wide window', settings.spread ? 'two' : 'one', [['one', 'One'], ['two', 'Two']], (v) => (settings.spread = v === 'two')),
       choice('The page while studying', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
       choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
     );

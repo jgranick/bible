@@ -57,6 +57,8 @@ export interface Settings {
   places: ReadingPlace[];
   /** The few words on how a page being read is handled have been shown: they are shown once. */
   hinted: boolean;
+  /** Two pages side by side while reading, where the window is wide enough for both. */
+  spread: boolean;
   /** The place being read from (its id), or empty when the page was come to some other way. */
   place: string;
   /** Which defaults these settings were saved under (see DEFAULTS). */
@@ -107,6 +109,7 @@ export function defaultSettings(): Settings {
     last: 'jhn.1',
     places: [],
     hinted: false,
+    spread: true,
     place: '',
     defaults: DEFAULTS,
   };
@@ -153,6 +156,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (typeof saved.last === 'string') settings.last = saved.last;
   // Once one place to a book, by book; each is a place still.
   if (typeof saved.hinted === 'boolean') settings.hinted = saved.hinted;
+  if (typeof saved.spread === 'boolean') settings.spread = saved.spread;
   const places: unknown = saved.places;
   if (places && typeof places === 'object') {
     for (const [key, place] of Object.entries(places as Record<string, Partial<ReadingPlace> | null>)) {

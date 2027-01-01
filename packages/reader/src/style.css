@@ -1696,6 +1696,14 @@ div.poem .source {
   opacity: 0;
 }
 
+.hint a {
+  margin-top: 4px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  pointer-events: auto;
+}
+
 /* A word or a verse opened while reading comes in beside the page, which is not set again:
    the text moves over as one block, and no line of it breaks anew. */
 .reader.mode-read .panel {
@@ -1733,6 +1741,54 @@ div.poem .source {
 
 .reader.mode-read.sheeted .panel[hidden] {
   transform: translateY(100%);
+}
+
+/* A wide window: two pages side by side, as a book lies open. */
+.reader.mode-read.spread .pager {
+  max-width: calc(60 * var(--reading-size) + 48px);
+}
+
+.reader.mode-read.spread .pager > .chapter {
+  column-count: 2;
+}
+
+/* Two pages and no room beside them: what is opened lies over the page not being looked at. */
+.reader.mode-read.over .body {
+  position: relative;
+}
+
+.reader.mode-read.over .panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 380px;
+  margin-right: 0;
+  z-index: 23;
+  box-shadow: var(--shadow);
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.reader.mode-read.over.panel-left .panel {
+  right: auto;
+  left: 0;
+  border-left: 0;
+  border-right: 1px solid var(--rule);
+}
+
+.reader.mode-read.over .panel[hidden] {
+  margin-right: 0;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease,
+    visibility 0s 0.2s;
+}
+
+/* An empty page, so that what follows begins on the left. */
+.colskip {
+  height: 1px;
+  break-before: column;
 }
 
 .mode-read .pager {

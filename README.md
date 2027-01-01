@@ -502,10 +502,15 @@ What the reader does:
   it was left at.
 - **Said once.** A first visit opens John 1 in the interlinear view, with three lines
   over the foot of the page on how it is handled (hold a word, tap the middle, tap an
-  edge). They go at the first press or key and are not shown again.
+  edge) and a link to the guide. They go at the first press or key and are not shown again.
 - **With a mouse.** A mouse can point before it presses, so a click on a word opens it
   with no holding, the pointer at the top of the window calls up the bar, and at an edge
   the arrow that turns the page shows. The three lines say this where there is a mouse.
+- **Two pages on a wide window.** Where there is room for two full lines side by side
+  the page being read is a spread, as a book lies open, and a turn moves by both. What
+  is opened then lies over the page not being looked at, unless the window has room for
+  it beside both. "Pages shown while reading" under Aa sets it back to one. Known
+  limit: after a window is resized a chapter gone back into may begin on the right.
 - **A link to a verse opens in Study.** An address that names a verse, when it is not
   the reader's own place, opens that chapter in Study with the verse marked. The
   window's title names the place ("John 15:2 · Reader"), for bookmarks and history.
