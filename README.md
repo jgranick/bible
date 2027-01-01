@@ -536,8 +536,7 @@ What the reader does:
   gives: Settings says how rare, and a word marked "I know this word" in its panel gets
   none), and the original alone. Hebrew runs right to left as written, with the glosses or without;
   Settings can run the words left to right while the glosses show, so the glosses read
-  as English does (each word's letters still run right to left). Settings can also put
-  the translation under each verse.
+  as English does (each word's letters still run right to left).
 - **Reading with no connection.** On the web a service worker (`apps/reader/public/sw.js`)
   keeps every file the first time it is fetched, and the chapter after the one being read
   is fetched ahead. Settings can keep a whole book, or the whole text, at once. The page
@@ -552,14 +551,16 @@ What the reader does:
   Linux machine needs the system packages that workflow installs.
 - **A file that will not load** is asked for once more; a chapter that still fails says
   why (no connection, not there, a server error, damaged) and offers to try again.
-- **Two views side by side.** Settings can set a second view beside the first, verse
-  against verse (the original beside its reading line, say); a narrow page sets it
-  under the first instead.
+- **A second text beside the first.** While studying, "Beside" by the chapter heading
+  sets any other text against the one shown, verse against verse: the interlinear, the
+  literal view, any translation, or "Mine", which puts a box there to write each verse
+  in. A narrow page sets the second under the first instead.
 - **What a reader adds is kept apart**, on the device under `bible.personal.*`: the words
   marked as known, kept verses (bookmarks and named lists), a note on a verse, and the
   reader's own translation. A verse's panel keeps it, notes it and takes its translation;
-  "Mine" on the Translation view sets each verse's reading line over a box to write it
-  in, with a button to begin from the reading line's words. The page "Yours" (from
+  "Mine" beside any text (or chosen on the Translation view, under each verse's literal
+  line) is a box to write it in, with a button to begin from the literal line's words;
+  read as a translation, it shows what has been written. The page "Yours" (from
   Settings) lists all of it and saves it as a zip of files in this repository's formats,
   or reads such a zip in:
 

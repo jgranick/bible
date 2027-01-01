@@ -377,6 +377,7 @@ function wireShell(app: App): void {
     if (hit('.place, [data-action="goto"]')) return openPicker(app, false);
     if (hit('[data-action="views"]')) return openViews(app);
     if (hit('[data-action="translations"]')) return openTranslations(app);
+    if (hit('[data-action="beside"]')) return openBeside(app);
     const view = hit('[data-view]');
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
@@ -1433,14 +1434,12 @@ function renderChapter(app: App): void {
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
   const article = h('article', { class: chapterClass(app, chapter, view) });
   const heading = h('h1', null, h('span', { class: 'book' }, book?.name ?? chapter.book), ' ', h('span', { class: 'num' }, String(chapter.chapter)));
-  if (view === 'interlinear') article.append(h('div', { class: 'head' }, heading, glossSwitch(app)));
-  else if (view === 'translation' || app.settings.parallel || app.settings.beside === 'translation') {
-    article.append(h('div', { class: 'head' }, heading, translationSwitch(app)));
-  } else article.append(heading);
   // Writing one's own translation is done a verse to a line, whatever the layout chosen.
   const writing = view === 'translation' && translationName(app) === MINE;
-  // A second view beside the first is set verse against verse, so each verse is a line.
-  const beside = !writing && app.settings.beside !== 'none' && app.settings.beside !== view ? app.settings.beside : null;
+  // A second text beside the first is set verse against verse, so each verse is a line.
+  const beside = writing ? null : besideNow(app);
+  const tool = view === 'interlinear' ? glossSwitch(app) : view === 'translation' ? translationSwitch(app) : null;
+  article.append(h('div', { class: 'head' }, heading, h('span', { class: 'tools' }, ...(tool ? [tool] : []), ...(writing ? [] : [besideSwitch(app)]))));
   if (beside) article.classList.add('two');
   const verses = writing || beside ? 'lines' : app.settings.verses[view];
   if (verses === 'lines') {
@@ -1448,10 +1447,9 @@ function renderChapter(app: App): void {
       const row = h('div', { class: 'verse' + (verse.par ? ' par-' + verse.par : '') + (verse.lines ? ' poem' : ''), id: 'v' + verse.n });
       row.append(h('button', { class: 'vn' + marked(app, chapter, verse), type: 'button', dataset: { v: String(verse.n) }, title: 'Every view of this verse' }, String(verse.n)));
       const text = h('div', { class: 'vt' }, writing ? translationEditor(app, chapter, verse) : h('p', { class: 'line' }, ...verseBody(app, chapter, verse, view, null, null)));
-      if (beside) text.append(h('p', { class: 'line beside beside-' + beside }, ...verseBody(app, chapter, verse, beside, null, null)));
-      else if (app.settings.parallel && view !== 'translation') {
-        text.append(h('p', { class: 'line parallel' }, ...translationNodes(app, verse, `${chapter.book}.${chapter.chapter}.${verse.n}`)));
-      }
+      if (beside === MINE) text.append(writeRow(app, chapter, verse));
+      else if (beside === 'interlinear' || beside === 'reading') text.append(h('p', { class: 'line beside beside-' + beside }, ...verseBody(app, chapter, verse, beside, null, null)));
+      else if (beside) text.append(h('p', { class: 'line beside beside-translation' }, ...translationNodes(app, verse, `${chapter.book}.${chapter.chapter}.${verse.n}`, beside)));
       row.append(text);
       article.append(row);
     }
@@ -1849,28 +1847,91 @@ function setTranslation(app: App, id: string, text: string): void {
   saveTranslation(app.host, app.personal, id.split('.')[0] ?? '');
 }
 
-/** One verse of the reader's own translation: the reading line to work from, and the verse as they write it. */
-function translationEditor(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>): HTMLElement {
+/** One verse of the reader's own translation, to be written: the box, and a way to begin from the literal line. */
+function writeRow(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>): HTMLElement {
   const id = `${chapter.book}.${chapter.chapter}.${verse.n}`;
-  const from = h('p', { class: 'line from' }, ...verseBody(app, chapter, verse, 'reading', null, null));
   const box = writingBox(app.personal.translation[id] ?? '', 'Your translation of this verse', `Your translation of verse ${verse.n}`, (text) => setTranslation(app, id, text));
-  // Starting from the reading line's own words is the first step from a rendering to a translation.
+  // Starting from the literal line's own words is the first step from a rendering to a translation.
   const start = h(
     'button',
     {
       type: 'button',
       class: 'start',
-      title: 'Begin from the reading line',
+      title: 'Begin from the literal line',
       onclick: () => {
         if (box.value.trim()) return;
-        box.value = (from.textContent ?? '').replace(/\s+/g, ' ').trim();
+        box.value = (h('p', null, ...verseBody(app, chapter, verse, 'reading', null, null)).textContent ?? '').replace(/\s+/g, ' ').trim();
         box.dispatchEvent(new Event('input'));
         box.focus();
       },
     },
     '↓',
   );
-  return h('div', { class: 'mine-verse' }, from, h('div', { class: 'mine-row' }, box, start));
+  return h('div', { class: 'mine-row' }, box, start);
+}
+
+/** One verse of the reader's own translation: the literal line to work from, and the verse as they write it. */
+function translationEditor(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>): HTMLElement {
+  return h('div', { class: 'mine-verse' }, h('p', { class: 'line from' }, ...verseBody(app, chapter, verse, 'reading', null, null)), writeRow(app, chapter, verse));
+}
+
+/** The second text set beside the one being studied, if one is chosen that is not the first itself. */
+function besideNow(app: App): string | null {
+  const { beside, view } = app.settings;
+  if (beside === 'interlinear' || beside === 'reading') return beside === view ? null : beside;
+  if (beside !== MINE && !(beside in app.translations)) return null;
+  return view === 'translation' && translationName(app) === beside ? null : beside;
+}
+
+function besideLabel(app: App, name: string): string {
+  return name === MINE ? 'Mine' : name === 'interlinear' || name === 'reading' ? VIEW_LABELS[name] : (app.translations[name]?.short ?? name);
+}
+
+function besideSwitch(app: App): HTMLElement {
+  const now = besideNow(app);
+  return h('button', { class: 'pick', type: 'button', dataset: { action: 'beside' }, title: 'Set a second text beside this one, or write your own there' }, now ? `Beside: ${besideLabel(app, now)} ▾` : '+ Beside');
+}
+
+/** Every text that can stand beside the one being studied, and the reader's own to be written there. */
+function openBeside(app: App): void {
+  const { dialog } = app.el;
+  const now = besideNow(app);
+  const { view } = app.settings;
+  const row = (name: string, short: string, full: string, note: string): HTMLElement =>
+    h(
+      'li',
+      null,
+      h(
+        'button',
+        {
+          type: 'button',
+          class: (name === 'none' ? !now : name === now) ? 'on' : '',
+          onclick: () => {
+            app.settings.beside = name;
+            saveSettings(app.host, app.settings);
+            dialog.close();
+            if (app.route.kind === 'read') renderChapter(app);
+          },
+        },
+        h('span', { class: 'short' }, short),
+        h('span', { class: 'full' }, full, note ? h('span', { class: 'dim small' }, note) : ''),
+      ),
+    );
+  clear(dialog);
+  dialog.append(
+    h('div', { class: 'sheet-head' }, h('h2', null, 'Beside it'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×')),
+    h(
+      'ul',
+      { class: 'translations' },
+      row('none', '—', 'Nothing', ''),
+      row(MINE, 'Mine', 'Your own translation', 'Written here, verse by verse'),
+      ...(['interlinear', 'reading'] as const).filter((v) => v !== view).map((v) => row(v, '·', VIEW_LABELS[v], VIEW_HINTS[v])),
+      ...Object.entries(app.translations)
+        .filter(([name]) => !(view === 'translation' && translationName(app) === name))
+        .map(([name, source]) => row(name, source.short ?? name, source.name, '')),
+    ),
+  );
+  dialog.showModal();
 }
 
 /** In a verse's panel: keeping it, a note on it, and the reader's own translation of it. */
@@ -2338,8 +2399,6 @@ function openSettings(app: App): void {
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
       choice('The page while studying', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
       choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
-      choice('Beside it, on a wide page', settings.beside, [['none', 'Nothing'], ...(['interlinear', 'reading', 'translation'] as const).filter((v) => v !== settings.view).map((v) => [v, VIEW_LABELS[v]] as const)], (v) => (settings.beside = v)),
-      ...(settings.verses[settings.view] === 'lines' && (settings.beside === 'none' || settings.beside === settings.view) ? [choice('Translation under each verse', settings.parallel ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.parallel = v === 'on'))] : []),
     );
     if (app.library.source.keep) {
       const here = app.books.find((b) => b.code === parseVerseId(settings.last)?.book);

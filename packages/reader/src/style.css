@@ -426,14 +426,6 @@
   overflow-wrap: anywhere;
 }
 
-.line.parallel {
-  font-size: 0.82em;
-  color: var(--dim);
-  margin: 1px 0 8px;
-  font-family: var(--sans);
-  line-height: 1.5;
-}
-
 .line.small {
   font: 16px/1.55 var(--serif);
 }
@@ -465,6 +457,33 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
+}
+
+.chapter .head {
+  flex-wrap: wrap;
+}
+
+.chapter .head h1 {
+  white-space: nowrap;
+}
+
+/* Beside a heading the button is still a button: it does not take the heading's letters. */
+.reader .chapter .head button.pick {
+  font: 600 13px/1.3 var(--sans);
+}
+
+.chapter .head .tools {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+/* One's own translation written beside the text it is made from. */
+.two .vt > .mine-row {
+  margin: 0 0 0.5em;
 }
 
 .reader .views.switch button {

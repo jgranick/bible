@@ -80,5 +80,10 @@ marks them as verse with accents of their own.
 
 ## What is yours
 
+To write your own translation, open **Study**, press **Beside** next to the chapter
+name and choose **Mine**: a box stands beside each verse of whatever you are looking at,
+the interlinear, the literal view or a translation. The arrow by a box begins it from
+the literal line. To read back what you have written, choose Mine as the translation.
+
 The words you mark as known, the verses you keep, your notes and your own translation
 stay on this device. Settings can write them out as files and read them back in.
