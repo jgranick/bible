@@ -56,5 +56,9 @@ there: שְׁמוֹת is "names-of" because in Exodus 1:1 it leans on the next w
 
 - Whether a Hebrew book should be headed at all in the interlinear and literal views, or
   only named.
-- Θεσσαλονικεύς is glossed "Thessalonica" (the city) though it is the person; it shows in
-  the title of both letters and wherever the word stands.
+
+## Found through the titles
+
+- Θεσσαλονικεύς was glossed "Thessalonica", the city's name, though it is the person: a
+  seed gloss that was wrong, seen once "toward Thessalonica 1" headed the letter. It is
+  now "Thessalonian", as Κορίνθιος is "Corinthian", and Acts 20:4 reads "of-Thessalonians".
