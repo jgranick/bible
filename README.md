@@ -477,16 +477,25 @@ npm run typecheck
 
 What the reader does:
 
-- **Reading and studying.** The reader opens for reading: the text alone in pages, with no
-  verse or chapter numbers, the chapters of a book following one another on the same
-  page with an ornament between them (a chapter is fetched as the page nears it, and
-  chapters left well behind are taken away without moving a line). A tap on the middle
-  of the page shows the bar, the place ("John 5:1–7 · 19%") and, over each verse's first
-  word, its number, for a few seconds; the edges turn the page. The place is kept to the
-  verse, so the reader opens on the page it was left at. A word held down, or a verse
-  number pressed while the numbers show, opens that place for study: every verse
-  numbered and every word opening, as described below. The three views, the glosses
-  and the translation can be changed in either.
+- **Reading and studying.** The reader opens for reading: the text alone in pages, in a
+  line of about sixty-five letters, with no verse or chapter numbers, the chapters of a
+  book following one another on the same page with an ornament between them (a chapter
+  is fetched as the page nears it, and chapters left well behind are taken away without
+  moving a line). The page has a margin over and under it. At rest the upper one names
+  the book and the lower says how far through it the page is. A tap on the middle of the
+  page puts the controls in those margins, never over the text: above, the way to
+  anywhere, the verses on the page, the view and the settings; below, the reader's
+  places and "Study". Each verse's number shows over its first word for as long. The
+  edges turn the page. The place is kept to the verse, so the reader opens on the page
+  it was left at.
+- **Study is a turn aside.** "Study", a word held down, or a verse number pressed while
+  the numbers show, opens that place with every verse numbered and every word opening,
+  as described below; "← Reading" goes back to the page at the verse it was left at.
+- **One way to anywhere.** The place named in the bar (and the magnifying glass) opens
+  a sheet headed by a box for a reference or a word, then the reader's places, then the
+  books and chapters. Where the bar has room (studying, on a wide screen) the box is in
+  the bar too. Where it has no room for the three views, one button names the view
+  shown and opens the choice, with the glosses or the translation under it.
 - **Places.** A place is a bookmark that moves: "+" at the foot of a page being read
   (shown when its middle is tapped) keeps the page as one, and from then on it follows
   the page as it is turned, into the next book too. Several can be kept (one in Genesis,

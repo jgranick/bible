@@ -1304,73 +1304,150 @@ div.poem .source {
 
 /* ---------------------------------------------------------------- reading */
 
-/* Read: the page holds the text and nothing else. The bar and the place come over it when
-   the middle of the page is tapped, and go again. */
-.readbar {
+/* Read: the page holds the text and nothing else. Its margins say the book and how far
+   through it one is; tapped, they hold the bar and the places instead, so nothing is ever
+   laid over the text. */
+.readbar,
+.runhead,
+.runfoot,
+.reader button.to-read,
+.reader button.find,
+.reader button.viewbtn {
   display: none;
 }
 
+.reader {
+  --margin: 52px;
+}
+
+.reader.route-read:not(.mode-read) button.to-read {
+  display: inline-block;
+  border-color: transparent;
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 5px 6px;
+}
+
+.reader button.viewbtn {
+  white-space: nowrap;
+}
+
+.ic {
+  display: inline-flex;
+  vertical-align: middle;
+}
+
 .reader.mode-read .bar,
-.reader.mode-read .readbar {
+.reader.mode-read .readbar,
+.reader.mode-read .runhead,
+.reader.mode-read .runfoot {
   position: absolute;
   left: 0;
   right: 0;
   z-index: 25;
-  box-shadow: var(--shadow);
-  visibility: hidden;
-  transition:
-    transform 0.22s ease,
-    visibility 0s 0.22s;
-}
-
-.reader.mode-read .bar {
-  top: 0;
-  transform: translateY(-105%);
-}
-
-.reader.mode-read .readbar {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px 14px;
-  bottom: 0;
-  padding: 8px max(14px, env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
-  border-top: 1px solid var(--rule);
+  gap: 8px;
+  /* Short of the text's box by the room kept in it for a number over its first line. */
+  height: calc(var(--margin) - 12px);
+  box-sizing: content-box;
+  border: 0;
   background: var(--paper);
-  font: 13px/1.3 var(--sans);
+  transition:
+    opacity 0.2s ease,
+    visibility 0s 0.2s;
+}
+
+.reader.mode-read .bar,
+.reader.mode-read .runhead {
+  top: 0;
+  padding: env(safe-area-inset-top) max(10px, env(safe-area-inset-right)) 0 max(10px, env(safe-area-inset-left));
+}
+
+.reader.mode-read .readbar,
+.reader.mode-read .runfoot {
+  bottom: 0;
+  padding: 0 max(12px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(12px, env(safe-area-inset-left));
+}
+
+.reader.mode-read .runhead,
+.reader.mode-read .runfoot {
+  z-index: 24;
+  justify-content: center;
+  font: 500 11.5px/1 var(--sans);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
   color: var(--dim);
+  opacity: 0.8;
   font-variant-numeric: tabular-nums;
-  transform: translateY(105%);
+  pointer-events: none;
+}
+
+.reader.mode-read .bar,
+.reader.mode-read .readbar {
+  opacity: 0;
+  visibility: hidden;
+  font: 13px/1.3 var(--sans);
 }
 
 .reader.mode-read.reveal .bar,
 .reader.mode-read.reveal .readbar {
-  transform: none;
+  opacity: 1;
   visibility: visible;
-  transition: transform 0.22s ease;
+  transition: opacity 0.2s ease;
 }
 
-.mode-read .page.paged {
-  padding-top: calc(34px + env(safe-area-inset-top));
-  padding-bottom: calc(30px + env(safe-area-inset-bottom));
+.reader.mode-read.reveal .runhead,
+.reader.mode-read.reveal .runfoot {
+  opacity: 0;
 }
 
-/* The other books being read. */
+/* In the bar over a page being read: the way to anywhere, the place, the text shown, the settings. */
+.reader.mode-read .bar [data-step],
+.reader.mode-read .bar .search {
+  display: none;
+}
+
+.reader.mode-read button.find {
+  display: inline-flex;
+}
+
+.reader.mode-read .bar-place {
+  flex: 1;
+  min-width: 0;
+  justify-content: center;
+}
+
+.reader.mode-read button.place {
+  min-width: 0;
+  border-color: transparent;
+  background: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 .readbar .threads {
+  flex: 1;
+  min-width: 0;
   display: flex;
-  flex-wrap: wrap;
   gap: 6px;
-  margin-inline-end: auto;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 
 .reader .readbar button.thread {
-  padding: 3px 10px;
+  flex: none;
+  padding: 4px 11px;
   border: 1px solid var(--rule);
   border-radius: 999px;
   background: var(--raised);
   color: var(--ink);
   font: inherit;
+  white-space: nowrap;
 }
 
 .reader .readbar button.thread:hover {
@@ -1386,6 +1463,15 @@ div.poem .source {
 .reader .readbar button.thread.add {
   border-style: dashed;
   color: var(--dim);
+}
+
+.reader .readbar button.study {
+  flex: none;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .places {
@@ -1416,6 +1502,43 @@ div.poem .source {
   border-color: var(--accent);
   background: var(--accent-soft);
   font-weight: 600;
+}
+
+/* The search box that heads the list of books: its finds are part of the sheet. */
+.sheet .search {
+  margin: 4px 0 14px;
+  max-width: none;
+}
+
+.sheet .results {
+  position: static;
+  margin-top: 6px;
+  box-shadow: none;
+  max-height: none;
+}
+
+.views.wide {
+  display: flex;
+  margin: 10px 0 6px;
+}
+
+.reader .views.wide button {
+  flex: 1;
+  padding: 8px 6px;
+}
+
+/* A line of about sixty-five letters, which the eye crosses without losing its place. */
+.mode-read .pager {
+  max-width: calc(30 * var(--reading-size));
+}
+
+/* Room inside the pages' own box for the number over a page's first line. */
+.mode-read .pager {
+  padding-top: 12px;
+}
+
+.mode-read .page.paged {
+  padding: calc(var(--margin) - 12px + env(safe-area-inset-top)) max(26px, env(safe-area-inset-right)) calc(var(--margin) + env(safe-area-inset-bottom)) max(26px, env(safe-area-inset-left));
 }
 
 /* A chapter begins where the one before ends, on the same page. */
@@ -1516,7 +1639,10 @@ div.poem .source {
 .reader.mode-read .flow button.vn {
   position: absolute;
   inset-inline-start: 0;
-  bottom: 82%;
+  /* Set on the word and drawn above it: set above it, the number of a page's first word
+     would be laid out at the foot of the page before. */
+  top: 0;
+  transform: translateY(-62%);
   margin: 0;
   padding: 0;
   font-size: 0.5em;
@@ -1558,6 +1684,8 @@ div.poem .source {
 @media (prefers-reduced-motion: reduce) {
   .reader.mode-read .bar,
   .reader.mode-read .readbar,
+  .reader.mode-read .runhead,
+  .reader.mode-read .runfoot,
   .reader.mode-read .flow button.vn,
   .ornament .orn,
   .ornament .chn {
@@ -1572,14 +1700,39 @@ div.poem .source {
     gap: 8px;
   }
 
-  .search {
-    order: 5;
-    flex-basis: 100%;
-    max-width: none;
+  /* No room for a box to type in: a sign for it, and the box heads the list of books. */
+  .bar .search {
+    display: none;
+  }
+
+  .reader button.find {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .reader.mode-read button.find {
+    margin-left: 0;
+  }
+
+  /* Nor for the three views side by side over a page being read: one button names the one shown. */
+  .reader.mode-read .bar .views {
+    display: none;
+  }
+
+  .reader.mode-read button.viewbtn {
+    display: inline-block;
+    border-color: transparent;
+    background: none;
+    color: var(--dim);
+    padding: 5px 4px;
+  }
+
+  .reader.mode-read .readbar .switch {
+    display: none;
   }
 
   .reader button.gear {
-    margin-left: auto;
+    margin-left: 0;
   }
 
   .reader .views button {

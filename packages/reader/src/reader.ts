@@ -93,6 +93,8 @@ interface App {
   carry: boolean;
   /** The verse a page was opened at (its element's id), until a page is turned: where to stand when the text is set again. */
   aim: string;
+  /** The verse reading was left at for study (a verse id): gone back to, if it is still in sight. */
+  left: string;
   /** The place being gone to (its id): it becomes the one read from on arrival. */
   going: string;
   /** Set when a press was a hold or a swipe, so the click that ends it does nothing more. */
@@ -106,7 +108,9 @@ interface App {
   wheeled: number;
   readonly el: {
     place: HTMLButtonElement;
-    modes: HTMLElement;
+    viewbtn: HTMLButtonElement;
+    runhead: HTMLElement;
+    runfoot: HTMLElement;
     readbar: HTMLElement;
     views: HTMLElement;
     search: HTMLInputElement;
@@ -183,6 +187,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     revealTimer: 0,
     carry: false,
     going: '',
+    left: '',
     aim: '',
     swallow: false,
     landLast: false,
@@ -235,12 +240,13 @@ function buildShell(root: HTMLElement): App['el'] {
   root.classList.add('reader');
   const place = h('button', { class: 'place', type: 'button', title: 'Choose a book and chapter' }, '…');
   const views = h('div', { class: 'views', role: 'tablist', 'aria-label': 'View' });
-  const modes = h(
-    'div',
-    { class: 'views modes', role: 'group', 'aria-label': 'Reading or studying' },
-    h('button', { type: 'button', dataset: { mode: 'read' }, title: 'The text alone, in pages, with no numbers. Tap the middle of the page for this bar.' }, 'Read'),
-    h('button', { type: 'button', dataset: { mode: 'study' }, title: 'Every verse numbered, every word opening onto its lexicon and its other places' }, 'Study'),
-  );
+  // Studying is a turn aside from reading: what it needs is the way back.
+  const back = h('button', { class: 'to-read', type: 'button', dataset: { mode: 'read' }, title: 'Back to the page, at this place' }, '← Reading');
+  const find = h('button', { class: 'icon find', type: 'button', dataset: { action: 'goto' }, title: 'Go to a book, a reference or a word', 'aria-label': 'Go to a book, a reference or a word' }, icon('search'));
+  const viewbtn = h('button', { class: 'viewbtn', type: 'button', dataset: { action: 'views' }, title: 'The text shown' });
+  // What a page being read keeps in its margins: the book over it, and how far through it under.
+  const runhead = h('div', { class: 'runhead', 'aria-hidden': 'true' });
+  const runfoot = h('div', { class: 'runfoot', 'aria-hidden': 'true' });
   const readbar = h('div', { class: 'readbar' });
   const search = h('input', { class: 'search-input', type: 'search', placeholder: 'Search', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Go to a reference or find a word' });
   const results = h('ul', { class: 'results', hidden: true });
@@ -252,18 +258,65 @@ function buildShell(root: HTMLElement): App['el'] {
     h(
       'header',
       { class: 'bar' },
+      back,
+      find,
       h('div', { class: 'bar-place' }, h('button', { class: 'icon', type: 'button', dataset: { step: '-1' }, title: 'Previous chapter', 'aria-label': 'Previous chapter' }, '‹'), place, h('button', { class: 'icon', type: 'button', dataset: { step: '1' }, title: 'Next chapter', 'aria-label': 'Next chapter' }, '›')),
-      modes,
       views,
+      viewbtn,
       h('div', { class: 'search' }, search, results),
       h('button', { class: 'icon gear', type: 'button', title: 'Settings', 'aria-label': 'Settings', dataset: { action: 'settings' } }, 'Aa'),
     ),
     h('div', { class: 'body' }, page, panel),
+    runhead,
+    runfoot,
     readbar,
     dialog,
     toast,
   );
-  return { place, modes, readbar, views, search, results, page, panel, dialog, toast };
+  return { place, viewbtn, runhead, runfoot, readbar, views, search, results, page, panel, dialog, toast };
+}
+
+const ICONS = {
+  search: '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>',
+} as const;
+
+/** A drawn sign for a button that has no room for a word. */
+function icon(name: keyof typeof ICONS): HTMLElement {
+  const span = h('span', { class: 'ic' });
+  span.innerHTML = ICONS[name];
+  return span;
+}
+
+/** A box to type a reference or a word in, and the list of what it finds. */
+function wireSearch(app: App, search: HTMLInputElement, results: HTMLElement): void {
+  search.addEventListener('input', () => void showResults(app, search, results));
+  search.addEventListener('focus', () => void showResults(app, search, results));
+  search.addEventListener('keydown', (event) => {
+    const items = [...results.querySelectorAll<HTMLElement>('li[data-hash]')];
+    const at = items.findIndex((i) => i.classList.contains('on'));
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const next = items[(at + (event.key === 'ArrowDown' ? 1 : items.length - 1)) % Math.max(items.length, 1)];
+      items[at]?.classList.remove('on');
+      next?.classList.add('on');
+      next?.scrollIntoView({ block: 'nearest' });
+    } else if (event.key === 'Enter') {
+      // Not also a press of whatever the sheet, closing, hands the keyboard back to.
+      event.preventDefault();
+      const chosen = items[at] ?? items[0];
+      if (chosen) choose(app, chosen.dataset['hash'] ?? '');
+    } else if (event.key === 'Escape' && search === app.el.search) {
+      search.blur();
+      results.hidden = true;
+    }
+  });
+  results.addEventListener('mousedown', (event) => {
+    const item = (event.target as HTMLElement).closest<HTMLElement>('li[data-hash]');
+    if (item) {
+      event.preventDefault();
+      choose(app, item.dataset['hash'] ?? '');
+    }
+  });
 }
 
 function wireShell(app: App): void {
@@ -302,7 +355,8 @@ function wireShell(app: App): void {
     }
     const step = hit('[data-step]');
     if (step) return void stepBy(app, step.dataset['step'] === '1' ? 1 : -1);
-    if (hit('.place')) return openPicker(app);
+    if (hit('.place, [data-action="goto"]')) return openPicker(app, false);
+    if (hit('[data-action="views"]')) return openViews(app);
     const view = hit('[data-view]');
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
@@ -311,12 +365,7 @@ function wireShell(app: App): void {
     const turn = hit('[data-turn]');
     if (turn) return turnPage(app, turn.dataset['turn'] === '1' ? 1 : -1);
     const translation = hit('[data-translation]');
-    if (translation) {
-      app.settings.translation = translation.dataset['translation'] ?? '';
-      saveSettings(app.host, app.settings);
-      if (app.route.kind === 'read') renderChapter(app);
-      return renderPanel(app);
-    }
+    if (translation) return chooseTranslation(app, translation.dataset['translation'] ?? '');
     if (hit('[data-action="close-panel"]')) return setPanel(app, null);
     const issue = hit('[data-issue]');
     if (issue) {
@@ -347,42 +396,26 @@ function wireShell(app: App): void {
     if (number) return setPanel(app, { kind: 'verse', verse: Number(number.dataset['v']) });
   });
 
-  el.search.addEventListener('input', () => void showResults(app));
-  el.search.addEventListener('focus', () => void showResults(app));
-  el.search.addEventListener('keydown', (event) => {
-    const items = [...el.results.querySelectorAll<HTMLElement>('li[data-hash]')];
-    const at = items.findIndex((i) => i.classList.contains('on'));
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault();
-      const next = items[(at + (event.key === 'ArrowDown' ? 1 : items.length - 1)) % Math.max(items.length, 1)];
-      items[at]?.classList.remove('on');
-      next?.classList.add('on');
-      next?.scrollIntoView({ block: 'nearest' });
-    } else if (event.key === 'Enter') {
-      const chosen = items[at] ?? items[0];
-      if (chosen) choose(app, chosen.dataset['hash'] ?? '');
-    } else if (event.key === 'Escape') {
-      el.search.blur();
-      el.results.hidden = true;
-    }
-  });
-  el.results.addEventListener('mousedown', (event) => {
-    const item = (event.target as HTMLElement).closest<HTMLElement>('li[data-hash]');
-    if (item) {
-      event.preventDefault();
-      choose(app, item.dataset['hash'] ?? '');
-    }
-  });
+  wireSearch(app, el.search, el.results);
   el.search.addEventListener('blur', () => window.setTimeout(() => (el.results.hidden = true), 120));
   el.dialog.addEventListener('click', (event) => {
     if (event.target === el.dialog) el.dialog.close();
   });
 }
 
+/** Goes to the search box: the one in the bar where it is shown, or the one that heads the list of books. */
+function seek(app: App): void {
+  if (app.el.search.offsetParent) {
+    app.el.search.focus();
+    app.el.search.select();
+  } else if (!app.el.dialog.open) openPicker(app, true);
+}
+
 function choose(app: App, hash: string): void {
   app.el.search.value = '';
   app.el.results.hidden = true;
   app.el.search.blur();
+  if (app.el.dialog.open) app.el.dialog.close();
   if (hash) location.hash = hash;
 }
 
@@ -390,14 +423,12 @@ function handleKey(app: App, event: KeyboardEvent): void {
   const typing = event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement;
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault();
-    app.el.search.focus();
-    app.el.search.select();
-    return;
+    return seek(app);
   }
   if (typing || event.ctrlKey || event.metaKey || event.altKey || app.el.dialog.open) return;
   if (event.key === '/') {
     event.preventDefault();
-    app.el.search.focus();
+    seek(app);
   } else if (event.key === 'Escape' && isReading(app)) reveal(app, !app.root.classList.contains('reveal'));
   else if (event.key === 'Escape') setPanel(app, null);
   else if (/^[1-9]$/.test(event.key) && isReading(app)) goToPlace(app, app.settings.places[Number(event.key) - 1]?.id ?? '');
@@ -615,6 +646,19 @@ function isReading(app: App): boolean {
   return app.settings.mode === 'read' && app.route.kind === 'read';
 }
 
+/** Shows which view is chosen, on the switch and on the button that stands for it where there is no room. */
+function syncViews(app: App): void {
+  app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === app.settings.view)));
+  app.el.viewbtn.textContent = VIEW_LABELS[app.settings.view] + ' ▾';
+}
+
+function chooseTranslation(app: App, name: string): void {
+  app.settings.translation = name;
+  saveSettings(app.host, app.settings);
+  if (app.route.kind === 'read') renderChapter(app);
+  renderPanel(app);
+}
+
 /** Keeps the shell in step with the mode: the bar is part of the page while studying, and over it while reading. */
 function syncMode(app: App): void {
   const reading = isReading(app);
@@ -624,7 +668,8 @@ function syncMode(app: App): void {
     app.root.classList.remove('reveal');
     app.reading = null;
   }
-  app.el.modes.querySelectorAll<HTMLElement>('[data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['mode'] === app.settings.mode)));
+  app.root.classList.toggle('route-read', app.route.kind === 'read');
+  syncViews(app);
 }
 
 /**
@@ -673,10 +718,12 @@ function placeRead(app: App, fromId: string, toId: string): void {
   }
   saveSettings(app.host, app.settings);
   history.replaceState(null, '', '#/' + app.settings.last.replace(/\./g, '/'));
-  app.el.place.textContent = formatReference({ ...ref, verse: 0 }, app.books);
   const end = to.chapter !== from.chapter ? `–${to.chapter}:${to.verse}` : to.verse !== from.verse ? `–${to.verse}` : '';
-  const where = app.el.readbar.querySelector('.where');
-  if (where) where.textContent = `${book.name} ${from.chapter}:${from.verse}${end} · ${progress(book, from.chapter, from.verse)}%`;
+  const percent = progress(book, from.chapter, from.verse);
+  // At rest the margins say only the book and how far; asked, the bar says the verses too.
+  app.el.place.textContent = `${book.name} ${from.chapter}:${from.verse}${end}`;
+  app.el.runhead.textContent = book.name;
+  app.el.runfoot.textContent = `${percent}%`;
   drawPlaces(app);
   void extendRead(app, false);
 }
@@ -795,7 +842,11 @@ function renderRead(app: App, chapter: Readonly<Chapter>, book: Readonly<Book>, 
   const pager = h('div', { class: 'pager' }, article);
   clear(app.el.readbar);
   const tools = view === 'interlinear' ? glossSwitch(app) : view === 'translation' ? translationSwitch(app) : null;
-  app.el.readbar.append(h('span', { class: 'where' }), h('span', { class: 'threads', role: 'group', 'aria-label': 'Your places' }), ...(tools ? [tools] : []));
+  app.el.readbar.append(
+    h('span', { class: 'threads', role: 'group', 'aria-label': 'Your places' }),
+    ...(tools ? [tools] : []),
+    h('button', { class: 'study', type: 'button', dataset: { mode: 'study' }, title: 'This page with every verse numbered, where any word can be opened' }, 'Study'),
+  );
   app.el.page.append(pager);
   holdToStudy(app, pager);
   setPages(app, pager, kept);
@@ -852,7 +903,12 @@ function setMode(app: App, mode: Settings['mode']): void {
     const top = app.el.page.getBoundingClientRect().top;
     const at = pagerOf(app) ? app.pageAt : ([...app.el.page.querySelectorAll<HTMLElement>('.verse')].find((v) => v.getBoundingClientRect().bottom > top + 4)?.id ?? '');
     verse = Number(at.slice(1)) || 0;
-  }
+    // Back from a look at the page just read: to the very verse it was left at, while that is still in sight.
+    const left = parseVerseId(app.left);
+    const box = app.el.page.getBoundingClientRect();
+    const seen = left && left.book === app.route.ref.book && left.chapter === app.route.ref.chapter ? document.getElementById('v' + left.verse)?.getBoundingClientRect() : undefined;
+    if (left && seen && seen.bottom > box.top && seen.top < box.bottom) verse = left.verse;
+  } else if (app.route.kind === 'read') app.left = formatVerseId(app.route.ref);
   app.settings.mode = mode;
   saveSettings(app.host, app.settings);
   app.reading = null;
@@ -909,7 +965,8 @@ function land(app: App, verse: number, flash: boolean, fresh: boolean): void {
     showPage(app, pager, target ? pageOf(pager, target.id) : last ? pageOf(pager, idOf(chapter.verses.at(-1)?.n ?? 0)) : 0);
     if (flash) target?.classList.add('flash');
   } else if (target) {
-    target.scrollIntoView({ block: 'center' });
+    // At once: the verse is where the reader already is, not somewhere to be travelled to.
+    target.scrollIntoView({ block: 'center', behavior: 'instant' });
     if (flash) target.classList.add('flash');
   } else if (fresh) app.el.page.scrollTop = 0;
 }
@@ -960,7 +1017,6 @@ async function showRoute(app: App, route: Route): Promise<void> {
   renderPanel(app);
   syncMode(app);
   if (route.kind !== 'read') app.el.page.classList.remove('paged');
-  app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === app.settings.view)));
   if (route.kind === 'read') {
     const book = app.books.find((b) => b.code === route.ref.book);
     if (!book) return;
@@ -1038,7 +1094,7 @@ function hebrewRunsRight(app: App): boolean {
 function setView(app: App, view: ViewName): void {
   app.settings.view = view;
   saveSettings(app.host, app.settings);
-  app.el.views.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['view'] === view)));
+  syncViews(app);
   if (app.route.kind === 'read') renderChapter(app);
   else if (app.route.kind === 'word') void renderWordPage(app, app.route.lang, app.route.key, app.generation);
 }
@@ -1981,8 +2037,7 @@ async function fillReference(app: App, row: HTMLElement, key: string): Promise<v
 
 // ---------------------------------------------------------------- search
 
-async function showResults(app: App): Promise<void> {
-  const { search, results } = app.el;
+async function showResults(app: App, search: HTMLInputElement, results: HTMLElement): Promise<void> {
   const query = search.value.trim();
   clear(results);
   if (!query) {
@@ -2007,13 +2062,38 @@ async function showResults(app: App): Promise<void> {
 
 // ---------------------------------------------------------------- dialogs
 
-function openPicker(app: App): void {
+/** The text shown, chosen from a sheet where the bar has no room for the switch. */
+function openViews(app: App): void {
+  const { dialog } = app.el;
+  const pick = <Value extends string>(label: string, now: Value, options: readonly (readonly [Value, string, string])[], set: (value: Value) => void): HTMLElement =>
+    h('div', { class: 'views wide', role: 'group', 'aria-label': label }, ...options.map(([value, text, hint]) => h('button', { type: 'button', 'aria-selected': String(value === now), title: hint, onclick: () => (set(value), draw()) }, text)));
+  const draw = (): void => {
+    const view = app.settings.view;
+    clear(dialog);
+    dialog.append(
+      h('div', { class: 'sheet-head' }, h('h2', null, 'Text'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×')),
+      pick('View', view, (['interlinear', 'reading', 'translation'] as const).map((v) => [v, VIEW_LABELS[v], VIEW_HINTS[v]] as const), (v) => setView(app, v)),
+      h('p', { class: 'dim small' }, view === 'translation' ? (app.translations[translationName(app)]?.name ?? 'Your own translation, as far as it is written') : VIEW_HINTS[view]),
+    );
+    if (view === 'interlinear') dialog.append(pick('Glosses', app.settings.glosses, GLOSS_ORDER.map((g) => [g, GLOSS_LABELS[g], GLOSS_HINTS[g]] as const), (g) => setGlosses(app, g)), h('p', { class: 'dim small' }, GLOSS_HINTS[app.settings.glosses]));
+    if (view === 'translation') dialog.append(pick('Translation', translationName(app), [...Object.keys(app.translations), MINE].map((name) => [name, name === MINE ? 'Mine' : (app.translations[name]?.short ?? name), ''] as const), (name) => chooseTranslation(app, name)));
+  };
+  draw();
+  dialog.showModal();
+}
+
+function openPicker(app: App, typing: boolean): void {
   const { dialog } = app.el;
   const current = app.route.kind === 'read' ? app.route.ref : parseVerseId(app.settings.last);
   const show = (book: Readonly<Book> | null): void => {
     clear(dialog);
     const head = h('div', { class: 'sheet-head' }, h('h2', null, book ? book.name : 'Books'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×'));
-    dialog.append(head);
+    // A reference or a word typed goes straight there; the books below are for browsing.
+    const search = h('input', { class: 'search-input', type: 'search', placeholder: 'Reference or word', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Go to a reference or find a word' });
+    const results = h('ul', { class: 'results', hidden: true });
+    wireSearch(app, search, results);
+    dialog.append(head, h('div', { class: 'search' }, search, results));
+    if (typing) window.setTimeout(() => search.focus(), 0);
     const places = readingPlaces(app);
     if (places.length) {
       dialog.append(
