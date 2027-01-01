@@ -1464,6 +1464,28 @@ div.poem .source {
   opacity: 0.75;
 }
 
+/* Under a mouse the page says what a press will do before it is pressed: an edge turns the
+   page, and a word opens. */
+.reader.mode-read.near-prev .edge.prev,
+.reader.mode-read.near-next .edge.next {
+  opacity: 0.55;
+}
+
+.reader.mode-read.near-prev .page,
+.reader.mode-read.near-next .page {
+  cursor: pointer;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mode-read .pager .w[data-t] {
+    cursor: pointer;
+  }
+
+  .mode-read .pager .w[data-t]:hover {
+    background: var(--accent-soft);
+  }
+}
+
 .reader .places li > button[disabled] {
   opacity: 0.3;
 }

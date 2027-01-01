@@ -106,6 +106,12 @@ interface App {
   going: string;
   /** Set when a press was a hold or a swipe, so the click that ends it does nothing more. */
   swallow: boolean;
+  /** The last press was a mouse's: a mouse can point at a word, so a click on one opens it. */
+  mouse: boolean;
+  /** The page was opened from a link to a verse, which is then marked. */
+  linked: boolean;
+  /** The window's title with no place in it. */
+  title: string;
   /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
   landLast: boolean;
   /** What the reader has added of their own. */
@@ -201,6 +207,9 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     leftEnd: '',
     aim: '',
     swallow: false,
+    mouse: false,
+    linked: false,
+    title: document.title,
     landLast: false,
     personal: loadPersonal(host),
     failure: '',
@@ -230,7 +239,18 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   media.addEventListener('change', onScheme);
   const onFonts = (): void => settle(app);
   document.fonts.addEventListener('loadingdone', onFonts);
-  await showRoute(app, parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/')));
+  const arriving = parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/'));
+  // A link to a verse, followed from somewhere else, asks for that verse: it opens where it can
+  // be seen marked and looked into. The reader's own place, which the address also keeps,
+  // opens as it was left.
+  if (arriving.kind === 'read' && arriving.ref.verse > 0) {
+    const at = formatVerseId(arriving.ref);
+    if (at !== settings.last && !settings.places.some((place) => place.at === at)) {
+      settings.mode = 'study';
+      app.linked = true;
+    }
+  }
+  await showRoute(app, arriving);
   // A page with nothing on it but the text: the way to everything else is shown once, on arrival.
   if (isReading(app)) reveal(app, true, 4000);
   if (isReading(app) && !settings.hinted) showHint(app);
@@ -344,7 +364,27 @@ function wireShell(app: App): void {
   el.search.placeholder = `Reference or word  (${formatAcceleratorForDisplay(SEARCH_ACCELERATOR, platform)})`;
 
   // A new press: whatever the last one was, it is over.
-  app.root.addEventListener('pointerdown', () => (app.swallow = false), true);
+  app.root.addEventListener(
+    'pointerdown',
+    (event) => {
+      app.swallow = false;
+      app.mouse = event.pointerType === 'mouse';
+    },
+    true,
+  );
+  // A mouse is over the page before it presses: coming to the top calls up the bar, and
+  // coming to an edge shows that the edge turns the page.
+  app.root.addEventListener('pointermove', (event) => {
+    if (event.pointerType !== 'mouse' || !isReading(app) || !pagerOf(app)) return;
+    const box = el.page.getBoundingClientRect();
+    const over = event.target as HTMLElement;
+    const free = !over.closest('.w[data-t], .vn[data-v], a, .bar, .readbar, .panel, dialog');
+    const edge = Math.min(box.width * 0.22, 96);
+    app.root.classList.toggle('near-prev', free && event.clientX - box.left < edge && event.clientX >= box.left);
+    app.root.classList.toggle('near-next', free && box.right - event.clientX < edge && event.clientX <= box.right);
+    if (event.clientY < 44 && !app.root.classList.contains('reveal')) reveal(app, true);
+  });
+  app.root.addEventListener('pointerleave', () => app.root.classList.remove('near-prev', 'near-next'));
   app.root.addEventListener('click', (event) => {
     const target = event.target as HTMLElement;
     const hit = <T extends HTMLElement>(selector: string): T | null => target.closest<T>(selector);
@@ -361,7 +401,8 @@ function wireShell(app: App): void {
       // Text being selected is not a tap.
       if (document.getSelection()?.isCollapsed === false) return;
       // With one word open beside the page, the next needs no holding.
-      const word = app.panel ? hit('.w[data-t]') : null;
+      // Nor does it under a mouse, which can point at one word without covering it.
+      const word = app.panel || app.mouse ? hit('.w[data-t]') : null;
       if (word) return lookAt(app, word, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
       // As a book is held: the edges turn the page, the middle shows where one is.
       const box = el.page.getBoundingClientRect();
@@ -773,6 +814,7 @@ function placeRead(app: App, fromId: string, toId: string): void {
   // At rest the margins say only the book and how far; asked, the bar says the verses too.
   app.el.place.textContent = `${book.name} ${from.chapter}:${from.verse}${end}`;
   app.el.runhead.textContent = book.name;
+  setTitle(app, `${book.name} ${from.chapter}`);
   app.el.runfoot.textContent = `${percent}%`;
   drawPlaces(app);
   void extendRead(app, false);
@@ -939,7 +981,8 @@ function holdToStudy(app: App, pager: HTMLElement): void {
  * how it is handled. It goes at the first press or key, or of itself, and is not shown again.
  */
 function showHint(app: App): void {
-  const hint = h('div', { class: 'hint', role: 'status' }, h('span', null, 'Hold a word to open it'), h('span', null, 'Tap the middle for the menu'), h('span', null, 'Tap an edge to turn the page'));
+  const pointing = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const hint = h('div', { class: 'hint', role: 'status' }, ...(pointing ? ['Click a word to open it', 'Move to the top for the menu', 'Click an edge, or press ← →, to turn the page'] : ['Hold a word to open it', 'Tap the middle for the menu', 'Tap an edge to turn the page']).map((line) => h('span', null, line)));
   app.root.append(hint);
   let timer = 0;
   const done = (): void => {
@@ -1148,6 +1191,11 @@ function parseHash(app: App, hash: string): Route {
   return { kind: 'read', ref: parseVerseId(app.settings.last) ?? { book: 'jhn', chapter: 1, verse: 0 } };
 }
 
+/** Names the place in the window's title, which is what a bookmark, a history and a shared link show. */
+function setTitle(app: App, place: string): void {
+  document.title = place ? `${place} · ${app.title}` : app.title;
+}
+
 function wordHash(lang: Language, key: string): string {
   return `#/word/${lang}/${encodeURIComponent(key)}`;
 }
@@ -1168,6 +1216,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
     const book = app.books.find((b) => b.code === route.ref.book);
     if (!book) return;
     app.el.place.textContent = formatReference({ ...route.ref, verse: 0 }, app.books);
+    setTitle(app, formatReference(route.ref, app.books));
     app.settings.last = formatVerseId({ ...route.ref, verse: 0 });
     saveSettings(app.host, app.settings);
     const sameChapter = app.chapter && app.chapter.book === book.code && app.chapter.chapter === route.ref.chapter;
@@ -1192,14 +1241,19 @@ async function showRoute(app: App, route: Route): Promise<void> {
       app.settings.place = '';
     }
     renderChapter(app);
-    void needLexicon(app, book.lang);
+    const linked = app.linked;
+    // The lexicon, when it comes, may have the chapter drawn again: the verse a link named is marked on that page too.
+    void needLexicon(app, book.lang).then(() => {
+      if (linked && generation === app.generation) document.getElementById(`v${route.ref.verse}`)?.classList.add('flash');
+    });
     // The chapter after this one is fetched ahead, so turning to it does not wait (and, where
     // what is fetched is kept, so it can be read with no connection).
     const ahead = stepChapter(route.ref, 1, app.books);
     const aheadBook = ahead && app.books.find((b) => b.code === ahead.book);
     if (ahead && aheadBook) void loadChapter(app.library, aheadBook, ahead.chapter).catch(() => undefined);
     // Opening where one left off needs no mark; a place gone to is marked.
-    land(app, route.ref.verse, generation > 1, !sameChapter);
+    land(app, route.ref.verse, generation > 1 || app.linked, !sameChapter);
+    app.linked = false;
   } else if (route.kind === 'word') {
     app.chapter = null;
     await renderWordPage(app, route.lang, route.key, generation);
@@ -1212,6 +1266,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
     if (generation !== app.generation) return;
     clear(app.el.page);
     app.el.place.textContent = route.kind === 'sources' ? 'Sources' : route.kind === 'guide' ? 'Guide' : 'Notes';
+    setTitle(app, app.el.place.textContent);
     const article = h('article', { class: 'issue' });
     article.innerHTML = text === null ? '<p>This page could not be loaded.</p>' : renderMarkdown(text);
     app.el.page.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), article);
@@ -2113,6 +2168,7 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   page.classList.remove('loading');
   clear(page);
   const entry = lexicon?.get(key);
+  setTitle(app, entry ? `${entry.gloss || key} (${entry.lemma})` : key);
   const article = h('article', { class: 'wordpage' });
   article.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')));
   article.append(

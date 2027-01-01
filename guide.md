@@ -28,6 +28,8 @@ book, and the margin under it says how far through the book you are.
 - Hold a word down while reading to see what it is. It opens beside the page, and the
   page stays as it was; then a tap opens any other word, and a tap off the words (or
   Escape) closes it.
+- With a mouse there is no need to hold: click a word to open it, move the pointer to the
+  top of the window for the menu, and click at either edge to turn the page.
 - **Study**, at the foot of the page and beside an opened word, is the same place with
   every verse numbered, a verse to a line where you choose. **← Reading** goes back to
   the page you left.

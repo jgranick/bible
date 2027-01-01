@@ -503,6 +503,12 @@ What the reader does:
 - **Said once.** A first visit opens John 1 in the interlinear view, with three lines
   over the foot of the page on how it is handled (hold a word, tap the middle, tap an
   edge). They go at the first press or key and are not shown again.
+- **With a mouse.** A mouse can point before it presses, so a click on a word opens it
+  with no holding, the pointer at the top of the window calls up the bar, and at an edge
+  the arrow that turns the page shows. The three lines say this where there is a mouse.
+- **A link to a verse opens in Study.** An address that names a verse, when it is not
+  the reader's own place, opens that chapter in Study with the verse marked. The
+  window's title names the place ("John 15:2 · Reader"), for bookmarks and history.
 - **A word opens beside the page.** A word held down, or a verse number pressed while
   the numbers show, opens in the panel without the page being set again: on a wide
   window the text moves over as one block, on a narrow one the panel is a sheet and the
