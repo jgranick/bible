@@ -84,7 +84,8 @@ const KEY = 'bible.reader.settings';
 export function defaultSettings(): Settings {
   return {
     mode: 'read',
-    view: 'reading',
+    // The original with its helps first: what the other two views are steps away from.
+    view: 'interlinear',
     translation: '',
     originals: { grc: [], hbo: [] },
     glossed: { grc: [], hbo: [] },
