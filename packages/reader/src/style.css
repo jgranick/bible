@@ -293,6 +293,7 @@
 
 .pager .unit,
 .pager h1,
+.pager .chap > .title,
 .pager .head {
   break-inside: avoid;
 }
@@ -1871,10 +1872,33 @@ div.poem .source {
   flex: 0 0 100%;
 }
 
-.chap > h1.title {
+/* What heads a book: its title in the view shown, or its name. */
+.chap > .title {
   margin: 0;
   padding: 0.6em 0 0.9em;
+  font: 600 1.7em/1.2 var(--serif);
+  letter-spacing: -0.01em;
   text-align: center;
+}
+
+/* Over its glosses a title is words like the rest, a little larger. */
+.view-interlinear .chap > .title {
+  font-size: 1.2em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.view-interlinear .chap > .title .inter {
+  justify-content: center;
+}
+
+.line.booktitle {
+  margin: 0 0 14px;
+  font-weight: 600;
+}
+
+.view-interlinear .line.booktitle {
+  font-weight: 400;
 }
 
 /* Padding and not margin, so that a chapter's box begins where the text before it ends. */

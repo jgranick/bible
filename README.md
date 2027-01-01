@@ -14,6 +14,7 @@ Testament, with the Berean Standard Bible as the baseline English translation.
 | Base text | `text/<lang>/<book>/<chapter>.tsv` | one Greek word or Hebrew morpheme, as the source gives it plus patches | the importer only |
 | Added words | `variants/tr/<book>/<chapter>.tsv` | one word the Textus Receptus has and our Greek text lacks | `tools/textus.py` only |
 | Greek paragraphs | `paragraphs/sblgnt.tsv` | one paragraph of the SBL edition: the token of ours it begins at | `tools/paragraphs.py` only |
+| Greek titles | `titles/grc.tsv` | one word of the title the SBL edition sets over a book (ΚΑΤΑ ΙΩΑΝΝΗΝ), as a token: `jhn.0.0.1`, its lemma and form, and whether that grammar is from the same form in our text or given by the importer | `tools/titles.py` only |
 | Patches | `patches/<lang>.tsv` | one correction to the source edition | you |
 | Lexicon | `lexicon/<lang>.tsv` | your uniform rendering of one lemma | you |
 | Forms | `forms/<lang>.tsv` | the tag printed for one grammatical form | you |
@@ -459,6 +460,7 @@ tools/check.py                  # rebuild the original text from text/ and compa
                                 # confirm every translation verse maps onto the original
 tools/textus.py                 # re-import variants/tr from raw/ (only when the source changes)
 tools/paragraphs.py             # re-import paragraphs/ from raw/ (only when the source changes)
+tools/titles.py                 # re-import titles/ from raw/ (only when the source changes)
 tools/dictionaries.py           # re-import dictionaries/ from raw/ (only when a source changes)
 tools/export.py                 # write build/app: the views as data for the reader app
 ```
@@ -646,6 +648,15 @@ What the reader does:
   paragraphs, so the New Testament's are the SBL edition's, an editor's judgment, kept in
   `paragraphs/sblgnt.tsv` apart from the text and credited under each chapter. Thirty-four
   begin inside a verse; those show in running text only.
+- **A book's title.** Over a Greek book's first chapter stands the title the SBL edition
+  sets over it, as words like any others: in the interlinear the Greek over its glosses
+  (ΚΑΤΑ ΙΩΑΝΝΗΝ, "down-along John"), in the literal view the glosses, each word opening
+  as a word of the text does. A translation is headed by the book's English name, and so
+  is a Hebrew book, whose source has no titles. A title is a label of the copying
+  tradition and not text: it is in `titles/`, is counted in no word's places, and the
+  margin, the bar and the list of books keep the name a book is found by. Eleven title
+  words never stand in our text in the title's form; their grammar is given by the
+  importer and marked "ours". The numeral after a title (Α, Β, Γ) prints as 1, 2, 3.
 - **Fonts.** Greek is set in Gentium and Hebrew in Ezra SIL, shipped with the reader so
   the original reads the same on every device (see `sources.md` for their license).
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,

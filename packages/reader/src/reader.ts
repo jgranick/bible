@@ -927,10 +927,10 @@ async function readBack(app: App, reading: ReadWindow): Promise<void> {
 /** One chapter of a text being read: a mark where it begins, then its verses as running text. */
 function readSection(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>): HTMLElement {
   const section = h('section', { class: 'chap', id: sectionOf(chapter.chapter), 'aria-label': `Chapter ${chapter.chapter}` });
-  // A book opens with its name; a later chapter with an ornament, which shows its number when asked.
-  if (chapter.chapter === 1) section.append(h('h1', { class: 'title' }, book.written ?? book.name));
-  else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
   const view = app.settings.view;
+  // A book opens with its title; a later chapter with an ornament, which shows its number when asked.
+  if (chapter.chapter === 1) section.append(h('div', { class: 'title', role: 'heading', 'aria-level': '1', 'aria-label': book.name }, ...bookTitle(app, book, chapter, view)));
+  else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);
   const flows = flowOf(app, chapter, view, 'float', rtl);
   if (flows.some((flow) => flow.childNodes.length)) section.append(...flows);
@@ -1569,6 +1569,8 @@ function renderChapter(app: App): void {
   const tool = view === 'interlinear' ? glossSwitch(app) : view === 'translation' ? translationSwitch(app) : null;
   article.append(h('div', { class: 'head' }, heading, h('span', { class: 'tools' }, ...(tool ? [tool] : []), ...(writing ? [] : [besideSwitch(app)]))));
   if (beside) article.classList.add('two');
+  // Over a book's first chapter, the title its edition gives it.
+  if (chapter.title && view !== 'translation' && !writing) article.append(h('p', { class: 'line booktitle' }, ...verseBody(app, chapter, chapter.title, view, null, null)));
   const verses = writing || beside ? 'lines' : app.settings.verses[view];
   if (verses === 'lines') {
     for (const verse of chapter.verses) {
@@ -1666,6 +1668,22 @@ function credits(app: App, chapter: Readonly<Chapter>): HTMLElement {
 }
 
 /** Marks the selected word, and every other place in the chapter the same word stands. */
+/** A verse of a chapter by its number; 0 is the title over the book, where the chapter has one. */
+function verseIn(chapter: Readonly<Chapter>, n: number): Verse | undefined {
+  return n === 0 ? chapter.title : chapter.verses.find((v) => v.n === n);
+}
+
+/**
+ * What heads a book's first page: the title its edition sets over it, in the view shown
+ * (the original over its glosses, or the glosses), each word opening as any other does. A
+ * translation, and a book whose edition has no title, is headed by the book's name.
+ */
+function bookTitle(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>, view: ViewName): (Node | string)[] {
+  if (view === 'translation') return [book.name];
+  if (!chapter.title) return [book.written ?? book.name];
+  return verseBody(app, chapter, chapter.title, view, null, null);
+}
+
 function markSelection(app: App): void {
   const { page } = app.el;
   page.querySelectorAll('.sel, .same, .vsel').forEach((el) => el.classList.remove('sel', 'same', 'vsel'));
@@ -1678,7 +1696,7 @@ function markSelection(app: App): void {
     page.querySelector(app.reading ? `#v${chapter.chapter}-${panel.verse}` : `#v${panel.verse}`)?.classList.add('vsel');
     return;
   }
-  const verse = chapter.verses.find((v) => v.n === panel.verse);
+  const verse = verseIn(chapter, panel.verse);
   const key = verse?.tokens[panel.token]?.[1];
   if (!key) return;
   within.querySelectorAll<HTMLElement>('.w').forEach((el) => {
@@ -1706,7 +1724,7 @@ function renderPanel(app: App): void {
   // Closed beside a page being read, it goes as it came, with what it held.
   if (!el.hidden || !isReading(app)) clear(el);
   if (!panel || !chapter) return;
-  const verse = chapter.verses.find((v) => v.n === panel.verse);
+  const verse = verseIn(chapter, panel.verse);
   if (!verse) return;
   const ref: Reference = { book: chapter.book, chapter: chapter.chapter, verse: verse.n };
   const shut = h('button', { class: 'icon close', type: 'button', dataset: { action: 'close-panel' }, 'aria-label': 'Close' }, '×');
@@ -1716,7 +1734,9 @@ function renderPanel(app: App): void {
     el.append(h('div', { class: 'panel-head' }, h('h2', null, formatReference(ref, app.books)), close), versePanel(app, chapter, verse, ref));
   } else {
     // The reference opens the whole verse, which is also the way to it when verse numbers are hidden.
-    el.append(h('div', { class: 'panel-head' }, h('button', { class: 'eyebrow', type: 'button', title: 'Every view of this verse', onclick: () => setPanel(app, { kind: 'verse', verse: verse.n }) }, formatReference(ref, app.books)), close), wordPanel(app, chapter, verse, panel.token));
+    el.append(h('div', { class: 'panel-head' }, verse.n === 0
+        ? h('span', { class: 'eyebrow' }, `${app.books.find((b) => b.code === chapter.book)?.name ?? chapter.book} · title`)
+        : h('button', { class: 'eyebrow', type: 'button', title: 'Every view of this verse', onclick: () => setPanel(app, { kind: 'verse', verse: verse.n }) }, formatReference(ref, app.books)), close), wordPanel(app, chapter, verse, panel.token));
   }
 }
 
@@ -1750,6 +1770,8 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
     row('With its form', h('span', { class: 'code' }, full));
     if (token[5]) row('Edition', EDITION_NAMES[token[5]] ?? token[5]);
     detail.append(rows);
+    // A numeral after a title is no word of the lexicon: there is nothing more to say of it.
+    if (!key) return;
     const on = isOriginal(app.settings, lang, key);
     detail.append(
       h(

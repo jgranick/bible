@@ -64,6 +64,12 @@ export interface Chapter {
   readonly book: string;
   readonly chapter: number;
   readonly lang: Language;
+  /**
+   * A book's first chapter: the title its edition sets over the book (Greek: the SBL
+   * edition's, ΚΑΤΑ ΙΩΑΝΝΗΝ), as a verse numbered 0, its words glossed by the rules of any
+   * others. A label of the copying tradition and no part of the text; it is counted nowhere.
+   */
+  readonly title?: Verse;
   readonly verses: readonly Verse[];
 }
 

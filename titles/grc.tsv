@@ -1,0 +1,59 @@
+id	text	after	lemma	strong	morph	by
+mat.0.0.1	ΚΑΤΑ		κατά	G2596	PREP	text
+mat.0.0.2	ΜΑΘΘΑΙΟΝ		Μαθθαῖος	G3156	N-ASM	text
+mrk.0.0.1	ΚΑΤΑ		κατά	G2596	PREP	text
+mrk.0.0.2	ΜΑΡΚΟΝ		Μᾶρκος	G3138	N-ASM	text
+luk.0.0.1	ΚΑΤΑ		κατά	G2596	PREP	text
+luk.0.0.2	ΛΟΥΚΑΝ		Λουκᾶς	G3065	N-ASM	ours
+jhn.0.0.1	ΚΑΤΑ		κατά	G2596	PREP	text
+jhn.0.0.2	ΙΩΑΝΝΗΝ		Ἰωάννης	G2491	N-ASM	text
+act.0.0.1	ΠΡΑΞΕΙΣ		πρᾶξις	G4234	N-NPF	ours
+act.0.0.2	ΑΠΟΣΤΟΛΩΝ		ἀπόστολος	G0652	N-GPM	text
+rom.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+rom.0.0.2	ΡΩΜΑΙΟΥΣ		Ῥωμαῖος	G4514	A-APM	text
+1co.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+1co.0.0.2	ΚΟΡΙΝΘΙΟΥΣ		Κορίνθιος	G2881	A-APM	ours
+1co.0.0.3	Α				NUM	
+2co.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+2co.0.0.2	ΚΟΡΙΝΘΙΟΥΣ		Κορίνθιος	G2881	A-APM	ours
+2co.0.0.3	Β				NUM	
+gal.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+gal.0.0.2	ΓΑΛΑΤΑΣ		Γαλάτης	G1052	N-APM	ours
+eph.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+eph.0.0.2	ΕΦΕΣΙΟΥΣ		Ἐφέσιος	G2180	A-APM	ours
+php.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+php.0.0.2	ΦΙΛΙΠΠΗΣΙΟΥΣ		Φιλιππήσιος	G5374	N-APM	ours
+col.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+col.0.0.2	ΚΟΛΟΣΣΑΕΙΣ		Κολοσσαεύς	G2858	N-APM	ours
+1th.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+1th.0.0.2	ΘΕΣΣΑΛΟΝΙΚΕΙΣ		Θεσσαλονικεύς	G2331	N-APM	ours
+1th.0.0.3	Α				NUM	
+2th.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+2th.0.0.2	ΘΕΣΣΑΛΟΝΙΚΕΙΣ		Θεσσαλονικεύς	G2331	N-APM	ours
+2th.0.0.3	Β				NUM	
+1ti.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+1ti.0.0.2	ΤΙΜΟΘΕΟΝ		Τιμόθεος	G5095	N-ASM	text
+1ti.0.0.3	Α				NUM	
+2ti.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+2ti.0.0.2	ΤΙΜΟΘΕΟΝ		Τιμόθεος	G5095	N-ASM	text
+2ti.0.0.3	Β				NUM	
+tit.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+tit.0.0.2	ΤΙΤΟΝ		Τίτος	G5103	N-ASM	text
+phm.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+phm.0.0.2	ΦΙΛΗΜΟΝΑ		Φιλήμων	G5371	N-ASM	ours
+heb.0.0.1	ΠΡΟΣ		πρός	G4314	PREP	text
+heb.0.0.2	ΕΒΡΑΙΟΥΣ		Ἑβραῖος	G1445	A-APM	text
+jas.0.0.1	ΙΑΚΩΒΟΥ		Ἰάκωβος	G2385	N-GSM	text
+1pe.0.0.1	ΠΕΤΡΟΥ		Πέτρος	G4074	N-GSM	text
+1pe.0.0.2	Α				NUM	
+2pe.0.0.1	ΠΕΤΡΟΥ		Πέτρος	G4074	N-GSM	text
+2pe.0.0.2	Β				NUM	
+1jn.0.0.1	ΙΩΑΝΝΟΥ		Ἰωάννης	G2491	N-GSM	text
+1jn.0.0.2	Α				NUM	
+2jn.0.0.1	ΙΩΑΝΝΟΥ		Ἰωάννης	G2491	N-GSM	text
+2jn.0.0.2	Β				NUM	
+3jn.0.0.1	ΙΩΑΝΝΟΥ		Ἰωάννης	G2491	N-GSM	text
+3jn.0.0.2	Γ				NUM	
+jud.0.0.1	ΙΟΥΔΑ		Ἰούδας	G2455	N-GSM	text
+rev.0.0.1	ΑΠΟΚΑΛΥΨΙΣ		ἀποκάλυψις	G0602	N-NSF	text
+rev.0.0.2	ΙΩΑΝΝΟΥ		Ἰωάννης	G2491	N-GSM	text

@@ -13,7 +13,7 @@ repository layout. Fetched 2026-12-27.
 | `asv/usfm/*.usfm` | American Standard Version, 1901. Its text only, with the words its translators supplied marked | Public domain | <https://ebible.org/Scriptures/eng-asv_usfm.zip>, sha256 of the zip `63ca0576…` (fetched 2026-12-31) |
 | `ylt/usfm/*.usfm` | Young's Literal Translation, Robert Young, 1898 | Public domain | <https://ebible.org/Scriptures/engylt_usfm.zip>, sha256 of the zip `702d80d3…` (fetched 2026-12-31) |
 | `step/TAGNT-Mat-Jhn.txt`, `step/TAGNT-Act-Rev.txt` | Translators Amalgamated Greek New Testament: every word of the standard Greek editions with the editions that hold it. Read here only for the words Scrivener's Textus Receptus (1894, public domain) has and the SBL edition lacks: their Greek, Strong's number and grammar code. Its English column, which is the Berean "with permission", is not read. | CC BY 4.0 | [STEPBible/STEPBible-Data](https://github.com/STEPBible/STEPBible-Data) `5de0a47`, folder `Translators Amalgamated OT+NT` (fetched 2026-12-30) |
-| `sblgnt/xml/*.xml` | The SBL Greek New Testament (Michael W. Holmes, 2010) as its publishers issue it. Read here only for where its paragraphs begin; the words are compared with ours to place them and are not taken | CC BY 4.0 | [LogosBible/SBLGNT](https://github.com/LogosBible/SBLGNT) `489e959`, folder `data/sblgnt/xml/` without `sblgnt.xml`, sha256 of the files joined in name order `6d19703e…` (fetched 2026-12-30) |
+| `sblgnt/xml/*.xml` | The SBL Greek New Testament (Michael W. Holmes, 2010) as its publishers issue it. Read here for where its paragraphs begin (the words are compared with ours to place them and are not taken) and for the title it sets over each book | CC BY 4.0 | [LogosBible/SBLGNT](https://github.com/LogosBible/SBLGNT) `489e959`, folder `data/sblgnt/xml/` without `sblgnt.xml`, sha256 of the files joined in name order `6d19703e…` (fetched 2026-12-30) |
 | `strongs/strongsgreek.xml` | Strong's Dictionary of the Greek words (1890), XML by Ulrik Petersen | Public domain | [openscriptures/strongs](https://github.com/openscriptures/strongs) `0acd2f2`, file `greek/StrongsGreekDictionaryXML_1.4/strongsgreek.xml`, sha256 `df928f01…` (fetched 2026-12-30) |
 | `hebrewlexicon/HebrewStrong.xml` | Strong's Dictionary of the Hebrew words (1890), corrected | Text public domain; files CC BY 4.0 | [openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon) `21c9add`, sha256 `a628f4f8…` (fetched 2026-12-30) |
 | `hebrewlexicon/BrownDriverBriggs.xml`, `LexicalIndex.xml` | Brown, Driver and Briggs, Hebrew and English Lexicon (1906), as transcribed so far, and the index from Strong's numbers to its entries | Text public domain; files CC BY 4.0 | same repository and pin, sha256 `2b52658a…`, `8f7a605c…` |
@@ -22,7 +22,8 @@ repository layout. Fetched 2026-12-27.
 
 `tools/textus.py` writes `variants/tr/` from the amalgamated Greek New Testament.
 
-`tools/paragraphs.py` writes `paragraphs/sblgnt.tsv` from the SBL edition's files.
+`tools/paragraphs.py` writes `paragraphs/sblgnt.tsv` from the SBL edition's files, and
+`tools/titles.py` writes `titles/grc.tsv` from the same files.
 
 `tools/dictionaries.py` converts the dictionary files into `dictionaries/`. They are shown
 in the reader under their authors' names and decide nothing here: no gloss is taken from them.
@@ -31,7 +32,7 @@ in the reader under their authors' names and decide nothing here: no gloss is ta
 
 - MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/
 - MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/
-- The SBL Greek New Testament, copyright 2010 Society of Biblical Literature and Logos Bible Software, https://github.com/LogosBible/SBLGNT (CC BY 4.0). Changes made here: only the places its paragraphs begin are kept.
+- The SBL Greek New Testament, copyright 2010 Society of Biblical Literature and Logos Bible Software, https://github.com/LogosBible/SBLGNT (CC BY 4.0). Changes made here: only the places its paragraphs begin and the titles of its books are kept; the titles' lemmas and grammatical forms are added here.
 - Open Scriptures Hebrew Bible Project, Hebrew Lexicon, https://github.com/openscriptures/HebrewLexicon (CC BY 4.0)
 - Tyndale House, Cambridge and STEPBible.org, data from https://STEPBible.github.io/STEPBible-Data (CC BY 4.0).
   Changes made here: one line kept per Strong's number (the first), its markup reduced to

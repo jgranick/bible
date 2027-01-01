@@ -331,6 +331,7 @@ def main():
     chapters = collections.defaultdict(list)
     # The tokens of our Greek text that the SBL edition begins a paragraph at.
     paragraphs = {r["token"] for r in build.read_tsv(build.ROOT / "paragraphs" / "sblgnt.tsv")}
+    titles = {lang: build.load_titles(lang) for lang in ("grc", "hbo")}
 
     def translation(name, bdir, ch):
         if (name, bdir, ch) not in translation_cache:
@@ -472,10 +473,34 @@ def main():
             ended = next(({"\u05e4": "open", "\u05e1": "closed"}[c]
                           for c in (vtokens[-1]["after"] if lang == "hbo" else "")
                           if c in "\u05e4\u05e1"), "")
+        # The title the edition sets over the book, as a verse of its own before the first:
+        # its words glossed as any others are, and counted nowhere, being no part of the text.
+        heading = {}
+        words = titles[lang].get(bdir.split("-")[1], []) if int(path.stem) == 1 else []
+        if words:
+            said = [t for t in words if t["lemma"]]
+            tfull = {t["id"]: g for t, g in build.glossed(said, lang, lexicon, {}, forms,
+                                                          "full", byform)}
+            tplain = next(iter(plain_items(lang, said, list(build.glossed(
+                said, lang, lexicon, {}, forms, "plain", byform))).values()), [])
+            place = {t["id"]: i for i, t in enumerate(words)}
+            rows = []
+            for t in words:
+                key = build.lex_key(lang, t) if t["lemma"] else ""
+                if t["morph"] not in morphs[lang]:
+                    morphs[lang][t["morph"]] = ("numeral" if not t["lemma"]
+                                                else morph_meaning(lang, t["morph"], meanings))
+                rows.append([t["text"], key, t["morph"],
+                             tfull.get(t["id"], build.NUMERALS.get(t["text"], t["text"])), " "])
+                if not t["lemma"]:
+                    tplain.append([rows[-1][3], t, " "])
+            shown = [[g, place[t["id"]], trail] for g, t, trail in tplain]
+            heading = {"title": {"n": 0, "tokens": rows, "plain": shown, "reading": shown,
+                                 "tr": {}}}
         out = OUT / "ch" / bdir / f"{int(path.stem):03d}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"book": bdir.split("-")[1], "chapter": int(path.stem),
-                                   "lang": lang, "verses": verses},
+                                   "lang": lang, **heading, "verses": verses},
                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         chapters[bdir].append(len(verses))
 

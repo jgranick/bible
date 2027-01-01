@@ -29,6 +29,8 @@ book, and the margin under it says how far through the book you are.
   page stays as it was; then a tap opens any other word, and a tap off the words (or
   Escape) closes it.
 - On a wide window two pages are shown side by side. **Aa** can set it back to one.
+- A Greek book opens under the title the old copies give it, rendered like the rest: "down-along
+  John" is ΚΑΤΑ ΙΩΑΝΝΗΝ, "according to John". It is a label, not part of what was written.
 - With a mouse there is no need to hold: click a word to open it, move the pointer to the
   top of the window for the menu, and click at either edge to turn the page.
 - **Read** and **Study** are a switch at the start of the menu. Study (also beside an

@@ -85,6 +85,20 @@ def chapter_files():
         yield path.parts[-3], path
 
 
+NUMERALS = {"\u0391": "1", "\u0392": "2", "\u0393": "3"}   # Α Β Γ after a title: which letter of several
+
+
+def load_titles(lang):
+    """Book code ("jhn") -> the tokens of the title over it (titles/<lang>.tsv), if the
+    edition our text follows has one. A title is glossed by the rules of any other words;
+    a numeral after it has no lemma and prints as its number (NUMERALS)."""
+    path = ROOT / "titles" / f"{lang}.tsv"
+    titles = collections.OrderedDict()
+    for token in (read_tsv(path) if path.exists() else ()):
+        titles.setdefault(token["id"].split(".")[0], []).append(token)
+    return titles
+
+
 def load_overrides(lang, path):
     opath = ROOT / "overrides" / lang / path.parent.name / path.name
     return {r["id"]: r["gloss"] for r in read_tsv(opath)} if opath.exists() else {}
