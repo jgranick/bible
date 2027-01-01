@@ -94,6 +94,10 @@ name and choose **Mine**: a box stands beside each verse of whatever you are loo
 the interlinear, the literal view or a translation. The arrow by a box begins it from
 the literal line. To read back what you have written, choose Mine as the translation.
 
+A verse can be kept, in your bookmarks or in a list you name. Under **Aa**, "Your verses,
+notes and words" shows each list, and "Read together" opens one as a page of its verses
+in full, in the view you choose there.
+
 The words you mark as known, the verses you keep, your notes and your own translation
 stay on this device. Settings can write them out as files and read them back in.
 

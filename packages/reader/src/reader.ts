@@ -48,7 +48,7 @@ import { formatAcceleratorForDisplay } from '@flighthq/shortcut';
 import { clear, h } from './dom.ts';
 import type { ReaderHost } from './host.ts';
 import { renderMarkdown } from './markdown.ts';
-import { mergePersonal, personalFiles, readPersonalFiles, unzipFiles, zipFiles } from './files.ts';
+import { mergePersonal, personalFiles, readPersonalFiles, unzipFiles, verseOrder, zipFiles } from './files.ts';
 import { isKnown, loadPersonal, saveKept, saveKnown, saveNotes, savePersonal, saveTranslation, toggleKnown } from './personal.ts';
 import type { Personal } from './personal.ts';
 import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
@@ -60,7 +60,8 @@ type Route =
   | { readonly kind: 'issue'; readonly file: string }
   | { readonly kind: 'sources' }
   | { readonly kind: 'guide' }
-  | { readonly kind: 'mine' };
+  | { readonly kind: 'mine' }
+  | { readonly kind: 'list'; readonly name: string };
 
 type Panel =
   | { readonly kind: 'word'; readonly verse: number; readonly token: number }
@@ -783,7 +784,7 @@ function syncMode(app: App): void {
   app.root.classList.toggle('route-read', app.route.kind === 'read');
   app.root.querySelectorAll<HTMLElement>('.modes [data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['mode'] === app.settings.mode)));
   // A word's places have their own choice of view, by the list: the bar's would change the text being read.
-  app.root.classList.toggle('route-word', app.route.kind === 'word');
+  app.root.classList.toggle('route-word', app.route.kind === 'word' || app.route.kind === 'list');
   syncViews(app);
 }
 
@@ -1245,6 +1246,7 @@ function parseHash(app: App, hash: string): Route {
   if (parts[0] === 'sources') return { kind: 'sources' };
   if (parts[0] === 'guide') return { kind: 'guide' };
   if (parts[0] === 'mine') return { kind: 'mine' };
+  if (parts[0] === 'list') return { kind: 'list', name: parts.slice(1).join('/') };
   const ref = parseVerseId(parts.slice(0, 3).join('.'));
   const book = ref && app.books.find((b) => b.code === ref.book);
   if (ref && book && ref.chapter <= book.chapters.length) return { kind: 'read', ref };
@@ -1321,6 +1323,9 @@ async function showRoute(app: App, route: Route): Promise<void> {
   } else if (route.kind === 'mine') {
     app.chapter = null;
     renderMinePage(app);
+  } else if (route.kind === 'list') {
+    app.chapter = null;
+    renderListPage(app, route.name);
   } else {
     app.chapter = null;
     const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : route.kind === 'guide' ? loadGuideText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
@@ -2157,6 +2162,60 @@ function download(name: string, bytes: Uint8Array): void {
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
 }
 
+function listHash(name: string): string {
+  return '#/list' + (name ? '/' + encodeURIComponent(name) : '');
+}
+
+/** One list of kept verses, read together: each verse in full, in the view chosen here, in the order of the books. */
+function renderListPage(app: App, name: string): void {
+  const { page } = app.el;
+  const { personal } = app;
+  const label = name || 'Bookmarks';
+  app.el.place.textContent = label;
+  setTitle(app, label);
+  clear(page);
+  const article = h('article', { class: 'wordpage listpage' });
+  article.append(h('p', { class: 'crumb' }, h('a', { href: '#/mine' }, '← Yours')), h('h1', null, label));
+  const order = verseOrder(app.books);
+  const ids = (): string[] => [...new Set(personal.kept.filter((k) => k.list === name).map((k) => k.id))].sort(order);
+  const count = h('h2', null);
+  const list = h('div', { class: 'refs' });
+  const tools = placesTools(app, () => list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, null)));
+  const empty = h('p', { class: 'dim' }, 'Nothing is kept here. Select a verse number while reading, and keep it in this list.');
+  const draw = (): void => {
+    const kept = ids();
+    count.textContent = `${kept.length.toLocaleString()} ${kept.length === 1 ? 'verse' : 'verses'}`;
+    empty.hidden = kept.length > 0;
+    clear(list);
+    for (const id of kept) {
+      const ref = parseVerseId(id);
+      if (!ref) continue;
+      const drop = h('button', { type: 'button', class: 'icon', title: 'Take out of this list', 'aria-label': 'Take out of this list' }, '×');
+      drop.addEventListener('click', () => {
+        personal.kept = personal.kept.filter((k) => !(k.id === id && k.list === name));
+        saveKept(app.host, personal);
+        draw();
+      });
+      const row = h(
+        'div',
+        { class: 'ref', dataset: { id } },
+        h('div', { class: 'ref-head' }, h('a', { class: 'ref-name', href: '#/' + id.replace(/\./g, '/') }, formatReference(ref, app.books)), drop),
+        h('p', { class: 'line' }, h('span', { class: 'dim' }, '…')),
+      );
+      if (personal.notes[id]) row.append(h('p', { class: 'note dim' }, personal.notes[id]));
+      list.append(row);
+      void fillReference(app, row, null);
+    }
+  };
+  article.append(h('div', { class: 'places-head' }, count, tools), empty, list);
+  page.append(article);
+  page.scrollTop = 0;
+  draw();
+  // The rarer-word helps of the interlinear need each language's lexicon.
+  const missing = [...new Set(ids().map((id) => app.books.find((b) => b.code === id.split('.')[0])?.lang))].filter((lang): lang is Language => !!lang && !app.lexicon[lang]);
+  if (missing.length) void Promise.all(missing.map((lang) => needLexicon(app, lang))).then(() => app.route.kind === 'list' && app.route.name === name && app.relist?.());
+}
+
 /** Everything the reader has added, in one place, with the way to write it out and read it in. */
 function renderMinePage(app: App): void {
   const { page } = app.el;
@@ -2207,7 +2266,7 @@ function renderMinePage(app: App): void {
         h('li', null, link(kept.id), personal.translation[kept.id] ? h('span', { class: 'dim' }, ' ' + personal.translation[kept.id]) : '', h('button', { type: 'button', class: 'icon', 'aria-label': 'Stop keeping', onclick: () => (personal.kept.splice(personal.kept.indexOf(kept), 1), saveKept(app.host, personal), again()) }, '×')),
       );
     }
-    article.append(h('h3', null, name || 'Bookmarks'), rows);
+    article.append(h('h3', { class: 'kept-head' }, name || 'Bookmarks', h('a', { href: listHash(name) }, 'Read together →')), rows);
   }
 
   const noted = Object.keys(personal.notes);
@@ -2319,42 +2378,8 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   const chips = h('div', { class: 'chips' });
   const narrow = h('div', { class: 'narrow' });
   const list = h('div', { class: 'refs' });
-  // The view the places are listed in is not the view being read: a word's places are most
-  // often wanted a line each, with the word marked, whatever the page was in.
-  const listed = h('div', { class: 'views listed', role: 'tablist', 'aria-label': 'View of the places' });
-  const drawListed = (): void => {
-    clear(listed);
-    for (const view of ['interlinear', 'reading', 'translation'] as const) {
-      listed.append(
-        h(
-          'button',
-          {
-            type: 'button',
-            role: 'tab',
-            'aria-selected': String(view === app.settings.placesView),
-            onclick: () => {
-              app.settings.placesView = view;
-              saveSettings(app.host, app.settings);
-              app.relist?.();
-            },
-          },
-          VIEW_LABELS[view],
-        ),
-      );
-    }
-  };
-  // Listed in a translation, which one is chosen here as it is by the text.
-  const which = h('span', { class: 'which' });
-  app.relist = (): void => {
-    drawListed();
-    clear(which);
-    // Always there, and only shown for a translation: the switch beside it and the list under it do not move when it comes and goes.
-    which.append(translationSwitch(app));
-    which.style.visibility = app.settings.placesView === 'translation' ? '' : 'hidden';
-    list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key));
-  };
-  app.relist();
-  article.append(h('div', { class: 'places-head' }, count, h('span', { class: 'places-tools' }, which, listed)), chips, narrow, list);
+  const tools = placesTools(app, () => list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key)));
+  article.append(h('div', { class: 'places-head' }, count, tools), chips, narrow, list);
   let shown = 0;
   let filter: string | null = null;
   // Two more ways to narrow the places: to one grammatical form, and to verses another word stands in too.
@@ -2447,7 +2472,44 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   });
 }
 
-async function fillReference(app: App, row: HTMLElement, key: string): Promise<void> {
+/**
+ * The choice of view for verses listed apart from the text, and of translation when that is the view.
+ * It is not the view being read: listed verses are most often wanted a line each, whatever the page was in.
+ */
+function placesTools(app: App, refill: () => void): HTMLElement {
+  const listed = h('div', { class: 'views listed', role: 'tablist', 'aria-label': 'View of the verses' });
+  const which = h('span', { class: 'which' });
+  app.relist = (): void => {
+    clear(listed);
+    for (const view of ['interlinear', 'reading', 'translation'] as const) {
+      listed.append(
+        h(
+          'button',
+          {
+            type: 'button',
+            role: 'tab',
+            'aria-selected': String(view === app.settings.placesView),
+            onclick: () => {
+              app.settings.placesView = view;
+              saveSettings(app.host, app.settings);
+              app.relist?.();
+            },
+          },
+          VIEW_LABELS[view],
+        ),
+      );
+    }
+    clear(which);
+    // Always there, and only shown for a translation: the switch beside it and the list under it do not move when it comes and goes.
+    which.append(translationSwitch(app));
+    which.style.visibility = app.settings.placesView === 'translation' ? '' : 'hidden';
+    refill();
+  };
+  app.relist();
+  return h('span', { class: 'places-tools' }, which, listed);
+}
+
+async function fillReference(app: App, row: HTMLElement, key: string | null): Promise<void> {
   const ref = parseVerseId(row.dataset['id'] ?? '');
   const book = ref && app.books.find((b) => b.code === ref.book);
   if (!ref || !book) return;

@@ -30,7 +30,7 @@ function unescapeCell(text: string): string {
 }
 
 /** Verse ids in the order of the books, then chapter and verse. */
-function verseOrder(books: readonly Book[]): (a: string, b: string) => number {
+export function verseOrder(books: readonly Book[]): (a: string, b: string) => number {
   const place = new Map(books.map((book, index) => [book.code, index]));
   const parts = (id: string): [number, number, number] => {
     const [book = '', chapter = '0', verse = '0'] = id.split('.');

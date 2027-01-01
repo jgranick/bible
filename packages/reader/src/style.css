@@ -1201,6 +1201,39 @@ div.poem .source {
   border-bottom: 1px solid var(--rule);
 }
 
+/* A kept list read together: the reference over its verse, the way out of the list at the line's end. */
+.ref-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.listpage .ref {
+  padding: 14px 0;
+}
+
+.listpage .ref .line {
+  margin: 4px 0 0;
+}
+
+.listpage .ref .note {
+  margin: 6px 0 0;
+  font: 14px/1.45 var(--sans);
+  white-space: pre-wrap;
+}
+
+.kept-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.kept-head a {
+  font: 13px var(--sans);
+}
+
 .ref-name {
   font: 600 13px var(--sans);
 }

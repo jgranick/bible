@@ -575,7 +575,8 @@ What the reader does:
   in. A narrow page sets the second under the first instead.
 - **What a reader adds is kept apart**, on the device under `bible.personal.*`: the words
   marked as known, kept verses (bookmarks and named lists), a note on a verse, and the
-  reader's own translation. A verse's panel keeps it, notes it and takes its translation;
+  reader's own translation. A list opens as a page of its verses in full, in the order of
+  the books and in the view chosen there, each with its note. A verse's panel keeps it, notes it and takes its translation;
   "Mine" beside any text (or chosen on the Translation view, under each verse's literal
   line) is a box to write it in, with a button to begin from the literal line's words;
   read as a translation, it shows what has been written. The page "Yours" (from
