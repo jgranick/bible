@@ -103,6 +103,18 @@ The verbs of motion follow the Greek words the Septuagint uses for them (issue 0
 - **חָשַׁב "reckon".** Greek λογίζομαι is "credit", which is narrower; the two are not
   yet aligned.
 
+## The cry הוֹי
+
+הוֹי (H1945, 51 uses) prints "oh", the owner's choice (2027-01-01); the seed was "woe".
+It is a cry, and what kind is left to the reader. "Woe" was true of the laments over a
+people (Isaiah 5:8) but false of the call to come ("oh all-thirsty, go to the waters",
+Isaiah 55:1), the call to flee (Zechariah 2:10 in Hebrew numbering) and the mourner's
+"oh, my brother" (1 Kings 13:30). The Septuagint puts οὐαί for it 28 times and ὦ 12
+times.
+
+Not changed: אוֹי (H0188, 24 uses, mostly "woe to me", "woe to us"), אוֹיָה, אַלְלַי and
+הִי still print "woe", and so does Greek οὐαί. Whether they follow is the owner's.
+
 ## Open
 
 - אָמַן "believe" against the Greek "trust" (issue 0001), חֶסֶד "steadfast-love",

@@ -8,7 +8,7 @@ each row kept the shared gloss unless marked.
 | Was shared | Now |
 |---|---|
 | receive | λαμβάνω take (was receive), δέχομαι receive, κομίζω collect, ἀπέχω have-from, ἀπολαμβάνω take-back |
-| take | αἴρω lift (was take), παραλαμβάνω take-along, ἐπιλαμβάνομαι take-hold, μεταλαμβάνω take-share |
+| take | αἴρω lift-up (was take, then lift), παραλαμβάνω take-along, ἐπιλαμβάνομαι take-hold, μεταλαμβάνω take-share |
 | give | δίδωμι give, ἀποδίδωμι give-back, χαρίζομαι grant |
 | another | ἄλλος other, ἕτερος different |
 | send | πέμπω send, ἀποστέλλω dispatch, ἐξαποστέλλω dispatch-out |
@@ -33,8 +33,12 @@ Seed errors fixed along the way: δέω is "bind" and δεῖ is "must" (the sou
 
 - λαμβάνω is the active "take" as well as "receive" ("take, eat", Matthew 26:26);
   δέχομαι is the receiving of what is offered.
-- αἴρω is to lift, and so to carry or take away: "lift the cross" (Matthew 16:24),
-  "lift the sin of the world" (John 1:29).
+- αἴρω is to lift up, and so to carry or take away: "lift-up the cross" (Matthew 16:24),
+  "lifting-up the sin of the world" (John 1:29). The owner chose "lift-up" over "lift"
+  (2027-01-01): the word is of raising a thing from where it lies (a mat, a stone, the
+  eyes, a voice, a branch in John 15:2), and what is done with it afterwards is left
+  to the reader. ἐπαίρω, the same verb with ἐπί, also prints "lift-up"; the two share
+  it, being one root, until the owner says otherwise.
 - ἄλλος is another of the same kind and ἕτερος another of a different kind; both stand
   in Galatians 1:6-7.
 - ἀποστέλλω (the verb of "apostle") and πέμπω stand together in John 20:21.
