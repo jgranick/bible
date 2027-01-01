@@ -695,6 +695,13 @@
   gap: 8px;
 }
 
+.panel-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
 .panel h2,
 .sheet h2 {
   font: 600 22px/1.2 var(--serif);
@@ -1620,6 +1627,54 @@ div.poem .source {
   padding: calc(var(--margin) - 12px + env(safe-area-inset-top)) max(26px, env(safe-area-inset-right)) calc(var(--margin) + env(safe-area-inset-bottom)) max(26px, env(safe-area-inset-left));
 }
 
+/* A word or a verse opened while reading comes in beside the page, which is not set again:
+   the text moves over as one block, and no line of it breaks anew. */
+.reader.mode-read .panel {
+  padding-top: var(--margin);
+  transition:
+    margin-right 0.28s ease,
+    transform 0.28s ease;
+}
+
+.reader.mode-read .panel[hidden] {
+  display: block;
+  visibility: hidden;
+  margin-right: -380px;
+  transition:
+    margin-right 0.28s ease,
+    transform 0.28s ease,
+    visibility 0s 0.28s;
+}
+
+/* No room beside the text: a sheet over the foot of the page, and the page raised from under it. */
+.reader.mode-read.sheeted .panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 56vh;
+  margin-right: 0;
+  padding-top: 16px;
+  border-left: 0;
+  border-top: 1px solid var(--rule);
+  border-radius: 16px 16px 0 0;
+  box-shadow: var(--shadow);
+  z-index: 30;
+}
+
+.reader.mode-read.sheeted .panel[hidden] {
+  transform: translateY(100%);
+}
+
+.mode-read .pager {
+  transform: translateY(calc(-1 * var(--lift, 0px)));
+  transition: transform 0.28s ease;
+}
+
+.mode-read .flow .vsel {
+  background: var(--same);
+}
+
 /* A chapter begins where the one before ends, on the same page. */
 .chap.top {
   break-before: column;
@@ -1767,7 +1822,10 @@ div.poem .source {
   .reader.mode-read .runfoot,
   .reader.mode-read .flow button.vn,
   .ornament .orn,
-  .ornament .chn {
+  .ornament .chn,
+  .reader.mode-read .panel,
+  .reader.mode-read .panel[hidden],
+  .mode-read .pager {
     transition: none;
   }
 }

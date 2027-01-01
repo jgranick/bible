@@ -25,9 +25,12 @@ book, and the margin under it says how far through the book you are.
   it. Looking a verse up does not move any of them, but "Move … here" at the foot of the
   page then brings the place you were reading from to where you now are. In the list of
   books your places can be put in another order, or forgotten.
-- **Study**, at the foot of the page, is the same page with every verse numbered, where
-  any word can be selected to see what it is. Holding a word down while reading opens it
-  there directly. **← Reading** goes back to the page, at the same place.
+- Hold a word down while reading to see what it is. It opens beside the page, and the
+  page stays as it was; then a tap opens any other word, and a tap off the words (or
+  Escape) closes it.
+- **Study**, at the foot of the page and beside an opened word, is the same place with
+  every verse numbered, a verse to a line where you choose. **← Reading** goes back to
+  the page you left.
 
 ## The three views
 

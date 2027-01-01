@@ -500,9 +500,15 @@ What the reader does:
   places and "Study". Each verse's number shows over its first word for as long. The
   edges turn the page. The place is kept to the verse, so the reader opens on the page
   it was left at.
-- **Study is a turn aside.** "Study", a word held down, or a verse number pressed while
-  the numbers show, opens that place with every verse numbered and every word opening,
-  as described below; "← Reading" goes back to the page at the verse it was left at.
+- **A word opens beside the page.** A word held down, or a verse number pressed while
+  the numbers show, opens in the panel without the page being set again: on a wide
+  window the text moves over as one block, on a narrow one the panel is a sheet and the
+  page rises so the word is above it. No line breaks anew. While the panel is open a
+  tap opens the next word; a tap off the words, or Escape, closes it.
+- **Study is a turn aside.** "Study" (at the foot of the page, and in the panel) opens
+  that place with every verse numbered and every word opening, as described below, with
+  the panel still open; "← Reading" goes back to the very page left, while a verse of
+  it is still in sight. The two fade into one another where the browser can.
 - **One way to anywhere.** The place named in the bar (and the magnifying glass) opens
   a sheet headed by a box for a reference or a word, then the reader's places, then the
   books and chapters. Where the bar has room (studying, on a wide screen) the box is in

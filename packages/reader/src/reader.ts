@@ -78,6 +78,8 @@ interface App {
   route: Route;
   chapter: Chapter | null;
   panel: Panel;
+  /** Reading: the chapter of the word or verse opened beside the page, which stays as it was. Null while studying. */
+  look: Chapter | null;
   readonly lexicon: Partial<Record<Language, ReadonlyMap<string, LexiconEntry>>>;
   morphology: Readonly<Record<Language, Readonly<Record<string, string>>>> | null;
   /** Bumped on every navigation, so a slow load that finishes late is dropped. */
@@ -95,6 +97,9 @@ interface App {
   aim: string;
   /** The verse reading was left at for study (a verse id): gone back to, if it is still in sight. */
   left: string;
+  /** The last verse of the page being read (a verse id), and of the page reading was left at. */
+  pageEnd: string;
+  leftEnd: string;
   /** The place that was being read from when the reader went elsewhere (its id): it can be brought along. */
   lastPlace: string;
   /** The place being gone to (its id): it becomes the one read from on arrival. */
@@ -181,6 +186,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     route: { kind: 'read', ref: { book: 'jhn', chapter: 1, verse: 0 } },
     chapter: null,
     panel: null,
+    look: null,
     lexicon: {},
     morphology: null,
     pageAt: '',
@@ -191,6 +197,8 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     going: '',
     lastPlace: '',
     left: '',
+    pageEnd: '',
+    leftEnd: '',
     aim: '',
     swallow: false,
     landLast: false,
@@ -348,15 +356,19 @@ function wireShell(app: App): void {
     if (isReading(app) && hit('.bar, .readbar')) reveal(app, true);
     if (isReading(app) && pagerOf(app) && hit('.page') && !hit('a')) {
       const number = hit('.vn[data-v]');
-      if (number) return studyAt(app, number, { kind: 'verse', verse: Number(number.dataset['v']) });
+      if (number) return lookAt(app, number, { kind: 'verse', verse: Number(number.dataset['v']) });
       // Text being selected is not a tap.
       if (document.getSelection()?.isCollapsed === false) return;
+      // With one word open beside the page, the next needs no holding.
+      const word = app.panel ? hit('.w[data-t]') : null;
+      if (word) return lookAt(app, word, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
       // As a book is held: the edges turn the page, the middle shows where one is.
       const box = el.page.getBoundingClientRect();
       // A strip at each edge, never wider than a thumb: on a wide window the margin beside the text is not it.
       const edge = Math.min(box.width * 0.22, 96);
       if (event.clientX - box.left < edge) turnPage(app, -1);
       else if (box.right - event.clientX < edge) turnPage(app, 1);
+      else if (app.panel) setPanel(app, null);
       else reveal(app, !app.root.classList.contains('reveal'));
       return;
     }
@@ -435,7 +447,8 @@ function handleKey(app: App, event: KeyboardEvent): void {
   if (event.key === '/') {
     event.preventDefault();
     seek(app);
-  } else if (event.key === 'Escape' && isReading(app)) reveal(app, !app.root.classList.contains('reveal'));
+  } else if (event.key === 'Escape' && isReading(app) && app.panel) setPanel(app, null);
+  else if (event.key === 'Escape' && isReading(app)) reveal(app, !app.root.classList.contains('reveal'));
   else if (event.key === 'Escape') setPanel(app, null);
   else if (/^[1-9]$/.test(event.key) && isReading(app)) goToPlace(app, app.settings.places[Number(event.key) - 1]?.id ?? '');
   else if (event.key.toLowerCase() === 'g' && app.settings.view === 'interlinear') setGlosses(app, GLOSS_ORDER[(GLOSS_ORDER.indexOf(app.settings.glosses) + 1) % GLOSS_ORDER.length] ?? 'all');
@@ -700,6 +713,7 @@ function syncMode(app: App): void {
     window.clearTimeout(app.revealTimer);
     app.root.classList.remove('reveal');
     app.reading = null;
+    app.look = null;
   }
   app.root.classList.toggle('route-read', app.route.kind === 'read');
   syncViews(app);
@@ -714,7 +728,7 @@ function reveal(app: App, on: boolean, linger = 5000): void {
   app.root.classList.toggle('reveal', on && isReading(app));
   if (!on) return;
   app.revealTimer = window.setTimeout(() => {
-    const busy = app.el.dialog.open || document.activeElement === app.el.search || !!app.root.querySelector('.bar:hover, .readbar:hover');
+    const busy = !!app.panel || app.el.dialog.open || document.activeElement === app.el.search || !!app.root.querySelector('.bar:hover, .readbar:hover');
     reveal(app, busy, 2500);
   }, linger);
 }
@@ -743,6 +757,7 @@ function placeRead(app: App, fromId: string, toId: string): void {
   app.route = { kind: 'read', ref };
   app.chapter = reading.chapters.get(from.chapter) ?? app.chapter;
   app.settings.last = formatVerseId(ref);
+  app.pageEnd = formatVerseId({ book: book.code, chapter: to.chapter, verse: to.verse });
   // The place being read from follows the page.
   const place = placeNow(app);
   if (place) {
@@ -882,6 +897,7 @@ function renderRead(app: App, chapter: Readonly<Chapter>, book: Readonly<Book>, 
   );
   app.el.page.append(pager);
   holdToStudy(app, pager);
+  makeRoom(app);
   setPages(app, pager, kept);
   // Drawn again before a page was turned (the lexicon came, a view was chosen): still at the verse opened at.
   if (kept && app.aim) settle(app);
@@ -903,7 +919,7 @@ function holdToStudy(app: App, pager: HTMLElement): void {
     timer = window.setTimeout(() => {
       timer = 0;
       app.swallow = true;
-      studyAt(app, word, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
+      lookAt(app, word, { kind: 'word', verse: Number(word.dataset['v']), token: Number(word.dataset['t']) });
     }, 520);
   });
   pager.addEventListener('pointermove', (event) => {
@@ -916,32 +932,94 @@ function holdToStudy(app: App, pager: HTMLElement): void {
   });
 }
 
-/** Leaves reading for study at a word or a verse of the page being read, and opens it. */
-function studyAt(app: App, within: HTMLElement, panel: NonNullable<Panel>): void {
-  const reading = app.reading;
-  const chapter = reading?.chapters.get(Number(within.closest<HTMLElement>('.chap')?.id.slice(1)));
-  if (!reading || !chapter) return;
-  app.chapter = chapter;
-  app.route = { kind: 'read', ref: { book: reading.book.code, chapter: chapter.chapter, verse: panel.verse } };
-  setMode(app, 'study');
+/** The panel's width beside a wide page, as the stylesheet has it. */
+const PANEL_WIDTH = 380;
+
+/**
+ * Opens a word or a verse of the page being read beside it. The page is not drawn again and
+ * no line of it moves: what is opened comes to the reader, who has not gone anywhere.
+ */
+function lookAt(app: App, within: HTMLElement, panel: NonNullable<Panel>): void {
+  const chapter = app.reading?.chapters.get(Number(within.closest<HTMLElement>('.chap')?.id.slice(1)));
+  if (!chapter) return;
+  app.look = chapter;
   setPanel(app, panel);
+  reveal(app, true);
 }
 
-/** Changes between reading and studying, at the same place in the text. */
+/**
+ * Room for the panel beside a page being read, without setting the page again: beside the
+ * text where the window is wide enough for both, else a sheet over the foot of the page,
+ * and the page raised so that what was opened is not under it.
+ */
+function makeRoom(app: App): void {
+  const { root } = app;
+  const pager = isReading(app) ? pagerOf(app) : null;
+  if (!pager) {
+    root.classList.remove('sheeted');
+    root.style.removeProperty('--lift');
+    return;
+  }
+  const sheet = root.clientWidth < 30 * app.settings.size + 52 + PANEL_WIDTH;
+  root.classList.toggle('sheeted', sheet);
+  let lift = 0;
+  if (sheet && app.panel) {
+    const was = parseFloat(root.style.getPropertyValue('--lift')) || 0;
+    const at = app.el.page.querySelector<HTMLElement>('.w.sel, .vsel');
+    const rect = at?.getClientRects()[0];
+    // The sheet takes at most so much of the window (56vh in the stylesheet).
+    const foot = window.innerHeight * 0.44;
+    // Already in sight above the sheet: the page stays where it is.
+    if (rect) lift = was && rect.bottom + 18 <= foot && rect.top >= 56 ? was : Math.max(0, Math.round(rect.bottom + was + 18 - foot));
+  }
+  root.style.setProperty('--lift', lift + 'px');
+}
+
+/** A change of the whole page made as one picture fading into the next, where the browser can. */
+function gently(change: () => void): void {
+  if (typeof document.startViewTransition !== 'function' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
+  document.startViewTransition(change);
+}
+
 function setMode(app: App, mode: Settings['mode']): void {
   if (app.settings.mode === mode) return;
+  gently(() => changeMode(app, mode));
+}
+
+function changeMode(app: App, mode: Settings['mode']): void {
+  if (app.settings.mode === mode) return;
+  // What stood open beside the page being read stays open over the same verse.
+  const keep = mode === 'study' && app.look && app.route.kind === 'read' ? app.panel : null;
+  // The page left for study, its first verse and its last: gone back to, while any of it is still in sight.
+  if (mode === 'study' && app.route.kind === 'read') {
+    app.left = formatVerseId(app.route.ref);
+    app.leftEnd = app.pageEnd;
+  }
+  if (keep && app.look) {
+    app.chapter = app.look;
+    app.route = { kind: 'read', ref: { book: app.look.book, chapter: app.look.chapter, verse: keep.verse } };
+  }
+  app.look = null;
   // Reading keeps its place as it goes. Studying, the place is the verse at the top of what is in view.
   let verse = app.route.kind === 'read' ? app.route.ref.verse : 0;
   if (mode === 'read' && app.route.kind === 'read') {
     const top = app.el.page.getBoundingClientRect().top;
     const at = pagerOf(app) ? app.pageAt : ([...app.el.page.querySelectorAll<HTMLElement>('.verse')].find((v) => v.getBoundingClientRect().bottom > top + 4)?.id ?? '');
     verse = Number(at.slice(1)) || 0;
-    // Back from a look at the page just read: to the very verse it was left at, while that is still in sight.
+    // Back from a look at the page just read: to the very page, while a verse of it is still in sight.
     const left = parseVerseId(app.left);
-    const box = app.el.page.getBoundingClientRect();
-    const seen = left && left.book === app.route.ref.book && left.chapter === app.route.ref.chapter ? document.getElementById('v' + left.verse)?.getBoundingClientRect() : undefined;
-    if (left && seen && seen.bottom > box.top && seen.top < box.bottom) verse = left.verse;
-  } else if (app.route.kind === 'read') app.left = formatVerseId(app.route.ref);
+    const end = parseVerseId(app.leftEnd);
+    if (left && left.book === app.route.ref.book && left.chapter === app.route.ref.chapter) {
+      const box = app.el.page.getBoundingClientRect();
+      const last = end && end.chapter === left.chapter ? end.verse : Infinity;
+      const seen = [...app.el.page.querySelectorAll<HTMLElement>('.verse[id], .flow [id^="v"]')].some((v) => {
+        const n = Number(v.id.slice(1));
+        const rect = v.getClientRects()[0];
+        return n >= left.verse && n <= last && !!rect && rect.bottom > box.top && rect.top < box.bottom;
+      });
+      if (seen) verse = left.verse;
+    }
+  }
   app.settings.mode = mode;
   saveSettings(app.host, app.settings);
   app.reading = null;
@@ -949,9 +1027,10 @@ function setMode(app: App, mode: Settings['mode']): void {
   app.route = { kind: 'read', ref: { ...app.route.ref, verse } };
   app.el.place.textContent = formatReference({ ...app.route.ref, verse: 0 }, app.books);
   history.replaceState(null, '', '#/' + formatVerseId(app.route.ref).replace(/\./g, '/'));
-  app.panel = null;
+  app.panel = keep;
   renderPanel(app);
   renderChapter(app);
+  makeRoom(app);
   land(app, verse, mode === 'study', true);
   if (mode === 'read') reveal(app, true, 2500);
 }
@@ -1047,6 +1126,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
   app.going = '';
   app.route = route;
   app.panel = null;
+  app.look = null;
   renderPanel(app);
   syncMode(app);
   if (route.kind !== 'read') app.el.page.classList.remove('paged');
@@ -1454,15 +1534,18 @@ function markSelection(app: App): void {
   const { page } = app.el;
   page.querySelectorAll('.sel, .same, .vsel').forEach((el) => el.classList.remove('sel', 'same', 'vsel'));
   const panel = app.panel;
-  if (!panel || !app.chapter) return;
+  const chapter = app.look ?? app.chapter;
+  if (!panel || !chapter) return;
+  // Read as one text, a book's chapters each number their verses from one.
+  const within: ParentNode = app.reading ? (page.querySelector(`#c${chapter.chapter}`) ?? page) : page;
   if (panel.kind === 'verse') {
-    page.querySelector(`#v${panel.verse}`)?.classList.add('vsel');
+    page.querySelector(app.reading ? `#v${chapter.chapter}-${panel.verse}` : `#v${panel.verse}`)?.classList.add('vsel');
     return;
   }
-  const verse = app.chapter.verses.find((v) => v.n === panel.verse);
+  const verse = chapter.verses.find((v) => v.n === panel.verse);
   const key = verse?.tokens[panel.token]?.[1];
   if (!key) return;
-  page.querySelectorAll<HTMLElement>('.w').forEach((el) => {
+  within.querySelectorAll<HTMLElement>('.w').forEach((el) => {
     if (el.dataset['k'] !== key) return;
     el.classList.add(el.dataset['v'] === String(panel.verse) && el.dataset['t'] === String(panel.token) ? 'sel' : 'same');
   });
@@ -1472,22 +1555,27 @@ function markSelection(app: App): void {
 
 function setPanel(app: App, panel: Panel): void {
   app.panel = panel;
+  if (!panel) app.look = null;
   renderPanel(app);
   markSelection(app);
+  makeRoom(app);
 }
 
 function renderPanel(app: App): void {
   const { panel: el } = app.el;
   const panel = app.panel;
-  const chapter = app.chapter;
-  clear(el);
+  const chapter = app.look ?? app.chapter;
   el.hidden = !panel || !chapter;
   app.root.classList.toggle('with-panel', !el.hidden);
+  // Closed beside a page being read, it goes as it came, with what it held.
+  if (!el.hidden || !isReading(app)) clear(el);
   if (!panel || !chapter) return;
   const verse = chapter.verses.find((v) => v.n === panel.verse);
   if (!verse) return;
   const ref: Reference = { book: chapter.book, chapter: chapter.chapter, verse: verse.n };
-  const close = h('button', { class: 'icon close', type: 'button', dataset: { action: 'close-panel' }, 'aria-label': 'Close' }, '×');
+  const shut = h('button', { class: 'icon close', type: 'button', dataset: { action: 'close-panel' }, 'aria-label': 'Close' }, '×');
+  // Beside a page being read, the way on into study is here too: a sheet covers the foot of the page.
+  const close = isReading(app) ? h('span', { class: 'panel-tools' }, h('button', { class: 'study', type: 'button', dataset: { mode: 'study' }, title: 'This page with every verse numbered, and this kept open' }, 'Study'), shut) : shut;
   if (panel.kind === 'verse') {
     el.append(h('div', { class: 'panel-head' }, h('h2', null, formatReference(ref, app.books)), close), versePanel(app, chapter, verse, ref));
   } else {
