@@ -233,6 +233,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   await showRoute(app, parseHash(app, location.hash || '#/' + settings.last.replace(/\./g, '/')));
   // A page with nothing on it but the text: the way to everything else is shown once, on arrival.
   if (isReading(app)) reveal(app, true, 4000);
+  if (isReading(app) && !settings.hinted) showHint(app);
   return {
     destroy() {
       window.removeEventListener('hashchange', onHash);
@@ -931,6 +932,28 @@ function holdToStudy(app: App, pager: HTMLElement): void {
   pager.addEventListener('contextmenu', (event) => {
     if (app.swallow || timer) event.preventDefault();
   });
+}
+
+/**
+ * Shown once, to a reader who has not seen it: a page being read has nothing on it to say
+ * how it is handled. It goes at the first press or key, or of itself, and is not shown again.
+ */
+function showHint(app: App): void {
+  const hint = h('div', { class: 'hint', role: 'status' }, h('span', null, 'Hold a word to open it'), h('span', null, 'Tap the middle for the menu'), h('span', null, 'Tap an edge to turn the page'));
+  app.root.append(hint);
+  let timer = 0;
+  const done = (): void => {
+    window.clearTimeout(timer);
+    window.removeEventListener('pointerdown', done, true);
+    window.removeEventListener('keydown', done, true);
+    hint.classList.add('gone');
+    window.setTimeout(() => hint.remove(), 600);
+    app.settings.hinted = true;
+    saveSettings(app.host, app.settings);
+  };
+  timer = window.setTimeout(done, 12000);
+  window.addEventListener('pointerdown', done, true);
+  window.addEventListener('keydown', done, true);
 }
 
 /** The panel's width beside a wide page, as the stylesheet has it. */

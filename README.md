@@ -500,6 +500,9 @@ What the reader does:
   places and "Study". Each verse's number shows over its first word for as long. The
   edges turn the page. The place is kept to the verse, so the reader opens on the page
   it was left at.
+- **Said once.** A first visit opens John 1 in the interlinear view, with three lines
+  over the foot of the page on how it is handled (hold a word, tap the middle, tap an
+  edge). They go at the first press or key and are not shown again.
 - **A word opens beside the page.** A word held down, or a verse number pressed while
   the numbers show, opens in the panel without the page being set again: on a wide
   window the text moves over as one block, on a narrow one the panel is a sheet and the

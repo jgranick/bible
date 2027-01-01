@@ -55,6 +55,8 @@ export interface Settings {
    * page as it is turned; the others stay where they were left, to be gone back to.
    */
   places: ReadingPlace[];
+  /** The few words on how a page being read is handled have been shown: they are shown once. */
+  hinted: boolean;
   /** The place being read from (its id), or empty when the page was come to some other way. */
   place: string;
   /** Which defaults these settings were saved under (see DEFAULTS). */
@@ -104,6 +106,7 @@ export function defaultSettings(): Settings {
     size: 19,
     last: 'jhn.1',
     places: [],
+    hinted: false,
     place: '',
     defaults: DEFAULTS,
   };
@@ -149,6 +152,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;
   // Once one place to a book, by book; each is a place still.
+  if (typeof saved.hinted === 'boolean') settings.hinted = saved.hinted;
   const places: unknown = saved.places;
   if (places && typeof places === 'object') {
     for (const [key, place] of Object.entries(places as Record<string, Partial<ReadingPlace> | null>)) {
