@@ -108,6 +108,8 @@ interface App {
   swallow: boolean;
   /** The last press was a mouse's: a mouse can point at a word, so a click on one opens it. */
   mouse: boolean;
+  /** Draws a word's places again when another translation is chosen while they are listed in one. */
+  relist: (() => void) | null;
   /** The page was opened from a link to a verse, which is then marked. */
   linked: boolean;
   /** The window's title with no place in it. */
@@ -208,6 +210,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     aim: '',
     swallow: false,
     mouse: false,
+    relist: null,
     linked: false,
     title: document.title,
     landLast: false,
@@ -758,6 +761,7 @@ function chooseTranslation(app: App, name: string): void {
   app.settings.translation = name;
   saveSettings(app.host, app.settings);
   if (app.route.kind === 'read') renderChapter(app);
+  app.relist?.();
   renderPanel(app);
 }
 
@@ -1247,6 +1251,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
   app.carry = false;
   app.going = '';
   app.route = route;
+  app.relist = null;
   app.panel = null;
   app.look = null;
   renderPanel(app);
@@ -2286,8 +2291,7 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
             onclick: () => {
               app.settings.placesView = view;
               saveSettings(app.host, app.settings);
-              drawListed();
-              list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key));
+              app.relist?.();
             },
           },
           VIEW_LABELS[view],
@@ -2295,8 +2299,16 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
       );
     }
   };
-  drawListed();
-  article.append(h('div', { class: 'places-head' }, count, listed), chips, narrow, list);
+  // Listed in a translation, which one is chosen here as it is by the text.
+  const which = h('span', { class: 'which' });
+  app.relist = (): void => {
+    drawListed();
+    clear(which);
+    if (app.settings.placesView === 'translation') which.append(translationSwitch(app));
+    list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key));
+  };
+  app.relist();
+  article.append(h('div', { class: 'places-head' }, count, h('span', { class: 'places-tools' }, which, listed)), chips, narrow, list);
   let shown = 0;
   let filter: string | null = null;
   // Two more ways to narrow the places: to one grammatical form, and to verses another word stands in too.
