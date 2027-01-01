@@ -43,8 +43,9 @@ book, and the margin under it says how far through the book you are.
 
 - **Interlinear** is the original text. The switch beside the chapter name (while
   reading, at the foot of the page when its middle is tapped, or under the view's name
-  on a narrow screen) sets what stands under it: a gloss under every word, *helps* (a gloss only under the rarer words,
-  and none under a word you have marked as known), or nothing, the original alone.
+  on a narrow screen) sets what stands under it: **Glossed** (a gloss under every word), **Helps** (a gloss only
+  under the rarer words, and none under a word you have marked as known), or **Greek** or
+  **Hebrew** (nothing: the original alone).
 - **Literal** is the same English words put into English order. Words are moved and
   never changed, so a word that is the same in two verses is the same in both.
 - **Translation** is a published translation, for comparison: the Berean Standard Bible

@@ -1378,7 +1378,16 @@ async function needLexicon(app: App, lang: Language): Promise<ReadonlyMap<string
 // ---------------------------------------------------------------- the text
 
 const GLOSS_ORDER = ['all', 'rare', 'none'] as const;
-const GLOSS_LABELS: Readonly<Record<Settings['glosses'], string>> = { all: 'All glosses', rare: 'Helps', none: 'Off' };
+/**
+ * The names of what stands under the original: a gloss under every word, helps under the
+ * rarer words, or nothing, which is named by what is then read: Greek, or Hebrew.
+ */
+function glossLabel(app: App, glosses: Settings['glosses']): string {
+  if (glosses === 'all') return 'Glossed';
+  if (glosses === 'rare') return 'Helps';
+  const lang = (app.look ?? app.chapter)?.lang;
+  return lang ? LANGUAGE_NAMES[lang] : 'Original';
+}
 const GLOSS_HINTS: Readonly<Record<Settings['glosses'], string>> = {
   all: 'The plain gloss under every word',
   rare: 'A gloss under the rarer words only, and none under a word you have marked as known',
@@ -1619,7 +1628,7 @@ function glossSwitch(app: App): HTMLElement {
   return h(
     'div',
     { class: 'views switch', role: 'group', 'aria-label': 'Glosses' },
-    ...GLOSS_ORDER.map((glosses) => h('button', { type: 'button', dataset: { glosses }, 'aria-selected': String(glosses === app.settings.glosses), title: GLOSS_HINTS[glosses] }, GLOSS_LABELS[glosses])),
+    ...GLOSS_ORDER.map((glosses) => h('button', { type: 'button', dataset: { glosses }, 'aria-selected': String(glosses === app.settings.glosses), title: GLOSS_HINTS[glosses] }, glossLabel(app, glosses))),
   );
 }
 
@@ -2488,7 +2497,7 @@ function openViews(app: App): void {
       pick('View', view, (['interlinear', 'reading', 'translation'] as const).map((v) => [v, VIEW_LABELS[v], VIEW_HINTS[v]] as const), (v) => setView(app, v)),
       h('p', { class: 'dim small' }, view === 'translation' ? (app.translations[translationName(app)]?.name ?? 'Your own translation, as far as it is written') : VIEW_HINTS[view]),
     );
-    if (view === 'interlinear') dialog.append(pick('Glosses', app.settings.glosses, GLOSS_ORDER.map((g) => [g, GLOSS_LABELS[g], GLOSS_HINTS[g]] as const), (g) => setGlosses(app, g)), h('p', { class: 'dim small' }, GLOSS_HINTS[app.settings.glosses]));
+    if (view === 'interlinear') dialog.append(pick('Glosses', app.settings.glosses, GLOSS_ORDER.map((g) => [g, glossLabel(app, g), GLOSS_HINTS[g]] as const), (g) => setGlosses(app, g)), h('p', { class: 'dim small' }, GLOSS_HINTS[app.settings.glosses]));
     if (view === 'translation') {
       dialog.append(translationList(app, draw));
     }
@@ -2583,9 +2592,9 @@ function openSettings(app: App): void {
         settings.script = v;
         if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
       }),
-      choice('Glosses in the interlinear', settings.glosses, [['all', 'Every word'], ['rare', 'Rarer words'], ['none', 'Hidden']], (v) => (settings.glosses = v)),
+      choice('Under the words of the interlinear', settings.glosses, [['all', glossLabel(app, 'all')], ['rare', glossLabel(app, 'rare')], ['none', glossLabel(app, 'none')]], (v) => (settings.glosses = v)),
       ...(settings.glosses === 'rare'
-        ? [choice('Gloss a word used fewer than', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n} times`] as const), (v) => (settings.rareBelow = Number(v)))]
+        ? [choice('Helps: gloss a word used fewer than', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n} times`] as const), (v) => (settings.rareBelow = Number(v)))]
         : []),
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
