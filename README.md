@@ -495,9 +495,9 @@ What the reader does:
   is fetched as the page nears it, and chapters left well behind are taken away without
   moving a line). The page has a margin over and under it. At rest the upper one names
   the book and the lower says how far through it the page is. A tap on the middle of the
-  page puts the controls in those margins, never over the text: above, the way to
-  anywhere, the verses on the page, the view and the settings; below, the reader's
-  places and "Study". Each verse's number shows over its first word for as long. The
+  page puts the controls in those margins, never over the text: above, the
+  Read / Study switch, the way to anywhere, the verses on the page, the view and the
+  settings; below, the reader's places. Each verse's number shows over its first word for as long. The
   edges turn the page. The place is kept to the verse, so the reader opens on the page
   it was left at.
 - **Said once.** A first visit opens John 1 in the interlinear view, with three lines
@@ -519,11 +519,11 @@ What the reader does:
   window the text moves over as one block, on a narrow one the panel is a sheet and the
   page rises so the word is above it. No line breaks anew. While the panel is open a
   tap opens the next word; a tap off the words, or Escape, closes it.
-- **Study is a turn aside.** "Study" (at the foot of the page, and in the panel) opens
+- **Study is a turn aside.** "Study" (in the switch at the start of the bar, and in the panel) opens
   that place with every verse numbered and every word opening, as described below, with
   the panel still open. It is entered at a point: the word or verse open in the panel,
   else the verse heading the page, stands at the height in the window it stood at, and
-  the rest is set around it. "← Reading" goes back to the very page left, while a verse of
+  the rest is set around it. "Read", in the same switch, goes back to the very page left, while a verse of
   it is still in sight. The two fade into one another where the browser can.
 - **One way to anywhere.** The place named in the bar (and the magnifying glass) opens
   a sheet headed by a box for a reference or a word, then the reader's places, then the

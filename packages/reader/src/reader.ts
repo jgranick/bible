@@ -278,8 +278,13 @@ function buildShell(root: HTMLElement): App['el'] {
   root.classList.add('reader');
   const place = h('button', { class: 'place', type: 'button', title: 'Choose a book and chapter' }, '…');
   const views = h('div', { class: 'views', role: 'tablist', 'aria-label': 'View' });
-  // Studying is a turn aside from reading: what it needs is the way back.
-  const back = h('button', { class: 'to-read', type: 'button', dataset: { mode: 'read' }, title: 'Back to the page, at this place' }, '← Reading');
+  // Reading and studying are left and entered at one place in the bar, whichever one is in.
+  const back = h(
+    'div',
+    { class: 'views modes', role: 'tablist', 'aria-label': 'Reading or studying' },
+    h('button', { type: 'button', role: 'tab', dataset: { mode: 'read' }, title: 'The page and nothing else, turned like a book' }, 'Read'),
+    h('button', { type: 'button', role: 'tab', dataset: { mode: 'study' }, title: 'This place with every verse numbered, where any word can be opened' }, 'Study'),
+  );
   const find = h('button', { class: 'icon find', type: 'button', dataset: { action: 'goto' }, title: 'Go to a book, a reference or a word', 'aria-label': 'Go to a book, a reference or a word' }, icon('search'));
   const viewbtn = h('button', { class: 'viewbtn', type: 'button', dataset: { action: 'views' }, title: 'The text shown' });
   // What a page being read keeps in its margins: the book over it, and how far through it under.
@@ -776,6 +781,7 @@ function syncMode(app: App): void {
     app.look = null;
   }
   app.root.classList.toggle('route-read', app.route.kind === 'read');
+  app.root.querySelectorAll<HTMLElement>('.modes [data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['mode'] === app.settings.mode)));
   // A word's places have their own choice of view, by the list: the bar's would change the text being read.
   app.root.classList.toggle('route-word', app.route.kind === 'word');
   syncViews(app);
@@ -963,7 +969,6 @@ function renderRead(app: App, chapter: Readonly<Chapter>, book: Readonly<Book>, 
   app.el.readbar.append(
     h('span', { class: 'threads', role: 'group', 'aria-label': 'Your places' }),
     ...(tools ? [tools] : []),
-    h('button', { class: 'study', type: 'button', dataset: { mode: 'study' }, title: 'This page with every verse numbered, where any word can be opened' }, 'Study'),
   );
   app.el.page.append(pager);
   holdToStudy(app, pager);

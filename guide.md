@@ -31,9 +31,9 @@ book, and the margin under it says how far through the book you are.
 - On a wide window two pages are shown side by side. **Aa** can set it back to one.
 - With a mouse there is no need to hold: click a word to open it, move the pointer to the
   top of the window for the menu, and click at either edge to turn the page.
-- **Study**, at the foot of the page and beside an opened word, is the same place with
-  every verse numbered, a verse to a line where you choose. **← Reading** goes back to
-  the page you left.
+- **Read** and **Study** are a switch at the start of the menu. Study (also beside an
+  opened word) is the same place with every verse numbered, a verse to a line where you
+  choose. Read goes back to the page you left.
 
 ## The three views
 

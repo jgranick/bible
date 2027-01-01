@@ -1363,7 +1363,7 @@ div.poem .source {
 .readbar,
 .runhead,
 .runfoot,
-.reader button.to-read,
+.reader .bar .views.modes,
 .reader button.find,
 .reader button.viewbtn {
   display: none;
@@ -1373,13 +1373,8 @@ div.poem .source {
   --margin: 52px;
 }
 
-.reader.route-read:not(.mode-read) button.to-read {
-  display: inline-block;
-  border-color: transparent;
-  background: none;
-  color: var(--accent);
-  font-weight: 600;
-  padding: 5px 6px;
+.reader.route-read .bar .views.modes {
+  display: inline-flex;
 }
 
 .reader button.viewbtn {
@@ -1576,15 +1571,6 @@ div.poem .source {
 .reader .readbar button.thread.add {
   border-style: dashed;
   color: var(--dim);
-}
-
-.reader .readbar button.study {
-  flex: none;
-  padding: 5px 14px;
-  border-radius: 999px;
-  border-color: var(--accent);
-  color: var(--accent);
-  font-weight: 600;
 }
 
 .places {
