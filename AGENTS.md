@@ -19,9 +19,9 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `forms/eng.tsv` | One line per English form a rule cannot make (irregular plural or participle, comparative, a name that does not pluralize). |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
-| `versification/` | One line per verse pair where English and original numbering differ. |
+| `versification/` | One line per verse pair where English and original numbering differ; `<translation>.tsv` where one translation numbers a passage otherwise than the rest. |
 | `dictionaries/` | Written by `tools/dictionaries.py` only, from public dictionaries. Other people's accounts of a word, shown under their names. Never hand-edit, and never take a gloss from them. |
-| `translations/bsb/`, `translations/kjv/` | The Berean Standard Bible and the King James Version as published. Never edit. |
+| `translations/bsb/`, `kjv/`, `web/`, `asv/`, `ylt/` | Published translations (Berean Standard, King James, World English, American Standard, Young's Literal), as published. Written by `tools/import.py` only. Never edit. |
 | `translations/<other>/` | Hand-written translations, one verse per line. |
 | `build/`, `raw/` | Git-ignored. `build/` is generated; `raw/` holds source downloads. |
 | `packages/`, `apps/` | The reader app (TypeScript, npm workspaces). It shows what `tools/export.py` compiles into `build/app/` and decides nothing: a word, gloss or note it shows comes from the layers above. |

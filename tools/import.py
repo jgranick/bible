@@ -195,15 +195,30 @@ def import_bsb(raw, selection):
     return len(chapters)
 
 
-def import_kjv(raw, selection):
-    """The King James Version from eBible.org's tagged files, one verse per line. "[was]"
+# Lines of a USFM file that carry a verse's text on after its first line: paragraphs, lines of
+# verse, list items. Headings, introductions and speakers' names are not among them.
+USFM_TEXT = re.compile(r"(?:p|m|mi|nb|b|pc|pm|pmo|pmc|pmr|pi\d?|ph\d?|q\d?|qc|qr|qm\d?|li\d?)$")
+
+# The other translations taken from eBible.org's USFM files, by folder under raw/ and under
+# translations/. Their text only: the Strong's numbers these files carry were attached by
+# machine and too often name another word, so they are not kept as links.
+USFM_TRANSLATIONS = ("web", "asv", "ylt")
+
+
+def import_usfm(raw, selection, name, tagged=False):
+    """A translation from eBible.org's USFM files, one verse per line. "[was]"
     marks a word the translators supplied (its italics) and a pilcrow the start of one of
     its paragraphs; a psalm's title stands at the head of its first verse. The `strong`
     column lists the words the files tag with a Strong's number, as start-end=number over
     the characters of `text`. The tagging is the files' own and is not complete. The `wj`
     column lists, as start-end over the same characters, what the files mark as words of
-    Jesus: their editors' judgment of who is speaking, which no manuscript marks."""
-    folder = raw / "kjv" / "usfm"
+    Jesus: their editors' judgment of who is speaking, which no manuscript marks.
+
+    Only the King James files are read as `tagged`. From the others the text alone is kept:
+    footnotes, cross-references, and the files' word tags and speech marks are left out."""
+    folder = raw / name / "usfm"
+    if not folder.exists():
+        return 0
     chapters = collections.defaultdict(list)
     for path in sorted(folder.glob("*.usfm")):
         book, ch, verse, title, verses = None, 0, None, "", {}
@@ -224,7 +239,7 @@ def import_kjv(raw, selection):
                     verse = (ch, int(n))
                     verses[verse] = title + rest + " "
                     title = ""
-                elif tag in ("q1", "p", "b") and verse and rest.strip():
+                elif USFM_TEXT.match(tag) and verse and rest.strip():
                     verses[verse] += rest + " "
         if book not in NUM:
             continue
@@ -232,11 +247,18 @@ def import_kjv(raw, selection):
             if not wanted(selection, book, ch):
                 continue
             raw_text = re.sub(r"\\f .*?\\f\*", "", raw_text)
+            raw_text = re.sub(r"\\x .*?\\x\*", "", raw_text)
+            if not tagged:
+                raw_text = re.sub(r"\\\+?w (.*?)(?:\|[^\\]*)?\\\+?w\*", r"\1", raw_text)
+                raw_text = re.sub(r"\\\+?wj(?:\*| ?)", "", raw_text)
             raw_text = re.sub(r"\\\+?add\*", "]", raw_text)
             raw_text = re.sub(r"\\\+?add ?", "[", raw_text)
             raw_text = re.sub(r"\s*\\\+?wj\*", "\x02", raw_text)
             raw_text = re.sub(r"\\\+?wj\s*", "\x01", raw_text)
             raw_text = re.sub(r"\\\+?(?:nd|tl)(?:\*| )", "", raw_text)
+            # Whatever other marks remain say how words are set (small capitals, a book's
+            # name, Selah to the right); the words stay.
+            raw_text = re.sub(r"\\\+?[a-z]+\d?(?:\*| ?)", lambda m: m.group(0) if re.match(r"\\\+?w[ *]", m.group(0) + " ") else "", raw_text)
             text, spans, pos = "", [], 0
             for m in re.finditer(r'\\\+?w (.*?)\|strong="([GH]\d+)"\\\+?w\*', raw_text):
                 text = re.sub(r"\s+", " ", text + raw_text[pos:m.start()]).lstrip()
@@ -264,12 +286,16 @@ def import_kjv(raw, selection):
                 said.append(f"{open_at}-{len(clean)}")
             spans = [f"{moved[int(a)]}-{moved[int(b)]}={n}" for a, b, n in
                      (re.match(r"(\d+)-(\d+)=(.*)", s).groups() for s in spans)]
-            chapters[book, ch].append([f"{book.lower()}.{ch}.{vs}", clean, " ".join(spans),
-                                       " ".join(said)])
+            row = [f"{book.lower()}.{ch}.{vs}", clean]
+            chapters[book, ch].append(row + [" ".join(spans), " ".join(said)] if tagged else row)
     for (book, ch), lines in chapters.items():
-        write_tsv(ROOT / "translations" / "kjv" / book_dir(book) / f"{ch:03d}.tsv",
-                  ["id", "text", "strong", "wj"], lines)
+        write_tsv(ROOT / "translations" / name / book_dir(book) / f"{ch:03d}.tsv",
+                  ["id", "text", "strong", "wj"] if tagged else ["id", "text"], lines)
     return len(chapters)
+
+
+def import_kjv(raw, selection):
+    return import_usfm(raw, selection, "kjv", tagged=True)
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
@@ -299,6 +325,8 @@ def main():
         print("hebrew chapters: ", import_hebrew(args.raw, selection))
     print("bsb chapters:    ", import_bsb(args.raw, selection))
     print("kjv chapters:    ", import_kjv(args.raw, selection))
+    for name in USFM_TRANSLATIONS:
+        print(f"{name} chapters:    ", import_usfm(args.raw, selection, name))
 
 
 if __name__ == "__main__":

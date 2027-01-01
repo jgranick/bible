@@ -87,9 +87,9 @@ def main():
 def check_versification(orig_verses):
     """Every translation verse must land on existing original verses, and every original
     verse must be covered by each translation."""
-    vmap = Map()
     bad = 0
     for rdir in sorted((ROOT / "translations").glob("*")):
+        vmap = Map(translation=rdir.name)
         covered, verses = set(), 0
         for path in sorted(rdir.glob("*/*.tsv")):
             with open(path, encoding="utf-8") as f:

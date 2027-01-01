@@ -276,7 +276,19 @@ source's, is not complete, and in the New Testament follows the Greek text the K
 was made from, which is not ours. A fourth column, `wj`, lists as `start-end` over the
 same characters what the source marks as words of Jesus. That marking is its editors'
 judgment of who is speaking (it marks John 3:16-21, where others end the speech at 3:15);
-no manuscript marks it. To start your own
+no manuscript marks it.
+
+`translations/web` (World English Bible), `translations/asv` (American Standard Version,
+1901, with its supplied words in brackets; its "[Selah" is printed so) and
+`translations/ylt` (Young's Literal Translation, 1898) are taken from the same publisher's
+files, their text only. Those files also tag words with Strong's numbers, but the tags
+were attached by machine and too often name another word ("his" as πᾶς), so they are not
+kept and these translations' words do not open ours. Footnotes and cross-references are
+left out of every translation. Where one translation numbers a passage otherwise than the
+rest, `versification/<translation>.tsv` says so: the World English Bible sets the
+doxology of Romans at 14:24-26, which our Greek text, like the SBL edition, does not have.
+
+To start your own
 translation, copy it to a new directory (say `translations/main`) and commit the copy
 unchanged first, so every later blame line is your own change.
 
@@ -592,6 +604,10 @@ What the reader does:
   says the Septuagint puts for it, and a Greek word the Hebrew words it is put for, each
   with our gloss, the number of places, and a link. The pairing is the source's and does
   not cover every place.
+- **The translation is chosen from a menu** beside the chapter heading, at the foot of a
+  page being read, or under the view's name on a narrow screen: the published ones in
+  the order `tools/export.py` lists them, then the reader's own. The King James
+  paragraph marks are not shown; its verses are set in the text's own paragraphs.
 - **Pages or scrolling, while studying.** With "Pages" chosen in the settings a chapter is set in pages
   that turn with the arrow keys, Page Up and Page Down, the space bar, the wheel, a swipe
   or the buttons under the page; past its last page comes the next chapter. The page

@@ -59,6 +59,11 @@ def shard(key):
 # italics do; the app slants them.
 TRANSLATIONS = {
     "bsb": {"name": "Berean Standard Bible", "short": "BSB", "credit": "Berean Standard Bible, 2023. Public domain."},
+    "web": {"name": "World English Bible", "short": "WEB", "credit": "World English Bible. Public domain."},
+    "asv": {"name": "American Standard Version", "short": "ASV", "supplied": True,
+            "credit": "American Standard Version, 1901. Public domain. Slanted words are those its translators supplied."},
+    "ylt": {"name": "Young\u2019s Literal Translation", "short": "YLT",
+            "credit": "Young\u2019s Literal Translation, 1898. Public domain."},
     "kjv": {"name": "King James Version", "short": "KJV",
             "credit": "King James Version, 1769 text. Public domain outside the United Kingdom. "
                       "Slanted words are those its translators supplied. Its words are linked "
@@ -316,7 +321,8 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     reader = reading.Reader()
-    versemap = Map()
+    # Each translation's numbering: the common English one, and its own where it differs.
+    versemaps = {name: Map(translation=name) for name in TRANSLATIONS}
     lexicons, counts, strongs = {}, {}, {}
     concordance = {}
     form_places = {}
@@ -400,8 +406,8 @@ def main():
             # A verse only another edition has is one the verse map says our text lacks;
             # the translations number it as that edition does.
             added = all(t.get("edition") for t in vtokens)
-            for e in ([verse] if added else versemap.to_eng(verse)):
-                for name in TRANSLATIONS:
+            for name in TRANSLATIONS:
+                for e in ([verse] if added else versemaps[name].to_eng(verse)):
                     found = translation(name, bdir, int(e.split(".")[1])).get(e)
                     if found is None:
                         continue
