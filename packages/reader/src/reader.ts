@@ -363,6 +363,7 @@ function wireShell(app: App): void {
     if (step) return void stepBy(app, step.dataset['step'] === '1' ? 1 : -1);
     if (hit('.place, [data-action="goto"]')) return openPicker(app, false);
     if (hit('[data-action="views"]')) return openViews(app);
+    if (hit('[data-action="translations"]')) return openTranslations(app);
     const view = hit('[data-view]');
     if (view) return setView(app, view.dataset['view'] as ViewName);
     if (hit('[data-action="settings"]')) return openSettings(app);
@@ -1253,17 +1254,34 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
   return nodes;
 }
 
-/** The translations to choose among, and the reader's own: a menu, since they are more than a row holds. */
+/** The translation shown, on a button that opens the list of them. */
 function translationSwitch(app: App): HTMLElement {
   const now = translationName(app);
-  const select = h(
-    'select',
-    { class: 'pick', 'aria-label': 'Translation', title: 'The translation shown' },
-    ...Object.entries(app.translations).map(([name, source]) => h('option', { value: name, selected: name === now }, `${source.short ?? name} · ${source.name}`)),
-    h('option', { value: MINE, selected: now === MINE }, 'Mine · your own translation'),
+  return h('button', { class: 'pick', type: 'button', dataset: { action: 'translations' }, title: 'Choose a translation' }, (now === MINE ? 'Mine' : (app.translations[now]?.short ?? now)) + ' ▾');
+}
+
+/** The translations and the reader's own, each with its name in full; one is chosen by pressing it. */
+function translationList(app: App, chosen: () => void): HTMLElement {
+  const now = translationName(app);
+  const row = (name: string, short: string, full: string, note: string): HTMLElement =>
+    h(
+      'li',
+      null,
+      h('button', { type: 'button', class: name === now ? 'on' : '', 'aria-pressed': String(name === now), onclick: () => (chooseTranslation(app, name), chosen()) }, h('span', { class: 'short' }, short), h('span', { class: 'full' }, full, note ? h('span', { class: 'dim small' }, note) : null)),
+    );
+  return h(
+    'ul',
+    { class: 'translations' },
+    ...Object.entries(app.translations).map(([name, source]) => row(name, source.short ?? name, source.name, source.credit.replace(source.name, '').replace(/^[\s,.]+/, '').split('. ').slice(0, 2).join('. '))),
+    row(MINE, 'Mine', 'Your own translation', 'As far as you have written it'),
   );
-  select.addEventListener('change', () => chooseTranslation(app, select.value));
-  return select;
+}
+
+function openTranslations(app: App): void {
+  const { dialog } = app.el;
+  clear(dialog);
+  dialog.append(h('div', { class: 'sheet-head' }, h('h2', null, 'Translation'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×')), translationList(app, () => dialog.close()));
+  dialog.showModal();
 }
 
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
@@ -2119,9 +2137,7 @@ function openViews(app: App): void {
     );
     if (view === 'interlinear') dialog.append(pick('Glosses', app.settings.glosses, GLOSS_ORDER.map((g) => [g, GLOSS_LABELS[g], GLOSS_HINTS[g]] as const), (g) => setGlosses(app, g)), h('p', { class: 'dim small' }, GLOSS_HINTS[app.settings.glosses]));
     if (view === 'translation') {
-      const choose = translationSwitch(app);
-      choose.addEventListener('change', () => draw());
-      dialog.append(choose);
+      dialog.append(translationList(app, draw));
     }
   };
   draw();

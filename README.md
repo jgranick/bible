@@ -604,7 +604,7 @@ What the reader does:
   says the Septuagint puts for it, and a Greek word the Hebrew words it is put for, each
   with our gloss, the number of places, and a link. The pairing is the source's and does
   not cover every place.
-- **The translation is chosen from a menu** beside the chapter heading, at the foot of a
+- **The translation is chosen from a list** that opens from a button beside the chapter heading, at the foot of a
   page being read, or under the view's name on a narrow screen: the published ones in
   the order `tools/export.py` lists them, then the reader's own. The King James
   paragraph marks are not shown; its verses are set in the text's own paragraphs.
