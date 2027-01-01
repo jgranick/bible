@@ -487,11 +487,17 @@ What the reader does:
   number pressed while the numbers show, opens that place for study: every verse
   numbered and every word opening, as described below. The three views, the glosses
   and the translation can be changed in either.
-- **A place in each book being read.** Turning a page keeps that page as the reader's
-  place in its book (looking a verse up does not). The books being read are listed at
-  the foot of a page being read when its middle is tapped, and at the top of the book
-  picker, each leading back to its place. Read on out of a book, the place moves to the
-  next. Up to twelve are kept, on the device with the other settings.
+- **Places.** A place is a bookmark that moves: "+" at the foot of a page being read
+  (shown when its middle is tapped) keeps the page as one, and from then on it follows
+  the page as it is turned, into the next book too. Several can be kept (one in Genesis,
+  one in John, two in the Psalms); each is a button at the foot of the page and a line at
+  the top of the book picker, and the keys 1 to 9 go to them in order. Going to a place
+  makes it the one read from. Looking a verse up leaves every place where it was, and
+  turning pages from there moves none of them. They are kept on the device with the
+  other settings.
+- **A verse gone to heads its page.** A reference, a place gone back to, and the page
+  the reader was last on all open with that verse's first line at the top of a page; the
+  page before it ends short, as at a chapter's end.
 - **Interlinear, reading and translation views** of a chapter, switched from the bar, in
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each

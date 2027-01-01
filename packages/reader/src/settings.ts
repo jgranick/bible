@@ -50,10 +50,12 @@ export interface Settings {
   /** The last place read, as a verse id ("jhn.15"). */
   last: string;
   /**
-   * Where the reader is in each book being read, by book: the verse at the top of the page
-   * last turned to, and when. A place is kept by turning a page, not by looking a verse up.
+   * The reader's places: each a bookmark that moves. The one being read from follows the
+   * page as it is turned; the others stay where they were left, to be gone back to.
    */
-  places: Record<string, ReadingPlace>;
+  places: ReadingPlace[];
+  /** The place being read from (its id), or empty when the page was come to some other way. */
+  place: string;
   /** Which defaults these settings were saved under (see DEFAULTS). */
   defaults: number;
 }
@@ -66,14 +68,12 @@ export interface Settings {
 const DEFAULTS = 2;
 
 export interface ReadingPlace {
-  /** A verse id ("psa.23.4"). */
+  readonly id: string;
+  /** A verse id ("psa.23.4"): the verse at the top of the page. */
   at: string;
-  /** When the page was turned to, in milliseconds. */
+  /** When it was last read from, in milliseconds. */
   when: number;
 }
-
-/** More books than this are not kept a place in: the one longest unread gives way. */
-export const PLACES_KEPT = 12;
 
 export type VerseLayout = 'lines' | 'inline' | 'none';
 
@@ -102,7 +102,8 @@ export function defaultSettings(): Settings {
     theme: 'auto',
     size: 19,
     last: 'jhn.1',
-    places: {},
+    places: [],
+    place: '',
     defaults: DEFAULTS,
   };
 }
@@ -143,11 +144,14 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   }
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;
-  if (saved.places && typeof saved.places === 'object') {
-    for (const [book, place] of Object.entries(saved.places as Record<string, Partial<ReadingPlace> | null>)) {
-      if (place && typeof place.at === 'string' && typeof place.when === 'number') settings.places[book] = { at: place.at, when: place.when };
+  // Once one place to a book, by book; each is a place still.
+  const places: unknown = saved.places;
+  if (places && typeof places === 'object') {
+    for (const [key, place] of Object.entries(places as Record<string, Partial<ReadingPlace> | null>)) {
+      if (place && typeof place.at === 'string' && typeof place.when === 'number') settings.places.push({ id: typeof place.id === 'string' ? place.id : key, at: place.at, when: place.when });
     }
   }
+  if (typeof saved.place === 'string' && settings.places.some((place) => place.id === saved.place)) settings.place = saved.place;
   for (const lang of ['grc', 'hbo'] as const) {
     const keys = saved.originals?.[lang];
     if (Array.isArray(keys)) settings.originals[lang] = keys.filter((k) => typeof k === 'string');

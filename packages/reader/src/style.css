@@ -1364,17 +1364,28 @@ div.poem .source {
   margin-inline-end: auto;
 }
 
-.reader .readbar a.thread {
+.reader .readbar button.thread {
   padding: 3px 10px;
   border: 1px solid var(--rule);
   border-radius: 999px;
   background: var(--raised);
   color: var(--ink);
-  text-decoration: none;
+  font: inherit;
 }
 
-.reader .readbar a.thread:hover {
+.reader .readbar button.thread:hover {
   background: var(--accent-soft);
+}
+
+.reader .readbar button.thread[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+.reader .readbar button.thread.add {
+  border-style: dashed;
+  color: var(--dim);
 }
 
 .places {
@@ -1392,21 +1403,16 @@ div.poem .source {
   gap: 2px;
 }
 
-.reader .places a {
+.reader .places li > button:first-child {
   flex: 1;
   display: flex;
   justify-content: space-between;
   gap: 10px;
   padding: 8px 10px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: var(--raised);
-  color: var(--ink);
-  text-decoration: none;
   font-variant-numeric: tabular-nums;
 }
 
-.reader .places a.on {
+.reader .places li > button.on {
   border-color: var(--accent);
   background: var(--accent-soft);
   font-weight: 600;
@@ -1415,6 +1421,17 @@ div.poem .source {
 /* A chapter begins where the one before ends, on the same page. */
 .chap.top {
   break-before: column;
+}
+
+/* Before a verse gone to: the page ends here, so the verse heads the next. */
+.colbreak {
+  display: block;
+  height: 0;
+  break-after: column;
+}
+
+.view-interlinear .flow .colbreak {
+  flex: 0 0 100%;
 }
 
 .chap > h1.title {

@@ -17,10 +17,11 @@ on the same page with a small ornament between them.
   the page, and how far through the book it is. A small number appears over the start of
   each verse, and each ornament shows its chapter. All of it goes again after a few
   seconds, or at the next tap.
-- Your place is kept in each book you read in, so you can be part-way through Genesis,
-  John and the Psalms at once. The other books you are reading are listed at the foot of
-  the page when you tap its middle, and at the top of the list of books. Looking a verse
-  up does not move a place; turning a page does.
+- To read in several parts of the text and go between them, keep a *place* in each: tap
+  the middle of the page and press **+** at its foot. A place is a bookmark that moves: it
+  follows the page as you turn it. Your places are listed at the foot of the page (and at
+  the top of the list of books, where one can be forgotten); press one to go back to it.
+  Looking a verse up does not move any of them.
 - Hold a word down to open it for study, or press a verse's number while the numbers show.
 
 **Study** (in the bar) is the same text with every verse numbered, where any word can be
