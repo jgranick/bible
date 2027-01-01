@@ -353,9 +353,10 @@ function wireShell(app: App): void {
       if (document.getSelection()?.isCollapsed === false) return;
       // As a book is held: the edges turn the page, the middle shows where one is.
       const box = el.page.getBoundingClientRect();
-      const x = (event.clientX - box.left) / box.width;
-      if (x < 0.22) turnPage(app, -1);
-      else if (x > 0.78) turnPage(app, 1);
+      // A strip at each edge, never wider than a thumb: on a wide window the margin beside the text is not it.
+      const edge = Math.min(box.width * 0.22, 96);
+      if (event.clientX - box.left < edge) turnPage(app, -1);
+      else if (box.right - event.clientX < edge) turnPage(app, 1);
       else reveal(app, !app.root.classList.contains('reveal'));
       return;
     }
