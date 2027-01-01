@@ -507,7 +507,9 @@ What the reader does:
   tap opens the next word; a tap off the words, or Escape, closes it.
 - **Study is a turn aside.** "Study" (at the foot of the page, and in the panel) opens
   that place with every verse numbered and every word opening, as described below, with
-  the panel still open; "← Reading" goes back to the very page left, while a verse of
+  the panel still open. It is entered at a point: the word or verse open in the panel,
+  else the verse heading the page, stands at the height in the window it stood at, and
+  the rest is set around it. "← Reading" goes back to the very page left, while a verse of
   it is still in sight. The two fade into one another where the browser can.
 - **One way to anywhere.** The place named in the bar (and the magnifying glass) opens
   a sheet headed by a box for a reference or a word, then the reader's places, then the

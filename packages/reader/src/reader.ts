@@ -990,6 +990,10 @@ function changeMode(app: App, mode: Settings['mode']): void {
   if (app.settings.mode === mode) return;
   // What stood open beside the page being read stays open over the same verse.
   const keep = mode === 'study' && app.look && app.route.kind === 'read' ? app.panel : null;
+  // Study is entered at a point: the word or verse open beside the page, else the verse heading the
+  // page. Where that stood in the window is where it will stand, and the rest is set around it.
+  const point = mode === 'study' && isReading(app) ? (keep ? app.el.page.querySelector<HTMLElement>('.w.sel, .vsel') : document.getElementById(app.pageAt)) : null;
+  const stood = point ? firstRect(point)?.top : undefined;
   // The page left for study, its first verse and its last: gone back to, while any of it is still in sight.
   if (mode === 'study' && app.route.kind === 'read') {
     app.left = formatVerseId(app.route.ref);
@@ -1032,6 +1036,12 @@ function changeMode(app: App, mode: Settings['mode']): void {
   renderChapter(app);
   makeRoom(app);
   land(app, verse, mode === 'study', true);
+  if (stood !== undefined && !pagerOf(app)) {
+    const { page } = app.el;
+    const at = keep?.kind === 'word' ? page.querySelector<HTMLElement>('.w.sel') : document.getElementById('v' + verse);
+    const now = at ? firstRect(at) : undefined;
+    if (now) page.scrollTo({ top: page.scrollTop + now.top - Math.max(stood, page.getBoundingClientRect().top + 10), behavior: 'instant' });
+  }
   if (mode === 'read') reveal(app, true, 2500);
 }
 
