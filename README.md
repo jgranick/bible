@@ -549,10 +549,10 @@ What the reader does:
 - **Interlinear, reading and translation views** of a chapter, switched from the bar, in
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
-  word. A switch beside the chapter heading (or the G key) chooses between "Glossed" (the
-  gloss under every word), "Helps" (a gloss under the rarer words only, as a reader's
-  edition gives: Settings says how rare, and a word marked "I know this word" in its panel
-  gets none), and "Greek" or "Hebrew" (the original alone, named by its language). Hebrew runs right to left as written, with the glosses or without;
+  word. A switch beside the chapter heading (or the G key) chooses between "All" (the gloss
+  under every word), "Rare" (a gloss under the rarer words only, as a reader's edition
+  gives: Settings says how rare, and a word marked "I know this word" in its panel gets
+  none), and "Off" (the original alone). Hebrew runs right to left as written, with the glosses or without;
   Settings can run the words left to right while the glosses show, so the glosses read
   as English does (each word's letters still run right to left).
 - **Reading with no connection.** On the web a service worker (`apps/reader/public/sw.js`)
