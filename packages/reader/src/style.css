@@ -1546,6 +1546,25 @@ div.poem .source {
   justify-content: center;
 }
 
+/* Where the window has room, the place stands in the very middle, where the book's name
+   stood in the margin before the bar came: whatever is to either side of it, it does not
+   move. It gives way (its end cut short) before it would reach the view switch. */
+@media (min-width: 861px) and (min-height: 640px) {
+  .reader.mode-read .bar-place {
+    position: absolute;
+    left: 50%;
+    top: env(safe-area-inset-top);
+    bottom: 0;
+    flex: none;
+    max-width: calc(100% - 740px);
+    transform: translateX(-50%);
+  }
+
+  .reader.mode-read .bar > .views:not(.modes) {
+    margin-left: auto;
+  }
+}
+
 .reader.mode-read button.place {
   min-width: 0;
   border-color: transparent;
