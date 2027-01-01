@@ -2304,7 +2304,9 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   app.relist = (): void => {
     drawListed();
     clear(which);
-    if (app.settings.placesView === 'translation') which.append(translationSwitch(app));
+    // Always there, and only shown for a translation: the switch beside it and the list under it do not move when it comes and goes.
+    which.append(translationSwitch(app));
+    which.style.visibility = app.settings.placesView === 'translation' ? '' : 'hidden';
     list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key));
   };
   app.relist();
