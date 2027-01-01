@@ -370,8 +370,6 @@ function wireShell(app: App): void {
     if (glosses === 'all' || glosses === 'rare' || glosses === 'none') return setGlosses(app, glosses);
     const turn = hit('[data-turn]');
     if (turn) return turnPage(app, turn.dataset['turn'] === '1' ? 1 : -1);
-    const translation = hit('[data-translation]');
-    if (translation) return chooseTranslation(app, translation.dataset['translation'] ?? '');
     if (hit('[data-action="close-panel"]')) return setPanel(app, null);
     const issue = hit('[data-issue]');
     if (issue) {
@@ -1255,11 +1253,17 @@ function translationNodes(app: App, verse: Readonly<Verse>, id: string, name = t
   return nodes;
 }
 
-/** The translations to switch between, where there is more than one. */
-function translationSwitch(app: App): HTMLElement | null {
-  const names = [...Object.keys(app.translations), MINE];
+/** The translations to choose among, and the reader's own: a menu, since they are more than a row holds. */
+function translationSwitch(app: App): HTMLElement {
   const now = translationName(app);
-  return h('div', { class: 'views switch', role: 'group', 'aria-label': 'Translation' }, ...names.map((name) => h('button', { type: 'button', dataset: { translation: name }, 'aria-selected': String(name === now), title: name === MINE ? 'Your own translation, written here verse by verse' : app.translations[name]?.name ?? name }, name === MINE ? 'Mine' : app.translations[name]?.short ?? name)));
+  const select = h(
+    'select',
+    { class: 'pick', 'aria-label': 'Translation', title: 'The translation shown' },
+    ...Object.entries(app.translations).map(([name, source]) => h('option', { value: name, selected: name === now }, `${source.short ?? name} · ${source.name}`)),
+    h('option', { value: MINE, selected: now === MINE }, 'Mine · your own translation'),
+  );
+  select.addEventListener('change', () => chooseTranslation(app, select.value));
+  return select;
 }
 
 function verseBody(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, view: LineKind, ref: string | null, mark: string | null): (Node | string)[] {
@@ -2114,7 +2118,11 @@ function openViews(app: App): void {
       h('p', { class: 'dim small' }, view === 'translation' ? (app.translations[translationName(app)]?.name ?? 'Your own translation, as far as it is written') : VIEW_HINTS[view]),
     );
     if (view === 'interlinear') dialog.append(pick('Glosses', app.settings.glosses, GLOSS_ORDER.map((g) => [g, GLOSS_LABELS[g], GLOSS_HINTS[g]] as const), (g) => setGlosses(app, g)), h('p', { class: 'dim small' }, GLOSS_HINTS[app.settings.glosses]));
-    if (view === 'translation') dialog.append(pick('Translation', translationName(app), [...Object.keys(app.translations), MINE].map((name) => [name, name === MINE ? 'Mine' : (app.translations[name]?.short ?? name), ''] as const), (name) => chooseTranslation(app, name)));
+    if (view === 'translation') {
+      const choose = translationSwitch(app);
+      choose.addEventListener('change', () => draw());
+      dialog.append(choose);
+    }
   };
   draw();
   dialog.showModal();
