@@ -1791,7 +1791,8 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
  * What the public dictionaries say of the word, each under its own name. All are open; a
  * long one can be closed by its name to reach the next.
  */
-function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
+/** The dictionaries' entries for a word: open beside a word being looked at, and closed where they stand over the list of its places. */
+function dictionarySection(app: App, lang: Language, key: string, open = true): HTMLElement {
   const box = h('div', { class: 'dictionaries' });
   void Promise.all([loadDictionary(app.library, lang, key), loadDictionarySources(app.library)])
     .then(([entries, sources]) => {
@@ -1806,7 +1807,7 @@ function dictionarySection(app: App, lang: Language, key: string): HTMLElement {
         }
         if (source) body.append(h('p', { class: 'dim small' }, source.credit));
         const lemma = entry.lemma ? [' ', h('span', { lang: lang === 'grc' ? 'grc' : 'he' }, h('bdi', null, entry.lemma))] : [];
-        box.append(h('details', { open: '' }, h('summary', null, h('strong', null, source?.name ?? entry.source), h('span', { class: 'dim' }, ' · ' + entry.id, ...lemma)), body));
+        box.append(h('details', open ? { open: '' } : {}, h('summary', null, h('strong', null, source?.name ?? entry.source), h('span', { class: 'dim' }, ' · ' + entry.id, ...lemma)), body));
       });
     })
     .catch(() => undefined);
@@ -2253,7 +2254,7 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
     if (!app.lexicon[other]) void needLexicon(app, other).then(() => generation === app.generation && fill());
     article.append(h('h3', null, lang === 'hbo' ? 'What the Septuagint puts for it' : 'Hebrew words the Septuagint puts it for'), list);
   }
-  article.append(dictionarySection(app, lang, key));
+  article.append(dictionarySection(app, lang, key, false));
 
   // Verses by book, so a reader can see where the word gathers and jump there.
   const byBook = new Map<string, string[]>();
