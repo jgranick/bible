@@ -497,7 +497,9 @@ def main():
                     morphs[lang][t["morph"]] = ("numeral" if not t["lemma"]
                                                 else morph_meaning(lang, t["morph"], meanings))
                 rows.append([t["text"], key, t["morph"],
-                             tfull.get(t["id"], build.NUMERALS.get(t["text"], t["text"])), " "])
+                             tfull.get(t["id"], build.NUMERALS.get(t["text"], t["text"])),
+                             # A Hebrew word's parts stay one word, as in the text.
+                             "" if t["after"] == "+" else " "])
                 if not t["lemma"]:
                     tplain.append([rows[-1][3], t, " "])
             shown = [[g, place[t["id"]], trail] for g, t, trail in tplain]
