@@ -51,7 +51,7 @@ import { renderMarkdown } from './markdown.ts';
 import { mergePersonal, personalFiles, readPersonalFiles, unzipFiles, zipFiles } from './files.ts';
 import { isKnown, loadPersonal, saveKept, saveKnown, saveNotes, savePersonal, saveTranslation, toggleKnown } from './personal.ts';
 import type { Personal } from './personal.ts';
-import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
+import { PLACES_KEPT, isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
 import type { Settings } from './settings.ts';
 
 type Route =
@@ -89,6 +89,10 @@ interface App {
   reading: ReadWindow | null;
   /** Ends the showing of the bar and the verse numbers over a page being read. */
   revealTimer: number;
+  /** A page is being turned: the place it comes to is kept as the place in its book. */
+  turning: boolean;
+  /** The book a page was turned out of, into the next or the one before: its place goes with the reader. */
+  carry: string;
   /** Set when a press was a hold or a swipe, so the click that ends it does nothing more. */
   swallow: boolean;
   /** Set when a page turn went back a chapter, so that chapter opens on its last page. */
@@ -175,6 +179,8 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     pageWatch: null,
     reading: null,
     revealTimer: 0,
+    turning: false,
+    carry: '',
     swallow: false,
     landLast: false,
     personal: loadPersonal(host),
@@ -451,7 +457,7 @@ function turnPage(app: App, step: -1 | 1): void {
   if (!pager) return void stepBy(app, step);
   if (app.reading) reveal(app, false);
   const to = Math.round(pager.scrollLeft / pageStep(pager)) + step;
-  if (to >= 0 && to < pageCount(pager)) return showPage(app, pager, to);
+  if (to >= 0 && to < pageCount(pager)) return turnTo(app, pager, to);
   const reading = app.reading;
   if (reading && step < 0 && reading.first > 1) return void readBack(app, reading);
   if (reading && step > 0 && reading.last < reading.book.chapters.length) {
@@ -459,7 +465,44 @@ function turnPage(app: App, step: -1 | 1): void {
     return void extendRead(app, true).then((grew) => (grew ? turnPage(app, 1) : toast(app, 'The next chapter could not be loaded.')));
   }
   app.landLast = step < 0;
+  if (reading && app.route.kind === 'read' && stepChapter(app.route.ref, step, app.books)) app.carry = reading.book.code;
   void stepBy(app, step);
+}
+
+/** Shows a page come to by turning, which is what keeps a place in a book being read. */
+function turnTo(app: App, pager: HTMLElement, page: number): void {
+  app.turning = true;
+  showPage(app, pager, page);
+  app.turning = false;
+}
+
+/** Keeps the place now shown as the reader's place in its book. */
+function keepPlace(app: App): void {
+  if (app.route.kind !== 'read') return;
+  const { places } = app.settings;
+  places[app.route.ref.book] = { at: formatVerseId(app.route.ref), when: Date.now() };
+  const books = Object.keys(places).sort((a, b) => (places[b]?.when ?? 0) - (places[a]?.when ?? 0));
+  for (const book of books.slice(PLACES_KEPT)) delete places[book];
+}
+
+/** How far through its book a verse is, in hundredths. */
+function progress(book: Readonly<Book>, chapter: number, verse: number): number {
+  const total = book.chapters.reduce((sum, verses) => sum + verses, 0);
+  const done = book.chapters.slice(0, chapter - 1).reduce((sum, verses) => sum + verses, 0) + Math.max(verse - 1, 0);
+  return Math.round((100 * done) / Math.max(total, 1));
+}
+
+/** The books being read, the latest first: each with its place, as an address and in words. */
+function readingPlaces(app: App): { book: Book; hash: string; label: string; percent: number }[] {
+  const { places } = app.settings;
+  return Object.keys(places)
+    .sort((a, b) => (places[b]?.when ?? 0) - (places[a]?.when ?? 0))
+    .flatMap((code) => {
+      const book = app.books.find((b) => b.code === code);
+      const ref = parseVerseId(places[code]?.at ?? '');
+      if (!book || !ref) return [];
+      return [{ book, hash: '#/' + formatVerseId(ref).replace(/\./g, '/'), label: formatReference({ ...ref, verse: 0 }, app.books), percent: progress(book, ref.chapter, ref.verse) }];
+    });
 }
 
 /** Sets a chapter that was just drawn into pages, and keeps it on its page as its size changes. */
@@ -558,14 +601,13 @@ function placeRead(app: App, fromId: string, toId: string): void {
   app.route = { kind: 'read', ref };
   app.chapter = reading.chapters.get(from.chapter) ?? app.chapter;
   app.settings.last = formatVerseId(ref);
+  if (app.turning) keepPlace(app);
   saveSettings(app.host, app.settings);
   history.replaceState(null, '', '#/' + app.settings.last.replace(/\./g, '/'));
   app.el.place.textContent = formatReference({ ...ref, verse: 0 }, app.books);
-  const total = book.chapters.reduce((sum, verses) => sum + verses, 0);
-  const done = book.chapters.slice(0, from.chapter - 1).reduce((sum, verses) => sum + verses, 0) + from.verse - 1;
   const end = to.chapter !== from.chapter ? `–${to.chapter}:${to.verse}` : to.verse !== from.verse ? `–${to.verse}` : '';
   const where = app.el.readbar.querySelector('.where');
-  if (where) where.textContent = `${book.name} ${from.chapter}:${from.verse}${end} · ${Math.round((100 * done) / Math.max(total, 1))}%`;
+  if (where) where.textContent = `${book.name} ${from.chapter}:${from.verse}${end} · ${progress(book, from.chapter, from.verse)}%`;
   void extendRead(app, false);
 }
 
@@ -638,7 +680,7 @@ async function readBack(app: App, reading: ReadWindow): Promise<void> {
   reading.first -= 1;
   reading.chapters.set(reading.first, chapter);
   article.prepend(readSection(app, reading.book, chapter));
-  showPage(app, pager, pageOf(pager, first.id) - 1);
+  turnTo(app, pager, pageOf(pager, first.id) - 1);
 }
 
 /** One chapter of a text being read: a mark where it begins, then its verses as running text. */
@@ -683,7 +725,13 @@ function renderRead(app: App, chapter: Readonly<Chapter>, book: Readonly<Book>, 
   const pager = h('div', { class: 'pager' }, article);
   clear(app.el.readbar);
   const tools = view === 'interlinear' ? glossSwitch(app) : view === 'translation' ? translationSwitch(app) : null;
-  app.el.readbar.append(h('span', { class: 'where' }), ...(tools ? [tools] : []));
+  // The other books being read, a tap away: where one is in the Psalms, while reading John.
+  const others = readingPlaces(app).filter((place) => place.book !== book).slice(0, 4);
+  app.el.readbar.append(
+    h('span', { class: 'where' }),
+    ...(others.length ? [h('span', { class: 'threads', 'aria-label': 'Also reading' }, ...others.map((place) => h('a', { class: 'thread', href: place.hash, title: `Go on reading ${place.book.name}, ${place.percent}% through` }, place.label)))] : []),
+    ...(tools ? [tools] : []),
+  );
   app.el.page.append(pager);
   holdToStudy(app, pager);
   setPages(app, pager, kept);
@@ -810,6 +858,8 @@ function wordHash(lang: Language, key: string): string {
 
 async function showRoute(app: App, route: Route): Promise<void> {
   const generation = ++app.generation;
+  const carry = app.carry;
+  app.carry = '';
   app.route = route;
   app.panel = null;
   renderPanel(app);
@@ -836,6 +886,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
     }
     // A place asked for begins its own text: the chapter named is the first drawn.
     app.reading = null;
+    if (carry && carry !== book.code) delete app.settings.places[carry];
     renderChapter(app);
     void needLexicon(app, book.lang);
     // The chapter after this one is fetched ahead, so turning to it does not wait (and, where
@@ -845,6 +896,11 @@ async function showRoute(app: App, route: Route): Promise<void> {
     if (ahead && aheadBook) void loadChapter(app.library, aheadBook, ahead.chapter).catch(() => undefined);
     // Opening where one left off needs no mark; a place gone to is marked.
     land(app, route.ref.verse, generation > 1, !sameChapter);
+    // Read on out of one book into another, the place is in the new book and no longer in the old.
+    if (carry && isReading(app) && app.chapter) {
+      keepPlace(app);
+      saveSettings(app.host, app.settings);
+    }
   } else if (route.kind === 'word') {
     app.chapter = null;
     await renderWordPage(app, route.lang, route.key, generation);
@@ -1865,6 +1921,24 @@ function openPicker(app: App): void {
     clear(dialog);
     const head = h('div', { class: 'sheet-head' }, h('h2', null, book ? book.name : 'Books'), h('button', { class: 'icon', type: 'button', 'aria-label': 'Close', onclick: () => dialog.close() }, '×'));
     dialog.append(head);
+    const places = readingPlaces(app);
+    if (places.length) {
+      dialog.append(
+        h('h3', null, 'Where you are reading'),
+        h(
+          'ul',
+          { class: 'places' },
+          ...places.map((place) =>
+            h(
+              'li',
+              null,
+              h('a', { href: place.hash, class: place.book.code === current?.book ? 'on' : '', onclick: () => dialog.close() }, h('span', null, place.label), h('span', { class: 'dim' }, `${place.percent}%`)),
+              h('button', { class: 'icon', type: 'button', 'aria-label': `Forget the place in ${place.book.name}`, title: 'Forget this place', onclick: () => (delete app.settings.places[place.book.code], saveSettings(app.host, app.settings), show(book)) }, '×'),
+            ),
+          ),
+        ),
+      );
+    }
     if (!book) {
       for (const [title, lang] of [['Hebrew scriptures', 'hbo'], ['Greek scriptures', 'grc']] as const) {
         dialog.append(h('h3', null, title), h('div', { class: 'grid books' }, ...app.books.filter((b) => b.lang === lang).map((b) => h('button', { type: 'button', class: b.code === current?.book ? 'on' : '', onclick: () => (b.chapters.length === 1 ? go(b, 1) : show(b)) }, b.name))));

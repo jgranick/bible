@@ -49,6 +49,11 @@ export interface Settings {
   size: number;
   /** The last place read, as a verse id ("jhn.15"). */
   last: string;
+  /**
+   * Where the reader is in each book being read, by book: the verse at the top of the page
+   * last turned to, and when. A place is kept by turning a page, not by looking a verse up.
+   */
+  places: Record<string, ReadingPlace>;
   /** Which defaults these settings were saved under (see DEFAULTS). */
   defaults: number;
 }
@@ -59,6 +64,16 @@ export interface Settings {
  * its glosses too, and the translation is running text.
  */
 const DEFAULTS = 2;
+
+export interface ReadingPlace {
+  /** A verse id ("psa.23.4"). */
+  at: string;
+  /** When the page was turned to, in milliseconds. */
+  when: number;
+}
+
+/** More books than this are not kept a place in: the one longest unread gives way. */
+export const PLACES_KEPT = 12;
 
 export type VerseLayout = 'lines' | 'inline' | 'none';
 
@@ -87,6 +102,7 @@ export function defaultSettings(): Settings {
     theme: 'auto',
     size: 19,
     last: 'jhn.1',
+    places: {},
     defaults: DEFAULTS,
   };
 }
@@ -127,6 +143,11 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   }
   if (typeof saved.size === 'number' && saved.size >= 12 && saved.size <= 40) settings.size = saved.size;
   if (typeof saved.last === 'string') settings.last = saved.last;
+  if (saved.places && typeof saved.places === 'object') {
+    for (const [book, place] of Object.entries(saved.places as Record<string, Partial<ReadingPlace> | null>)) {
+      if (place && typeof place.at === 'string' && typeof place.when === 'number') settings.places[book] = { at: place.at, when: place.when };
+    }
+  }
   for (const lang of ['grc', 'hbo'] as const) {
     const keys = saved.originals?.[lang];
     if (Array.isArray(keys)) settings.originals[lang] = keys.filter((k) => typeof k === 'string');

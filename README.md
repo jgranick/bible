@@ -487,6 +487,11 @@ What the reader does:
   number pressed while the numbers show, opens that place for study: every verse
   numbered and every word opening, as described below. The three views, the glosses
   and the translation can be changed in either.
+- **A place in each book being read.** Turning a page keeps that page as the reader's
+  place in its book (looking a verse up does not). The books being read are listed at
+  the foot of a page being read when its middle is tapped, and at the top of the book
+  picker, each leading back to its place. Read on out of a book, the place moves to the
+  next. Up to twelve are kept, on the device with the other settings.
 - **Interlinear, reading and translation views** of a chapter, switched from the bar, in
   that order: from nearest the original to furthest.
   The interlinear view is the Greek or Hebrew text with the plain rendering under each
