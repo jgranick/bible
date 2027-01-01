@@ -772,6 +772,8 @@ function syncMode(app: App): void {
     app.look = null;
   }
   app.root.classList.toggle('route-read', app.route.kind === 'read');
+  // A word's places have their own choice of view, by the list: the bar's would change the text being read.
+  app.root.classList.toggle('route-word', app.route.kind === 'word');
   syncViews(app);
 }
 
@@ -2268,7 +2270,33 @@ async function renderWordPage(app: App, lang: Language, key: string, generation:
   const chips = h('div', { class: 'chips' });
   const narrow = h('div', { class: 'narrow' });
   const list = h('div', { class: 'refs' });
-  article.append(count, chips, narrow, list);
+  // The view the places are listed in is not the view being read: a word's places are most
+  // often wanted a line each, with the word marked, whatever the page was in.
+  const listed = h('div', { class: 'views listed', role: 'tablist', 'aria-label': 'View of the places' });
+  const drawListed = (): void => {
+    clear(listed);
+    for (const view of ['interlinear', 'reading', 'translation'] as const) {
+      listed.append(
+        h(
+          'button',
+          {
+            type: 'button',
+            role: 'tab',
+            'aria-selected': String(view === app.settings.placesView),
+            onclick: () => {
+              app.settings.placesView = view;
+              saveSettings(app.host, app.settings);
+              drawListed();
+              list.querySelectorAll<HTMLElement>('.ref[data-filled]').forEach((row) => void fillReference(app, row, key));
+            },
+          },
+          VIEW_LABELS[view],
+        ),
+      );
+    }
+  };
+  drawListed();
+  article.append(h('div', { class: 'places-head' }, count, listed), chips, narrow, list);
   let shown = 0;
   let filter: string | null = null;
   // Two more ways to narrow the places: to one grammatical form, and to verses another word stands in too.
@@ -2370,7 +2398,8 @@ async function fillReference(app: App, row: HTMLElement, key: string): Promise<v
   const line = row.querySelector('.line');
   if (!chapter || !verse || !line || !row.isConnected) return;
   clear(line);
-  line.append(...verseBody(app, chapter, verse, app.settings.view, row.dataset['id'] ?? null, key));
+  row.dataset['filled'] = '1';
+  line.append(...verseBody(app, chapter, verse, app.settings.placesView, row.dataset['id'] ?? null, key));
 }
 
 // ---------------------------------------------------------------- search

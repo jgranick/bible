@@ -652,8 +652,10 @@ What the reader does:
   "(he/she/it)-lifts", the choice is drawn small and dimmed without its brackets, with a dot between
   the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
   The data keeps the brackets and slashes.
-- **Every place a word stands** (the concordance), by book, each verse shown in the
-  current view with the word marked. The places can be narrowed to one grammatical form
+- **Every place a word stands** (the concordance), by book, each verse shown with
+  the word marked, in a view chosen by the list and kept apart from the view being read
+  (the literal line unless another is chosen; a translation does not mark the word).
+  The dictionaries stand closed over the list. The places can be narrowed to one grammatical form
   of the word (said in words, with its count) and to the verses another word of the same
   language stands in too.
 - **A verse's detail** (select its number): all three views, the original, and each

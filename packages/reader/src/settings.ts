@@ -10,6 +10,8 @@ export interface Settings {
    */
   mode: 'read' | 'study';
   view: ViewName;
+  /** The view a word's places are listed in, chosen apart from the view being read. */
+  placesView: ViewName;
   /** The translation shown; empty for the first the data offers. */
   translation: string;
   /** Word keys shown in the original language wherever they occur. */
@@ -110,6 +112,7 @@ export function defaultSettings(): Settings {
     places: [],
     hinted: false,
     spread: true,
+    placesView: 'reading',
     place: '',
     defaults: DEFAULTS,
   };
@@ -157,6 +160,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   // Once one place to a book, by book; each is a place still.
   if (typeof saved.hinted === 'boolean') settings.hinted = saved.hinted;
   if (typeof saved.spread === 'boolean') settings.spread = saved.spread;
+  if (saved.placesView === 'reading' || saved.placesView === 'interlinear' || saved.placesView === 'translation') settings.placesView = saved.placesView;
   const places: unknown = saved.places;
   if (places && typeof places === 'object') {
     for (const [key, place] of Object.entries(places as Record<string, Partial<ReadingPlace> | null>)) {
