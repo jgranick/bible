@@ -930,10 +930,16 @@ function readSection(app: App, book: Readonly<Book>, chapter: Readonly<Chapter>)
   const view = app.settings.view;
   // A book opens with its title; a later chapter with an ornament, which shows its number when asked.
   if (chapter.chapter === 1) {
-    const title = h('div', { class: 'title', role: 'heading', 'aria-level': '1', 'aria-label': book.name }, ...bookTitle(app, book, chapter, view));
+    // In the literal view the book's name heads it, and the old title's words stand under the name as a smaller line.
+    const under = view === 'reading' && chapter.title;
+    const title = h('div', { class: 'title', role: 'heading', 'aria-level': '1', 'aria-label': book.name }, ...(under ? [book.written ?? book.name] : bookTitle(app, book, chapter, view)));
     // A translation's title can run to a sentence: it is set smaller, so it heads the page without filling it.
     if (view === 'translation' && (title.textContent?.length ?? 0) > 24) title.classList.add('long');
     section.append(title);
+    if (under) {
+      title.classList.add('named');
+      section.append(h('div', { class: 'undertitle' }, ...bookTitle(app, book, chapter, view)));
+    }
   }
   else section.append(h('div', { class: 'ornament' }, h('span', { class: 'mid' }, h('span', { class: 'orn' }), h('span', { class: 'chn' }, String(chapter.chapter)))));
   const rtl = view === 'interlinear' && chapter.lang === 'hbo' && hebrewRunsRight(app);

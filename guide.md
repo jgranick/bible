@@ -32,6 +32,7 @@ book, and the margin under it says how far through the book you are.
 - A book opens under the title tradition gives it, rendered like the rest: "down-along
   John" is ΚΑΤΑ ΙΩΑΝΝΗΝ, "according to John", and "in-beginning" is בְּרֵאשִׁית, the Hebrew
   name of Genesis, which is its first word. It is a label, not part of what was written.
+  In the literal view the book's name stands first and those words under it, smaller.
   A translation is headed as that translation heads the book.
 - With a mouse there is no need to hold: click a word to open it, move the pointer to the
   top of the window for the menu, and click at either edge to turn the page.

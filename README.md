@@ -652,7 +652,8 @@ What the reader does:
   begin inside a verse; those show in running text only.
 - **A book's title.** Over a book's first chapter stands its title, as words like any
   others: in the interlinear the original over its glosses (ΚΑΤΑ ΙΩΑΝΝΗΝ, "down-along
-  John"), in the literal view the glosses, each word opening as a word of the text does.
+  John"), in the literal view the book's name with the glosses under it as a smaller line,
+  each word opening as a word of the text does.
   Greek titles are the SBL edition's. The Hebrew text hands down none, so a Hebrew book is
   headed by the name it is traditionally known by, which `titles/hbo.names.tsv` gives as
   words of our own text: most are the book's first words (בְּרֵאשִׁית, "in-beginning";
