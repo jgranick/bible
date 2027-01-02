@@ -1,0 +1,48 @@
+char	kind	name	sound	hard	note
+א	letter	alef			silent: it carries the vowel written with it
+ב	letter	bet	v	b	
+ג	letter	gimel	g		
+ד	letter	dalet	d		
+ה	letter	he	h		silent at the end of a word, unless it has a dot in it
+ו	letter	vav	v		w in ancient Hebrew; with a dot in it the vowel u, with a dot over it the vowel o
+ז	letter	zayin	z		
+ח	letter	het	ch		as in loch
+ט	letter	tet	t		
+י	letter	yod	y		after i or e it lengthens the vowel and is not sounded
+כ	letter	kaf	kh	k	kh as in loch
+ך	final	kaf	kh	k	kaf as written at the end of a word
+ל	letter	lamed	l		
+מ	letter	mem	m		
+ם	final	mem	m		mem as written at the end of a word
+נ	letter	nun	n		
+ן	final	nun	n		nun as written at the end of a word
+ס	letter	samekh	s		
+ע	letter	ayin			silent now; a sound made deep in the throat in ancient Hebrew
+פ	letter	pe	f	p	
+ף	final	pe	f	p	pe as written at the end of a word
+צ	letter	tsadi	ts		as in cats
+ץ	final	tsadi	ts		tsadi as written at the end of a word
+ק	letter	qof	k		
+ר	letter	resh	r		
+ש	letter	shin	sh		written without its dot
+שׁ	letter	shin	sh		the dot over the right
+שׂ	letter	sin	s		the dot over the left
+ת	letter	tav	t		
+U+05B0	vowel	sheva	ə		a hurried e, or no sound at all: the points do not say which
+U+05B1	vowel	hataf segol	e		a hurried e
+U+05B2	vowel	hataf patah	a		a hurried a
+U+05B3	vowel	hataf qamats	o		a hurried o
+U+05B4	vowel	hiriq	i		as in machine
+U+05B5	vowel	tsere	e		as in they
+U+05B6	vowel	segol	e		as in met
+U+05B7	vowel	patah	a		as in father
+U+05B8	vowel	qamats	a		as in father; o in a few words, which the points do not mark apart
+U+05B9	vowel	holam	o		as in note
+U+05BA	vowel	holam	o		holam as written on vav
+U+05BB	vowel	qubuts	u		as in rule
+U+05C7	vowel	qamats qatan	o		a qamats marked as the one sounded o
+U+05BC	mark	dagesh			a dot in the letter: it makes ב כ פ into b k p, and doubles another letter; in ו it is the vowel u, in a last ה it sounds the h
+U+05BD	mark	meteg			a lesser stress
+U+05BE	mark	maqaf			joins two words
+U+05C3	mark	sof pasuq			ends the verse
+U+0591-05AF	mark	accents			mark the stressed syllable, and the phrasing for chanting
