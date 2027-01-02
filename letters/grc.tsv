@@ -1,41 +1,41 @@
-char	kind	name	sound	note
-α	letter	alpha	a	as in father
-β	letter	beta	b	
-γ	letter	gamma	g	as in go; n before γ, κ, ξ or χ
-δ	letter	delta	d	
-ε	letter	epsilon	e	as in met
-ζ	letter	zeta	z	or dz
-η	letter	eta	ē	as in they
-θ	letter	theta	th	as in thin
-ι	letter	iota	i	as in machine
-κ	letter	kappa	k	
-λ	letter	lambda	l	
-μ	letter	mu	m	
-ν	letter	nu	n	
-ξ	letter	xi	x	ks, as in box
-ο	letter	omicron	o	as in not
-π	letter	pi	p	
-ρ	letter	rho	r	
-σ	letter	sigma	s	
-ς	final	sigma	s	sigma as written at the end of a word
-τ	letter	tau	t	
-υ	letter	upsilon	u	as the French u, or as in rule
-φ	letter	phi	ph	as f
-χ	letter	chi	ch	as in loch
-ψ	letter	psi	ps	as in lips
-ω	letter	omega	ō	as in note
-αι	diphthong	alpha iota	ai	as in aisle
-ει	diphthong	epsilon iota	ei	as in eight
-οι	diphthong	omicron iota	oi	as in oil
-υι	diphthong	upsilon iota	ui	as in suite
-αυ	diphthong	alpha upsilon	au	as in now
-ευ	diphthong	epsilon upsilon	eu	e and u run together
-ηυ	diphthong	eta upsilon	ēu	ē and u run together
-ου	diphthong	omicron upsilon	ou	as in soup
-U+0314	mark	rough breathing	h	an h before the vowel; on ρ, rh
-U+0313	mark	smooth breathing		no sound: it says there is no h
-U+0301	mark	acute		stress this syllable
-U+0300	mark	grave		stress this syllable
-U+0342	mark	circumflex		stress this syllable
-U+0345	mark	iota subscript		an iota written under its vowel, not sounded
-U+0308	mark	diaeresis		this vowel is sounded by itself, not run together with the one before
+char	kind	name	sound	older	note
+α	letter	alpha	a		as in father
+β	letter	beta	b	v	
+γ	letter	gamma	g	gh	as in go; n before γ, κ, ξ or χ
+δ	letter	delta	d	d, or dh as in this	
+ε	letter	epsilon	e		as in met
+ζ	letter	zeta	z		or dz
+η	letter	eta	ē		as in they
+θ	letter	theta	th		as in thin
+ι	letter	iota	i		as in machine
+κ	letter	kappa	k		
+λ	letter	lambda	l		
+μ	letter	mu	m		
+ν	letter	nu	n		
+ξ	letter	xi	x		ks, as in box
+ο	letter	omicron	o		as in not
+π	letter	pi	p		
+ρ	letter	rho	r		
+σ	letter	sigma	s		
+ς	final	sigma	s		sigma as written at the end of a word
+τ	letter	tau	t		
+υ	letter	upsilon	u		as the French u, or as in rule
+φ	letter	phi	ph		as f
+χ	letter	chi	ch		as in loch
+ψ	letter	psi	ps		as in lips
+ω	letter	omega	ō	o	as in note
+αι	diphthong	alpha iota	ai	e	as in aisle
+ει	diphthong	epsilon iota	ei	i	as in eight
+οι	diphthong	omicron iota	oi	ü	as in oil
+υι	diphthong	upsilon iota	ui		as in suite
+αυ	diphthong	alpha upsilon	au	av, af	as in now
+ευ	diphthong	epsilon upsilon	eu	ev, ef	e and u run together
+ηυ	diphthong	eta upsilon	ēu	ēv, ēf	ē and u run together
+ου	diphthong	omicron upsilon	ou		as in soup
+U+0314	mark	rough breathing	h	often none	an h before the vowel; on ρ, rh
+U+0313	mark	smooth breathing			no sound: it says there is no h
+U+0301	mark	acute			stress this syllable
+U+0300	mark	grave			stress this syllable
+U+0342	mark	circumflex			stress this syllable
+U+0345	mark	iota subscript			an iota written under its vowel, not sounded
+U+0308	mark	diaeresis			this vowel is sounded by itself, not run together with the one before

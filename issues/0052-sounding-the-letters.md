@@ -20,8 +20,13 @@ its letters alone, which is the purpose. Neither is offered as how the writers s
 ## What it leans toward, and what is not claimed
 
 - **Greek.** By the time the New Testament was written several of these vowels were said
-  alike (ει as ι, αι as ε, and η drawing toward them), and β, γ, δ, φ, θ, χ were no
-  longer all stops. The classroom way keeps apart what the spelling keeps apart.
+  alike (ει as ι, αι as ε, ω as ο, οι as υ), and β and γ were no longer stops. The
+  classroom way keeps apart what the spelling keeps apart. The table's `older` column
+  gives the first-century sound where it differs, and the Letters page shows it beside
+  the classroom one; a word is still spelled out by the classroom sounds. That column
+  is a reconstruction from the misspellings of papyri and inscriptions. Its outline is
+  agreed; the dates are not, least of all for δ (d or dh), for θ, φ and χ (left as the
+  classroom has them) and for the rough breathing, which was being lost.
 - **Hebrew.** The vowel points and accents are the Masoretes' (7th to 10th century), a
   record of how the text was then read, laid on consonants far older. Ancient Hebrew said
   ו as w (David was Dawid), kept ע and ח as sounds of the throat, and told ט, צ and ק
