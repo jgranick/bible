@@ -1951,7 +1951,7 @@ div.poem .source {
   max-width: calc(30 * var(--reading-size));
 }
 
-/* Room inside the pages' own box for the number over a page's first line. */
+/* A little air over a page's first line, inside the pages' own box. */
 .mode-read .pager {
   padding-top: 12px;
 }
@@ -2238,15 +2238,19 @@ div.poem .source {
 /* A verse's number rides over its first word. It takes no room, so the text does not move
    when it comes and goes: a point in the line with the figures drawn out of it, raised from
    the baseline the word stands on, so it is as high over a Greek or Hebrew word as over an
-   English one. Being in the line it goes where the word goes; set above the line instead,
-   the number of a page's first word would be laid out at the foot of the page before. */
+   English one. Being in the line it goes where the word goes, and it is kept
+   wholly inside the line: what stands above a page's first line is drawn at the foot of the
+   page before by the browser the desktop app is made with. */
 .reader.mode-read .flow button.vn {
   position: relative;
   display: inline-block;
   width: 0;
   height: 0;
   overflow: visible;
-  vertical-align: 1.72em;
+  /* Hung from the top of its line and drawn down from there, so no part of it is above the
+     line: what is above a page's first line, some browsers draw at the foot of the page before. */
+  vertical-align: top;
+  top: calc(0.55em + 1.5px);
   margin: 0;
   padding: 0;
   font-size: 0.5em;
@@ -2264,11 +2268,6 @@ div.poem .source {
   white-space: nowrap;
 }
 
-/* Over the original set as text, it clears the accents and the points. */
-.reader.mode-read .flow .source button.vn {
-  vertical-align: 2.1em;
-}
-
 /* Over a word of the interlinear it is set on the word's box, which no page divides, and drawn above it. */
 .mode-read .flow .i-top:has(> .first) {
   position: relative;
@@ -2277,12 +2276,11 @@ div.poem .source {
 .reader.mode-read .flow .i-top button.vn {
   position: absolute;
   inset-inline-start: 0;
-  top: 0;
+  top: 1px;
   width: auto;
   height: auto;
   line-height: 1;
   vertical-align: baseline;
-  transform: translateY(-30%);
 }
 
 .reader.mode-read.reveal .flow button.vn {
