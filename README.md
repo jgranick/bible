@@ -672,7 +672,9 @@ What the reader does:
   of vowels and mark its name and its sound (a mark is written `U+05B0`). A word opened
   while reading is spelled out by them under itself, letter by letter, and the Letters page
   shows the tables whole. Greek is said the classroom way and Hebrew as spoken now, and
-  each table says so; the name יהוה is spelled and not sounded. See issue 0052.
+  each table says so; the name יהוה is spelled and not sounded. The Greek table's `older`
+  column is the sound of the first century where that differs (καί as "ke"), a
+  reconstruction shown beside the classroom sound. See issue 0052.
 - **Punctuation can be hidden.** The stops, commas and question marks of the Greek are the
   SBL edition's, and the pause printed in Hebrew ("/") is read from the accents: an editor's
   and a tradition's, not the writers'. They are shown, and in the literal view the word after

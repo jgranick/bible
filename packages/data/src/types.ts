@@ -131,6 +131,8 @@ export interface Letter {
   readonly name: string;
   /** How it is said, in Latin letters; empty where it has no sound of its own. */
   readonly sound: string;
+  /** How it was said at an earlier time the table names, where that differs. */
+  readonly older?: string;
   /** Hebrew: how the letter is said with a dot in it, where that differs. */
   readonly hard?: string;
   readonly note?: string;
@@ -140,6 +142,8 @@ export interface Letter {
 export interface LetterTable {
   readonly convention: string;
   readonly letters: readonly Letter[];
+  /** A second column of sounds, from an earlier time: what time, and how it is known. */
+  readonly older?: { readonly label: string; readonly about: string };
   /** Words, by key, whose points are not their own: why no sound is given for them. */
   readonly unsaid?: Readonly<Record<string, string>>;
 }

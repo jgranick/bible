@@ -92,6 +92,18 @@ UNSAID = {key: "Its points are those of another word, read aloud in its place. H
           for key in ("H3068", "H3069")}
 
 
+# A second column of sounds, where letters/<lang>.tsv has one ("older"): what it is and how far to trust it.
+OLDER = {
+    "grc": {"label": "First century",
+            "about": "How the letters were probably said when the New Testament was written, "
+                     "given only where it differs from the classroom way. It is a "
+                     "reconstruction, gathered from the misspellings of papyri and "
+                     "inscriptions: agreed in outline, not in every detail. Here gh is a "
+                     "soft g made in the throat, and ü the French u; af and ef are said "
+                     "before κ, π, τ, φ, χ, θ, σ, ξ and ψ."},
+}
+
+
 def letters():
     """letters/<lang>.tsv as data: a mark written 'U+05B0' becomes the mark itself."""
     out = {}
@@ -102,7 +114,8 @@ def letters():
             if re.fullmatch(r"U\+[0-9A-F]{4}", char):
                 char = chr(int(char[2:], 16))
             table.append({key: value for key, value in {**row, "char": char}.items() if value or key == "sound"})
-        out[lang] = {"convention": about, "letters": table, **({"unsaid": UNSAID} if lang == "hbo" else {})}
+        out[lang] = {"convention": about, "letters": table, **({"unsaid": UNSAID} if lang == "hbo" else {}),
+                     **({"older": OLDER[lang]} if lang in OLDER else {})}
     return out
 
 

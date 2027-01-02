@@ -2351,7 +2351,7 @@ async function renderLettersPage(app: App, generation: number): Promise<void> {
   article.append(h('p', { class: 'dim' }, 'To read a word aloud you need only its letters. Each is given here with its name and its sound; a word opened while reading is spelled out the same way.'));
   const section = (lang: Language, title: string, groups: readonly (readonly [string, readonly Letter['kind'][]])[]): void => {
     const table = letters[lang];
-    article.append(h('h2', null, title), h('p', null, table.convention));
+    article.append(h('h2', null, title), h('p', null, table.convention), ...(table.older ? [h('p', null, h('strong', null, table.older.label + '. '), table.older.about)] : []));
     for (const [heading, kinds] of groups) {
       const rows = table.letters.filter((letter) => kinds.includes(letter.kind));
       if (!rows.length) continue;
@@ -2366,11 +2366,12 @@ async function renderLettersPage(app: App, generation: number): Promise<void> {
             h('td', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, shown),
             h('td', null, letter.name),
             h('td', { class: 'said' }, [letter.sound, letter.hard ? `${letter.hard} with a dot in it` : ''].filter(Boolean).join(', ') || '–'),
+            ...(table.older ? [h('td', { class: 'said older' }, letter.older ?? '')] : []),
             h('td', { class: 'dim' }, letter.note ?? ''),
           ),
         );
       }
-      article.append(h('h3', null, heading), h('table', { class: 'lettertable' }, h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Name'), h('th', null, 'Sound'), h('th', null, ''))), body));
+      article.append(h('h3', null, heading), h('table', { class: 'lettertable' }, h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Name'), h('th', null, 'Sound'), ...(table.older ? [h('th', null, table.older.label)] : []), h('th', null, ''))), body));
     }
   };
   section('grc', 'Greek', [['Letters', ['letter', 'final']], ['Two vowels said as one', ['diphthong']], ['Marks on a letter, shown on alpha', ['mark']]]);

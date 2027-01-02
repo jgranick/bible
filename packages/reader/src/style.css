@@ -866,6 +866,15 @@
   width: 9.5em;
 }
 
+.lettertable th:nth-child(4):not(:last-child) {
+  width: 9.5em;
+}
+
+.lettertable td.older {
+  font-weight: 400;
+  white-space: normal;
+}
+
 .lettertable td.said {
   font-weight: 600;
   white-space: nowrap;
@@ -2360,4 +2369,45 @@ div.poem .source {
 
 .sounded .steps[dir='rtl'] {
   justify-content: flex-end;
+}
+
+/* On a narrow page a letter's note goes under its row, so the sounds keep their columns. */
+@media (max-width: 620px) {
+  .lettertable th {
+    width: auto !important;
+    padding: 0;
+  }
+
+  .lettertable th:last-child {
+    display: none;
+  }
+
+  .lettertable tr {
+    display: grid;
+    grid-template-columns: 3.4em 1fr 1fr;
+    column-gap: 8px;
+    padding: 6px 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .lettertable tr:has(td.older) {
+    grid-template-columns: 3.4em 1.1fr 0.8fr 1fr;
+  }
+
+  .lettertable td {
+    padding: 0;
+    border: 0;
+  }
+
+  .lettertable td.said {
+    white-space: normal;
+  }
+
+  .lettertable td:last-child {
+    grid-column: 2 / -1;
+  }
+
+  .lettertable td:last-child:empty {
+    display: none;
+  }
 }
