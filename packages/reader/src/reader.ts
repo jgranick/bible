@@ -64,7 +64,7 @@ type Route =
   | { readonly kind: 'issue'; readonly file: string }
   | { readonly kind: 'sources' }
   | { readonly kind: 'guide' }
-  | { readonly kind: 'letters' }
+  | { readonly kind: 'letters'; readonly lang: Language | null }
   | { readonly kind: 'mine' }
   | { readonly kind: 'list'; readonly name: string };
 
@@ -1259,7 +1259,7 @@ function parseHash(app: App, hash: string): Route {
   if (parts[0] === 'issue' && parts[1]) return { kind: 'issue', file: parts[1] };
   if (parts[0] === 'sources') return { kind: 'sources' };
   if (parts[0] === 'guide') return { kind: 'guide' };
-  if (parts[0] === 'letters') return { kind: 'letters' };
+  if (parts[0] === 'letters') return { kind: 'letters', lang: parts[1] === 'grc' || parts[1] === 'hbo' ? parts[1] : null };
   if (parts[0] === 'mine') return { kind: 'mine' };
   if (parts[0] === 'list') return { kind: 'list', name: parts.slice(1).join('/') };
   const ref = parseVerseId(parts.slice(0, 3).join('.'));
@@ -1343,7 +1343,7 @@ async function showRoute(app: App, route: Route): Promise<void> {
     renderListPage(app, route.name);
   } else if (route.kind === 'letters') {
     app.chapter = null;
-    await renderLettersPage(app, generation);
+    await renderLettersPage(app, generation, route.lang);
   } else {
     app.chapter = null;
     const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : route.kind === 'guide' ? loadGuideText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
@@ -2329,12 +2329,15 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
   const notes = [...new Set(steps.map((step) => step.note).filter((note): note is string => !!note))];
   if (unsaid) notes.unshift(unsaid);
   if (notes.length) box.append(h('p', { class: 'dim small' }, notes.map((note) => note[0]!.toUpperCase() + note.slice(1).replace(/\.$/, '')).join('. ') + '.'));
-  box.append(h('p', { class: 'small' }, h('a', { href: '#/letters' }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
+  box.append(h('p', { class: 'small' }, h('a', { href: '#/letters/' + lang }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
   box.hidden = false;
 }
 
-/** The letters of both languages: what each is called and how it is said, and which way of saying them this is. */
-async function renderLettersPage(app: App, generation: number): Promise<void> {
+/**
+ * The letters of one language at a time, and one kind of them at a time: what each is called
+ * and how it is said. Shown whole it is more than anyone reads; in parts each is a short list.
+ */
+async function renderLettersPage(app: App, generation: number, asked: Language | null): Promise<void> {
   const letters = await needLetters(app);
   if (generation !== app.generation) return;
   const { page } = app.el;
@@ -2343,41 +2346,70 @@ async function renderLettersPage(app: App, generation: number): Promise<void> {
   clear(page);
   const article = h('article', { class: 'wordpage letters' });
   article.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), h('h1', null, 'Letters'));
-  if (!letters) {
-    article.append(h('p', null, 'This page could not be loaded.'));
-    page.append(article);
-    return;
-  }
-  article.append(h('p', { class: 'dim' }, 'To read a word aloud you need only its letters. Each is given here with its name and its sound; a word opened while reading is spelled out the same way.'));
-  const section = (lang: Language, title: string, groups: readonly (readonly [string, readonly Letter['kind'][]])[]): void => {
-    const table = letters[lang];
-    article.append(h('h2', null, title), h('p', null, table.convention), ...(table.older ? [h('p', null, h('strong', null, table.older.label + '. '), table.older.about)] : []));
-    for (const [heading, kinds] of groups) {
-      const rows = table.letters.filter((letter) => kinds.includes(letter.kind));
-      if (!rows.length) continue;
-      const body = h('tbody', null);
-      for (const letter of rows) {
-        const capital = lang === 'grc' && letter.kind === 'letter' ? letter.char.toUpperCase() + ' ' : '';
-        const shown = letter.char.startsWith('U+') ? '' : capital + showMark(letter.char);
-        body.append(
-          h(
-            'tr',
-            null,
-            h('td', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, shown),
-            h('td', null, letter.name),
-            h('td', { class: 'said' }, [letter.sound, letter.hard ? `${letter.hard} with a dot in it` : ''].filter(Boolean).join(', ') || '–'),
-            ...(table.older ? [h('td', { class: 'said older' }, letter.older ?? '')] : []),
-            h('td', { class: 'dim' }, letter.note ?? ''),
-          ),
-        );
-      }
-      article.append(h('h3', null, heading), h('table', { class: 'lettertable' }, h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Name'), h('th', null, 'Sound'), ...(table.older ? [h('th', null, table.older.label)] : []), h('th', null, ''))), body));
-    }
-  };
-  section('grc', 'Greek', [['Letters', ['letter', 'final']], ['Two vowels said as one', ['diphthong']], ['Marks on a letter, shown on alpha', ['mark']]]);
-  section('hbo', 'Hebrew', [['Letters', ['letter', 'final']], ['Vowel points, shown under alef, which is silent', ['vowel']], ['Other marks', ['mark']]]);
   page.append(article);
   page.scrollTop = 0;
+  if (!letters) {
+    article.append(h('p', null, 'This page could not be loaded.'));
+    return;
+  }
+  const GROUPS: Readonly<Record<Language, readonly (readonly [string, readonly Letter['kind'][], string])[]>> = {
+    grc: [
+      ['Letters', ['letter', 'final'], ''],
+      ['Vowel pairs', ['diphthong'], 'Two vowels said as one.'],
+      ['Marks', ['mark'], 'Written on a letter; shown here on alpha.'],
+    ],
+    hbo: [
+      ['Letters', ['letter', 'final'], ''],
+      ['Vowels', ['vowel'], 'Points written under or over a letter; shown here under alef, which is silent.'],
+      ['Marks', ['mark'], ''],
+    ],
+  };
+  // Opened from a word, its language; otherwise that of the book being read.
+  let lang: Language = asked ?? app.books.find((b) => b.code === parseVerseId(app.settings.last)?.book)?.lang ?? 'grc';
+  let group = 0;
+  let older = false;
+  const body = h('div', null);
+  article.append(body);
+  const tabs = <Value extends string | number>(label: string, now: Value, options: readonly (readonly [Value, string])[], set: (value: Value) => void): HTMLElement =>
+    h('div', { class: 'views', role: 'tablist', 'aria-label': label }, ...options.map(([value, text]) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(value === now), onclick: () => (set(value), draw()) }, text)));
+  const draw = (): void => {
+    const table = letters[lang];
+    const groups = GROUPS[lang];
+    const [, kinds, about] = groups[group] ?? groups[0]!;
+    const then = older && table.older ? table.older : null;
+    clear(body);
+    body.append(
+      h(
+        'div',
+        { class: 'lettertabs' },
+        tabs('Language', lang, [['grc', 'Greek'], ['hbo', 'Hebrew']], (value) => ((lang = value), (group = 0))),
+        tabs('Kind', group, groups.map(([name], index) => [index, name] as const), (value) => (group = value)),
+        ...(table.older ? [tabs('Sounds', older ? 'older' : 'now', [['now', 'Classroom'], ['older', table.older.label]], (value) => (older = value === 'older'))] : []),
+      ),
+      h('p', { class: 'dim small' }, then ? then.about : table.convention),
+      ...(about ? [h('p', { class: 'dim small' }, about)] : []),
+    );
+    const rows = h('tbody', null);
+    for (const letter of table.letters.filter((each) => kinds.includes(each.kind))) {
+      const capital = lang === 'grc' && letter.kind === 'letter' ? letter.char.toUpperCase() + ' ' : '';
+      const shown = letter.char.startsWith('U+') ? '' : capital + showMark(letter.char);
+      // Of the earlier sounds, those that differ stand out and the rest are as they were.
+      const changed = !!then && !!letter.older;
+      const sound = changed ? letter.older! : [letter.sound, letter.hard ? `${letter.hard} with a dot in it` : ''].filter(Boolean).join(', ') || '–';
+      rows.append(
+        h(
+          'tr',
+          null,
+          h('td', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, shown),
+          h('td', null, letter.name),
+          h('td', { class: 'said' + (changed ? ' changed' : then ? ' same' : '') }, sound),
+          h('td', { class: 'dim' }, changed ? `classroom ${letter.sound}` : (letter.note ?? '')),
+        ),
+      );
+    }
+    body.append(h('table', { class: 'lettertable' }, h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Name'), h('th', null, 'Sound'), h('th', null, ''))), rows));
+  };
+  draw();
 }
 
 /** Everything the reader has added, in one place, with the way to write it out and read it in. */
