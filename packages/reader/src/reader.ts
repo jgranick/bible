@@ -55,7 +55,7 @@ import { renderMarkdown } from './markdown.ts';
 import { mergePersonal, personalFiles, readPersonalFiles, unzipFiles, verseOrder, zipFiles } from './files.ts';
 import { isKnown, loadPersonal, saveKept, saveKnown, saveNotes, savePersonal, saveTranslation, toggleKnown } from './personal.ts';
 import type { Personal } from './personal.ts';
-import { isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
+import { PANEL_DEFAULT, PANEL_MAX, PANEL_MIN, isOriginal, keptOriginals, loadSettings, saveSettings, setStandingOriginals, toggleOriginal } from './settings.ts';
 import type { ReadingPlace, Settings } from './settings.ts';
 
 type Route =
@@ -140,6 +140,7 @@ interface App {
     results: HTMLElement;
     page: HTMLElement;
     panel: HTMLElement;
+    grip: HTMLElement;
     dialog: HTMLDialogElement;
     toast: HTMLElement;
   };
@@ -250,6 +251,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
   const onScheme = (): void => applyAppearance(app);
   media.addEventListener('change', onScheme);
   const onResize = (): void => makeRoom(app);
+  gripPanel(app);
   window.addEventListener('resize', onResize);
   const onFonts = (): void => settle(app);
   document.fonts.addEventListener('loadingdone', onFonts);
@@ -304,6 +306,7 @@ function buildShell(root: HTMLElement): App['el'] {
   const results = h('ul', { class: 'results', hidden: true });
   const page = h('main', { class: 'page', tabindex: '-1' });
   const panel = h('aside', { class: 'panel', hidden: true, 'aria-label': 'Details' });
+  const grip = h('div', { class: 'grip', role: 'separator', tabindex: '0', 'aria-orientation': 'vertical', 'aria-label': 'Width of the panel', title: 'Drag to widen or narrow; double-click for the usual width' });
   const dialog = h('dialog', { class: 'sheet' });
   const toast = h('div', { class: 'toast', role: 'status', hidden: true });
   root.append(
@@ -318,7 +321,7 @@ function buildShell(root: HTMLElement): App['el'] {
       h('div', { class: 'search' }, search, results),
       h('button', { class: 'icon gear', type: 'button', title: 'Settings', 'aria-label': 'Settings', dataset: { action: 'settings' } }, 'Aa'),
     ),
-    h('div', { class: 'body' }, page, panel),
+    h('div', { class: 'body' }, page, grip, panel),
     runhead,
     runfoot,
     // Shown with the bar: the edges of the page are what turn it.
@@ -328,7 +331,7 @@ function buildShell(root: HTMLElement): App['el'] {
     dialog,
     toast,
   );
-  return { place, viewbtn, runhead, runfoot, readbar, views, search, results, page, panel, dialog, toast };
+  return { place, viewbtn, runhead, runfoot, readbar, views, search, results, page, panel, grip, dialog, toast };
 }
 
 const ICONS = {
@@ -1060,8 +1063,63 @@ function showHint(app: App): void {
   window.addEventListener('keydown', done, true);
 }
 
-/** The panel's width beside a wide page, as the stylesheet has it. */
-const PANEL_WIDTH = 380;
+/** The widest the panel may be made now: the page beside it keeps room for a line, and stays laid out as it is. */
+function panelLimit(app: App): number {
+  const { root, settings } = app;
+  let page = 340;
+  if (isReading(app)) page = (root.classList.contains('spread') ? 60 * settings.size + PAGE_GAP : 30 * settings.size) + 52;
+  return Math.max(PANEL_MIN, Math.min(PANEL_MAX, root.clientWidth - page - 1));
+}
+
+/**
+ * The panel as wide as was asked for, or as wide as there is room for now. Where it lies over
+ * the page it is no wider than it comes, whatever was asked for beside a page being studied.
+ */
+function fitPanel(app: App): void {
+  const { root, settings } = app;
+  const lying = root.classList.contains('over') || root.classList.contains('sheeted');
+  const width = lying ? Math.min(settings.panelWidth, PANEL_DEFAULT) : Math.min(settings.panelWidth, panelLimit(app));
+  root.style.setProperty('--panel-width', width + 'px');
+}
+
+/** The edge between the page and the panel is dragged to give either more room; the width is kept. */
+function gripPanel(app: App): void {
+  const { grip } = app.el;
+  const set = (width: number, keep: boolean): void => {
+    app.settings.panelWidth = Math.round(Math.max(PANEL_MIN, Math.min(panelLimit(app), width)));
+    fitPanel(app);
+    if (keep) saveSettings(app.host, app.settings);
+  };
+  let from: { x: number; width: number } | null = null;
+  grip.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0) return;
+    event.preventDefault();
+    from = { x: event.clientX, width: app.el.panel.getBoundingClientRect().width };
+    grip.setPointerCapture(event.pointerId);
+    app.root.classList.add('gripping');
+  });
+  grip.addEventListener('pointermove', (event) => {
+    if (from) set(from.width + from.x - event.clientX, false);
+  });
+  const done = (): void => {
+    if (!from) return;
+    from = null;
+    app.root.classList.remove('gripping');
+    saveSettings(app.host, app.settings);
+  };
+  grip.addEventListener('pointerup', done);
+  grip.addEventListener('pointercancel', done);
+  // A press here is not a press on the page: it turns no page and opens no word.
+  grip.addEventListener('click', (event) => event.stopPropagation());
+  grip.addEventListener('dblclick', () => set(PANEL_DEFAULT, true));
+  grip.addEventListener('keydown', (event) => {
+    const step = event.key === 'ArrowLeft' ? 24 : event.key === 'ArrowRight' ? -24 : 0;
+    if (!step) return;
+    event.preventDefault();
+    event.stopPropagation();
+    set(app.settings.panelWidth + step, true);
+  });
+}
 
 /**
  * Opens a word or a verse of the page being read beside it. The page is not drawn again and
@@ -1086,17 +1144,19 @@ function makeRoom(app: App): void {
   if (!pager) {
     root.classList.remove('sheeted', 'spread', 'over', 'panel-left');
     root.style.removeProperty('--lift');
+    fitPanel(app);
     return;
   }
   const { size } = app.settings;
-  const sheet = root.clientWidth < 30 * size + 52 + PANEL_WIDTH;
+  const sheet = root.clientWidth < 30 * size + 52 + Math.min(app.settings.panelWidth, PANEL_DEFAULT);
   root.classList.toggle('sheeted', sheet);
   // Two pages side by side where each has room for a full line or near it.
   const spread = app.settings.spread && root.clientWidth >= 52 * size + PAGE_GAP + 52;
   root.classList.toggle('spread', spread);
   // Too narrow for both pages and the panel: the panel lies over the page not being looked at, and neither is set again.
-  const over = spread && root.clientWidth < 60 * size + PAGE_GAP + 52 + PANEL_WIDTH;
+  const over = spread && root.clientWidth < 60 * size + PAGE_GAP + 52 + Math.min(app.settings.panelWidth, PANEL_DEFAULT);
   root.classList.toggle('over', over);
+  fitPanel(app);
   if (over && app.panel) {
     const at = app.el.page.querySelector<HTMLElement>('.w.sel, .vsel');
     const rect = at ? firstRect(at) : undefined;
@@ -1239,6 +1299,7 @@ function applyAppearance(app: App): void {
   app.root.dataset['theme'] = dark ? 'dark' : 'light';
   app.root.classList.toggle('no-punct', !app.settings.punctuation);
   app.root.style.setProperty('--reading-size', app.settings.size + 'px');
+  fitPanel(app);
 }
 
 function toast(app: App, message: string): void {

@@ -3,6 +3,11 @@ import { getStorageJSONOr, setStorageJSON } from '@flighthq/preferences';
 
 import type { ReaderHost } from './host.ts';
 
+/** The panel's width beside the page: as it comes, and the least and most it may be dragged to. */
+export const PANEL_DEFAULT = 380;
+export const PANEL_MIN = 300;
+export const PANEL_MAX = 760;
+
 export interface Settings {
   /**
    * What the reader is doing: reading, where the page holds the text and nothing else, or
@@ -66,6 +71,8 @@ export interface Settings {
   hinted: boolean;
   /** Two pages side by side while reading, where the window is wide enough for both. */
   spread: boolean;
+  /** How wide the panel stands beside the page, in pixels, where it stands beside it. */
+  panelWidth: number;
   /** The place being read from (its id), or empty when the page was come to some other way. */
   place: string;
   /** Which defaults these settings were saved under (see DEFAULTS). */
@@ -118,6 +125,7 @@ export function defaultSettings(): Settings {
     places: [],
     hinted: false,
     spread: true,
+    panelWidth: PANEL_DEFAULT,
     placesView: 'reading',
     place: '',
     defaults: DEFAULTS,
@@ -167,6 +175,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   // Once one place to a book, by book; each is a place still.
   if (typeof saved.hinted === 'boolean') settings.hinted = saved.hinted;
   if (typeof saved.spread === 'boolean') settings.spread = saved.spread;
+  if (typeof saved.panelWidth === 'number' && saved.panelWidth >= PANEL_MIN && saved.panelWidth <= PANEL_MAX) settings.panelWidth = Math.round(saved.panelWidth);
   if (saved.placesView === 'reading' || saved.placesView === 'interlinear' || saved.placesView === 'translation') settings.placesView = saved.placesView;
   const places: unknown = saved.places;
   if (places && typeof places === 'object') {

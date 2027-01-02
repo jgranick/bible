@@ -523,6 +523,11 @@ What the reader does:
   window the text moves over as one block, on a narrow one the panel is a sheet and the
   page rises so the word is above it. No line breaks anew. While the panel is open a
   tap opens the next word; a tap off the words, or Escape, closes it.
+- **The panel's width is the reader's.** Where the panel stands beside the page, its edge
+  can be dragged (or moved with the arrow keys) between 300 and 760 pixels, and a
+  double-click puts it back to 380. The width is kept with the settings. It never costs the
+  page its layout: the panel is no wider than leaves the page a full line, and where it
+  lies over the page (a sheet, or over one of two pages) it has no edge to drag.
 - **Study is a turn aside.** "Study" (in the switch at the start of the bar, and in the panel) opens
   that place with every verse numbered and every word opening, as described below, with
   the panel still open. It is entered at a point: the word or verse open in the panel,

@@ -717,8 +717,51 @@
 
 /* ---------------------------------------------------------------- the side panel */
 
+.grip {
+  flex: 0 0 0;
+  position: relative;
+  z-index: 24;
+  outline: none;
+}
+
+/* The edge of the panel, a little wider than it is drawn, so it is easily taken hold of. */
+.grip::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -5px;
+  width: 11px;
+  cursor: col-resize;
+  background: linear-gradient(var(--accent), var(--accent)) center / 2px 100% no-repeat;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.grip:hover::before,
+.grip:focus-visible::before,
+.gripping .grip::before {
+  opacity: 0.55;
+}
+
+/* No panel, or a panel that lies over the page: there is no edge between them to move. */
+.reader:not(.with-panel) .grip,
+.reader.sheeted .grip,
+.reader.over .grip {
+  display: none;
+}
+
+.gripping {
+  cursor: col-resize;
+  user-select: none;
+}
+
+.reader.mode-read.gripping .panel {
+  transition: none;
+}
+
 .panel {
-  flex: 0 0 380px;
+  flex: 0 0 var(--panel-width, 380px);
   max-width: 100%;
   border-left: 1px solid var(--rule);
   background: var(--raised);
@@ -1965,7 +2008,7 @@ div.poem .source {
 .reader.mode-read .panel[hidden] {
   display: block;
   visibility: hidden;
-  margin-right: -380px;
+  margin-right: calc(-1 * var(--panel-width, 380px));
   transition:
     margin-right 0.28s ease,
     transform 0.28s ease,
@@ -2011,7 +2054,7 @@ div.poem .source {
   top: 0;
   bottom: 0;
   right: 0;
-  width: 380px;
+  width: min(var(--panel-width, 380px), 100%);
   margin-right: 0;
   z-index: 23;
   box-shadow: var(--shadow);
@@ -2351,6 +2394,10 @@ div.poem .source {
     border-radius: 16px 16px 0 0;
     box-shadow: var(--shadow);
     z-index: 30;
+  }
+
+  .grip {
+    display: none;
   }
 
   .with-panel .page {
