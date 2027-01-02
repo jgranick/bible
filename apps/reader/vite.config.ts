@@ -44,6 +44,8 @@ export default defineConfig({
   // Sent with every data request, so a new build never reads an older build's cached files.
   define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
   build: { target: 'es2022' },
-  server: { port: 5173, strictPort: false },
+  // The desktop shell's build folder and the built app hold tens of thousands of files that no
+  // page is made from: watching them runs the system out of file watchers.
+  server: { port: 5173, strictPort: false, watch: { ignored: ['**/src-tauri/**', '**/dist/**', '**/android/**', '**/ios/**'] } },
   clearScreen: false,
 });
