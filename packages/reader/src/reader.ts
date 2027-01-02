@@ -534,8 +534,13 @@ function columnAt(pager: HTMLElement, rect: DOMRect): number {
   return Math.round((rect.left - pager.getBoundingClientRect().left + pager.scrollLeft) / (pageStep(pager) / columnsOf(pager)));
 }
 
+/**
+ * From one page's left edge to the next. The width is taken as the browser lays it out and not
+ * in whole pixels: a phone's page is often a fraction wide, and a step rounded to the pixel lands
+ * each page a little further off, until the text's edge is cut.
+ */
 function pageStep(pager: HTMLElement): number {
-  return pager.clientWidth + PAGE_GAP;
+  return pager.getBoundingClientRect().width + PAGE_GAP;
 }
 
 function pageCount(pager: HTMLElement): number {
