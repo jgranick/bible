@@ -1,4 +1,4 @@
-import type { Book, Chapter, DictionaryEntry, DictionarySource, IssueRef, Language, LexiconEntry, TranslationSource } from './types.ts';
+import type { Book, Chapter, DictionaryEntry, DictionarySource, IssueRef, Language, LetterTable, LexiconEntry, TranslationSource } from './types.ts';
 
 /** Where the compiled data is read from. The app supplies one; tests supply another. */
 export interface DataSource {
@@ -203,6 +203,10 @@ export function loadDictionarySources(library: Library): Promise<Readonly<Record
 /** What each grammar code means, by language. */
 export function loadMorphology(library: Library): Promise<Readonly<Record<Language, Readonly<Record<string, string>>>>> {
   return cached(library, 'morph.json');
+}
+
+export function loadLetters(library: Library): Promise<Readonly<Record<Language, LetterTable>>> {
+  return cached(library, 'letters.json');
 }
 
 export function loadIssues(library: Library): Promise<readonly IssueRef[]> {

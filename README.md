@@ -668,6 +668,11 @@ What the reader does:
   words never stand in our text in the title's form; their grammar is given by the
   importer and marked "ours", as is תְּהִלִּים (Psalms), a plural the text never uses. The
   numeral after a title (Α, Β, Γ; א, ב) prints as 1, 2, 3.
+- **Letters and sounds.** `letters/grc.tsv` and `letters/hbo.tsv` give each letter, pair
+  of vowels and mark its name and its sound (a mark is written `U+05B0`). A word opened
+  while reading is spelled out by them under itself, letter by letter, and the Letters page
+  shows the tables whole. Greek is said the classroom way and Hebrew as spoken now, and
+  each table says so; the name יהוה is spelled and not sounded. See issue 0052.
 - **Punctuation can be hidden.** The stops, commas and question marks of the Greek are the
   SBL edition's, and the pause printed in Hebrew ("/") is read from the accents: an editor's
   and a tradition's, not the writers'. They are shown, and in the literal view the word after

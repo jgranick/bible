@@ -20,6 +20,7 @@ decided what, when, and why. Read [README.md](README.md) for the file formats an
 | `forms/` | One line per grammatical form: the tag it prints as. |
 | `forms/eng.tsv` | One line per English form a rule cannot make (irregular plural or participle, comparative, a name that does not pluralize). |
 | `overrides/` | One line per occurrence that departs from the lexicon. |
+| `letters/` | One line per letter or mark: its name and the sound it is read aloud with. A way of saying the words, stated as one (issue 0052); it touches no gloss. |
 | `issues/` | One file per translation question: the decision, the evidence for and against, and what is still open. |
 | `versification/` | One line per verse pair where English and original numbering differ; `<translation>.tsv` where one translation numbers a passage otherwise than the rest. |
 | `dictionaries/` | Written by `tools/dictionaries.py` only, from public dictionaries. Other people's accounts of a word, shown under their names. Never hand-edit, and never take a gloss from them. |

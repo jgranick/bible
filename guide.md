@@ -98,6 +98,10 @@ A verse can be kept, in your bookmarks or in a list you name. Under **Aa**, "You
 notes and words" shows each list, and "Read together" opens one as a page of its verses
 in full, in the view you choose there.
 
+To read the Greek or Hebrew aloud you need only its letters. Open a word and it is spelled
+out under itself: each letter, its sound, and its name. **Aa** has "Letters and sounds",
+the whole of both alphabets. The sounds are one way of saying them, and the page says which.
+
 The punctuation is not the writers' but an editor's, as the paragraphs are. **Aa** can hide
 it, and with it the capital that begins a sentence, to leave the words alone.
 

@@ -22,6 +22,7 @@ views, and is never stored:
     issues.json, issues/*.md   the issue files and the words each one names
     sources.md                 the sources and their licenses, shown as the app's credits
     guide.md                   how to read what the app shows, for a first-time reader
+    letters.json               each language's letters and marks: name and sound, from letters/
 
 A translation's verse is [English verse id, text], with a third item where the translation
 tags its words with Strong's numbers: [start, end, number, token] over the characters of the
@@ -74,6 +75,37 @@ TRANSLATIONS = {
 
 # The dictionaries, in the order the app shows them. They are other people's accounts of a
 # word, printed under their names; no gloss here is taken from them.
+# The way of saying the letters that letters/ follows: one way among others, and said to be.
+CONVENTIONS = {
+    "grc": "Said as Greek is taught in classrooms (the Erasmian way): every letter has one "
+           "sound, which makes a word easy to read aloud. It is not how Greek sounded when "
+           "the New Testament was written; by then several of these vowels were said alike.",
+    "hbo": "Said as Hebrew is spoken now. The points that give the vowels were added by the "
+           "Masoretes, 7th to 10th century, to letters far older; and some letters were said "
+           "otherwise in ancient Hebrew (vav was w, so David was Dawid).",
+}
+
+
+# Words whose points are not their own: their letters are named and no sound is given.
+UNSAID = {key: "Its points are those of another word, read aloud in its place. How the name "
+               "itself was said is not known."
+          for key in ("H3068", "H3069")}
+
+
+def letters():
+    """letters/<lang>.tsv as data: a mark written 'U+05B0' becomes the mark itself."""
+    out = {}
+    for lang, about in CONVENTIONS.items():
+        table = []
+        for row in build.read_tsv(build.ROOT / "letters" / f"{lang}.tsv"):
+            char = row["char"]
+            if re.fullmatch(r"U\+[0-9A-F]{4}", char):
+                char = chr(int(char[2:], 16))
+            table.append({key: value for key, value in {**row, "char": char}.items() if value or key == "sound"})
+        out[lang] = {"convention": about, "letters": table, **({"unsaid": UNSAID} if lang == "hbo" else {})}
+    return out
+
+
 DICTIONARIES = {
     "strong": {"name": "Strong",
                "credit": "James Strong, Dictionaries of the Hebrew and Greek words, 1890. Public domain."},
@@ -593,6 +625,8 @@ def main():
                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "dictionaries.json").write_text(
         json.dumps(DICTIONARIES, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "letters.json").write_text(
+        json.dumps(letters(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "morph.json").write_text(
         json.dumps(morphs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     books = [{"code": code.lower(), "dir": book_dir(code), "name": name, "lang": lang_of(code),

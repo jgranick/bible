@@ -17,9 +17,10 @@ import {
   parseReference,
   parseVerseId,
   searchLexicon,
+  soundOut,
   stepChapter,
 } from './index.ts';
-import type { DataSource } from './index.ts';
+import type { DataSource, LetterTable } from './index.ts';
 
 // The tests read the real export, so they also check that the Python and TypeScript sides agree.
 const root = fileURLToPath(new URL('../../../build/app/', import.meta.url));
@@ -87,5 +88,38 @@ describe('the export', () => {
     // Our text does not split "son" where Brown, Driver and Briggs do: both parts are shown.
     expect((await loadDictionary(library, 'hbo', 'H1121')).filter((e) => e.source === 'bdb').map((e) => e.id)).toEqual(['H1121a', 'H1121b']);
     expect(foldSearchText('בָּרָא')).toBe('ברא');
+  });
+});
+
+describe('sounding a word out', () => {
+  const tables = JSON.parse(readFileSync(root + 'letters.json', 'utf8')) as Record<'grc' | 'hbo', LetterTable>;
+  const said = (lang: 'grc' | 'hbo', word: string, lettersOnly = false): string =>
+    soundOut(lang, word, tables[lang].letters, lettersOnly)
+      .map((step) => step.sound || '·')
+      .join(' ');
+
+  it('gives each Greek letter its sound, and a pair of vowels one', () => {
+    expect(said('grc', 'λόγος')).toBe('l o g o s');
+    expect(said('grc', 'Ἰησοῦς')).toBe('i ē s ou s');
+    expect(said('grc', 'ἅγιος')).toBe('ha g i o s');
+    expect(said('grc', 'ἄγγελος')).toBe('a n g e l o s');
+    expect(said('grc', 'Ἠσαΐας')).toBe('ē s a i a s');
+    expect(said('grc', 'ῥῆμα')).toBe('rh ē m a');
+    expect(soundOut('grc', 'λόγος', tables.grc.letters)[1]).toMatchObject({ text: 'ό', names: ['omicron', 'acute'], stressed: true });
+  });
+
+  it('reads a Hebrew letter with its points', () => {
+    expect(said('hbo', 'בְּרֵאשִׁית')).toBe('bə re · shi · t');
+    expect(said('hbo', 'דָּוִד')).toBe('da vi d');
+    expect(said('hbo', 'אֱלֹהִים')).toBe('e lo hi · m');
+    expect(said('hbo', 'רוּחַ')).toBe('r u ach');
+    expect(said('hbo', 'מִדְבָּר')).toBe('mi d ba r');
+    expect(said('hbo', 'תּוֹרָה')).toBe('t o ra ·');
+    expect(said('hbo', 'שָׂרָה')).toBe('sa ra ·');
+  });
+
+  it('names the letters alone of a word whose points are not its own', () => {
+    expect(soundOut('hbo', 'יְהוָה', tables.hbo.letters, true).map((step) => step.names.join(' '))).toEqual(['yod', 'he', 'vav', 'he']);
+    expect(said('hbo', 'יְהוָה', true)).toBe('· · · ·');
   });
 });

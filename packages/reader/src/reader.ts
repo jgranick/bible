@@ -14,6 +14,7 @@ import {
   loadGuideText,
   loadIssueText,
   loadIssues,
+  loadLetters,
   loadLexicon,
   loadLexiconIndex,
   loadMorphology,
@@ -24,6 +25,7 @@ import {
   parseReference,
   parseVerseId,
   searchLexicon,
+  soundOut,
   stepChapter,
 } from '@bible/data';
 import type {
@@ -32,6 +34,8 @@ import type {
   DataSource,
   IssueRef,
   Language,
+  Letter,
+  LetterTable,
   LexiconEntry,
   Library,
   Reference,
@@ -60,6 +64,7 @@ type Route =
   | { readonly kind: 'issue'; readonly file: string }
   | { readonly kind: 'sources' }
   | { readonly kind: 'guide' }
+  | { readonly kind: 'letters' }
   | { readonly kind: 'mine' }
   | { readonly kind: 'list'; readonly name: string };
 
@@ -83,6 +88,8 @@ interface App {
   look: Chapter | null;
   readonly lexicon: Partial<Record<Language, ReadonlyMap<string, LexiconEntry>>>;
   morphology: Readonly<Record<Language, Readonly<Record<string, string>>>> | null;
+  /** The letters of each language, their names and sounds, once asked for. */
+  letters: Readonly<Record<Language, LetterTable>> | null;
   /** Bumped on every navigation, so a slow load that finishes late is dropped. */
   generation: number;
   /** Paged reading: the verse at the top of the page shown (its element's id), and what watches the page's size. */
@@ -198,6 +205,7 @@ export async function mountReader(root: HTMLElement, host: Readonly<ReaderHost>,
     look: null,
     lexicon: {},
     morphology: null,
+    letters: null,
     pageAt: '',
     pageWatch: null,
     reading: null,
@@ -789,7 +797,7 @@ function syncMode(app: App): void {
   app.root.classList.toggle('route-read', app.route.kind === 'read');
   app.root.querySelectorAll<HTMLElement>('.modes [data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset['mode'] === app.settings.mode)));
   // A word's places have their own choice of view, by the list: the bar's would change the text being read.
-  app.root.classList.toggle('route-word', app.route.kind === 'word' || app.route.kind === 'list');
+  app.root.classList.toggle('route-word', app.route.kind === 'word' || app.route.kind === 'list' || app.route.kind === 'letters');
   syncViews(app);
 }
 
@@ -1251,6 +1259,7 @@ function parseHash(app: App, hash: string): Route {
   if (parts[0] === 'issue' && parts[1]) return { kind: 'issue', file: parts[1] };
   if (parts[0] === 'sources') return { kind: 'sources' };
   if (parts[0] === 'guide') return { kind: 'guide' };
+  if (parts[0] === 'letters') return { kind: 'letters' };
   if (parts[0] === 'mine') return { kind: 'mine' };
   if (parts[0] === 'list') return { kind: 'list', name: parts.slice(1).join('/') };
   const ref = parseVerseId(parts.slice(0, 3).join('.'));
@@ -1332,6 +1341,9 @@ async function showRoute(app: App, route: Route): Promise<void> {
   } else if (route.kind === 'list') {
     app.chapter = null;
     renderListPage(app, route.name);
+  } else if (route.kind === 'letters') {
+    app.chapter = null;
+    await renderLettersPage(app, generation);
   } else {
     app.chapter = null;
     const text = await (route.kind === 'sources' ? loadSourcesText(app.library) : route.kind === 'guide' ? loadGuideText(app.library) : loadIssueText(app.library, route.file)).catch(() => null);
@@ -1821,7 +1833,11 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
   const [text, key, morph, full] = token;
   const lang = chapter.lang;
   const here = [...verse.reading, ...verse.plain].find((w) => w[1] === at)?.[0] ?? full;
-  box.append(h('h2', { class: 'gloss' }, here), h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big')));
+  const sounded = h('div', { class: 'sounded', hidden: true });
+  box.append(h('h2', { class: 'gloss' }, here), h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big')), sounded);
+  void needLetters(app).then((letters) => {
+    if (letters && sounded.isConnected) soundedInto(sounded, lang, tidyOriginal(text), key, letters[lang]);
+  });
   const detail = h('div', { class: 'entry' }, h('p', { class: 'dim' }, 'Loading the lexicon…'));
   box.append(detail);
   void Promise.all([needLexicon(app, lang), app.morphology ?? loadMorphology(app.library).catch(() => null)]).then(([lexicon, morphology]) => {
@@ -2267,6 +2283,100 @@ function renderListPage(app: App, name: string): void {
   // The rarer-word helps of the interlinear need each language's lexicon.
   const missing = [...new Set(ids().map((id) => app.books.find((b) => b.code === id.split('.')[0])?.lang))].filter((lang): lang is Language => !!lang && !app.lexicon[lang]);
   if (missing.length) void Promise.all(missing.map((lang) => needLexicon(app, lang))).then(() => app.route.kind === 'list' && app.route.name === name && app.relist?.());
+}
+
+function needLetters(app: App): Promise<Readonly<Record<Language, LetterTable>> | null> {
+  if (app.letters) return Promise.resolve(app.letters);
+  return loadLetters(app.library).then(
+    (letters) => (app.letters = letters),
+    () => null,
+  );
+}
+
+/**
+ * A mark shown by itself needs a letter to sit on. A Hebrew point is shown under alef, which
+ * has no sound of its own, and the dot of the dagesh in bet; a Greek mark on alpha.
+ */
+function showMark(char: string): string {
+  if (char === '\u05bc') return 'ב' + char;
+  if (/^[\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]$/.test(char)) return 'א' + char;
+  if (/^[\u0300-\u036f]$/.test(char)) return ('α' + char).normalize('NFC');
+  return char;
+}
+
+/**
+ * A word spelled out under itself: each letter as it is written there, how it is said, and
+ * what it is called, so that the letters come to be read and not their Latin stand-ins.
+ */
+function soundedInto(box: HTMLElement, lang: Language, word: string, key: string, table: Readonly<LetterTable>): void {
+  const unsaid = table.unsaid?.[key];
+  const steps = soundOut(lang, word, table.letters, !!unsaid);
+  if (!steps.length) return;
+  clear(box);
+  const row = h('div', { class: 'steps', dir: lang === 'hbo' ? 'rtl' : null });
+  for (const step of steps) {
+    row.append(
+      h(
+        'span',
+        { class: 'step' + (step.stressed ? ' stressed' : ''), title: step.note ?? null },
+        h('span', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, step.text),
+        h('span', { class: 'said', dir: 'ltr' }, step.sound || (unsaid ? '' : '–')),
+        h('span', { class: 'named', dir: 'ltr' }, step.names.join(' · ')),
+      ),
+    );
+  }
+  box.append(row);
+  const notes = [...new Set(steps.map((step) => step.note).filter((note): note is string => !!note))];
+  if (unsaid) notes.unshift(unsaid);
+  if (notes.length) box.append(h('p', { class: 'dim small' }, notes.map((note) => note[0]!.toUpperCase() + note.slice(1).replace(/\.$/, '')).join('. ') + '.'));
+  box.append(h('p', { class: 'small' }, h('a', { href: '#/letters' }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
+  box.hidden = false;
+}
+
+/** The letters of both languages: what each is called and how it is said, and which way of saying them this is. */
+async function renderLettersPage(app: App, generation: number): Promise<void> {
+  const letters = await needLetters(app);
+  if (generation !== app.generation) return;
+  const { page } = app.el;
+  app.el.place.textContent = 'Letters';
+  setTitle(app, 'Letters');
+  clear(page);
+  const article = h('article', { class: 'wordpage letters' });
+  article.append(h('p', { class: 'crumb' }, h('a', { href: '#/' + app.settings.last.replace(/\./g, '/') }, '← Back to reading')), h('h1', null, 'Letters'));
+  if (!letters) {
+    article.append(h('p', null, 'This page could not be loaded.'));
+    page.append(article);
+    return;
+  }
+  article.append(h('p', { class: 'dim' }, 'To read a word aloud you need only its letters. Each is given here with its name and its sound; a word opened while reading is spelled out the same way.'));
+  const section = (lang: Language, title: string, groups: readonly (readonly [string, readonly Letter['kind'][]])[]): void => {
+    const table = letters[lang];
+    article.append(h('h2', null, title), h('p', null, table.convention));
+    for (const [heading, kinds] of groups) {
+      const rows = table.letters.filter((letter) => kinds.includes(letter.kind));
+      if (!rows.length) continue;
+      const body = h('tbody', null);
+      for (const letter of rows) {
+        const capital = lang === 'grc' && letter.kind === 'letter' ? letter.char.toUpperCase() + ' ' : '';
+        const shown = letter.char.startsWith('U+') ? '' : capital + showMark(letter.char);
+        body.append(
+          h(
+            'tr',
+            null,
+            h('td', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, shown),
+            h('td', null, letter.name),
+            h('td', { class: 'said' }, [letter.sound, letter.hard ? `${letter.hard} with a dot in it` : ''].filter(Boolean).join(', ') || '–'),
+            h('td', { class: 'dim' }, letter.note ?? ''),
+          ),
+        );
+      }
+      article.append(h('h3', null, heading), h('table', { class: 'lettertable' }, h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Name'), h('th', null, 'Sound'), h('th', null, ''))), body));
+    }
+  };
+  section('grc', 'Greek', [['Letters', ['letter', 'final']], ['Two vowels said as one', ['diphthong']], ['Marks on a letter, shown on alpha', ['mark']]]);
+  section('hbo', 'Hebrew', [['Letters', ['letter', 'final']], ['Vowel points, shown under alef, which is silent', ['vowel']], ['Other marks', ['mark']]]);
+  page.append(article);
+  page.scrollTop = 0;
 }
 
 /** Everything the reader has added, in one place, with the way to write it out and read it in. */
@@ -2754,7 +2864,7 @@ function openSettings(app: App): void {
         ),
       );
     }
-    dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
+    dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/letters', onclick: () => dialog.close() }, 'Letters and sounds'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));
     dialog.append(
       h('h3', null, 'Words kept in Greek or Hebrew'),

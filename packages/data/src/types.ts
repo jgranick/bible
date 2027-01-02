@@ -123,6 +123,27 @@ export interface TranslationSource {
   readonly titles?: Readonly<Record<string, string>>;
 }
 
+/** One line of a letter table: a letter, a pair of vowels said as one, or a mark written on a letter. */
+export interface Letter {
+  /** The letter, or the mark by itself. */
+  readonly char: string;
+  readonly kind: 'letter' | 'final' | 'diphthong' | 'vowel' | 'mark';
+  readonly name: string;
+  /** How it is said, in Latin letters; empty where it has no sound of its own. */
+  readonly sound: string;
+  /** Hebrew: how the letter is said with a dot in it, where that differs. */
+  readonly hard?: string;
+  readonly note?: string;
+}
+
+/** A language's letters, and the way of saying them the table follows, which is one way among others. */
+export interface LetterTable {
+  readonly convention: string;
+  readonly letters: readonly Letter[];
+  /** Words, by key, whose points are not their own: why no sound is given for them. */
+  readonly unsaid?: Readonly<Record<string, string>>;
+}
+
 export interface IssueRef {
   readonly file: string;
   readonly title: string;
