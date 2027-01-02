@@ -1833,14 +1833,14 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
   const [text, key, morph, full] = token;
   const lang = chapter.lang;
   const here = [...verse.reading, ...verse.plain].find((w) => w[1] === at)?.[0] ?? full;
-  const sounded = h('div', { class: 'sounded', hidden: true });
-  const written = h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big'));
-  box.append(h('h2', { class: 'gloss' }, here), written, sounded);
+  box.append(h('h2', { class: 'gloss' }, here), h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big')));
+  // The word spelled out is one more row of what is said of it, under the same labels as the rest.
+  const lettersLabel = h('dt', { hidden: true }, h('a', { href: '#/letters/' + lang, title: lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters' }, 'Letters'));
+  const sounded = h('dd', { class: 'sounded', hidden: true });
   void needLetters(app).then((letters) => {
-    if (!letters || !sounded.isConnected) return;
+    if (!letters) return;
     soundedInto(sounded, lang, tidyOriginal(text), key, letters[lang]);
-    // Spelled out, the word is its own letters with their sounds under them: it is not written twice.
-    written.hidden = !sounded.hidden && !letters[lang].unsaid?.[key];
+    lettersLabel.hidden = sounded.hidden;
   });
   const detail = h('div', { class: 'entry' }, h('p', { class: 'dim' }, 'Loading the lexicon…'));
   box.append(detail);
@@ -1851,6 +1851,7 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
     const entry = lexicon?.get(key);
     const rows = h('dl', null);
     const row = (label: string, ...value: (Node | string)[]): void => rows.append(h('dt', null, label), h('dd', null, ...value));
+    rows.append(lettersLabel, sounded);
     if (entry) {
       row('Word', original(lang, entry.lemma, 'orig-inline'), entry.translit ? ` · ${entry.translit}` : '', ` · ${entry.strong}`);
       row('Gloss', h('strong', null, entry.gloss || '—'), entry.render === 'keep' ? ' (kept in the original)' : '');
@@ -2319,8 +2320,7 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
   clear(box);
   const row = h('div', { class: 'steps', dir: lang === 'hbo' ? 'rtl' : null });
   // The letters stand over their sounds and nothing more; a letter pressed is named under the row.
-  // Nothing is said until a letter is pressed: the line is there, beside the way to the letters, so nothing moves when it fills.
-  const named = h('span', { class: 'named dim' });
+  const named = h('p', { class: 'named dim small', hidden: true });
   const sentence = (text: string): string => text[0]!.toUpperCase() + text.slice(1).replace(/\.$/, '') + '.';
   for (const step of steps) {
     const chip = h(
@@ -2334,13 +2334,13 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
       row.querySelectorAll('.step.on').forEach((each) => each.classList.remove('on'));
       chip.classList.add('on');
       clear(named);
+      named.hidden = false;
       named.append(h('strong', null, step.names.join(' · ')), step.stressed ? ', the stressed syllable' : '', step.note ? '. ' + sentence(step.note) : '');
     });
     row.append(chip);
   }
-  box.append(row);
+  box.append(row, named);
   if (unsaid) box.append(h('p', { class: 'dim small' }, unsaid));
-  box.append(h('p', { class: 'small below' }, named, h('a', { href: '#/letters/' + lang }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
   box.hidden = false;
 }
 
