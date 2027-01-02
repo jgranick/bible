@@ -668,6 +668,12 @@ What the reader does:
   words never stand in our text in the title's form; their grammar is given by the
   importer and marked "ours", as is תְּהִלִּים (Psalms), a plural the text never uses. The
   numeral after a title (Α, Β, Γ; א, ב) prints as 1, 2, 3.
+- **Punctuation can be hidden.** The stops, commas and question marks of the Greek are the
+  SBL edition's, and the pause printed in Hebrew ("/") is read from the accents: an editor's
+  and a tradition's, not the writers'. They are shown, and in the literal view the word after
+  a stop takes a capital, which only repeats what the stop says. **Aa** hides the marks and
+  the capitals together in the interlinear and literal views; a translation keeps its own.
+  A question word's gloss keeps its own mark ("what?"), which is the word and not punctuation.
 - **Fonts.** English is set in Literata, Greek in Gentium and Hebrew in Ezra SIL, shipped
   with the reader so a page reads the same on every device (see `sources.md` for their license).
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,

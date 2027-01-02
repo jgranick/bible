@@ -27,6 +27,11 @@ export interface Settings {
   beside: string;
   /** Draw in red the words an editor marks as words of Jesus. Off unless asked for. */
   redLetters: boolean;
+  /**
+   * Show the punctuation, which is an editor's (the SBL edition's in Greek, the pauses of the
+   * accents in Hebrew), and with it a capital on the word that begins a sentence.
+   */
+  punctuation: boolean;
   /** Turn pages, as a book does, instead of scrolling a chapter. */
   paging: boolean;
   /**
@@ -99,6 +104,7 @@ export function defaultSettings(): Settings {
     script: 'original',
     beside: 'none',
     redLetters: false,
+    punctuation: true,
     paging: false,
     glosses: 'all',
     rareBelow: 50,
@@ -144,6 +150,7 @@ export function loadSettings(host: Readonly<ReaderHost>): Settings {
   if (typeof saved.beside === 'string' && saved.beside) settings.beside = saved.beside === 'translation' ? named : saved.beside;
   if (old.parallel === true && settings.beside === 'none') settings.beside = named;
   if (typeof saved.redLetters === 'boolean') settings.redLetters = saved.redLetters;
+  if (typeof saved.punctuation === 'boolean') settings.punctuation = saved.punctuation;
   if (typeof saved.paging === 'boolean') settings.paging = saved.paging;
   // Once one choice for every view. One that was made (not the old default) is kept for all.
   const verses: unknown = saved.verses;

@@ -1229,6 +1229,7 @@ function land(app: App, verse: number, flash: boolean, fresh: boolean): void {
 function applyAppearance(app: App): void {
   const dark = app.settings.theme === 'dark' || (app.settings.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
   app.root.dataset['theme'] = dark ? 'dark' : 'light';
+  app.root.classList.toggle('no-punct', !app.settings.punctuation);
   app.root.style.setProperty('--reading-size', app.settings.size + 'px');
 }
 
@@ -1420,19 +1421,51 @@ function tidyOriginal(text: string): string {
 }
 
 /** One view's words as nodes. A word shown in the original keeps its place and its link. */
-function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: readonly ViewWord[], ref: string | null, mark: string | null): (Node | string)[] {
+/** Marks an editor put between the words: stops, commas, question marks, and the Hebrew verse end and bar. */
+const PUNCTUATION = /[,.;·?׃׀]+/;
+
+/** What follows a word, with any punctuation in it set apart so that it can be hidden. */
+function afterNodes(after: string): (Node | string)[] {
+  const found = PUNCTUATION.exec(after);
+  if (!found) return after ? [after] : [];
+  return [after.slice(0, found.index), h('span', { class: 'punct' }, found[0]), after.slice(found.index + found[0].length)].filter((part) => part !== '');
+}
+
+/** Whether a sentence ends with what follows a word of the English line. */
+function endsSentence(after: string): boolean {
+  return /[.?]/.test(after);
+}
+
+/**
+ * Whether a verse's first word begins a sentence: it does at the head of a chapter, and after
+ * a verse whose last mark is a stop. Only Greek is punctuated so; a book's title is not a sentence.
+ */
+function beginsSentence(chapter: Readonly<Chapter>, verse: Readonly<Verse>, kind: 'plain' | 'reading'): boolean {
+  if (chapter.lang !== 'grc' || verse.n === 0) return false;
+  const before = chapter.verses[chapter.verses.indexOf(verse) - 1];
+  const last = before?.[kind][before[kind].length - 1];
+  return !last || endsSentence(last[2]);
+}
+
+function viewNodes(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>, kind: 'plain' | 'reading', ref: string | null, mark: string | null): (Node | string)[] {
+  const lang = chapter.lang;
   const nodes: (Node | string)[] = [];
-  for (const [gloss, token, after] of words) {
+  // A capital belongs to the punctuation: it only repeats what the stop before it says, and goes when the stop does.
+  let capital = app.settings.punctuation && beginsSentence(chapter, verse, kind);
+  for (const [gloss, token, after] of verse[kind]) {
     const tok = token >= 0 ? verse.tokens[token] : undefined;
     if (!tok) {
       // In verse the pause ends a line; elsewhere it is printed.
       if (gloss === '/' && verse.lines) nodes.push(h('br', null));
-      else nodes.push(h('span', { class: 'mark' }, gloss), after);
+      else nodes.push(h('span', { class: 'mark' + (gloss === '/' ? ' punct' : '') }, gloss), after);
       continue;
     }
     const key = tok[1];
     const original = isOriginal(app.settings, lang, key);
     let text = gloss;
+    if (capital && !original && /\p{L}/u.test(text)) text = text.replace(/\p{L}/u, (letter) => letter.toUpperCase());
+    if (capital && (original || /\p{L}/u.test(text))) capital = false;
+    if (app.settings.punctuation && endsSentence(after)) capital = true;
     // What the build put before the word's own gloss ("of-", "they-") is grammar, not the
     // word, and stays in English before the original.
     let before = '';
@@ -1447,7 +1480,7 @@ function viewNodes(app: App, lang: Language, verse: Readonly<Verse>, words: read
       { class: 'w' + (original ? ' orig' : '') + (mark === key ? ' hit' : '') + (tok[5] ? ' added' : '') + (verse.wj?.includes(token) ? ' wj' : ''), dataset: { v: String(verse.n), t: String(token), k: key, ...(ref ? { ref } : {}) }, title: original ? gloss : null, lang: original && app.settings.script === 'original' ? (lang === 'grc' ? 'grc' : 'he') : null },
       ...(original ? [...(before ? [h('span', { class: 'pre' }, ...glossNodes(before))] : []), lang === 'hbo' && app.settings.script === 'original' ? h('bdi', null, text) : text] : glossNodes(text)),
     );
-    nodes.push(span, after);
+    nodes.push(span, ...afterNodes(after));
   }
   return nodes;
 }
@@ -1556,7 +1589,7 @@ function verseWords(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>
   if (view === 'original') return [originalLine(chapter.lang, verse, ref, mark, null)];
   if (view === 'interlinear' && app.settings.glosses !== 'all') return [originalLine(chapter.lang, verse, ref, mark, app.settings.glosses === 'rare' ? app : null)];
   if (view === 'interlinear') return [interlinearLine(chapter.lang, verse, ref, mark, chapter.lang === 'hbo' && hebrewRunsRight(app))];
-  return viewNodes(app, chapter.lang, verse, view === 'plain' ? verse.plain : verse.reading, ref, mark);
+  return viewNodes(app, chapter, verse, view === 'plain' ? 'plain' : 'reading', ref, mark);
 }
 
 function renderChapter(app: App): void {
@@ -1892,7 +1925,7 @@ function markedNodes(text: string): (Node | string)[] {
  * and slashes; only the drawing changes.
  */
 function glossNodes(gloss: string): (Node | string)[] {
-  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/).map((piece, index) => (index % 2 ? h('span', { class: 'supplied' }, piece.replace(/[()]/g, '').replace(/\//g, '·')) : piece));
+  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/i).map((piece, index) => (index % 2 ? h('span', { class: 'supplied' }, piece.replace(/[()]/g, '').replace(/\//g, '·')) : piece));
 }
 
 function issueList(app: App, files: readonly string[]): HTMLElement {
@@ -1958,7 +1991,7 @@ function interlinearLine(lang: Language, verse: Readonly<Verse>, ref: string | n
     const cls = 'w' + (mark === key ? ' hit' : '') + (verse.tokens[index]?.[5] ? ' added' : '') + (verse.wj?.includes(index) ? ' wj' : '');
     const gloss = glosses.get(index);
     if (!top.childNodes.length && lang === 'hbo') top.dir = 'rtl';
-    top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), (after ?? ' ').trim());
+    top.append(h('span', { class: cls, dataset: data }, tidyOriginal(text)), ...afterNodes((after ?? ' ').trim()));
     if (bottom.childElementCount) bottom.append('-');
     bottom.append(h('span', { class: cls + (gloss === undefined ? ' unsaid' : ''), dataset: data }, ...glossNodes(gloss ?? full.replace(/^\*/, ''))));
     // Anything but an empty "after" ends the word: a space, punctuation, or the maqqef.
@@ -1982,8 +2015,8 @@ function originalLine(lang: Language, verse: Readonly<Verse>, ref: string | null
     // `after` is absent from a chapter file exported before the field was added.
     if (after === '') return;
     // The help hangs under the whole word, so that a wide one never parts the word's letters.
-    if (help.length) line.append(h('span', { class: 'helped' }, h('span', { class: 'hw' }, ...word), h('span', { class: 'help', lang: 'en', dir: 'ltr' }, ...help)), after ?? ' ');
-    else line.append(...word, after ?? ' ');
+    if (help.length) line.append(h('span', { class: 'helped' }, h('span', { class: 'hw' }, ...word), h('span', { class: 'help', lang: 'en', dir: 'ltr' }, ...help)), ...afterNodes(after ?? ' '));
+    else line.append(...word, ...afterNodes(after ?? ' '));
     word = [];
     help = [];
   });
@@ -2667,6 +2700,8 @@ function openSettings(app: App): void {
         ? [choice('Rare: a word used fewer than', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n} times`] as const), (v) => (settings.rareBelow = Number(v)))]
         : []),
       choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
+      choice('Punctuation, and a capital to begin a sentence', settings.punctuation ? 'on' : 'off', [['on', 'Shown'], ['off', 'Hidden']], (v) => (settings.punctuation = v === 'on')),
+      ...(settings.punctuation ? [] : [h('p', { class: 'dim small' }, 'The marks are an editor’s, not the writers’. Hidden in the interlinear and literal views; a translation keeps its own.')]),
       choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
       ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
       choice('Pages shown while reading, on a wide window', settings.spread ? 'two' : 'one', [['one', 'One'], ['two', 'Two']], (v) => (settings.spread = v === 'two')),

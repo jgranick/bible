@@ -98,6 +98,9 @@ A verse can be kept, in your bookmarks or in a list you name. Under **Aa**, "You
 notes and words" shows each list, and "Read together" opens one as a page of its verses
 in full, in the view you choose there.
 
+The punctuation is not the writers' but an editor's, as the paragraphs are. **Aa** can hide
+it, and with it the capital that begins a sentence, to leave the words alone.
+
 The words you mark as known, the verses you keep, your notes and your own translation
 stay on this device. Settings can write them out as files and read them back in.
 

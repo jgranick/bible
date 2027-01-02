@@ -1252,6 +1252,11 @@ div.poem .source {
   font: 13px var(--sans);
 }
 
+/* Punctuation is an editor's, and can be put away: the words then stand with only the space between them. */
+.reader.no-punct .punct {
+  display: none;
+}
+
 .ref-name {
   font: 600 13px var(--sans);
 }
