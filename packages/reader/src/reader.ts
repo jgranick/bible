@@ -2314,21 +2314,27 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
   if (!steps.length) return;
   clear(box);
   const row = h('div', { class: 'steps', dir: lang === 'hbo' ? 'rtl' : null });
+  // The letters stand over their sounds and nothing more; a letter pressed is named under the row.
+  const named = h('p', { class: 'named dim small' }, 'Press a letter for its name.');
+  const sentence = (text: string): string => text[0]!.toUpperCase() + text.slice(1).replace(/\.$/, '') + '.';
   for (const step of steps) {
-    row.append(
-      h(
-        'span',
-        { class: 'step' + (step.stressed ? ' stressed' : ''), title: step.note ?? null },
-        h('span', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, step.text),
-        h('span', { class: 'said', dir: 'ltr' }, step.sound || (unsaid ? '' : '–')),
-        h('span', { class: 'named', dir: 'ltr' }, step.names.join(' · ')),
-      ),
+    const chip = h(
+      'button',
+      { class: 'step' + (step.stressed ? ' stressed' : ''), type: 'button', 'aria-label': step.names.join(', ') },
+      h('span', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, step.text),
+      h('span', { class: 'said', dir: 'ltr' }, step.sound || (unsaid ? '' : '–')),
     );
+    chip.addEventListener('click', (event) => {
+      event.stopPropagation();
+      row.querySelectorAll('.step.on').forEach((each) => each.classList.remove('on'));
+      chip.classList.add('on');
+      clear(named);
+      named.append(h('strong', null, step.names.join(' · ')), step.stressed ? ', the stressed syllable' : '', step.note ? '. ' + sentence(step.note) : '');
+    });
+    row.append(chip);
   }
-  box.append(row);
-  const notes = [...new Set(steps.map((step) => step.note).filter((note): note is string => !!note))];
-  if (unsaid) notes.unshift(unsaid);
-  if (notes.length) box.append(h('p', { class: 'dim small' }, notes.map((note) => note[0]!.toUpperCase() + note.slice(1).replace(/\.$/, '')).join('. ') + '.'));
+  box.append(row, named);
+  if (unsaid) box.append(h('p', { class: 'dim small' }, unsaid));
   box.append(h('p', { class: 'small' }, h('a', { href: '#/letters/' + lang }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
   box.hidden = false;
 }

@@ -787,43 +787,54 @@
   flex-wrap: wrap;
   /* Hebrew runs from the right, and still begins at the panel's edge, under the word. */
   justify-content: start;
-  gap: 8px 4px;
+  gap: 10px 0;
   margin-bottom: 6px;
 }
 
-.sounded .step {
+/* A letter over its sound, a rule between them: the letter large and in the text's face, the
+   sound small, plain and dim, so the two alphabets are not taken for one another. */
+.reader .sounded button.step {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  min-width: 2.1em;
-  padding: 2px 3px 4px;
-  border-radius: 6px;
-  background: var(--raised);
-  border: 1px solid var(--rule);
+  min-width: 1.5em;
+  padding: 0 2px 3px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.reader .sounded button.step:hover,
+.reader .sounded button.step.on {
+  background: var(--accent-soft);
 }
 
 .sounded .glyph {
-  font: 26px/1.5 var(--greek);
+  padding: 0 3px;
+  border-bottom: 1px solid var(--rule);
+  font: 25px/1.45 var(--greek);
 }
 
 .sounded .glyph[lang='he'] {
-  font: 28px/1.7 var(--hebrew);
+  font: 27px/1.65 var(--hebrew);
 }
 
 .sounded .said {
-  font: 600 14px/1.2 var(--sans);
+  padding-top: 3px;
+  font: 500 12px/1.2 var(--sans);
+  letter-spacing: 0.02em;
+  color: var(--dim);
 }
 
 .sounded .stressed .said {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  font-weight: 700;
+  color: var(--accent);
 }
 
-.sounded .named {
-  max-width: 6.5em;
-  font: 10.5px/1.25 var(--sans);
-  color: var(--dim);
-  text-align: center;
+.sounded p.named {
+  min-height: 1.4em;
 }
 
 .sounded p {
