@@ -1,7 +1,25 @@
 /* The reader. Text first: a quiet page, one measure wide, with the controls out of the way. */
 
-/* The Greek and Hebrew faces ship with the reader, as SIL publishes them (fonts/ holds their
-   licenses), so the original reads the same on every device. Each loads when first drawn. */
+/* The faces ship with the reader, each as its maker publishes it (fonts/ holds their
+   licenses), so a page reads the same on every device. Each loads when first drawn.
+   English is set in Literata, a face made for long reading on a screen: one file holds every
+   weight, and a second the italic. */
+@font-face {
+  font-family: 'Literata';
+  src: url('./fonts/Literata.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Literata';
+  src: url('./fonts/Literata-Italic.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 @font-face {
   font-family: 'Gentium';
   src: url('./fonts/Gentium-Regular.woff2') format('woff2');
@@ -26,7 +44,7 @@
   --said: #b3261e;
   --shadow: 0 10px 40px rgb(40 30 10 / 16%);
   --reading-size: 19px;
-  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', 'Noto Serif', Georgia, serif;
+  --serif: 'Literata', 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', 'Noto Serif', Georgia, serif;
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --hebrew: 'Ezra SIL', 'SBL Hebrew', 'Noto Serif Hebrew', 'Frank Ruehl CLM', 'Times New Roman', serif;
@@ -1909,23 +1927,25 @@ div.poem .source {
 .chap > .title {
   margin: 0;
   padding: 0.6em 0 0.9em;
-  font: 600 1.7em/1.2 var(--serif);
-  letter-spacing: -0.01em;
+  font: 400 1.6em/1.2 var(--serif);
+  /* Small capitals: a name reads as a label, and a title that is a sentence keeps its own capitals. */
+  font-variant-caps: small-caps;
+  font-variant-numeric: oldstyle-nums;
+  letter-spacing: 0.06em;
   text-align: center;
 }
 
-/* A title printed in capitals keeps them; a long one is set smaller and evenly broken. */
+/* A long title is set smaller and evenly broken. */
 .chap > .title.long {
-  font-size: 1.08em;
+  font-size: 1.2em;
   line-height: 1.35;
-  letter-spacing: 0.02em;
   text-wrap: balance;
 }
 
 /* Over its glosses a title is words like the rest, a little larger. */
 .view-interlinear .chap > .title {
   font-size: 1.2em;
-  font-weight: 400;
+  font-variant-caps: normal;
   letter-spacing: 0;
 }
 
@@ -1940,15 +1960,8 @@ div.poem .source {
 }
 
 /* In the literal view the name heads the book and the title's words stand under it, smaller and dim. */
-/* The name is set in spaced capitals, lighter and smaller, so it reads as a label and the line under it as words. */
 .chap > .title.named {
-  padding-bottom: 0.35em;
-  font-size: 1.3em;
-  font-weight: 500;
-  letter-spacing: 0.2em;
-  /* Spacing follows the last letter too: the same again before the first keeps the word centred. */
-  text-indent: 0.2em;
-  text-transform: uppercase;
+  padding-bottom: 0.3em;
   break-after: avoid;
 }
 

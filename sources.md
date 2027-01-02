@@ -48,7 +48,7 @@ Cherith Analytics glosses (CC BY 4.0).
 
 ## Fonts
 
-The reader ships two fonts in `packages/reader/src/fonts/`, each the file its maker
+The reader ships three fonts in `packages/reader/src/fonts/`, each the file its maker
 publishes, unmodified, with its license beside it. They are the one exception to "public
 domain or CC BY": the SIL Open Font License asks that a changed font keep the license and
 drop the reserved name, and that the font not be sold by itself. It does not reach the
@@ -57,6 +57,7 @@ text or the app.
 | File | What | License | From |
 |---|---|---|---|
 | `Gentium-Regular.woff2` | Gentium 7.000 (SIL Global), for Greek | SIL Open Font License 1.1, reserved names "Gentium" and "SIL" (`Gentium-OFL.txt`) | <https://software.sil.org/gentium/>, `Gentium-7.000.zip`, file `web/Gentium-Regular.woff2`, sha256 `e8d06bee…` (fetched 2026-12-30) |
+| `Literata.woff2`, `Literata-Italic.woff2` | Literata 3.103 (The Literata Project Authors; TypeTogether for Google), for English: the upright and the italic, each holding every weight | SIL Open Font License 1.1, no reserved name (`Literata-OFL.txt`) | <https://github.com/googlefonts/literata>, release `3.103.zip` (sha256 `f7fb973c…`), files `fonts/webfonts/Literata[opsz,wght].woff2` (sha256 `5e506434…`) and `fonts/webfonts/Literata-Italic[opsz,wght].woff2` (sha256 `ddfb5600…`), renamed and otherwise as published (fetched 2027-01-02) |
 | `SILEOT.woff` | Ezra SIL 2.51 (SIL International), for Hebrew | SIL Open Font License 1.1, reserved names "SIL" and "Ezra"; its Hebrew layout rules (Ralph Hancock and John Hudson) under the MIT/X11 license (`EzraSIL-Licenses.txt`) | <https://software.sil.org/ezra/>, `EzraSIL-2.51-web.zip`, file `web/SILEOT.woff`, sha256 `c5b6a195…` (fetched 2026-12-30) |
 
 ## Deliberately not imported

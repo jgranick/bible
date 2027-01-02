@@ -668,8 +668,8 @@ What the reader does:
   words never stand in our text in the title's form; their grammar is given by the
   importer and marked "ours", as is תְּהִלִּים (Psalms), a plural the text never uses. The
   numeral after a title (Α, Β, Γ; א, ב) prints as 1, 2, 3.
-- **Fonts.** Greek is set in Gentium and Hebrew in Ezra SIL, shipped with the reader so
-  the original reads the same on every device (see `sources.md` for their license).
+- **Fonts.** English is set in Literata, Greek in Gentium and Hebrew in Ezra SIL, shipped
+  with the reader so a page reads the same on every device (see `sources.md` for their license).
 - **Supplied pronouns set apart.** Where the form leaves the reader a choice,
   "(he/she/it)-lifts", the choice is drawn small and dimmed without its brackets, with a dot between
   the pronouns ("he·she·it-lifts"), upright because the verb's ending marks the person.
