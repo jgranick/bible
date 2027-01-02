@@ -787,7 +787,7 @@
   flex-wrap: wrap;
   /* Hebrew runs from the right, and still begins at the panel's edge, under the word. */
   justify-content: start;
-  gap: 10px 0;
+  gap: 8px 0;
   margin-bottom: 6px;
 }
 
@@ -797,8 +797,8 @@
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  min-width: 1.5em;
-  padding: 0 2px 3px;
+  min-width: 1.2em;
+  padding: 0 0 3px;
   border: 0;
   border-radius: 5px;
   background: none;
@@ -811,18 +811,23 @@
   background: var(--accent-soft);
 }
 
+/* The letters are the word itself, as large and in its colour, set a little apart so each
+   has its sound under it; one rule runs under them all. */
 .sounded .glyph {
-  padding: 0 3px;
+  align-self: stretch;
+  padding: 0 2.5px;
   border-bottom: 1px solid var(--rule);
-  font: 25px/1.45 var(--greek);
+  color: var(--accent);
+  font: 30px/1.4 var(--greek);
+  text-align: center;
 }
 
 .sounded .glyph[lang='he'] {
-  font: 27px/1.65 var(--hebrew);
+  font: 32px/1.6 var(--hebrew);
 }
 
 .sounded .said {
-  padding-top: 3px;
+  padding: 4px 2px 0;
   font: 500 12px/1.2 var(--sans);
   letter-spacing: 0.02em;
   color: var(--dim);

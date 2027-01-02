@@ -1834,9 +1834,13 @@ function wordPanel(app: App, chapter: Readonly<Chapter>, verse: Readonly<Verse>,
   const lang = chapter.lang;
   const here = [...verse.reading, ...verse.plain].find((w) => w[1] === at)?.[0] ?? full;
   const sounded = h('div', { class: 'sounded', hidden: true });
-  box.append(h('h2', { class: 'gloss' }, here), h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big')), sounded);
+  const written = h('p', { class: 'as-written' }, original(lang, tidyOriginal(text), 'orig-big'));
+  box.append(h('h2', { class: 'gloss' }, here), written, sounded);
   void needLetters(app).then((letters) => {
-    if (letters && sounded.isConnected) soundedInto(sounded, lang, tidyOriginal(text), key, letters[lang]);
+    if (!letters || !sounded.isConnected) return;
+    soundedInto(sounded, lang, tidyOriginal(text), key, letters[lang]);
+    // Spelled out, the word is its own letters with their sounds under them: it is not written twice.
+    written.hidden = !sounded.hidden && !letters[lang].unsaid?.[key];
   });
   const detail = h('div', { class: 'entry' }, h('p', { class: 'dim' }, 'Loading the lexicon…'));
   box.append(detail);
