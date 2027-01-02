@@ -2056,28 +2056,53 @@ div.poem .source {
 }
 
 /* A verse's number rides over its first word. It takes no room, so the text does not move
-   when it comes and goes. */
-.mode-read .flow .first {
-  position: relative;
-}
-
+   when it comes and goes: a point in the line with the figures drawn out of it, raised from
+   the baseline the word stands on, so it is as high over a Greek or Hebrew word as over an
+   English one. Being in the line it goes where the word goes; set above the line instead,
+   the number of a page's first word would be laid out at the foot of the page before. */
 .reader.mode-read .flow button.vn {
-  position: absolute;
-  inset-inline-start: 0;
-  /* Set on the word and drawn above it: set above it, the number of a page's first word
-     would be laid out at the foot of the page before. */
-  top: 0;
-  transform: translateY(-62%);
+  position: relative;
+  display: inline-block;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  vertical-align: 1.72em;
   margin: 0;
   padding: 0;
   font-size: 0.5em;
-  line-height: 1;
+  line-height: 0;
   text-align: start;
   white-space: nowrap;
-  vertical-align: baseline;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.35s;
+}
+
+/* The number and its word keep to one line: a number left at a line's end would stand on
+   one page and its verse begin on the next. */
+.mode-read .flow .first {
+  white-space: nowrap;
+}
+
+/* Over the original set as text, it clears the accents and the points. */
+.reader.mode-read .flow .source button.vn {
+  vertical-align: 2.1em;
+}
+
+/* Over a word of the interlinear it is set on the word's box, which no page divides, and drawn above it. */
+.mode-read .flow .i-top:has(> .first) {
+  position: relative;
+}
+
+.reader.mode-read .flow .i-top button.vn {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  width: auto;
+  height: auto;
+  line-height: 1;
+  vertical-align: baseline;
+  transform: translateY(-30%);
 }
 
 .reader.mode-read.reveal .flow button.vn {
@@ -2089,7 +2114,16 @@ div.poem .source {
 .reader.mode-read .flow button.vn::before {
   content: '';
   position: absolute;
+  inset-inline-start: -9px;
+  top: -16px;
+  width: 30px;
+  height: 26px;
+}
+
+.reader.mode-read .flow .i-top button.vn::before {
   inset: -7px -9px;
+  width: auto;
+  height: auto;
 }
 
 .bookend {

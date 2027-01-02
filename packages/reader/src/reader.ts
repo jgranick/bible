@@ -1701,7 +1701,17 @@ function flowOf(app: App, chapter: Readonly<Chapter>, view: ViewName, numbers: '
     span.append(...verseBody(app, chapter, verse, view, null, null), ' ');
     if (numbers === 'float') {
       // The number rides on the verse's first word, so it is never parted from it by the end of a line.
-      const first = span.querySelector<HTMLElement>('.w') ?? span.insertBefore(h('span', null), span.firstChild);
+      let first = span.querySelector<HTMLElement>('.w');
+      if (!first) {
+        // A translation's verse is text and not words: its first word is taken into the number's span.
+        first = span.insertBefore(h('span', null), span.firstChild);
+        const text = first.nextSibling;
+        if (text instanceof Text) {
+          const end = text.data.search(/\s/);
+          first.append(end > 0 ? text.splitText(end).previousSibling! : text);
+        }
+      }
+      // The number and the word it rides on are not parted by the end of a line (see `.first`).
       first.classList.add('first');
       first.prepend(number());
     }
@@ -1925,7 +1935,12 @@ function markedNodes(text: string): (Node | string)[] {
  * and slashes; only the drawing changes.
  */
 function glossNodes(gloss: string): (Node | string)[] {
-  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/i).map((piece, index) => (index % 2 ? h('span', { class: 'supplied' }, piece.replace(/[()]/g, '').replace(/\//g, '·')) : piece));
+  return gloss.split(/(-?\((?:he|she|it|his|her|its|him|they|them|their)(?:\/[a-z]+)+\)-?)/i)
+    .flatMap((piece, index) =>
+      // A word joiner beside the hyphen: a line never ends between a supplied pronoun and the word it belongs to.
+      index % 2 ? [...(piece.startsWith('-') ? ['\u2060'] : []), h('span', { class: 'supplied' }, piece.replace(/[()]/g, '').replace(/\//g, '·')), ...(piece.endsWith('-') ? ['\u2060'] : [])] : [piece],
+    )
+    .filter((piece) => piece !== '');
 }
 
 function issueList(app: App, files: readonly string[]): HTMLElement {
