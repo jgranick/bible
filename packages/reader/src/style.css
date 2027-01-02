@@ -833,8 +833,17 @@
   color: var(--accent);
 }
 
-.sounded p.named {
-  min-height: 1.4em;
+/* Under the letters: the name of the one pressed, and at the line's end the way to them all. */
+.sounded p.below {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sounded p.below a {
+  flex: none;
+  margin-inline-start: auto;
 }
 
 .sounded p {

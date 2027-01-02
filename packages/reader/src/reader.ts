@@ -2315,12 +2315,13 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
   clear(box);
   const row = h('div', { class: 'steps', dir: lang === 'hbo' ? 'rtl' : null });
   // The letters stand over their sounds and nothing more; a letter pressed is named under the row.
-  const named = h('p', { class: 'named dim small' }, 'Press a letter for its name.');
+  // Nothing is said until a letter is pressed: the line is there, beside the way to the letters, so nothing moves when it fills.
+  const named = h('span', { class: 'named dim' });
   const sentence = (text: string): string => text[0]!.toUpperCase() + text.slice(1).replace(/\.$/, '') + '.';
   for (const step of steps) {
     const chip = h(
       'button',
-      { class: 'step' + (step.stressed ? ' stressed' : ''), type: 'button', 'aria-label': step.names.join(', ') },
+      { class: 'step' + (step.stressed ? ' stressed' : ''), type: 'button', title: step.names.join(' · '), 'aria-label': step.names.join(', ') },
       h('span', { class: 'glyph', lang: lang === 'grc' ? 'grc' : 'he' }, step.text),
       h('span', { class: 'said', dir: 'ltr' }, step.sound || (unsaid ? '' : '–')),
     );
@@ -2333,9 +2334,9 @@ function soundedInto(box: HTMLElement, lang: Language, word: string, key: string
     });
     row.append(chip);
   }
-  box.append(row, named);
+  box.append(row);
   if (unsaid) box.append(h('p', { class: 'dim small' }, unsaid));
-  box.append(h('p', { class: 'small' }, h('a', { href: '#/letters/' + lang }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
+  box.append(h('p', { class: 'small below' }, named, h('a', { href: '#/letters/' + lang }, lang === 'grc' ? 'The Greek letters' : 'The Hebrew letters')));
   box.hidden = false;
 }
 
