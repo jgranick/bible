@@ -513,7 +513,7 @@ What the reader does:
 - **Two pages on a wide window.** Where there is room for two full lines side by side
   the page being read is a spread, as a book lies open, and a turn moves by both. What
   is opened then lies over the page not being looked at, unless the window has room for
-  it beside both. "Pages shown while reading" under Aa sets it back to one. Known
+  it beside both. "Side by side" under Aa sets it back to one. Known
   limit: after a window is resized a chapter gone back into may begin on the right.
 - **A link to a verse opens in Study.** An address that names a verse, when it is not
   the reader's own place, opens that chapter in Study with the verse marked. The

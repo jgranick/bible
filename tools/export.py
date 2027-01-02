@@ -68,9 +68,8 @@ TRANSLATIONS = {
             "credit": "King James Version, 1769 text. Public domain outside the United Kingdom. "
                       "Slanted words are those its translators supplied. Its words are linked "
                       "to ours by the Strong's numbers eBible.org tags them with.", "supplied": True,
-            "speech": "Words of Jesus as the eBible.org King James files mark them: an editor's "
-                      "judgment of who is speaking, which no manuscript marks. Our words take "
-                      "the marking of the King James words linked to them."},
+            "speech": "An editor's judgment of who is speaking, which no manuscript marks. "
+                      "Printing them in red began in 1899; these are the King James files' marks."},
 }
 
 # The dictionaries, in the order the app shows them. They are other people's accounts of a

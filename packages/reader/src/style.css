@@ -1388,6 +1388,20 @@ div.poem .source {
   font-weight: 600;
 }
 
+/* What a setting is, with a line under it where it needs saying. */
+.setting .label {
+  display: flex;
+  flex: 1 1 11em;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.setting .label .small {
+  font-size: 12px;
+  line-height: 1.35;
+}
+
 .setting {
   display: flex;
   justify-content: space-between;

@@ -2151,7 +2151,7 @@ function openBeside(app: App): void {
       { class: 'translations' },
       row('none', '—', 'Nothing', ''),
       row(MINE, 'Mine', 'Your own translation', 'Written here, verse by verse'),
-      ...(['interlinear', 'reading'] as const).filter((v) => v !== view).map((v) => row(v, '·', VIEW_LABELS[v], VIEW_HINTS[v])),
+      ...(['interlinear', 'reading'] as const).filter((v) => v !== view).map((v) => row(v, v === 'interlinear' ? 'αא' : 'Lit', VIEW_LABELS[v], VIEW_HINTS[v])),
       ...Object.entries(app.translations)
         .filter(([name]) => !(view === 'translation' && translationName(app) === name))
         .map(([name, source]) => row(name, source.short ?? name, source.name, '')),
@@ -2682,11 +2682,12 @@ function openSettings(app: App): void {
     applyAppearance(app);
     if (app.route.kind === 'read') renderChapter(app);
   };
-  const choice = <Value extends string>(label: string, value: Value, options: readonly (readonly [Value, string])[], set: (value: Value) => void): HTMLElement =>
+  // One setting: what it is, a line under that where it needs saying, and the choices.
+  const choice = <Value extends string>(label: string, value: Value, options: readonly (readonly [Value, string])[], set: (value: Value) => void, note = ''): HTMLElement =>
     h(
       'div',
       { class: 'setting' },
-      h('span', null, label),
+      h('span', { class: 'label' }, label, note ? h('span', { class: 'dim small' }, note) : ''),
       h(
         'div',
         { class: 'views' },
@@ -2706,24 +2707,31 @@ function openSettings(app: App): void {
         h('span', null, 'Text size'),
         h('div', { class: 'views' }, h('button', { type: 'button', 'aria-label': 'Smaller', onclick: () => ((settings.size = Math.max(14, settings.size - 1)), changed(), draw()) }, 'A−'), h('span', { class: 'size' }, String(settings.size)), h('button', { type: 'button', 'aria-label': 'Larger', onclick: () => ((settings.size = Math.min(32, settings.size + 1)), changed(), draw()) }, 'A+')),
       ),
-      choice('Words shown in the original', settings.script, [['original', 'As written'], ['translit', 'In Latin letters']], (v) => {
-        settings.script = v;
-        if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
-      }),
-      choice('Interlinear', settings.glosses, [['all', glossLabel(app, 'all')], ['rare', glossLabel(app, 'rare')], ['none', glossLabel(app, 'none')]], (v) => (settings.glosses = v)),
+      choice('Side by side', settings.spread ? 'two' : 'one', [['one', 'One page'], ['two', 'Two pages']], (v) => (settings.spread = v === 'two'), 'While reading, on a wide window'),
+
+      h('h3', null, 'Interlinear'),
+      choice('Helps', settings.glosses, [['all', glossLabel(app, 'all')], ['rare', glossLabel(app, 'rare')], ['none', glossLabel(app, 'none')]], (v) => (settings.glosses = v), 'The English under each word'),
       ...(settings.glosses === 'rare'
-        ? [choice('Rare: a word used fewer than', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n} times`] as const), (v) => (settings.rareBelow = Number(v)))]
+        ? [choice('Rare', String(settings.rareBelow), RARE_STEPS.map((n) => [String(n), `${n}`] as const), (v) => (settings.rareBelow = Number(v)), 'A word used fewer times than this')]
         : []),
-      choice('Hebrew words over their glosses', settings.hebrewOrder, [['ltr', 'Left to right'], ['rtl', 'Right to left']], (v) => (settings.hebrewOrder = v)),
-      choice('Punctuation, and a capital to begin a sentence', settings.punctuation ? 'on' : 'off', [['on', 'Shown'], ['off', 'Hidden']], (v) => (settings.punctuation = v === 'on')),
-      ...(settings.punctuation ? [] : [h('p', { class: 'dim small' }, 'The marks are an editor’s, not the writers’. Hidden in the interlinear and literal views; a translation keeps its own.')]),
-      choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on')),
-      ...(settings.redLetters ? [h('p', { class: 'dim small' }, Object.values(app.translations).find((t) => t.speech)?.speech ?? '')] : []),
-      choice('Pages shown while reading, on a wide window', settings.spread ? 'two' : 'one', [['one', 'One'], ['two', 'Two']], (v) => (settings.spread = v === 'two')),
-      choice('The page while studying', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolling'], ['pages', 'Pages']], (v) => (settings.paging = v === 'pages')),
-      choice(`Verses in ${VIEW_LABELS[settings.view].toLowerCase()}`, settings.verses[settings.view], [['lines', 'One per line'], ['inline', 'Running text'], ['none', 'No numbers']], (v) => (settings.verses[settings.view] = v)),
+      choice('Hebrew', settings.hebrewOrder, [['rtl', 'Right to left'], ['ltr', 'Left to right']], (v) => (settings.hebrewOrder = v), 'The order of the words over their helps'),
+
+      h('h3', null, 'Added by editors'),
+      choice(
+        'Punctuation',
+        settings.punctuation ? 'on' : 'off',
+        [['on', 'Shown'], ['off', 'Hidden']],
+        (v) => (settings.punctuation = v === 'on'),
+        'Greek: scribes from about the 9th century, here the SBL edition of 2010. Hebrew: the Masoretes’ accents, 7th to 10th century.',
+      ),
+      choice('Words of Jesus in red', settings.redLetters ? 'on' : 'off', [['off', 'Off'], ['on', 'On']], (v) => (settings.redLetters = v === 'on'), Object.values(app.translations).find((t) => t.speech)?.speech ?? ''),
+
+      h('h3', null, 'Study'),
+      choice('Page', settings.paging ? 'pages' : 'scroll', [['scroll', 'Scrolls'], ['pages', 'Turns']], (v) => (settings.paging = v === 'pages')),
+      choice('Verses', settings.verses[settings.view], [['lines', 'A line each'], ['inline', 'Running'], ['none', 'Unnumbered']], (v) => (settings.verses[settings.view] = v), `In the ${VIEW_LABELS[settings.view].toLowerCase()} view; each view keeps its own`),
     );
     if (app.library.source.keep) {
+      dialog.append(h('h3', null, 'This device'));
       const here = app.books.find((b) => b.code === parseVerseId(settings.last)?.book);
       const keep = (paths: readonly string[], what: string): void => {
         dialog.close();
@@ -2736,7 +2744,7 @@ function openSettings(app: App): void {
         h(
           'div',
           { class: 'setting' },
-          h('span', null, 'Keep for reading with no connection'),
+          h('span', { class: 'label' }, 'Offline', h('span', { class: 'dim small' }, 'Keep on this device, to read with no connection')),
           h(
             'div',
             { class: 'views' },
@@ -2748,7 +2756,13 @@ function openSettings(app: App): void {
     }
     dialog.append(h('p', { class: 'setting' }, h('a', { href: '#/mine', onclick: () => dialog.close() }, 'Your verses, notes and words'), ' · ', h('a', { href: '#/guide', onclick: () => dialog.close() }, 'How to read this'), ' · ', h('a', { href: '#/sources', onclick: () => dialog.close() }, 'Sources and licenses')));
     const kept = (['grc', 'hbo'] as const).flatMap((lang) => keptOriginals(settings, lang).map((key) => ({ lang, key })));
-    dialog.append(h('h3', null, 'Words kept in the original'));
+    dialog.append(
+      h('h3', null, 'Words kept in Greek or Hebrew'),
+      choice('Written', settings.script, [['original', 'In their letters'], ['translit', 'Transliterated']], (v) => {
+        settings.script = v;
+        if (app.chapter) void needLexicon(app, app.chapter.lang).then(() => app.route.kind === 'read' && renderChapter(app));
+      }),
+    );
     if (!kept.length) {
       dialog.append(h('p', { class: 'dim' }, 'None yet. Select a word while reading and choose “Show in Greek everywhere” or “Show in Hebrew everywhere”.'));
     } else {
